@@ -1,7 +1,7 @@
 # Wykonywanie mandatu posła i senatora — current-state COV
 
-**Stan operacyjny:** 2026-08-28
-**Status:** B+ / COV
+**Stan operacyjny:** 2026-08-28  
+**Status:** B+ / COV  
 **Źródło kanoniczne:** ELI, Dz.U. 2024 poz. 907, stan prawny tekstu jednolitego 23.05.2024, z późniejszymi zmianami.
 
 ## Struktura

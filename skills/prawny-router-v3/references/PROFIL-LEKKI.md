@@ -30,6 +30,7 @@ proceduralnie, a nie jest.
 
 ---
 
+<!-- lex:wykonuje-aplikacja: HISTORIA -->
 ## PO CO ISTNIEJE (F-173, przesłanka skorygowana w F-179)
 
 ### ⛔ Korekta przesłanki — wersja 1.0 tego pliku była zbudowana na błędzie
@@ -138,7 +139,7 @@ przez F-113.
 | `shared/MCP-INTEGRACJA.md` | host zgłasza podłączone MCP | KROK 1 |
 | `shared/MIEDZYNARODOWE-GATES.md` + `HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md` | jurysdykcja obca (UP-5) | zamiast OŚ/WYJ, przed analizą |
 | `references/AUDYT-KLUCZA-ODPOWIEDZI.md` | kategoria [11] | przed werdyktem porównawczym |
-| `dr-03/.../mod-KK-kwalifikator-karnomaterialny.md` | sprawa karna, po decyzji frameworku | przed kwalifikacją |
+| `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md` | sprawa karna, po decyzji frameworku | przed kwalifikacją |
 
 ⛔ **UP-6 pozostaje bez zmian.** CN-GATE i REM-GATE działają w KAŻDEJ sprawie,
 w obu jurysdykcjach, bez wyjątku. Odroczony jest ODCZYT modułu, nie WYKONANIE
@@ -146,6 +147,7 @@ bramki — i odczyt następuje najpóźniej w chwili, gdy bramka ma zadziałać.
 
 ---
 
+<!-- lex:wykonuje-aplikacja: PROFIL -->
 ## DEKLARACJA PROFILU — blok KROKU 3A
 
 Blok śladu routingu (`KROK 3A`) rozszerza się o jedną linię:
@@ -168,6 +170,7 @@ Zasady:
 
 ---
 
+<!-- lex:wykonuje-aplikacja: PROFIL -->
 ## KIEDY PROFIL LEKKI JEST ZAKAZANY
 
 ```

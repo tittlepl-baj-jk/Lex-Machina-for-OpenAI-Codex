@@ -1,19 +1,55 @@
 ---
-name: "analizator-dowodow-v3"
+name: analizator-dowodow-v3
+version: "5.16.22"
+type: executive-analiza
+status: production
 description: "Ocena dowodów, dokumentów, zeznań i akt: siła dowodowa, hierarchia A-D, pokrycie przesłanek, sprzeczności, terminy procesowe i analiza śledcza."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "analizator-dowodow-v3"
+compatibility: "web_search, bash, document_analysis"
+dependencies:
+  required:
+    - shared
+    - MOD-SKAN-DOWODOW-KOMPLETNY
+    - MOD-STEP-TRACKER
+  optional:
+    - analizator-umow-v1
+    - analiza-sadowa
+    - pisma-procesowe
+    - orzeczenia-sadowe
+    - analizator-przepisow
+    - chronologia-sprawy
+    - przesluchanie-swiadkow
+    - raport-sytuacyjny
+    - raport-klienta
+validation:
+  required_gates:
+    - PRAWO-HARDGATE
+    - SD-VER-GATE-AD
+    - STEP-TRACKER-AD
+pipeline:
+  stages:
+    - AD-KROK0-BLOKADA
+    - AD-KROK0a-MODE
+    - AD-KROK0b-SDVER
+    - AD-KROK0c-STINIT
+    - AD-KROK1-INTAKE
+    - AD-KROK2-ROUTER
+    - AD-BLOKG-STRONY
+    - AD-BLOKJ-LAPSUSY
+    - AD-BLOKH-DIS
+    - AD-KROK3-WYKONANIE
+    - AD-KROK4-DASHBOARD
+changelog: |
+  Wersja bieżąca: 5.16.22 (2026-10-05o, AUDYT-2026-10-05o): dashboard: escapowanie danych, wartości domyślne pól, zakładka roszczeń od startu (F-232)
+  Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 # Analizator Dowodów Procesowych v5
 
 > ⛔ HARD GATE — ZAKAZ CYTOWANIA PRAWA I ORZECZEŃ Z PAMIĘCI
-> Przed każdą analizą z powołaniem na przepisy lub sygnatury: `view ../shared/PRAWO-HARDGATE.md`
+> Przed każdą analizą z powołaniem na przepisy lub sygnatury: `view /mnt/skills/user/shared/PRAWO-HARDGATE.md`
 
 > ⛔ **[WEJŚCIE-DOKUMENTU] — bramka materiału wejściowego (F-200; odtworzone 2026-09-27d, F-207).**
 > Gdy w tej turze użytkownik dostarczył dokument, akta, korespondencję lub wklejony tekst:
@@ -39,12 +75,12 @@ metadata:
   albo odwrotnie)? NIE → OK. TAK → (a) konkretny FAKT wypełniający znamię,
   nie skojarzenie tematyczne? (b) właściwy DR wczytany w TEJ odpowiedzi?
   (c) przepis przeszedł PRAWO-HARDGATE w TEJ odpowiedzi? Którekolwiek NIE →
-  ⛔ USUŃ powołanie.  → `view ../shared/DOMAIN-LOCK.md`
+  ⛔ USUŃ powołanie.  → `view /mnt/skills/user/shared/DOMAIN-LOCK.md`
 □ [RATE-COMPLETENESS] Występują odsetki / waloryzacja / wskaźnik zmienny
   w czasie? NIE → OK. TAK → przedział zapisany + reżim rozstrzygnięty
   (KC vs transakcje handlowe) + szereg podokresów BEZ LUK + znacznik na
   KAŻDYM wierszu? NIE → nie podawaj kwoty łącznej, pokaż tabelę z ⬛.
-  → `view ../shared/RATE-COMPLETENESS.md`
+  → `view /mnt/skills/user/shared/RATE-COMPLETENESS.md`
 □ [STATUSY] Każdy przepis ma znacznik z ZAMKNIĘTEJ hierarchii czterech:
   ✅ [VER] · 🟡 [KOTWICA-URZĘDOWA] · ⚠️ [NIEWERYFIKOWANE] · ⬛ [DO UZUPEŁNIENIA]?
   Etykieta spoza tej listy = naruszenie hard gate (PRAWO-HARDGATE v2.5).
@@ -161,7 +197,7 @@ Przycisk: "＋ Dodaj własne pisma →" gdy MODE=B → auto-rozszerz do A+B
 ```
 Wykonaj PRZED KROK 1. Mechanizm współdzielony z pisma-procesowe-v3 i analiza-sadowa-v6.
 
-view ../shared/MOD-SKAN-DOWODOW-KOMPLETNY.md → wykonaj sekwencję:
+view /mnt/skills/user/shared/MOD-SKAN-DOWODOW-KOMPLETNY.md → wykonaj sekwencję:
 
 SD-GATE-0: Czy w wiadomości wzmianka o załącznikach/dowodach/aktach BEZ wgranego pliku?
   TAK → ⛔ STOP. Wyświetl: "Wskazujesz na dokumenty, ale nie wykryłem żadnego pliku.
@@ -186,7 +222,7 @@ Wyniki SD-READ → SD-FAKTY[D[id]] zasilają BLOK A i BLOK B.
 Protokoły sądowe: KAŻDE zdanie zeznań świadka → osobny wpis SD-FAKTY.
 
 ⛔ BLOK-C-FSL: PO SD-VER, PRZED KROK 1 — gdy ≥1 teza dowodowa:
-  view ../shared/MOD-FSL-DOKUMENTY.md
+  view /mnt/skills/user/shared/MOD-FSL-DOKUMENTY.md
   → FSL-D-INIT (macierz T[n])
   → FSL-D-SCAN per każda teza: rozłóż na twierdzenia atomowe TC[n,k];
     per każde TC: przeszukaj WSZYSTKIE D[id] z SD-FAKTY (zakaz wnioskowania z nazwy pliku);
@@ -212,7 +248,7 @@ Protokoły sądowe: KAŻDE zdanie zeznań świadka → osobny wpis SD-FAKTY.
 ```
 Wykonaj PO KROK 0b (SD-VER = KOMPLET), PRZED KROK 1.
 
-ST-INIT: view ../shared/MOD-STEP-TRACKER.md (jeśli REJESTR
+ST-INIT: view /mnt/skills/user/shared/MOD-STEP-TRACKER.md (jeśli REJESTR
 jeszcze nie zainicjowany w tej sesji) → zainicjuj z pozycjami dedykowanymi
 temu skillowi:
 
@@ -250,7 +286,9 @@ ST-FINAL w shared/MOD-STEP-TRACKER.md.
 Uruchom widget kreator (zebranie danych od użytkownika):
 
 ```
-view ../analizator-dowodow-v3/assets/widget-kreator.html
+show_widget(path="analizator-dowodow-v3/assets/widget-kreator.html")
+  — formularz bez danych sprawy; host czyta plik, nie przepisuj kodu.
+  Host bez `path`: view tego pliku → show_widget(widget_code=<treść>)
 
 LOGIKA AUTO-SELECT (v2):
 - 1 sygnał kontekstowy → auto-wybór trybu badania (bez pytania)
@@ -263,7 +301,7 @@ FORMAT WYJŚCIA (STEP 4):
 - NARR → MD-NARR jako plik .md
 - OBA → dashboard + plik .md
 - INLINE → bez widgetu
-→ show_widget(...)
+→ dashboard: KROK 4
 ```
 
 Po zebraniu danych przejdź do KROK 2.
@@ -319,7 +357,7 @@ B4. Dokument może mieć wady formalne (kopia bez poświadczenia, brak pieczęci
 
 ```
 Po SD-VER (KROK 0b) — PRZED MD1-ekstrakcją:
-  view ../shared/MOD-PORCJOWANIE-DOWODOW.md → wykonaj PD0.
+  view /mnt/skills/user/shared/MOD-PORCJOWANIE-DOWODOW.md → wykonaj PD0.
 
   STATUS BEZPIECZNY  (≤5 plików i ≤100 KB):
     → kontynuuj BLOK C i MD1 normalnie bez podziału.
@@ -431,6 +469,8 @@ D6. Potrzebna matryca dowodowa (admissibility, chain of custody)?
 E1. Pytanie o „logikę zdarzeń" / „co z czego wynika" / „narrację procesową"
     / „powiązanie faktów" / łańcuchy przyczynowe LUB sprawa złożona ≥2 dok.?
     TAK → dodaj: MP13 (synteza faktyczna — 442 linie, wczytuj świadomie)
+    + gdy łańcuchy się rozgałęziają/zbiegają, jest przyczynienie, kilku sprawców, wzajemny wpływ
+      albo pytanie „co jeśli” → MP13 §13.2a → shared/MOD-GRAF-PRZYCZYNOWY.md (od 5.16.18)
 
 E2. Podejrzenie manipulacji, ukrytych motywacji, kłamstwa, zaplanowanego działania
     LUB sprawa karna LUB użytkownik pyta o profilowanie / zachowanie stron?
@@ -458,7 +498,7 @@ E6. Konieczna kontrola jakości / audyt antyhalucynacyjny analizy?
 F1. Analiza dotyczy oceny prawnej (D4=TAK) LUB sprawa obejmuje wiele reżimów
     prawnych LUB użytkownik pyta o dziedziny prawa?
     TAK → wczytaj MX przed MP2
-         view ../analizator-dowodow-v3/modules/MX-dziedziny.md
+         view /mnt/skills/user/analizator-dowodow-v3/modules/MX-dziedziny.md
          Wynik MX uzupełni moduły specjalistyczne (np. MP11 dla RODO/CYBER,
          MP6 dla [KARNE-ZN], MD3b dla [PRAC-ROZW]).
 
@@ -502,7 +542,7 @@ G2. Materiał zawiera pisma jednej strony (analiza wyłącznie pism Pozwanej lub
     TAK → dodaj: BLOK-NAZW (kontrola nazewnictwa procesowego)
 
     Wczytaj tabelę nazewnictwa dla trybu sprawy:
-    view ../shared/NAZEWNICTWO-STRON.md
+    view /mnt/skills/user/shared/NAZEWNICTWO-STRON.md
     → Tabela T1 (cywilne procesowe), T2 (nieprocesowe), T3 (karne), T4 (wykroczenia)
        T5 (KPA), T6 (PPSA/WSA), T7 (pracownicze), T8 (egzekucja), T9 (zabezpieczenie)
        T10 (rodzinne)
@@ -530,8 +570,8 @@ G2. Materiał zawiera pisma jednej strony (analiza wyłącznie pism Pozwanej lub
 
 ```
 Wczytaj moduł przed wykonaniem:
-view ../analizator-dowodow-v3/modules/MOD-LAPSUS-AUDYT.md
-    view ../shared/NAZEWNICTWO-STRON.md
+view /mnt/skills/user/analizator-dowodow-v3/modules/MOD-LAPSUS-AUDYT.md
+    view /mnt/skills/user/shared/NAZEWNICTWO-STRON.md
     (tabele T1-T10 wymagane dla KROK L0 i KROK L1 w MOD-LAPSUS-AUDYT)
 
 Moduł zawiera pełny protokół L0-L5 + 22 typy lapsusów w 4 kategoriach:
@@ -577,11 +617,12 @@ H1. Sprawa zawiera zidentyfikowane roszczenia / zarzuty / przedmioty sporu?
 
 ---
 
+<!-- lex:wykonuje-aplikacja: WIDGET-DANE -->
 ## BLOK I — Import / Eksport raportu
 
 ```
 I0. MOD-WIDGET-IO (OBOWIĄZKOWE — wczytaj przed wygenerowaniem dashboardu):
-    view ../shared/MOD-WIDGET-IO.md
+    view /mnt/skills/user/shared/MOD-WIDGET-IO.md
     → wbuduj pasek IO w nagłówek dashboardu (powyżej zakładek)
     → IO_SKILL_ID='analizator-dowodow-v3', IO_CASE_ID=CASE_ID
     → matryca: Export JSON ✅ MD ✅ CSV ✅ | Import JSON ✅
@@ -635,6 +676,14 @@ Po ustaleniu listy modułów z KROK 2:
    - MP9 — kontrola jakości (103 linie)
    - MD-NARR — raport narracyjny (tylko C4=TAK — alternatywny format wyjścia)
 
+4. Silnik pomocniczy i szablony wyjściowe (powiązane AUDYT-2026-10-04b — wcześniej bez ścieżki wywołania):
+   - `view references/engines/contradictory-evidence-engine-v10.md` — gdy MP5 perspektywa = TAK
+     (dowody przeciwnika przeczą sobie lub tezom przeciwnika); wynik zasila MP3 i BLOK-ATAK-NA-DOWOD
+   - `view templates/raport-koncowy.md` — wzór struktury raportu końcowego (MD6/MP7)
+   - `view templates/matryca-dowodowa.md` — wzór tabeli fakt → teza → dowód (MD4, macierz)
+   - `view templates/pytania-do-swiadka.md` — wzór listy pytań, gdy wynik wskazuje świadka
+     (pełna strategia przesłuchania: skill `przesluchanie-swiadkow-v2-min90`)
+
 ---
 
 ## KROK 3B — SYNTEZA: ASPEKTY → PRZEPISY → SELEKCJA DOWODÓW (naprawa audytu 2026-07-12c)
@@ -655,18 +704,18 @@ Po ustaleniu listy modułów z KROK 2:
 
 ```
 KROK 3B.1 — ASPEKTY GŁÓWNE/POBOCZNE:
-  view ../shared/MOD-PRIORYTETY-ASPEKTOW.md
+  view /mnt/skills/user/shared/MOD-PRIORYTETY-ASPEKTOW.md
   Wykonaj checklistę klasyfikacji/priorytetyzacji na podstawie wyniku KROK 3
   (w tym MD6/MP7) → wynik: aspekty_glowne[], aspekty_poboczne[]
 
 KROK 3B.2 — MAPOWANIE NA PRZEPISY (dawne "KROK 4a.3"):
-  view ../shared/MOD-MAPA-PRZEPISOW.md
+  view /mnt/skills/user/shared/MOD-MAPA-PRZEPISOW.md
   Zmapuj aspekty z KROK 3B.1 na przepisy kandydujące (oznaczenia
   ⚠️ [akt] art. [X] (NIEWERYFIKOWANE) — bez wywoływania ELI/ISAP na tym etapie)
   → wynik: mapa_przepisow{}
 
 KROK 3B.3 — SELEKCJA DOWODÓW (dawne "KROK 4a.5"):
-  view ../shared/MOD-SELEKCJA-DOWODOW.md
+  view /mnt/skills/user/shared/MOD-SELEKCJA-DOWODOW.md
   Na podstawie mapa_przepisow{} z KROK 3B.2 dobierz dowody do każdej tezy,
   oznacz ryzyko krzyżowe (HARDGATE-SD-01/02 z tego modułu obowiązują)
   → wynik: selekcja_dowodow{}, ostrzezenia_krzyzowe[]
@@ -693,13 +742,21 @@ zaktualizowane odpowiednio do „KROK 3B" / „KROK 3B.2" / „KROK 3B.3" — pa
 
 ## KROK 4 — DASHBOARD (jeśli B1=TAK)
 
+Host z `show_widget` przyjmującym `data`: `show_widget(path="analizator-dowodow-v3/assets/dashboard.html", data=DANE, title="analizator_dowodow_dashboard")` — bez kodu; eksport JSON/MD/CSV jest w szablonie, host dokłada import. DANE = `{caseId, mode, evidence, alerts_data, coverage_data, gaps, terminy, recs, contradictions, persons, nazewnictwo, dis_items, lapsusy, roszczenia}`; struktura pól w komentarzu nad `LEX_DATA` w szablonie. Pominięte pole = pusta zakładka.
+
+<!-- lex:wykonuje-aplikacja: WIDGET-DANE -->
+#### Host bez pola `data`
+
 ```
-view ../analizator-dowodow-v3/assets/dashboard.html
+view /mnt/skills/user/analizator-dowodow-v3/assets/dashboard.html
+→ wpisz dane w obiekt LEX_DATA (literał po /* lex:dane */), resztę pliku bez zmian
 → show_widget(widget_code=<treść>, title="analizator_dowodow_dashboard",
               loading_messages=["Buduję dashboard dowodów...",
                                 "Wczytuję sprzeczności...",
                                 "Kalkuluję pozycję procesową..."])
 ```
+
+#### Treść danych
 
 Tablice do wypełnienia: `evidence[]` · `alerts_data{}` · `coverage_data[]`
 · `gaps[]` · `terminy[]` · `recs[]` · `contradictions[]` (typy: `legal|intra|inter|doubt`) · `dziedziny[]`
@@ -773,11 +830,11 @@ Obowiązek: porównywać twierdzenia tej samej strony **pismo po piśmie**, nie 
 twierdzenia stron między sobą. Sprzeczność wewnętrzna = zmiana wersji przez tę
 samą stronę w różnych dokumentach/terminach.
 
-Przykład kanoniczny (sprawa VII P 94/25):
-- Odp. na pozew (kwiecień 2025): konto = `[E-MAIL ZANONIMIZOWANY]`
-  → Pozwana kwalifikuje jako konto pracownicze na domenie firma-przyklad.
+Przykład kanoniczny (sprawa [SYGN-SPRAWY]):
+- Odp. na pozew (kwiecień 2025): konto = `[E-MAIL-POWODA]`
+  → Pozwana kwalifikuje jako konto pracownicze na domenie [DOMENA-POZWANEJ].
 - Pismo procesowe (czerwiec 2025): „Powód stworzył PRYWATNEGO maila z dopiskiem
-  @firma-przyklad.pl" → Pozwana zmienia kwalifikację na prywatne konto Powoda.
+  @[DOMENA-POZWANEJ]" → Pozwana zmienia kwalifikację na prywatne konto Powoda.
 - WYNIK: dwie wykluczające się charakterystyki tego samego konta w dwóch pismach
   tej samej strony → INTRA-CONTRA klasy KRYTYCZNEJ.
 
@@ -870,13 +927,13 @@ KROK KC3 — Skutek strategiczny (gdy nieoczywisty):
   → format: C-X.3: [zmiana pozycji] (opcjonalny)
 ```
 
-Przykład (sprawa pracownicza — wzorzec VII P 94/25):
+Przykład (sprawa pracownicza — wzorzec [SYGN-SPRAWY]):
 
 ```
 T-1: Ciągłość stosunku pracy / tożsamość pracodawcy rzeczywistego
-  C-1.1: Pracodawca rzeczywisty = HPG → żądanie zapłaty od HPG (art. 22 §1 KP)
+  C-1.1: Pracodawca rzeczywisty = [SPÓŁKA-B] → żądanie zapłaty od [SPÓŁKA-B] (art. 22 §1 KP)
   C-1.2: Ciągłość umów = czwarta umowa terminowa → art. 25¹ KP (bezterminowa)
-  C-1.3: Obciąża HPG całością roszczeń: wynagrodzenie, PFRON, gotowość
+  C-1.3: Obciąża [SPÓŁKA-B] całością roszczeń: wynagrodzenie, PFRON, gotowość
 
 T-2: Gotowość do pracy — niedopuszczenie po stronie pracodawcy
   C-2.1: Prawo do wynagrodzenia za przestój (art. 81 §1 KP) od daty niedopuszczenia
@@ -898,7 +955,7 @@ Teza bez konsekwencji nie trafia do W1.3 pisma-procesowe-v3 jako GOTOWA.
 
 > **Trigger:** gdy w sprawie są dowody przeciwnika (MP5 perspektywa = TAK)
 >   LUB gdy BLOK-PROWENIENCJA wykrył P! (alert autentyczności/custody)
-> **Plik kanoniczny:** `view ../shared/MOD-ATAK-NA-DOWOD.md`
+> **Plik kanoniczny:** `view /mnt/skills/user/shared/MOD-ATAK-NA-DOWOD.md`
 > **Cel:** systematyczna analiza 12 wektorów ataku na dowody przeciwnika
 >   + procedura obrony własnych dowodów przed tymi samymi atakami.
 
@@ -943,7 +1000,7 @@ INTEGRACJA:
 ## BLOK-NEGACJA — Siła dowodów, techniki negacji i odporność pisma
 
 > **Trigger:** ZAWSZE — automatyczny dla każdej sprawy z ≥1 dowodem i ≥1 tezą.
-> **Plik kanoniczny:** `view ../shared/MOD-NEGACJA-DOWODOW.md`
+> **Plik kanoniczny:** `view /mnt/skills/user/shared/MOD-NEGACJA-DOWODOW.md`
 > **Cel:** ocenić siłę każdego dowodu wobec technik negacji przeciwnika,
 > zidentyfikować milczące przyznania i zbudować odporne pismo.
 
@@ -1003,7 +1060,7 @@ PROCEDURA NG1-NG6:
 >   LUB DTA-ID-MODE aktywny (≥5 plików)
 > **Trigger na żądanie:** "sprawdź czy z jednego systemu", "czy zeznania skoordynowane",
 >   "skąd pochodzi", "czy ten sam autor", "proweniencja"
-> **Plik kanoniczny:** `view ../shared/MOD-PROWENIENCJA-DOWODOW.md`
+> **Plik kanoniczny:** `view /mnt/skills/user/shared/MOD-PROWENIENCJA-DOWODOW.md`
 > **Cel:** wykryć wspólne źródło ≥2 pozornie niezależnych dowodów i ocenić konsekwencje.
 
 ```
@@ -1058,13 +1115,13 @@ FORMAT IDENTYFIKATORÓW:
   F-NNN  = Fakt (wyekstrahowany z dowodu — TYLKO opis zdarzenia, NIE wniosek)
     Format: F-[numer trzycyfrowy]
     Zasada DTA W2: F-NNN zawiera WYŁĄCZNIE fakty, NIGDY wnioski prawne.
-    Przykład: F-101 = "Arkusze HP i HPG w jednym pliku XLS"
+    Przykład: F-101 = "Arkusze [SPÓŁKA-A] i [SPÓŁKA-B] w jednym pliku XLS"
               F-102 = "Numeracja pracowników ciągła — brak resetu po 1.07.2023"
     ⛔ ZAKAZ: F-101 = "Spółki stanowią jeden organizm" → to wniosek, nie fakt → [LA-WNIOSEK-W-FAKCIE]
 
   T-NN   = Teza procesowa (wniosek prawny z faktów)
     Format: T-[numer dwucyfrowy]
-    Przykład: T-01 = "HP i HPG korzystały ze wspólnego systemu kadrowego"
+    Przykład: T-01 = "[SPÓŁKA-A] i [SPÓŁKA-B] korzystały ze wspólnego systemu kadrowego"
               T-02 = "Powód manifestował gotowość do pracy"
 
 CROSS-REFERENCE w raportach i pismach:
@@ -1113,13 +1170,13 @@ KROK DTA-4: Zasilenie macierzy D×T (MOD-MACIERZ-DOWOD-TEZA)
 Jeżeli wynik tego skilla ma służyć do pisma, strategii procesowej, oceny ryzyka albo decyzji terminowej, wczytaj właściwe moduły shared:
 
 ```text
-view ../shared/TRYBY-PROCESOWE.md
-view ../shared/RISK-ASSESSMENT.md
-view ../shared/TERM-CALC.md
-view ../shared/DOWODY-METODOLOGIA.md
-view ../shared/PREKLUZJA-DOWODOWA.md
-view ../shared/STRATEGIA-PROCESOWA.md
-view ../shared/QUALITY-CHECK.md
+view /mnt/skills/user/shared/TRYBY-PROCESOWE.md
+view /mnt/skills/user/shared/RISK-ASSESSMENT.md
+view /mnt/skills/user/shared/TERM-CALC.md
+view /mnt/skills/user/shared/DOWODY-METODOLOGIA.md
+view /mnt/skills/user/shared/PREKLUZJA-DOWODOWA.md
+view /mnt/skills/user/shared/STRATEGIA-PROCESOWA.md
+view /mnt/skills/user/shared/QUALITY-CHECK.md
 ```
 
 Nie dubluj logiki shared w lokalnych plikach. Lokalne moduły mogą tylko doprecyzować analizę dziedzinową.
@@ -1131,11 +1188,11 @@ Nie dubluj logiki shared w lokalnych plikach. Lokalne moduły mogą tylko doprec
 Przy analizie dowodów obowiązkowo wczytaj:
 
 ```text
-view ../shared/DOWODY-METODOLOGIA.md
-view ../shared/PREKLUZJA-DOWODOWA.md
-view ../shared/RISK-ASSESSMENT.md
-view ../shared/MOD-SKAN-DOWODOW-KOMPLETNY.md   ← KROK 0b (SD-VER), już HARD GATE
-view ../shared/MOD-STEP-TRACKER.md              ← KROK 0c (ST-INIT), dodane w audycie 5.13.0
+view /mnt/skills/user/shared/DOWODY-METODOLOGIA.md
+view /mnt/skills/user/shared/PREKLUZJA-DOWODOWA.md
+view /mnt/skills/user/shared/RISK-ASSESSMENT.md
+view /mnt/skills/user/shared/MOD-SKAN-DOWODOW-KOMPLETNY.md   ← KROK 0b (SD-VER), już HARD GATE
+view /mnt/skills/user/shared/MOD-STEP-TRACKER.md              ← KROK 0c (ST-INIT), dodane w audycie 5.13.0
 ```
 
 Raport dowodowy musi wskazywać: fakt istotny, przesłankę prawną, dowód główny, dowody wspierające, lukę, kontrargument i ryzyko pominięcia.

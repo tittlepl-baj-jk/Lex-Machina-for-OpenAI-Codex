@@ -200,3 +200,4 @@ brzmienie art. 45 ust. 1g/1ga/1h/2/3/5 (gofin.pl, vademecumksiegowego.pl
 organizacja branżowa], ifirma.pl, infakt.pl, sovaksiegowosc.pl,
 valuefinance.pl).
 ```
+

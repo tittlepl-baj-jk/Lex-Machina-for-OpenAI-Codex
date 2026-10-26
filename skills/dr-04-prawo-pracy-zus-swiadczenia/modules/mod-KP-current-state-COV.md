@@ -1,9 +1,9 @@
 # Kodeks pracy — current-state COV
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity bazowy:** Dz.U. 2025 poz. 277
-**Stan prawny tekstu jednolitego:** 2025-02-07
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity bazowy:** Dz.U. 2025 poz. 277  
+**Stan prawny tekstu jednolitego:** 2025-02-07  
+**Źródło kanoniczne:** ELI/ISAP  
 **Status:** **B+ / COV** — aktualna struktura kodeksu jest zmapowana do rodziny modułów prawa pracy; brak deklaracji `FULL` artykuł-po-artykule.
 
 ## 1. Bramka źródłowa

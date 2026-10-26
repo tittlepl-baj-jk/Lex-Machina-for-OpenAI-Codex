@@ -1,6 +1,6 @@
 # mod-UGN-gospodarka-nieruchomosciami
 
-**Stan operacyjny:** 2026-08-28
+**Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne:** ELI — ustawa z 21.08.1997 r. o gospodarce nieruchomościami, Dz.U. 2026 poz. 399 t.j., status obowiązujący; data stanu prawnego tekstu jednolitego: 10.03.2026.
 
 ## Zakres

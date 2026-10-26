@@ -1,7 +1,7 @@
 # TUE / TFUE — prawo pierwotne Unii Europejskiej
 
-**Stan weryfikacji:** 2026-08-28
-**Źródło kanoniczne:** EUR-Lex
+**Stan weryfikacji:** 2026-08-28  
+**Źródło kanoniczne:** EUR-Lex  
 **Zakres modułu:** TUE i TFUE. Rozporządzenia kolizyjne/proceduralne (Bruksela Ia, Rzym I/II, ENZ, ESCP itd.) kieruj do modułów PPM/KPC, nie traktuj ich jako treści TUE/TFUE.
 
 ## 1. Metryka urzędowa

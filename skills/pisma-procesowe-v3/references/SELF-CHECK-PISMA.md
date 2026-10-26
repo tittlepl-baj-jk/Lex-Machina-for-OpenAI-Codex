@@ -61,17 +61,17 @@
       w tej samej sesji/odpowiedzi — a NIE do "zamierzenia weryfikacji".
    ⛔ ZAKAZ wstawiania danych ze statusem ⬛ do treści pisma, nagłówka, petitum.
    ⛔ ZAKAZ generowania .docx gdy jakikolwiek podmiot w nagłówku ma status ⬛.
-
+   
    PODMIOTY WYMAGAJĄCE OZNACZENIA (na liście ⬛ od chwili napotkania):
      □ sąd / organ (adresat)           → ⬛ [DO WER: sąd/adres/wydział]
      □ pozwany / uczestnik (spółka)    → ⬛ [DO WER: KRS/NIP/adres/status]
      □ każdy numer KRS z akt           → ⬛ [DO WER: KRS → który podmiot?]
      □ każdy numer NIP z akt (podmiot) → ⬛ [DO WER: NIP → który podmiot?]
      □ organ publiczny (PFRON, ZUS...) → ⬛ [DO WER: właściwy oddział/adres]
-
+   
    WYJĄTKI — NIE oznaczaj statusem ⬛ (dane osób prywatnych z akt):
      - imię i nazwisko osoby fizycznej
-     - adres zamieszkania osoby fizycznej
+     - adres zamieszkania osoby fizycznej  
      - PESEL, seria/nr dowodu osobistego
      - dane kontaktowe osoby fizycznej
 
@@ -213,3 +213,4 @@ Którekolwiek z pyt. 2–9, 11 = NIE → wskaż poprawkę i wykonaj przed
 wydaniem pisma jako finalnego.
 
 ---
+

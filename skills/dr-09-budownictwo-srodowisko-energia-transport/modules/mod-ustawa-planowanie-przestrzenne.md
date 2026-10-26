@@ -31,7 +31,7 @@ Plan Ogólny Gminy (POG):  ZASTAPIL Studium Uwarunkowan i Kierunkow Zagospodarow
             ⚠️ SPRAWDŹ PONOWNIE PRZED UŻYCIEM — historia dwóch przesunięć
             w ciągu roku pokazuje, że kolejne przesunięcie jest możliwe.
   Zawartosc: Strefy planistyczne (min. 13 typow), zasady ograniczen
-
+  
 Miejscowy Plan Ogólny (MPZP): Bez zmian (akt pr. miejscowego)
 Miejscowy Plan Zagospodarowania Przestrzennego (MPZP): Jak dotad
 

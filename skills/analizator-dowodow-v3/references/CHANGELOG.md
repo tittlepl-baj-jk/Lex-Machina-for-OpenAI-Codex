@@ -1,5 +1,17 @@
 # CHANGELOG — analizator-dowodow-v3
 
+- 5.16.22 (2026-10-05o, AUDYT-2026-10-05o): dashboard: escapowanie danych, wartości domyślne pól, zakładka roszczeń od startu (F-232)
+
+- 5.16.21 (2026-10-05h, AUDYT-2026-10-05h): Dashboard (KROK 4) zasilany danymi: jeden obiekt LEX_DATA po komentarzu `lex:dane`, bez przykładowych danych sprawy w szablonie; zakładki Osoby, Nazewnictwo, Kwestie sporne i Lapsusy renderowane przy starcie (wcześniej puste). Kreator przez `show_widget(path)`. BLOK I i wariant z kodem oznaczone WIDGET-DANE.
+
+- 5.16.20 (2026-10-04n, AUDYT-2026-10-04n): Historia zmian SKILL.md i modułów przeniesiona z plików roboczych do `references/HISTORIA-ZMIAN-PLIKOW.md` (plik historyczny, niewczytywany przez model). Treść robocza bez zmian.
+
+- 5.16.19 (2026-10-04b, AUDYT-2026-10-04b): **Sieroty (F-225).** Usunięte: `modules/MOD-NAZEWNICTWO-STRON.md` (bajtowo = `shared/NAZEWNICTWO-STRON.md`, deklarowany jako usunięty 2026-07-12) i `modules/MD7-bloki-strategiczne.md` (pozostałość porzuconej gałęzi 5.17.0, `2e6ef23`; 5 bloków żyje w SKILL.md w nowszym brzmieniu — 262/264 linii zgodne, różnica ISAP → ELI RZĄD 1). Powiązane w KROK 3 pkt 4: `references/engines/contradictory-evidence-engine-v10.md` i trzy szablony `templates/`. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04b.
+
+- 5.16.18 (2026-10-01b, AUDYT-2026-10-01b): MP13 §13.2a — graf przyczynowy (`shared/MOD-GRAF-PRZYCZYNOWY.md`): ogniwa z wspólnym ID (`fakt_m1` / Z-nnn), trzy ustalenia na krawędź, wersja przeciwnika w tym samym grafie, ogniwa krytyczne i scenariusze. Rachunek siły łańcucha doprecyzowany (szereg słabszy niż ogniwo, redundancja wzmacnia). E1 wskazuje §13.2a.
+
+- 5.16.17 (2026-09-27p, AUDYT-2026-09-27p): Dodane agents/openai.yaml i assets/icon.svg — jedyny z 32 skilli bez metadanych OpenAI Codex.
+
 - 5.16.16 (2026-09-27e, AUDYT-2026-09-27e): claude.ai po dodaniu marketplace instalował wyłącznie 4 z 32 pluginów (shared, prawny-router-v3, analizator-dowodow-v3, przesluchanie-swiadkow-v2-min90); jedyna cecha wspólna tych 4, nieobecna w żadnym z 28 pozostałych, to klucz `dependencies` we frontmatterze SKILL.md. Ten skill już go miał; oraz jawny manifest pluginu (name, description = description z SKILL.md, author, repository, license) — host nie musi niczego wnioskować z SKILL.md. `version` w manifeście = `version:` z SKILL.md (pilnuje T38 w audyt-systemu-v4) — host rozpoznaje aktualizację po podbiciu wersji. Treść skilla bez zmian.
 - 5.16.15 (2026-09-27d, AUDYT-2026-09-27d, F-207): **odtworzone** wywołanie `shared/MOD-WEJSCIE-DOKUMENTU.md` (bramka WD-1…WD-3, F-200) — jedyna zmiana tego skilla z wydania 5.16.14, które nie dotarło do repozytorium. Treść reguł nie jest kopiowana; obecność wywołania pilnuje T35.
 - 5.16.14 — WYDANIE NIEDOSTARCZONE (F-207): odnotowane w AUDIT-JOURNAL, AUDYT-2026-09-26 §7 (wywołanie WD, F-200), nieobecne na żadnej gałęzi `michaleiatrak-star/Lex-Machina`. Zakres odtworzony w 5.16.15; numer 5.16.14 nie jest używany ponownie.
@@ -45,7 +57,7 @@
 
 - 5.15.0 (2026-07-15, F-7 / ZASADA 11 — audyt proceduralny): dodano BLOK D0 TEZA-GATE, obowiązkowy przed BLOK D (D1-D6) — rekonstrukcja jednym zdaniem tezy centralnej per strona z materiału, zanim ocenione zostaną mocne/słabe strony (D2), ocena prawna (D4) lub raport końcowy (D5). Przyczyna: skill nie miał NIGDZIE (grep 0 wyników) mechanizmu rekonstrukcji tezy — analogiczny wzorzec braku jak w przesluchanie-swiadkow-v2-min90 przed naprawą 3.6 (IMPORTED-QUESTIONS-GATE). Pozostałe 3 wzorce z ZASADY 11 (bramki reaktywne, skan dokumentów, milczące przyjmowanie ustaleń) już były pokryte: KROK 0b SD-VER (HARD GATE od startu), KROK 0c ST-INIT (jawne zgłaszanie pominięć). Pełny opis: audyt-systemu-v4/AUDIT-JOURNAL.md, AUDYT-2026-07-15e.
 
-- 5.14.3 (2026-07-14, sprawa XI P 27/26 — dziedziczenie naprawy SD-GATE-TRUNC): Ten skill wywołuje `shared/MOD-SKAN-DOWODOW-KOMPLETNY.md` bezpośrednio jako HARD GATE w KROK 0b (SD-VER) — patrz linia ~182. Naprawa wprowadzona w module współdzielonym (1.4.0 → 1.5.0: nowa bramka SD-GATE-TRUNC, wykrywanie i obowiązkowe domykanie znaczników `< truncated lines X-Y >` zwracanych przez narzędzie `view` przed ekstrakcją faktów) jest dziedziczona automatycznie, bez zmian w logice tego pliku — zgodnie z zasadą unikania duplikacji (CHECKLIST-DEDUP). Wersja podbita wyłącznie dla odnotowania zależności w dzienniku audytu. Pełny opis incydentu: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, wpis AUDYT-2026-07-14b.
+- 5.14.3 (2026-07-14, sprawa [SYGN-SPRAWY-2] — dziedziczenie naprawy SD-GATE-TRUNC): Ten skill wywołuje `shared/MOD-SKAN-DOWODOW-KOMPLETNY.md` bezpośrednio jako HARD GATE w KROK 0b (SD-VER) — patrz linia ~182. Naprawa wprowadzona w module współdzielonym (1.4.0 → 1.5.0: nowa bramka SD-GATE-TRUNC, wykrywanie i obowiązkowe domykanie znaczników `< truncated lines X-Y >` zwracanych przez narzędzie `view` przed ekstrakcją faktów) jest dziedziczona automatycznie, bez zmian w logice tego pliku — zgodnie z zasadą unikania duplikacji (CHECKLIST-DEDUP). Wersja podbita wyłącznie dla odnotowania zależności w dzienniku audytu. Pełny opis incydentu: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, wpis AUDYT-2026-07-14b.
 
 - 5.14.1 (AUDYT SYSTEMU 2026-07-12d — rozwiązanie WARN 'nakładanie kompetencji z analiza-sadowa-v6' z audytu silnika): dodano jawną notę 'Granica kompetencji vs. analiza-sadowa-v6' zaraz po nagłówku (linia ~113). Sam ten skill nie duplikował tabel terminów/orzecznictwa (już poprawnie wskazywał na shared/HYBRID-VALIDATION i shared/terminy w MP12-terminy.md) — źródłem realnej duplikacji był analiza-sadowa-v6, naprawiony równolegle w tej samej sesji (v6.1). Nie zmieniono logiki pipeline'u, wyłącznie dokumentację granicy odpowiedzialności.
 
@@ -90,3 +102,4 @@
 - 5.0.0: fuzja analizator-dowodow-v4 + analiza-pism-v4; nowy MX; warstwy D/P/DP
 
 - 4.0.0: zakładka Sprzeczności z cytatami, M3b skanowanie sprzeczności z prawem
+

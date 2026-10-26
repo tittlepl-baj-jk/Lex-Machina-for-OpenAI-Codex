@@ -168,3 +168,4 @@ piśmie (PRAWO-HARDGATE).
   podmiotu prywatnego (nie publicznego) → `mod-KK-art296a-korupcja-sektor-prywatny.md`.
 - Ujęcie cywilne (odszkodowanie) i administracyjne (KIO, wykluczenie) —
   patrz tabela w sekcji 3, NIE dubluj treści tych modułów tutaj.
+

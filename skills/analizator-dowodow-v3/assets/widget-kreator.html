@@ -145,6 +145,9 @@ function sel(el,key,val){document.querySelectorAll(`[onclick*="${key}"]`).forEac
 function tog(el,key,val){el.classList.toggle('selected');if(!state[key])state[key]=[];const i=state[key].indexOf(val);if(i>-1)state[key].splice(i,1);else state[key].push(val);}
 
 async function autoFill(){
+  showMsg('error','W tej edycji użyj wypełnienia ręcznego lub bieżącej sesji Codex.');
+  return; // Codex: no direct external AI request.
+
   const btn=document.getElementById('btn-af');
   const msg=document.getElementById('af-msg');
   btn.disabled=true;

@@ -24,3 +24,12 @@ jobs:
       - name: Validate publication package
         run: python scripts/validate_port.py
 
+      - name: Install build and regression dependency
+        run: python -m pip install -r requirements-build.txt
+
+      - name: Test edition contracts
+        run: python -B scripts/test_edition.py
+
+      - name: Test plugin comparison metadata
+        run: python -B skills/audyt-systemu-v4/scripts/check_plugin_manifest.py --repo-root skills
+

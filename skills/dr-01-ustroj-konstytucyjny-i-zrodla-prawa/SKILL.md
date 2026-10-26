@@ -1,14 +1,15 @@
 ---
-name: "dr-01-ustroj-konstytucyjny-i-zrodla-prawa"
+name: dr-01-ustroj-konstytucyjny-i-zrodla-prawa
+version: "3.16"
 description: "Prawo konstytucyjne i ustrojowe: Konstytucja, organy państwa, TK, źródła prawa, legislacja i skarga konstytucyjna; analiza z aktualną weryfikacją źródeł."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "dr-01-ustroj-konstytucyjny-i-zrodla-prawa"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +18,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedzinowa, mapy aktów, hard gate’y, kolejność modułów i kryteria jakości tego DR-skilla pozostają bez zmian.
 
-1. `view dr-01-ustroj-konstytucyjny-i-zrodla-prawa/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `..` nie jest wymagana.
+1. `view dr-01-ustroj-konstytucyjny-i-zrodla-prawa/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `/mnt/skills/user` nie jest wymagana.
 2. `view shared/<plik>` oznacza świeży odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu shared = fail-closed, nie substytucja pamięcią modelu.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt wskazanego osobnego skilla. Nie vendoryzuj innych skilli do tego ZIP-a.
 4. `web_search` / `web_fetch` i podobne nazwy oznaczają świeże wyszukanie/odczyt online przez równoważną funkcję hosta. Zachowaj wymagane źródła oficjalne, statusy weryfikacji i zakaz cytowania prawa z pamięci.
@@ -131,6 +132,16 @@ view dr-01-ustroj-konstytucyjny-i-zrodla-prawa/modules/[nazwa-modulu].md
 view dr-01-ustroj-konstytucyjny-i-zrodla-prawa/MAPA-AKTOW.md
 ```
 
+## Mapa pokrycia treściowego (planowanie rozwoju skilla)
+
+Rejestr informacyjny — NIE krok obowiązkowy przy obsłudze konkretnej sprawy.
+Jedyne bieżące źródło statusu pokrycia tego DR (por. `prawny-router-v3/references/pokrycie-dziedzinowe.md`);
+przy nowelizacji pokazuje, czy dotknięty fragment ma treść do zaktualizowania:
+
+```
+view dr-01-ustroj-konstytucyjny-i-zrodla-prawa/MAPA-POKRYCIA.md
+```
+
 ## Powiązania zewnętrzne
 - Wchodzi z: `prawo-polskie-v2` → `ROUTING-MAP.md` → ten skill
 - Wychodzi do: `pisma-procesowe-v3` / `analiza-sadowa-v6` / `orzeczenia-sadowe-v2`
@@ -182,15 +193,3 @@ Moduł ZTP (2026-07-17) domyka lukę doktrynalną: system miał już mechanikę 
 (MOD-VACATIO-LEGIS) ale brakowało podstawy prawnej samej techniki legislacyjnej
 i literatury eksperckiej — teraz obie warstwy są rozdzielone i połączone
 odesłaniami, bez duplikacji.
-
-## CHANGELOG
-
-⛔ **Historia zmian tego skilla NIE mieszka w tym pliku** (ZASADA 15,
-`audyt-systemu-v4/SKILL.md`). Jedyna lokalizacja kanoniczna:
-
-```
-view dr-01-ustroj-konstytucyjny-i-zrodla-prawa/references/CHANGELOG.md
-```
-
-*(Wpis 3.3 przeniesiony stąd 1:1 dnia 2026-08-24, flaga F-126. Luka 3.4–3.6
-odnotowana tam jawnie jako nieodtworzona — zakaz rekonstrukcji z pamięci.)*

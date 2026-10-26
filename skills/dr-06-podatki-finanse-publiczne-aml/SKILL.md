@@ -1,14 +1,15 @@
 ---
-name: "dr-06-podatki-finanse-publiczne-aml"
+name: dr-06-podatki-finanse-publiczne-aml
+version: "3.96"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "dr-06-podatki-finanse-publiczne-aml"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +18,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedzinowa, mapy aktów, hard gate’y, kolejność modułów i kryteria jakości tego DR-skilla pozostają bez zmian.
 
-1. `view dr-06-podatki-finanse-publiczne-aml/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `..` nie jest wymagana.
+1. `view dr-06-podatki-finanse-publiczne-aml/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `/mnt/skills/user` nie jest wymagana.
 2. `view shared/<plik>` oznacza świeży odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu shared = fail-closed, nie substytucja pamięcią modelu.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt wskazanego osobnego skilla. Nie vendoryzuj innych skilli do tego ZIP-a.
 4. `web_search` / `web_fetch` i podobne nazwy oznaczają świeże wyszukanie/odczyt online przez równoważną funkcję hosta. Zachowaj wymagane źródła oficjalne, statusy weryfikacji i zakaz cytowania prawa z pamięci.
@@ -744,6 +745,14 @@ view dr-06-podatki-finanse-publiczne-aml/modules/[nazwa-modulu].md
 
 ```
 view dr-06-podatki-finanse-publiczne-aml/MAPA-AKTOW.md
+```
+
+Bazy aktów (rejestry pomocnicze — kierunek, nie weryfikacja; KROK 2C
+`shared/PRAWO-HARDGATE.md` obowiązuje przy każdym użyciu):
+
+```
+view dr-06-podatki-finanse-publiczne-aml/references/BAZA-AKTOW-OKOLOPODATKOWYCH.md   (akty podatkowe i okołopodatkowe)
+view dr-06-podatki-finanse-publiczne-aml/references/BAZA-AKTOW-OKOLOAKCYZOWYCH.md   (akcyza + mapa KKS wg czasownika czynu)
 ```
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)

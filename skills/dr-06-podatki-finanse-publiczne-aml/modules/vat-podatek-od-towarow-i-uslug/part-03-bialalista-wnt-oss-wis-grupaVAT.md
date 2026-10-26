@@ -315,3 +315,4 @@ Checklist praktyczny:
 ```
 
 ---
+

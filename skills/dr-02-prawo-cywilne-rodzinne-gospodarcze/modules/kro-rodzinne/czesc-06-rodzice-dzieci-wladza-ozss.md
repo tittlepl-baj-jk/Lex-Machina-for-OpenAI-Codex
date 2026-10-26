@@ -266,3 +266,4 @@ KWESTIONOWANIE OPINII (trudne, ale możliwe):
 ```
 
 ---
+

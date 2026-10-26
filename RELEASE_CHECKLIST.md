@@ -29,11 +29,14 @@
 
 - [ ] Wszystkie aktywne skille przechodzą walidację statyczną.
 - [ ] Testy K1-K5 wykonano na danych fikcyjnych.
-- [ ] Nie ma martwych odwołań ani historycznych ścieżek `/mnt/skills/user/`.
+- [ ] Nie ma martwych odwołań; historyczne adresy logiczne rozwiązuje adapter Codex bez szukania katalogów Claude na Windows.
 - [ ] `manifest.json` nie zawiera prywatnych ścieżek ani tajemnic.
 - [ ] Dokumentacja instalacji odpowiada zawartości wydania.
 - [ ] `python scripts/validate_port.py` kończy się wynikiem `pass: true`.
 - [ ] Workflow GitHub Actions `Validate port` przechodzi poprawnie.
+- [ ] `scripts/test_edition.py` potwierdza metadane, prywatność i brak osłabienia testu rejestracji.
+- [ ] Rzeczywisty loader Codex wykrywa 32 skille i 32 zestawy metadanych UI.
+- [ ] Sprawdzono repozytorium autora; kontrola tagów portu nie zastępuje kontroli źródła.
 
 ## Publikacja
 

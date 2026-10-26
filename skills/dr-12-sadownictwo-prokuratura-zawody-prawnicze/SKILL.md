@@ -1,14 +1,15 @@
 ---
-name: "dr-12-sadownictwo-prokuratura-zawody-prawnicze"
+name: dr-12-sadownictwo-prokuratura-zawody-prawnicze
+version: "4.23"
 description: "Sądownictwo, prokuratura i zawody prawnicze: ustrój sądów, prokuratura, adwokaci, radcowie, notariusze, komornicy, koszty i odpowiedzialność zawodowa."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "dr-12-sadownictwo-prokuratura-zawody-prawnicze"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +18,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedzinowa, mapy aktów, hard gate’y, kolejność modułów i kryteria jakości tego DR-skilla pozostają bez zmian.
 
-1. `view dr-12-sadownictwo-prokuratura-zawody-prawnicze/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `..` nie jest wymagana.
+1. `view dr-12-sadownictwo-prokuratura-zawody-prawnicze/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `/mnt/skills/user` nie jest wymagana.
 2. `view shared/<plik>` oznacza świeży odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu shared = fail-closed, nie substytucja pamięcią modelu.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt wskazanego osobnego skilla. Nie vendoryzuj innych skilli do tego ZIP-a.
 4. `web_search` / `web_fetch` i podobne nazwy oznaczają świeże wyszukanie/odczyt online przez równoważną funkcję hosta. Zachowaj wymagane źródła oficjalne, statusy weryfikacji i zakaz cytowania prawa z pamięci.
@@ -233,6 +234,20 @@ orzeczeń"/"orzecznictwo" systematycznie pomija format "pojedyncze
 ogłoszenia w aktualnościach" — przy kolejnych audytach warto dodatkowo
 szukać po wzorcu sygnatury (np. "SD [numer]/[rok]") i słowie "ogłoszenia",
 nie tylko po nazwach sekcji typu "archiwum".
+
+ADWOKATURA-ORZECZENIA — DWUNASTA TURA (2026-10-03, na żądanie użytkownika:
+„nowa ORA Kielce — dodaj do obserwacji”): ⚠️ PRZESŁANKA ŻĄDANIA SKORYGOWANA —
+Kielce NIE są nową izbą: lista NRA (adwokatura.pl/izby-adwokackie/) podaje
+Izbę Adwokacką w Kielcach jako poz. 7 z 24, a podtabela miała ją od tury IX.
+Wykonano: (1) rewalidację Kielc pełnym fetchem menu i paginacji aktualności
+(lekcja Poznania) — ❌ potwierdzone ponownie, wiersz wydzielony z 👁 OBSERWACJĄ;
+(2) zestawienie podtabeli z listą NRA — WYKRYTY BŁĄD: Łódź (poz. 11) nie
+występowała w podtabeli wcale, a wiersz „9 z 24” wymieniał 8 izb. Łódź
+sprawdzona bezpośrednio — ❌, jedyny materiał to komunikat rzecznika z 2016 r.
+o wszczęciu (RD 84/16), nie orzeczenie. Stan: 16/24 sprawdzonych bezpośrednio,
+15/16 negatywnie, 1/16 (Poznań) wybiórczo; 8/24 nadal bez pełnego fetchu.
+LEKCJA: bramka kompletności listy — przed każdym wnioskiem „N z 24” zestawić
+podtabelę z aktualną listą izb NRA, a nie z poprzednią wersją podtabeli.
 ```
 
 ## DEFINICJE — shared/definicje/
@@ -332,6 +347,16 @@ view dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/[nazwa-modulu].md
 
 ```
 view dr-12-sadownictwo-prokuratura-zawody-prawnicze/MAPA-AKTOW.md
+```
+
+## Mapa pokrycia treściowego (planowanie rozwoju skilla)
+
+Rejestr informacyjny — NIE krok obowiązkowy przy obsłudze konkretnej sprawy.
+Jedyne bieżące źródło statusu pokrycia tego DR (por. `prawny-router-v3/references/pokrycie-dziedzinowe.md`);
+przy nowelizacji pokazuje, czy dotknięty fragment ma treść do zaktualizowania:
+
+```
+view dr-12-sadownictwo-prokuratura-zawody-prawnicze/MAPA-POKRYCIA.md
 ```
 
 ## Powiązania zewnętrzne

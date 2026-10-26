@@ -1,6 +1,6 @@
 # JST — ustrój gminy, powiatu i województwa
 
-**Stan weryfikacji:** 2026-08-28
+**Stan weryfikacji:** 2026-08-28  
 **Źródła kanoniczne:** ELI/ISAP oraz właściwy wojewódzki dziennik urzędowy dla aktu prawa miejscowego.
 
 ## 1. Akty bazowe

@@ -1,14 +1,131 @@
 ---
-name: "prawny-router-v3"
+name: prawny-router-v3
+version: "3.67"
+type: orchestration
+status: production
+entrypoint: SKILL.md
+compatibility: "web_search, web_fetch, file_read (view), create_file, show_widget — lub równoważne funkcje hosta wg shared/UNIVERSAL-RUNTIME-ADAPTER.md"
 description: "UŻYWAJ ZAWSZE i AUTOMATYCZNIE przy każdej sprawie prawnej, w każdej jurysdykcji. Wczytaj przed analizą, oceną cudzego materiału lub pismem; uruchamia HARD GATE i routing."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "prawny-router-v3"
+dependencies:
+  requires:
+    - shared
+    - prawo-polskie-v2
+    - przewodnik-prawny-v2
+    - audyt-systemu-v4
+    - orzeczenia-sadowe-v2
+    - analizator-przepisow-v2
+    - analizator-umow-v1
+    - analizator-dowodow-v3
+    - analiza-sadowa-v6
+    - pisma-proste-v2
+    - pisma-procesowe-v3
+    - przesluchanie-swiadkow-v2-min90
+    - chronologia-sprawy-v1
+    - raport-sytuacyjny-v2
+    - raport-klienta-v1
+    - dr-01-ustroj-konstytucyjny-i-zrodla-prawa
+    - dr-02-prawo-cywilne-rodzinne-gospodarcze
+    - dr-03-prawo-karne-wykroczenia-egzekucja
+    - dr-04-prawo-pracy-zus-swiadczenia
+    - dr-05-prawo-administracyjne-sadowoadministracyjne
+    - dr-06-podatki-finanse-publiczne-aml
+    - dr-07-zamowienia-publiczne-fundusze-ue
+    - dr-08-samorzad-terytorialny-prawo-lokalne
+    - dr-09-budownictwo-srodowisko-energia-transport
+    - dr-10-zdrowie-farmacja-zywnosc-rolnictwo
+    - dr-11-cyfrowe-cyber-ai-dane-ip
+    - dr-12-sadownictwo-prokuratura-zawody-prawnicze
+    - dr-13-sluzby-bezpieczenstwo-informacje-niejawne
+    - dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka
+    - dr-15-compliance-iso-governance-audyt
+    - dr-16-pisma-strategia-dowody-orzecznictwo
+  # 3.57: pełny zestaw 31 skilli = `dependencies` wpisu routera w .claude-plugin/marketplace.json
+  called_by:
+    - użytkownik (punkt wejścia — brak nadrzędnego skilla)
+inputs:
+  - opis sprawy użytkownika (tekst wolny)
+  - "opcjonalnie — pliki/dowody wgrane przez użytkownika"
+  - "opcjonalnie — plik kontekstu sesji (eksport z wcześniejszej rozmowy)"
+outputs:
+  - decyzja routingu ([1]-[11]) + wywołanie właściwego skilla PRIMARY/SECONDARY/FALLBACK
+  - "finalnie — odpowiedź tekstowa, widget (show_widget) lub dokument .docx/.pdf (create_file)"
+confidence: verified-online
+  # HARD GATE wymusza web_search/web_fetch dla każdego przepisu/sygnatury —
+  # router sam nie generuje treści prawnej z pamięci, tylko orkiestruje.
+escalation:
+  - "⛔ ZANIM orzekniesz o niedostępności JAKIEGOKOLWIEK źródła w kanale kodu
+    → sprawdź kształt żądania wg shared/DOSTEP-MASZYNOWY-API.md §1
+    (neutralny User-Agent, nagłówek Accept, ścieżka robocza zamiast roota,
+    ponowienie). HTTP 502 albo 200 ze stroną zastępczą bywa skutkiem naszego
+    żądania, nie awarii serwisu — zmierzone, flagi F-151/F-157"
+  - "brak możliwości pobrania tekstu aktu z ISAP → to stan NORMALNY, nie awaria:
+    kanał maszynowy ISAP jest martwy (Imperva, pętla 302). Brzmienie weryfikuj
+    przez api.sejm.gov.pl/eli lub eli.gov.pl (ten sam publikator, RZĄD 1),
+    ISAP powołuj jako adres dla człowieka. Dalej: references/ZRODLA-AKTOW-FALLBACK.md"
+  - brak dostępu do orzeczenia.ms.gov.pl / sn.pl / nsa.gov.pl
+    → wykonaj właściwą procedurę weryfikacji orzecznictwa; jeśli brak potwierdzenia
+    po dostępnych alternatywach, oznacz ⚠️ [NIEWERYFIKOWANE] i poinformuj użytkownika
+  - brak źródła dla powołania po wykorzystaniu dostępnych alternatyw
+    → oznacz ⚠️ [NIEWERYFIKOWANE] i poinformuj użytkownika, nie kontynuuj cicho
+  - "sprawa transgraniczna / prawo obce → pomiń prawo-polskie-v2 i ISAP,
+    ale NIE pomijaj weryfikacji — view shared/MIEDZYNARODOWE-GATES.md +
+    shared/HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md, kanał RZĘDU 1 przełączony
+    na depozytariusza/EUR-Lex/bazy organów; pozostałe zasady HG aktywne (UP-5)"
+  - użytkownik zagubiony / brak klasyfikacji → [7] FALLBACK, nie zgadywanie dziedziny
+  - "podmiot (spółka/organ/sąd) oznaczony ⬛ [DO WERYFIKACJI] i brak dostępu do
+    rejestru (KRS/CEIDG) → STOP, poinformuj użytkownika, ZAKAZ generowania
+    pisma z podmiotem w statusie ⬛. ⚠️ Wcześniej sprawdź
+    shared/DOSTEP-MASZYNOWY-API.md §4: KRS działa bez klucza przez
+    api-krs.ms.gov.pl (odpis JSON jest ZANONIMIZOWANY względem PDF),
+    a CEIDG zwraca 401 bez tokenu — to nie jest brak dostępu do rejestru"
+  - "weryfikacja rachunku kontrahenta (biała lista VAT) → ✅ OSIĄGALNA
+    maszynowo od 2026-09-13c (F-157b): wl-api.mf.gov.pl, bez klucza,
+    /api/search/nip/{NIP}?date=RRRR-MM-DD oraz /api/search/nip-bank-account/
+    {NIP}/{26_CYFR}?date=... ⛔ data = dzień transakcji, nie dzisiejszy;
+    requestId z odpowiedzi zapisz do śladu weryfikacji. Parametry:
+    shared/DOSTEP-MASZYNOWY-API.md §4. ⚠️ Poprzedni zapis 'NIEOSIĄGALNA,
+    brak zamiennika' był prawdziwy do 2026-09-04 i przestał być prawdziwy
+    bez zmiany w tym pliku — statusy osiągalności odtwarzaj testem T25"
+limitations:
+  - nie zastępuje porady radcy prawnego/adwokata — patrz shared/DISCLAIMER.md (KROK 7, obowiązkowy)
+  - jakość i czas odpowiedzi zależą od dostępności i jakości web_search/web_fetch
+  - nie ingeruje w kontrolę jakości pipeline'u pisma-procesowe-v3 (tylko deleguje)
+required_modules:
+  - shared/MCP-INTEGRACJA.md  # opcjonalny — patrz KROK 1; tani gdy MCP niepodłączone
+  - shared/PRAWO-HARDGATE.md
+  - shared/HIERARCHIA-ZRODEL.md
+  - shared/DOSTEP-MASZYNOWY-API.md  # JAK wywołać API/serwis (nagłówki, ścieżki,
+                                    # tokeny, limity); wczytaj przy kanale kodu
+  - shared/PORTALE-BRANZOWE-RZAD-2B.md
+  - shared/MOD-STEP-TRACKER.md
+  - shared/MOD-REJESTR-POKRYCIA-JEDNOSTEK.md
+  - shared/MOD-KONTEKST-SESJI.md
+  - shared/MOD-OS-CZASU-PRZESLANEK.md
+  - shared/MOD-WYJATEK-GATE.md
+  - shared/MOD-SKAN-DOWODOW-KOMPLETNY.md
+  - shared/MOD-REJESTR-ZALACZNIKOW-CHECKPOINT.md
+  - shared/MOD-PORCJOWANIE-DOWODOW.md
+  - shared/PRE-W2-VERIFICATION-GATE.md
+  - shared/CP-GATE.md
+  - shared/DISCLAIMER.md
+  - references/KROK0A-anonimizer.md
+  - references/KROK1-detekcja.md
+  - shared/TABELE-OPLAT.md   # kolejnosc siegania po kwoty; KROK 0 = czy strona
+                            # w ogole placi (art. 94-103 KSCU)
+  - references/PROFIL-LEKKI.md
+  - references/ZRODLA-AKTOW-FALLBACK.md
+  - dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-narzedzie-kontroler-kompletnosci.md
+  - references/AUDYT-KLUCZA-ODPOWIEDZI.md
+  - shared/MOD-CN-GATE.md
+  - shared/MOD-REM-GATE.md
+  - dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
+changelog: |
+  Wersja bieżąca: 3.67 (2026-10-06): HARD-GATES-ORZECZNICTWO: karta SN; SAOS RZĄD 3 tylko zastępczo
+  Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 ## ŁADOWANE ZAWSZE — BEZWZGLĘDNIE
 
@@ -43,11 +160,12 @@ Zastosuj `shared/UNIVERSAL-RUNTIME-ADAPTER.md`. Nazwy `view`, `web_search`,
 operacje hosta. Odczyty `shared/...`, `references/...` i `<skill>/...` dotyczą
 odpowiednich zainstalowanych skilli; nie kopiuj zależności do routera.
 
+<!-- lex:wykonuje-aplikacja: RESOLVER -->
 ### PATH-SELFTEST — RESOLVER (od 3.57)
 
 Skille mogą być zainstalowane jako pluginy z marketplace (claude.ai/Cowork:
 `/mnt/skills/plugins/<plugin>:<skill>/`; Claude Code: `~/.claude/plugins/cache/…`),
-jako skille wgrane (`../<skill>/`) albo w obu formach naraz. Ścieżki
+jako skille wgrane (`/mnt/skills/user/<skill>/`) albo w obu formach naraz. Ścieżki
 w plikach systemu są **adresami logicznymi** — nie odczytuj ich dosłownie.
 
 1. **Bootstrap `shared`** — przed pierwszym `view shared/...`, gdy host ma powłokę:
@@ -196,14 +314,15 @@ KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 `umowa / OWU / kontrakt / ugoda / regulamin / testament / "czy mogę podpisać" / "klauzule"`
 → PRIMARY: `view analizator-umow-v1/SKILL.md`
 → SECONDARY: `orzeczenia-sadowe-v2` · FALLBACK: `przewodnik-prawny-v2`
+→ „Na umowie zlecenie / o pracę / o dzieło” to podstawa zatrudnienia osoby, nie umowa do analizy → [10].
 
 ### [2] AKTA / WYROK / ANALIZA SZANS
-`wyrok / nakaz zapłaty / wezwanie / pismo przeciwnika / "jakie mam szanse" / analiza pozycji`
+`wyrok / nakaz zapłaty / wezwanie / pismo przeciwnika / "jakie mam szanse" / "oceń szanse" / "szanse wygrania" / analiza akt / analiza pozycji`
 → PRIMARY: `view analiza-sadowa-v6/SKILL.md`
 → SECONDARY: `analizator-dowodow-v3`, `orzeczenia-sadowe-v2` · FALLBACK: `przewodnik-prawny-v2`
 
 ### [3] PISMO ZŁOŻONE
-`pozew / apelacja / odpowiedź na pozew / zażalenie / skarga / pismo wielowątkowe`
+`pozew / apelacja / odpowiedź na pozew / zażalenie / skarga / odwołanie od wypowiedzenia / odwołanie od decyzji / odwołanie do sądu / odwołanie do KIO / skarga do WSA / pismo wielowątkowe`
 → PRIMARY: `view pisma-procesowe-v3/SKILL.md`
 → SECONDARY: `orzeczenia-sadowe-v2`, `analiza-sadowa-v6` · Wyjście: **obowiązkowo .docx**
 
@@ -218,9 +337,10 @@ KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 → SECONDARY: `analiza-sadowa-v6`
 
 ### [6] DOWODY / TERMINY / KOSZTY
-`maile / SMS / nagrania / faktury / terminy procesowe / koszty sądowe / opłaty komornicze`
+`maile / SMS / nagrania / faktury / terminy procesowe / policz termin / termin na wniesienie / jako dowód / czy to dowód / moc dowodowa / koszty sądowe / opłaty komornicze`
 → PRIMARY: `view analizator-dowodow-v3/SKILL.md`
 → SECONDARY: `analiza-sadowa-v6`
+→ Maile / SMS / nagrania wskazują [6], gdy pytanie dotyczy dowodu (ocena, wykorzystanie); sama opowieść o sprawie („SMS-y i śledzenie”) → [10].
 
 ### [7] ZAGUBIONY / FALLBACK
 `"co mam zrobić" / "od czego zacząć" / wyjaśnienie wyniku / walidacja przepisu`
@@ -414,13 +534,18 @@ została poprawnie zamknięta.
 - **Reguła 12d — próba przed znacznikiem (REM-0):** ⛔ ZANIM oznaczysz powołanie ⚠️ [NIEWERYFIKOWANE] — spróbuj je pobrać, DWUKANAŁOWO: `bash_tool`/`curl` ORAZ `web_search`→`web_fetch`. Kanały mają różne listy dozwolonych domen, więc HTTP 403 w jednym nie dowodzi niczego o drugim (`ohchr.org`: curl 403, web_fetch pełny tekst RZĘDU 1). Znacznik dopuszczalny wyłącznie po porażce w OBU kanałach, zapisanej z kanałem i kodem — „brak dostępu" bez kodu nie jest zapisem porażki, tylko zapisem, że nie wiadomo, czy próbowano. Trzecie wystąpienie tej klasy błędu w tym systemie (F-151, F-162, F-164).
 - **Reguła 14 — ślad weryfikacji:** wykonaj `shared/WERYFIKACJA-SLAD.md`.
 - **Reguła 14a — forma znacznika ✅ (AF-7):** znacznik `✅ [VER]` bez trzech pól — kanału odczytu, identyfikatora aktu lub orzeczenia oraz daty odczytu W TEJ turze — jest NIEWAŻNY i czyta się go jak `⚠️ [NIEWERYFIKOWANE]`. Reguła jest składniowa i sprawdzalna z zewnątrz bez dostępu do logów. Zmierzone: w arkuszu testowym 24 gołe „✅ [VER]", z pięciu sprawdzonych dwa fałszywe (F-169).
-- **Reguła 15 — sygnatury:** wykonaj `shared/SYGNATURY.md`.
+- **Reguła 15 — sygnatury:** wykonaj `shared/SYGNATURY.md` oraz standard istnienia orzeczenia
+  (statusy ✅ ISTNIEJE + TREŚĆ / 🟧 ISTNIEJE, TREŚĆ NIEODCZYTANA / ⚠️ NIEPOTWIERDZONE, zakaz łączenia
+  sygnatury i daty z różnych rekordów): `view prawny-router-v3/references/HARD-GATES-ORZECZNICTWO.md`.
 - **Reguła 16 — disclaimer:** wykonaj KROK 7.
 
 ### Reguły wykonawcze 17–27
 
 - **Reguła 17 — V10:** przy analizie pisma przeciwnika wczytaj
   `pisma-procesowe-v3/references/engines/contradiction-intelligence-engine-v10.md`.
+  Lista silników obowiązkowych i HARD GATE odpowiedzi na pismo przeciwnika:
+  `view prawny-router-v3/references/ROUTING-OPPONENT-ANALYSIS-V9.md` (słabości, riposta) oraz
+  `view prawny-router-v3/references/ROUTING-CONTRADICTION-INTELLIGENCE-V10.md` (sprzeczności, przyznania).
 - **Reguła 18 — PRE-W2:** przed W2 każdego pisma wczytaj
   `shared/PRE-W2-VERIFICATION-GATE.md`; zweryfikuj online sąd, organ i podmioty.
 - **Reguła 19 — strategia:** dla pisma z ≥2 ścieżkami lub anomalią podmiotową wczytaj
@@ -487,6 +612,5 @@ view prawny-router-v3/references/pokrycie-dziedzinowe.md
 
 Tylko gdy: pytanie o dostępność modułu, audyt systemu, budowanie kombinacji multi-skill.
 
-## CHANGELOG
-
-`view prawny-router-v3/references/CHANGELOG.md`
+Mosty dziedzinowe (8 skrótów do kanonu DR/shared): rejestr w `references/pokrycie-dziedzinowe.md`,
+sekcja MOSTY.

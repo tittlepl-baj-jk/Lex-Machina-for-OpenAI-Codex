@@ -1,14 +1,20 @@
 ---
-name: "pisma-procesowe-v3"
+name: pisma-procesowe-v3
+version: "5.37"
+type: executive-pisma
+status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "pisma-procesowe-v3"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
+compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_document_and_interactive_ui"
+cp_gate: "shared/CP-GATE.md"
+reread_gate: "MRG — przed każdym [CP] i każdą odpowiedzią pipeline: view CP-GATE.md + view MOD-STEP-TRACKER.md (zakaz polegania na pamięci)"
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +23,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Metodologia merytoryczna, routing, hard gate’y, checklisty, schematy danych i kryteria finalizacji tego skilla pozostają bez zmian.
 
-1. `view pisma-procesowe-v3/<plik>` oraz względne `view modules/...`, `view references/...`, `view assets/...` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalny katalog `..` nie jest wymagany.
+1. `view pisma-procesowe-v3/<plik>` oraz względne `view modules/...`, `view references/...`, `view assets/...` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalny katalog `/mnt/skills/user` nie jest wymagany.
 2. `view shared/<plik>` oznacza odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu = fail-closed.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt osobnego skilla. Nie vendoryzuj innych skilli.
 4. `web_search` / `web_fetch` oznaczają świeże wyszukanie i odczyt źródła przez równoważną funkcję hosta; zachowaj istniejące wymogi źródeł oficjalnych i statusów weryfikacji.
@@ -62,7 +68,7 @@ Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Metodolog
 
 > Ten blok jest WIĄŻĄCY i NADRZĘDNY wobec „pamięci" modelu o treści plików
 > oraz wobec chęci szybkiego dostarczenia pisma.
-> Powstał po sprawie VII P 94/25: brak ponownego wczytania = brak wiedzy o krokach.
+> Powstał po sprawie [SYGN-SPRAWY]: brak ponownego wczytania = brak wiedzy o krokach.
 > Cel: przed każdym krokiem [CP] i przed każdą odpowiedzią w pipeline pisma
 > stan checkpointów oraz rejestr kroków są odczytywane ze ŚWIEŻEJ wersji z dysku —
 > nigdy z pamięci modelu, która może zawierać poprzednią wersję pliku.
@@ -115,7 +121,7 @@ UZASADNIENIE (dlaczego tylko view() gwarantuje poprawność):
 ## ⛔⛔⛔ HARD GATE STEP-DISCLOSURE — INFORMACJA WARUNKOWA ⛔⛔⛔
 
 > Ten blok jest WIĄŻĄCY i NADRZĘDNY wobec chęci szybkiego dostarczenia pisma.
-> Powstał po sprawie VII P 94/25 (2026-06-24), w której pismo zostało wydane
+> Powstał po sprawie [SYGN-SPRAWY] (2026-06-24), w której pismo zostało wydane
 > z pominięciem kilkunastu kroków kontroli jakości — BEZ poinformowania użytkownika.
 > Cel: każde pominięcie lub krok jeszcze-do-zrobienia MUSI być ujawniony, zanim
 > użytkownik dostanie plik. Żaden krok nie może zostać „cicho" przeskoczony.
@@ -143,6 +149,9 @@ KROK C — ST-FINAL (OBOWIĄZKOWY i BLOKUJĄCY przed KAŻDYM present_files pisma
   • Jeśli liczba = 0:
        STATUS PISMA = ✅ FINAL — GOTOWE DO ZŁOŻENIA.
        Dozwolone present_files bez dalszych pytań.
+       Tryb PRAWNIK/kancelaria lub żądanie użytkownika → po present_files:
+       `view shared/MOD-AUDIT-BUNDLE.md` (paczka audytowa AI Act art. 12 —
+       deliverable dla audytora, nigdy dla sądu ani kontrahenta).
 
   • Jeśli liczba ≥ 1  →  WARUNEK SPEŁNIONY → URUCHOM INFORMACJĘ WARUNKOWĄ:
        1) STATUS PISMA = ⚠️ DRAFT — NIEZWERYFIKOWANY (X krok(ów) pominięto/do zrobienia).
@@ -422,6 +431,7 @@ Przed zbudowaniem mapy przesłanka → dowód wykonaj weryfikację twierdzeń st
 
 > Engines specjalistyczne — wywołaj PRZED W1.2 gdy aktywne (patrz MODUŁY-MAPA):
 > ```
+> view references/engines/pleading-engine-v8.md          (każde pismo złożone — matryca roszczenia)
 > view references/engines/theory-of-case-engine.md      (≥2 roszczenia / apelacja)
 > view references/engines/appellate-engine-v8.md        (⛔ obowiązkowy przy apelacji)
 > view references/engines/rebuttal-drafting-engine-v9.md (riposta / odpowiedź)
@@ -468,7 +478,7 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
 > ⛔ HARD GATE — wykonaj natychmiast po SD-VER = KOMPLET, PRZED jakąkolwiek
 > pracą na macierzy lub kartach dowodowych.
 >
-> DIAGNOZA DLACZEGO FSL-D JEST KONIECZNE (sprawa VII P 94/25, 2026-06-27):
+> DIAGNOZA DLACZEGO FSL-D JEST KONIECZNE (sprawa [SYGN-SPRAWY], 2026-06-27):
 > Po SD-VER (wszystkie pliki odczytane ✅) model budował macierz D×T z PAMIĘCI
 > zamiast z per-teza przeszukania SD-FAKTY. Skutek: teza gotowości do pracy
 > miała 1 dowód zamiast 4. Teza pracodawcy faktycznego — argumenty ogólne
@@ -612,6 +622,7 @@ Jeśli warunek aktywacji NIE jest spełniony — pomiń ten krok, przejdź do W1
 > `view pisma-procesowe-v3/references/W1-SZCZEGOLY.md`
 
 
+<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## ⛔⛔⛔ PRE-W2-VERIFICATION-GATE — BRAMKA OBOWIĄZKOWA PRZED W2 ⛔⛔⛔
 
 > **Wywołaj:** `view shared/PRE-W2-VERIFICATION-GATE.md`
@@ -638,11 +649,12 @@ Jeśli warunek aktywacji NIE jest spełniony — pomiń ten krok, przejdź do W1
 >
 > **Przykłady błędów wyeliminowanych przez ten gate:**
 > - SR Katowice-Zachód VII Wydział Pracy: ul. Warszawska 45 (nie ul. Lompy 14)
-> - KRS 0000796445 = Human Park sp. z o.o.; HPG ma KRS 0001025052 — bez
+> - KRS [KRS-A] = [SPÓŁKA-A] sp. z o.o.; [SPÓŁKA-B] ma KRS [KRS-B] — bez
 >   sprawdzenia rejestru model błędnie zbudował argument "ten sam KRS"
 
 ---
 
+<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## WIADOMOŚĆ 2 — PROJEKT PISMA
 
 > ⛔ HARD GATE W2:
@@ -769,6 +781,7 @@ view shared/STRATEGIA-PROCESOWA.md                (⛔ OBOWIĄZKOWE — zawsze p
 
 ---
 
+<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## WIADOMOŚĆ 3 — WERYFIKACJA ZE ŹRÓDEŁ + WALIDACJA
 
 > ⛔ HARD GATE W3:
@@ -851,7 +864,7 @@ oświadczenia SKD + ryzyko zarzutu prekluzji z art. 45 ust. 5 u.k.k. ze
 strony banku) → kwalifikuje się do tego skilla, NIE do pisma-proste-v2
 (które obsługuje wyłącznie samo oświadczenie, schemat SPM). Podstawa
 materialnoprawna, katalog naruszeń i spór o termin: wczytaj PRZED W1.2
-`view dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md`.
+`view dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md` — gdy sankcja kredytu darmowego (SKD, art. 45 u.k.k.).
 Jeśli sprawa ma ≥2 roszczenia (np. SKD + zwrot ubezpieczenia) → aktywuj
 też `theory-of-case-engine.md`.
 
@@ -861,20 +874,3 @@ też `theory-of-case-engine.md`.
 
 > Matryca aktywacji V10, sekwencja 6 modułów engines, obsługa KPA/PPSA/WSA/NSA:
 > `view pisma-procesowe-v3/references/DODATKI.md`
-
-
----
-
-## CHANGELOG
-
-⛔ **Historia zmian tego skilla NIE mieszka w tym pliku** (ZASADA 15,
-`audyt-systemu-v4/SKILL.md`). Jedyna lokalizacja kanoniczna:
-
-```
-view pisma-procesowe-v3/references/CHANGELOG.md
-```
-
-*(Wpisy 5.15 … 5.12 wraz z blokiem odsyłającym przeniesione stąd 1:1 do `references/CHANGELOG.md`
-dnia 2026-08-24, flaga F-126 — usunięcie stanu przejściowego, w którym
-historia mieszkała w DWÓCH miejscach. Treść nie została przeredagowana
-ani odtworzona z pamięci; przeniesiony został istniejący tekst.)*

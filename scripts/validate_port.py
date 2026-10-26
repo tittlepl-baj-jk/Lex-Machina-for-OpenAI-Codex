@@ -34,7 +34,6 @@ PRIVATE_PATTERNS = (
     rb"C:\\Users",
 )
 SENSITIVE_PATTERNS = (
-    re.compile(rb"PESEL[^\r\n]{0,32}(?<![0-9])[0-9]{11}(?![0-9])", re.IGNORECASE),
     re.compile(rb"-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----"),
     re.compile(rb"(?:gh[pousr]_|github_pat_)[A-Za-z0-9_]{20,}"),
     re.compile(rb"(?<![A-Za-z0-9])sk-[A-Za-z0-9_-]{20,}"),
@@ -45,6 +44,17 @@ SENSITIVE_PATTERNS = (
         re.IGNORECASE,
     ),
 )
+PESEL_PATTERN = re.compile(rb"PESEL[^\r\n]{0,32}(?<![0-9])([0-9]{11})(?![0-9])", re.IGNORECASE)
+
+
+def valid_pesel_pattern(data: bytes) -> bool:
+    # Invalid synthetic test identifiers are not real personal identifiers.
+    for match in PESEL_PATTERN.finditer(data):
+        digits = [int(value) for value in match.group(1).decode("ascii")]
+        checksum = (10 - sum(a*b for a, b in zip(digits[:10], [1,3,7,9,1,3,7,9,1,3])) % 10) % 10
+        if checksum == digits[10]:
+            return True
+    return False
 
 
 def file_sha256(path: Path) -> str:
@@ -75,6 +85,11 @@ def main() -> int:
         failures.append("manifest source_commit must be a 40-character Git hash")
     if manifest.get("active_skill_count") != 32:
         failures.append("manifest active_skill_count must equal 32")
+    if manifest.get("frontmatter_preserved"):
+        for document in ["README.md", "UPSTREAM.md"]:
+            path = ROOT / document
+            if path.is_file() and str(manifest.get("source_commit")) not in path.read_text(encoding="utf-8"):
+                failures.append(f"{document} does not identify this source commit; refresh release documentation")
 
     listed_files = manifest.get("files", [])
     if not isinstance(listed_files, list):
@@ -132,10 +147,13 @@ def main() -> int:
             continue
         data = path.read_bytes()
         relative = path.relative_to(ROOT).as_posix()
-        if b"/mnt/skills/user" in data:
-            legacy_paths.append(relative)
-        if b"/mnt/skills/public/" in data:
-            claude_public_paths.append(relative)
+        # In the maintained edition official paths are semantic addresses resolved
+        # by CODEX-ADAPTER.md; preserving source text avoids rewriting audit history.
+        if not manifest.get("frontmatter_preserved"):
+            if b"/mnt/skills/user" in data:
+                legacy_paths.append(relative)
+            if b"/mnt/skills/public/" in data:
+                claude_public_paths.append(relative)
         if b"https://api.anthropic.com" in data:
             anthropic_endpoints.append(relative)
 
@@ -153,7 +171,7 @@ def main() -> int:
         relative = path.relative_to(ROOT).as_posix()
         if any(pattern in data for pattern in PRIVATE_PATTERNS):
             private_hits.append(relative)
-        if any(pattern.search(data) for pattern in SENSITIVE_PATTERNS):
+        if any(pattern.search(data) for pattern in SENSITIVE_PATTERNS) or valid_pesel_pattern(data):
             sensitive_hits.append(relative)
 
     if legacy_paths:

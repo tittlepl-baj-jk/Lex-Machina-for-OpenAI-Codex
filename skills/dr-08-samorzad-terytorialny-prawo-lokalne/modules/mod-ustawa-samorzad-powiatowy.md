@@ -10,7 +10,7 @@ source_policy: "RZĄD 1 only"
 
 ## 1. Źródło
 
-Ustawa z 5 czerwca 1998 r. o samorządzie powiatowym.
+Ustawa z 5 czerwca 1998 r. o samorządzie powiatowym.  
 Aktualny tekst jednolity: **Dz.U. 2025 poz. 1684**.
 
 Źródło urzędowe:

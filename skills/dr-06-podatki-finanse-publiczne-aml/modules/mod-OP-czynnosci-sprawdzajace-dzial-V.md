@@ -234,6 +234,6 @@ KWOTOWY
 
 ## Weryfikacja online
 
-**RZĄD 1:** ELI / API Sejmu — Dz.U. 2026 poz. 622, re-ver 2026-08-28 (art. 274: 5000 zł i 14 dni potwierdzone).
-**Pomocniczo:** lexlege.pl, przepisy.gofin.pl (historia wersji artykułów).
+**RZĄD 1:** ELI / API Sejmu — Dz.U. 2026 poz. 622, re-ver 2026-08-28 (art. 274: 5000 zł i 14 dni potwierdzone).  
+**Pomocniczo:** lexlege.pl, przepisy.gofin.pl (historia wersji artykułów).  
 **Orzecznictwo:** orzeczenia.nsa.gov.pl — sygnatury I SA/Po 500/08, II FSK 985/15, I SA/Wr 268/15, III SA/Wa 1251/18 wymagają osobnego fresh gate przed powołaniem.

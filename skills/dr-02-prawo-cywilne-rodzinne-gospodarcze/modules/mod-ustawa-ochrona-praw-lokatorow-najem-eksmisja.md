@@ -1,7 +1,7 @@
 # mod-ustawa-ochrona-praw-lokatorow-najem-eksmisja
 
-**Stan operacyjny:** 2026-08-28
-**Źródło kanoniczne:** ELI — ustawa z 21.06.2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego, Dz.U. 2023 poz. 725 t.j., status obowiązujący.
+**Stan operacyjny:** 2026-08-28  
+**Źródło kanoniczne:** ELI — ustawa z 21.06.2001 r. o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego, Dz.U. 2023 poz. 725 t.j., status obowiązujący.  
 **Powiązania:** aktualny KC i KPC, a dla zasobu gminnego również DR-08.
 
 ## Zakres ustawy

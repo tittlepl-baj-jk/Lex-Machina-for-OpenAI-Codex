@@ -1,14 +1,18 @@
 ---
-name: "chronologia-sprawy-v1"
+name: chronologia-sprawy-v1
+version: "1.17"
+type: executive-chronologia
+status: production
+compatibility: "live_web_lookup, file_read, optional_interactive_ui"
 description: "Chronologia sprawy z dokumentów i dowodów: oś czasu per wątek, klasy pewności, proweniencja, sprzeczności dat/opisów, korelacja finansowa i opcjonalny interaktywny timeline."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "chronologia-sprawy-v1"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -28,60 +32,6 @@ Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Nie zmien
 
 **Zasada nadrzędna adaptera:** jeśli istniejąca instrukcja jest zrozumiała i wykonalna przez bieżący host, wykonaj ją bez konwersji. Adapter działa tylko na rzeczywistej granicy runtime.
 # Chronologia Sprawy v1.3 — Framework Wielowarstwowy
-
-## Historia wersji
-
-```
-v1.1: osobna oś czasu per wątek prawny, cztery klasy pewności zdarzenia (BEZSPORNE /
-PEWNE / WYDEDUKOWANE / SPORNE), proweniencja każdego zdarzenia (dok_id + strona +
-autor twierdzenia), automatyczny indeks sprzeczności (daty ORAZ opisy zdarzeń —
-rozbieżności między zeznaniami, dokumentami i twierdzeniami stron), klasa BEZSPORNE
-jako podstawa faktów niewymagających dowodzenia. Integruje się z raport-sytuacyjny-v2.
-
-v1.2 (AUDYT 2026-07-12, naprawa na wyraźne wskazanie użytkownika): dodano OBOWIĄZKOWĄ
-KORELACJĘ FINANSOWĄ (sekcja 3B) — ekstrakcja kwot/terminów/stron płatności z KAŻDEGO
-dokumentu jako osobna kategoria danych, z obowiązkowym zestawieniem krzyżowym kwot
-między dokumentami (kto komu ile winien, co zostało/nie zostało zwrócone, w jakim
-terminie).
-
-v1.3 (KOREKTA WŁASNEGO BŁĘDU z naprawy v1.2, na wyraźne wskazanie użytkownika, który
-odnalazł i udostępnił starszą wersję skilla z 2026-06 zawierającą pliki nieobecne
-już w wersji produkcyjnej v1.1): naprawa v1.2 odtworzyła references/sprzecznosci-dat.md
-i assets/widget-timeline.html OD ZERA zamiast na bazie realnej treści, bo w chwili
-naprawy oryginał nie był dostępny — po porównaniu z odnalezioną starszą wersją:
-(a) references/sprzecznosci-dat.md przywrócony na bazie PRAWDZIWEJ oryginalnej
-treści (katalog A1–C3 z konkretnymi podstawami prawnymi i tabelą terminów zawitych,
-wcześniej zgubioną w wersji odtworzonej od zera) + dopisana nowa KATEGORIA D (KWOTA);
-(b) przywrócono assets/ChronologiaSprawy.jsx — plik nadal jawnie referencjonowany w
-sekcji "ARCHITEKTURA RENDEROWANIA" tego SKILL.md ("dokumentacja struktury — nie
-kopiuj go"), pominięty w paczce v1.2 mimo że tekst się do niego odwoływał (dokładnie
-ten sam typ błędu, który v1.2 miało naprawiać); (c) przywrócono references/
-BLUEPRINT-SCHEMA.md i upgrade-min8/{MIN8-UPGRADE.md,QUALITY-CHECKLIST.md} —
-zweryfikowano, że żaden z nich NIE jest już referencjonowany w aktualnym SKILL.md
-(ich treść merytoryczna została wchłonięta przez rozszerzony schemat "CZTERY KLASY
-PEWNOŚCI" i PROWENIENCJĘ w v1.1) — zachowane jako materiał archiwalny dla
-przejrzystości, nie jako aktywna zależność pipeline'u. Wniosek na przyszłość:
-odtwarzanie zaginionego pliku WYŁĄCZNIE z opisu jego roli (bez dostępu do oryginału)
-jest z definicji stratne — należy to jawnie nazwać w chwili naprawy, a nie
-przedstawiać rekonstrukcję jako równoważną oryginałowi.
-
-v1.4 (2026-07-12, ta naprawa): pole `description` w YAML frontmatter przekraczało
-1024 znaki (2773 znaki) — powyżej limitu pola opisu w metadanych skilla. Skrócono
-`description` do wersji zwięzłej (poniżej progu), zachowując wszystkie frazy
-wyzwalające AUTO-TRIGGER; pełną treść dziennika zmian (v1.1–v1.3) przeniesiono
-bez utraty informacji do niniejszej sekcji "Historia wersji" w treści pliku.
-v1.5 (2026-07-15, F-7 / ZASADA 11 — audyt proceduralny): dodano SD-GATE
-(skan kompletności dokumentów, wywołanie shared/MOD-SKAN-DOWODOW-KOMPLETNY.md
-w pełni FAZA 1-3) jako HARD GATE obowiązkowy PRZED "Sekwencją dla każdego
-dokumentu" w FAZA EKSTRAKCJI ZDARZEŃ. Przyczyna: skill ekstrahuje chronologię
-bezpośrednio z dokumentów, ale nie miał NIGDZIE (grep 0 wyników na "SD-VER"/
-"SD-GATE"/"SKAN-DOWODOW") mechanizmu weryfikacji kompletności odczytu —
-dokładnie ten sam mechanizm luki, co udokumentowany incydent w
-przesluchanie-swiadkow-v2-min90 (sprawa XI P 27/26, AUDYT-2026-07-14b): częściowo
-odczytany dokument generuje chronologię z cichą luką, nieodróżnialną od
-"w dokumencie po prostu nic więcej nie było". Pełny opis: audyt-systemu-v4/
-AUDIT-JOURNAL.md, AUDYT-2026-07-15e.
-```
 
 > ⛔ HARD GATE — ZAKAZ CYTOWANIA PRAWA I ORZECZEŃ Z PAMIĘCI
 > Chronologia może zawierać terminy ustawowe, daty wejścia w życie aktów, terminy zawite.
@@ -176,6 +126,24 @@ KROK A5 — Wczytaj references/sprzecznosci-dat.md → sprawdź kolizje → budu
 KROK A6 — Wygeneruj raport chronologiczny (FORMAT RAPORTU niżej):
            osobna oś per wątek + widok zbiorczy + fakty bezsporne + indeks sprzeczności
 KROK A7 — Zaproponuj widget jeśli ≥5 zdarzeń lub ≥2 wątki lub użytkownik potrzebuje eksportu
+```
+
+### TRYB C — Graf przyczynowy (zależności zdarzeń, wpływ wzajemny, „co jeśli”) — od v1.13
+
+Gdy użytkownik pyta „co z czego wynika”, „jak zdarzenia na siebie wpływają”, „co jeśli X się nie
+utrzyma”, „pokaż zależności / graf”, albo gdy oś czasu ma ≥ 2 wątki ze wspólnymi węzłami:
+
+```
+KROK C1 — Oś czasu z TRYBU A (zdarzenia z polem id Z-nnn; bez osi czasu TRYB C nie rusza)
+KROK C2 — view shared/MOD-GRAF-PRZYCZYNOWY.md → krawędzie: dowód połączenia (MET-PT), csqn,
+          przypisanie prawne; bramy I/LUB; wersja przeciwnika jako OSLABIA/PRZERYWA
+KROK C3 — Raport: python3 shared/tools/graf_przyczynowy.py graf.json (MD; --mermaid dla diagramu)
+          albo — gdy brak wykonania kodu — ten sam model ręcznie wg §4 modułu, z jawnym rachunkiem
+KROK C4 — Widget: visualize:read_me(["interactive"]) → show_widget z
+          assets/widget-graf-przyczynowy.html (podmień stałą GRAF; pasek MOD-WIDGET-IO JSON/MD;
+          kliknięcie węzła = scenariusz obalony/udowodniony z przeliczeniem na żywo)
+KROK C5 — Ogniwa krytyczne i flagi (post hoc, csqn, art. 361 § 1/362/441 KC, art. 2 KK) do raportu
+          końcowego; liczby zawsze z zastrzeżeniem założeń (§4 modułu)
 ```
 
 ### TRYB B — Widget interaktywny
@@ -294,7 +262,7 @@ WSZYSTKICH dokumentów wgranych do sesji.
 
 Przyczyna dodania: ten skill ekstrahuje chronologię BEZPOŚREDNIO z
 dokumentów — bez tej bramki ryzyko jest analogiczne do udokumentowanego
-incydentu (sprawa XI P 27/26, AUDYT-2026-07-14b): częściowo odczytany
+incydentu (sprawa [SYGN-SPRAWY-2], AUDYT-2026-07-14b): częściowo odczytany
 dokument (obcięty przez `view` lub odczytany fragmentarycznie bez
 adnotacji) generuje chronologię z LUKĄ, którą trudno wykryć później — brak
 zdarzenia nie wygląda jak błąd, wygląda jak "w dokumencie po prostu nic
@@ -525,6 +493,7 @@ KROK W4 — Generuj widok zbiorczy (CROSS-WĄTEK):
 
 ```
 ZDARZENIE:
+  id:                [Z-001, Z-002, … — od v1.13; ten sam ID w grafie przyczynowym i w MP13 (pole fakt_m1)]
   data:              [dd.mm.rrrr lub zakres lub ~miesiąc.rrrr lub "MIĘDZY X a Y"]
   pewnosc:           [BEZSPORNE / PEWNE / WYDEDUKOWANE / SPORNE]
   dedukacja:         [null / opis rozumowania + podstawa + przedział czasowy]
@@ -543,6 +512,9 @@ ZDARZENIE:
   znaczenie:         [KLUCZOWE / ISTOTNE / TŁO]
   kolizja_id:        [null / "SPRZECZNOŚĆ-01" — odesłanie do Indeksu Sprzeczności]
   typ_kolizji:       [null / DATA / OPIS / DATA_I_OPIS]
+  przyczyny:         [od v1.13, opcjonalnie — [{ "od": "Z-003", "typ": "WYWOLUJE", "dowod": "KORELACJA" }];
+                      tylko gdy materiał mówi coś o MECHANIZMIE; sama kolejność dat to nie przyczyna
+                      (post hoc) — pełna analiza w TRYBIE C]
 ```
 
 ---
@@ -717,7 +689,7 @@ TYP: IDENT
   Wykrywanie: porównaj zapisy imion/nazwisk/nazw dla osób w tej samej roli procesowej
              (strona, świadek, podpisujący) między dokumentem dowodowym a pismami
   Przykłady:
-    • Strona w pozwie: "Michał Wiatrak"; pokwitowanie z 9.10.2024: podpis "Michał Wiatr"
+    • Strona w pozwie: "Jan Nowakowski"; pokwitowanie z 9.10.2024: podpis "Michał Nowak"
     • Świadek w piśmie: "Bishal Poudel"; pokwitowanie z 5.12.2024: "Bishal Paudel"
   Nie zakładaj automatycznie zgodności ani niezgodności — oznacz [SPORNE] i wymagaj
   wyjaśnienia. Jeśli żadna ze stron nigdy nie odniosła się do rozbieżności, podnieś

@@ -9,6 +9,16 @@ z upstream są odróżniane od zmian przygotowanych specjalnie dla Codex.
 
 Brak zmian.
 
+## [0.8.0] - 2026-10-26
+
+- zsynchronizowano oficjalny kanał stabilny 07.10.2026 z commitu `01fbd85`;
+- zachowano przydatne adaptacje Codex/Windows i dodano odtwarzalny generator;
+- rzeczywisty Codex wykrywa oryginalne skille; zachowano ich źródłowy frontmatter
+  i wycofano dawny hotfix T38 oraz niepotrzebne przepisywanie metadanych;
+- dodano kontrolę aktualności katalogu autora niezależną od tagów naszej edycji;
+- zablokowano bezpośredni endpoint AI kreatora i zsyntetyzowano identyfikatory
+  w testowych ekstraktach KRS; pełny zakres w CODEX-DIFFERENCES.md.
+
 ## [0.7.2] - 2026-10-20
 
 ### Codex port

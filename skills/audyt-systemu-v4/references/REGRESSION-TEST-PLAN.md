@@ -19,7 +19,7 @@
 ## 1. ZAKRES (Scope) — za BrowserStack/QualityLogic: "impact analysis"
 
 ```
-Testowany system: ../../ — 17 skilli DR (DR-01 do DR-16 +
+Testowany system: /mnt/skills/user/ — 17 skilli DR (DR-01 do DR-16 +
 prawo-polskie-v2 jako fasada routingu) + shared/ (180 plików
 wspólnych) + narzędzia pomocnicze (pisma-proste-v2, analizator-umow-v1,
 audyt-systemu-v4).
@@ -571,7 +571,7 @@ testu znalazł go w 8 skillach systemu. Klasyfikowany jako **⚠️ ryzyko utajo
 nie ⛔ czynny błąd: sam plik działa poprawnie, dopóki nikt nie porównuje wersji
 liczbowo.
 
-**Wynik pierwszego przebiegu (2026-08-20z, `../..`):** 26 rozbieżności
+**Wynik pierwszego przebiegu (2026-08-20z, `/mnt/skills/user`):** 26 rozbieżności
 w 24 skillach — 5 czynnych rozjazdów ⛔, 21 ryzyk utajonych ⚠️. Szczegóły
 i lista skilli: flaga **F-102** w `WARN-OTWARTE.md`.
 
@@ -834,7 +834,7 @@ jest test.
 
 ### Test negatywny (sprawdź przy każdej zmianie skryptu)
 Uruchom na katalogu, w którym któryś `SKILL.md` NIE ma pola `description:` —
-np. `../..` w stanie sprzed 2026-08-24. Oczekiwane: dokładnie jedno
+np. `/mnt/skills/user` w stanie sprzed 2026-08-24. Oczekiwane: dokładnie jedno
 ⛔ dla `audyt-systemu-v4`. Jeśli skrypt zwraca „✅ czysto" — regresja, ta sama
 wada co w pierwotnej FAZIE 2C.
 
@@ -1321,3 +1321,91 @@ przy każdej istotnej zmianie `analizator-umow-v1` lub modułów `shared` przez 
 kontrakt, który sami przyjęliśmy (manifest = SKILL.md, jawna zależność od `shared`). (2) Reguła B
 jest odpowiedzią na pomiar z claude.ai 2026-09-27 (4 z 32 pluginów, jedyna cecha wspólna —
 `dependencies` we frontmatterze); mechanizm po stronie hosta nie jest udokumentowany.
+
+## T39 — deterministyczny rachunek umowy (dodany 2026-09-29, AUDYT-2026-09-29, F-215)
+
+| Test | Co mierzy | Waga | Zależność |
+|---|---|---|---|
+| T39 | (1) `shared/tools/test_kontrakt_rachunek.py` — 13 testów: `oblicz` (bezpieczeństwo AST), `ekspozycja` na liczbach umowy 04 = manifest złotego standardu (60 800 / 729 600 / 243,20 / 201,40 / NIEOGRANICZONA / data okna 2027-02-01), liczba bez źródła = BRAK_ZRODLA, odmiana liczebników, martwe odesłania, wykaz załączników w 2 liniach, cytaty; (2) korpus `analizator-umow-v1/benchmark/posiane-wady/`: 05 i3+i6 wykryte, 01 zero alarmów, 04 pary zgodne | KRYTYCZNY (BLOKER) | offline |
+
+**Wykonanie:** `python3 audyt-systemu-v4/scripts/check_kontrakt_rachunek.py --repo-root <drzewo>`.
+**Pomiar walidacyjny (2026-09-29):** 13/13 (wpis pierwotnie podawał 14 — korekta 2026-10-01b wg zapisu sesji) + 5/5 kontroli korpusu. Pierwszy przebieg wykrył fałszywy alarm
+narzędzia na umowie kontrolnej 01 (wykaz załączników zawinięty na 2 linie) — naprawiony, przypadek w testach.
+⚠️ **Ograniczenia jawne.** Narzędzie liczy wg brzmienia umowy; wyekstrahowanie liczb do JSON robi model
+(błąd ekstrakcji ≠ błąd rachunku — dlatego każda liczba niesie `zrodlo`). `odeslania` widzi tylko
+odesłania jednoznaczne (kat. A); semantyczne ocenia model. Pięć umów to nie jest pomiar skuteczności
+na umowach spoza katalogu — to jest regresja.
+
+## T40 — sekrety i PESEL w drzewie (dodany 2026-09-29, AUDYT-2026-09-29, F-216/F-217)
+
+| Test | Co mierzy | Waga | Zależność |
+|---|---|---|---|
+| T40 | JWT (z rozpoznaniem PESEL w zakodowanym ładunku), klucze PEM, tokeny `sk-ant-`/`ghp_`/`github_pat_`/`AKIA`/`xox*`, PESEL z poprawną sumą kontrolną przy słowie „PESEL”; wartości maskowane w raporcie; wyjątek linii `sekrety:ignoruj` | KRYTYCZNY (BLOKER) | offline |
+
+**Wykonanie:** `python3 audyt-systemu-v4/scripts/check_sekrety.py --repo-root <drzewo>`; `--selftest` 6/6.
+**Pomiar walidacyjny (2026-09-29):** pierwszy przebieg na drzewie 6.150 → **8 znalezisk**: prawdziwe PESEL-e
+(poprawna suma kontrolna) w wolnym tekście odpisu KRS `mcp-servers/krs-example/fixtures/krs_odpisy.json`
+— konektor maskował je na wyjściu, ale plik źródłowy był publiczny (F-217). Po zastąpieniu syntetycznymi
+numerami o błędnej sumie: 0 znalezisk, testy KRS PASS.
+⚠️ **Ograniczenia jawne.** Skan drzewa roboczego, nie historii gita. PESEL bez słowa „PESEL” w pobliżu
+nie jest zgłaszany (inaczej lawina fałszywych trafień na NIP/REGON/numerach rachunków).
+
+## T41 — liczba plików skilla < 200 (dodany 2026-09-29c, AUDYT-2026-09-29c)
+
+| Test | Co mierzy | Waga | Zależność |
+|---|---|---|---|
+| T41 | liczba plików każdego skilla (z ukrytymi, bez `__pycache__`/`node_modules`) — FAIL ≥ 200, WARN ≥ 190 | KRYTYCZNY (BLOKER) | offline |
+
+**Wykonanie:** `python3 audyt-systemu-v4/scripts/check_limit_plikow.py --repo-root <drzewo>`; `--selftest`.
+**Pomiar walidacyjny (2026-09-29c):** przed redukcją `audyt-systemu-v4` 209 → FAIL; po usunięciu 30 reliktów 179 → PASS;
+`shared` 195 → WARN (zapas 4 pliki na przyszłe wydania).
+⚠️ **Ograniczenie jawne.** T41 liczy pliki, nie ocenia, które są zbędne; redukcja wymaga ustalenia (CHANGELOG,
+równoważność treści), a scalanie — zachowania treści w całości.
+
+## T42 — graf przyczynowy: silnik, parytet widgetu, rachunek łańcucha (dodany 2026-10-01b, AUDYT-2026-10-01b)
+
+| Test | Co mierzy | Waga | Zależność |
+|---|---|---|---|
+| T42 | (A) selftest `shared/tools/graf_przyczynowy.py` — szereg 3×0,9 = 0,729, równolegle 0,999, csqn, cykle, błąd czasu, flagi art. 361/362/441 KC i art. 2 KK, brak fałszywych flag bez jawnych oznaczeń; od 2026-10-02 także NESS (przyczyny nadmiarowe), zaniechanie hipotetyczne, obiektywne przypisanie i art. 5 § 2 KPK, model wykluczeniowy, niezależność dowodów, MET-ACH (niediagnostyczne, ważona niespójność, dowody krytyczne); (B) parytet z blokiem ENGINE widgetu `chronologia-sprawy-v1/assets/widget-graf-przyczynowy.html` na 4 grafach (±1e-6); (C) brak formuły „× 0,9 = 0,27” w MOD-LANCUCH-DOWODOWY i podpięcia MP13 §13.2a, TRYB C, MET-PT | KRYTYCZNY (BLOKER) | offline; Node dla (B) — bez Node WARN |
+
+**Wykonanie:** `python3 audyt-systemu-v4/scripts/check_graf_przyczynowy.py --repo-root <drzewo>`.
+**Pomiar walidacyjny (2026-10-01b):** PASS (11+1 przypadków selftestu, 4/4 grafy zgodne); widget dodatkowo
+uruchomiony w jsdom: 0 błędów JS, 5 węzłów / 4 krawędzie, scenariusz „obalony Z-003” 0,72 → 0,12 — ta sama
+wartość co silnik Python na tych samych danych.
+⚠️ **Ograniczenie jawne.** T42 sprawdza rachunek i spójność kodu, nie trafność ocen wprowadzonych do grafu
+(pewność węzłów, dowód połączenia, csqn) — te pochodzą z analizy materiału i podlegają MP13 §13.7.
+
+## T43 — sieroty: pliki bez ścieżki wywołania (dodany 2026-10-04b, AUDYT-2026-10-04b, F-225)
+
+| Test | Co sprawdza | Waga | Uruchomienie |
+|---|---|---|---|
+| T43 | Każdy plik każdego skilla (poza infrastrukturą: SKILL.md, CHECKSUMS, manifesty, README, CHANGELOG) ma odwołanie z innego pliku, który nie jest zapisem historycznym (dziennik, changelog, CHECKSUMS, mapy Dz.U., WARN-OTWARTE, DEDUPLICATION-POLICY, CHECKLIST-DEDUP). Nazwa unikalna w systemie → wystarczy nazwa lub rdzeń; nazwa NIEunikalna → wymagana ścieżka rozstrzygająca (`<skill>/<rel>`, `shared/<rel>`, `dr-NN/<rel>`). Rejestracja folderu w SKILL.md/MANIFEST.md rejestruje jego pliki; moduły wołane kodem (`MD2`, `MP7`, `MD-NARR`) liczone po kodzie w obrębie skilla | KRYTYCZNY (BLOKER) | `python3 scripts/check_sieroty.py --repo-root <katalog skilli>` |
+
+Wynik FAIL = plik do **powiązania** (żywa treść) albo **usunięcia** z wpisem w CHANGELOG (relikt, duplikat).
+Allowlista mieszka w skrypcie; każdy wpis wymaga uzasadnienia. ⚠️ **Ograniczenie jawne.** Test mierzy
+istnienie odwołania, nie to, czy odwołanie jest w ścieżce wykonania (wzmianka w tabeli rejestru liczy się
+tak samo jak `view`). Pierwszy przebieg (2026-10-04b): 65 sierot przed naprawą, 0 po (1 na allowliście).
+
+## T44 — osiągalność `shared` ze skilli produkcyjnych (dodany 2026-10-04d, AUDYT-2026-10-04d)
+
+| Test | Co sprawdza | Waga | Uruchomienie |
+|---|---|---|---|
+| T44 | Każdy plik `shared` jest osiągalny w grafie odwołań (ścieżkowym, jak T43) od SKILL.md 30 skilli produkcyjnych — bezpośrednio albo łańcuchem plików `shared`. Krawędzie z `audyt-systemu-v4` i z rejestrów (`shared/SKILL.md`, `DEPENDENCY-GRAPH.md`, `PORTABILITY-MANIFEST.md`, `tools/README.md`) NIE liczą się: rejestr wymienia plik, ale go nie wczytuje | KRYTYCZNY (BLOKER) | `python3 scripts/check_osiagalnosc_shared.py --repo-root <katalog skilli>` |
+
+Allowlista (10 pozycji, w skrypcie): metadane hosta, CHECKSUMS, PORTABILITY-MANIFEST, DEPENDENCY-GRAPH (rejestr audytu),
+4 fikstury self-testu `tools/przyklady/`. Wpis allowlisty, który przestał być potrzebny, jest raportowany jako ⚠️.
+Test negatywny 2026-10-04d: odpięcie `MOD-GENERATOR-AKTU` w `MODULE-STANDARD-POLISH-LAW.md` → FAIL z nazwą pliku.
+⚠️ **Ograniczenie jawne.** Osiągalność ≠ wczytanie w każdej sprawie: łańcuch może prowadzić przez gałąź warunkową.
+T44 wykrywa plik, którego NIE wczyta żadna ścieżka; nie mierzy, jak często ścieżka jest używana.
+
+## T45 — mapy aktów: struktura tabel, pokrycie modułów, odesłania (dodany 2026-10-04e, AUDYT-2026-10-04e, F-229)
+
+| Test | Co sprawdza | Waga | Uruchomienie |
+|---|---|---|---|
+| T45 | (A) każdy wiersz `|…|` w `dr-*/MAPA-AKTOW.md` i `prawo-polskie-v2/ROUTING-MAP.md` należy do tabeli z nagłówkiem i separatorem, a liczba komórek = liczba komórek nagłówka; (B) każdy `dr-*/modules/mod-*.md` występuje w kolumnie „Moduł” mapy swojego DR; (C) każdy `mod-…` z kolumny „Moduł” istnieje w tym DR albo w innym skillu (odesłanie międzydziedzinowe — informacyjnie) | KRYTYCZNY (BLOKER) | `python3 scripts/check_mapy_aktow.py --repo-root <katalog skilli>` |
+
+Przesłanka: aplikacja korzystająca ze skilli nie widziała 26 modułów DR-09 i 2 modułów DR-03, choć oba pliki map je
+wymieniały — tabela przerwana cytatem (DR-09) i wiersze 4-kolumnowe w tabeli 3-kolumnowej (DR-03). Parser GFM traktuje
+pierwsze jako tekst, w drugich odrzuca nadmiarowe komórki. Test negatywny: stan `main` `f66715f` → FAIL, 191 błędów (DR-03: 4, DR-09: 54 — w tym 26 modułów bez wiersza, ROUTING-MAP: 133).
+⚠️ **Ograniczenie jawne.** T45 nie sprawdza aktualności numerów Dz.U. — to robi FAZA 3/T11 i odczyt ELI.
+

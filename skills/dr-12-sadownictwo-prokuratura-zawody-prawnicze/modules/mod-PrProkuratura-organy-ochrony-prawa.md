@@ -1,8 +1,8 @@
 # Prawo o prokuraturze — ustrój i status prokuratorów
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity:** Dz.U. 2026 poz. 810
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity:** Dz.U. 2026 poz. 810  
+**Źródło kanoniczne:** ELI/ISAP  
 **Zakres modułu:** ustawa z 28.01.2016 r. — Prawo o prokuraturze. Proceduralne uprawnienia prokuratora w konkretnej sprawie wynikają także z KPK, KPC, PPSA i ustaw szczególnych.
 
 ## 1. Bramka źródłowa

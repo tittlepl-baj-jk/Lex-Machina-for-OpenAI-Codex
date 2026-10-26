@@ -64,7 +64,7 @@ DEFINICJA USTAWOWA (art. 22¹ KC):
 
 ROZSZERZONA OCHRONA: "PRZEDSIĘBIORCA NA PRAWACH KONSUMENTA" (art. 385⁵ KC):
   od 01.01.2021 (ustawa z 31.07.2019 Dz.U. 2019 poz. 1495):
-  Osoba fizyczna / CEIDG + umowa bezpośrednio związana z działalnością +
+  Osoba fizyczna / CEIDG + umowa bezpośrednio związana z działalnością + 
   NIE ma charakteru zawodowego dla tej osoby
   → charakter zawodowy oceniany wg kodów PKD w CEIDG
   → wystawienie faktury "na firmę" ≠ automatyczna utrata ochrony konsumenckiej

@@ -1,6 +1,6 @@
 # mod-ustawa-zastaw-rejestrowy
 
-**Stan operacyjny:** 2026-08-28
+**Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne:** ELI — ustawa z 6.12.1996 r. o zastawie rejestrowym i rejestrze zastawów, t.j. Dz.U. 2018 poz. 2017; aktualny tekst ujednolicony uwzględnia zmianę Dz.U. 2025 poz. 1792.
 
 ## Zakres i struktura

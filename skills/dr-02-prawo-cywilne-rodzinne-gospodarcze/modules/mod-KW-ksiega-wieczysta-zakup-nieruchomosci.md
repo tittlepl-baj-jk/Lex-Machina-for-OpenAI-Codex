@@ -1,7 +1,7 @@
 # mod-KW-ksiega-wieczysta-zakup-nieruchomosci
 
-**Stan operacyjny:** 2026-08-28
-**Źródło kanoniczne:** ELI — ustawa z 6.07.1982 r. o księgach wieczystych i hipotece, Dz.U. 2026 poz. 1066 t.j.
+**Stan operacyjny:** 2026-08-28  
+**Źródło kanoniczne:** ELI — ustawa z 6.07.1982 r. o księgach wieczystych i hipotece, Dz.U. 2026 poz. 1066 t.j.  
 **Obwieszczenie:** 31.07.2026; publikacja: 06.08.2026; stan prawny tekstu jednolitego: 21.07.2026; status: obowiązujący.
 
 ## Zakres

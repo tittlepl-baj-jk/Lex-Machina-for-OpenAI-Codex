@@ -179,7 +179,7 @@ KROK PD3.2 — Wykonaj analizę plików z bieżącej partii:
     DOCX/ODT        → extract-text
     XLSX/CSV        → python3 openpyxl/csv
     JPG/PNG         → view (obraz bezpośredni)
-
+  
   Dla każdego pliku wykonaj analizę zgodnie z aktywnym skillem:
     analizator-dowodow-v3 → kroki MD1/MD2/MD3 per dokument
     pisma-procesowe-v3    → ekstrakcja faktów do W1.3
@@ -361,7 +361,7 @@ Po BLOK B (diagnoza wejścia), PRZED MD1-ekstrakcją:
   STATUS BEZPIECZNY  → kontynuuj MD1 normalnie.
   STATUS ≥ OSTRZEŻENIE → PD1 → PD2 → STOP.
   STATUS KRYTYCZNE   → ⛔ HARD GATE → PD1 → PD2 → STOP.
-
+  
   W każdej partii: MD1/MD2/MD3 wykonaj per plik z bieżącej partii Pi.
   Wyniki MD1/MD2 per plik → akumuluj w STAN_PARTII (PD3.3).
 ```
@@ -428,24 +428,4 @@ REGUŁA-MINIMUM-PARTII: Nie dziel jeśli możesz uniknąć:
 □ Po ostatniej partii: PD6 synteza finalna wykonana?
 □ Luki z wcześniejszych checkpointów: weryfikacja zamknięcia w PD6?
 Którykolwiek = NIE → wróć do brakującego kroku.
-```
-
----
-
-## HISTORIA ZMIAN
-
-```
-1.0.0 (2026-06-21) — Pierwsza wersja.
-Przyczyna: brak jakiegokolwiek mechanizmu zarządzania oknem kontekstowym
-wewnątrz sesji przy dużych zbiorach dowodów. Model mógł rozpocząć analizę
-dużego materiału (np. ZIP z 35 plikami) i urwać bez ostrzeżenia gdy kontekst
-się wypełnił — tracąc wszystkie wyniki częściowej analizy.
-Istniejący MOD-KONTEKST-SESJI działa między sesjami (export/import stanu),
-nie wewnątrz sesji. Ten moduł wypełnia tę lukę przez profilaktyczne
-szacowanie rozmiaru materiału przed analizą i podział na partie z protokołem
-checkpointów i wznawiania.
-Przykład triggera: ZIP z 35 plikami (9.5 MB) — sesja VII P 94/25 —
-model przeanalizował go bez podziału, ryzykując utratę wyników.
-Przy STATUS KRYTYCZNE (≥30 plików) moduł wymusiłby podział na ~9 partii
-po 4 pliki, z 8 checkpointami między partiami.
 ```

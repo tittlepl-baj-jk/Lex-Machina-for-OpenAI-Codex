@@ -1,6 +1,8 @@
 # mod-ustawa-prawa-konsumenta
 
-**Stan operacyjny:** 2026-08-28
+**Hasła spraw:** reklamacja, rękojmia, niezgodność towaru z umową, wadliwy towar, zwrot towaru, odstąpienie od umowy zawartej na odległość, zakupy w internecie, sklep internetowy, konsument
+
+**Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne:** ELI — ustawa z 30.05.2014 r. o prawach konsumenta, Dz.U. 2024 poz. 1796 t.j., status obowiązujący; ELI wskazuje akty zmieniające po tekście jednolitym, więc każda jednostka wymaga fresh gate.
 
 **Rola:** ustawa szczególna wobec ogólnego frameworku konsumenckiego KC. Klauzule abuzywne i ogólna definicja konsumenta pozostają również w aktualnym KC.

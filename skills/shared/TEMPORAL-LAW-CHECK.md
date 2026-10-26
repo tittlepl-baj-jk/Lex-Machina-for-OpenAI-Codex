@@ -107,3 +107,4 @@ Czy sprawdzono WSZYSTKIE akty zmieniające PO dacie t.j. (KROK T-2)?
   TAK: [pełna lista chronologiczna lub „brak"] / NIE
 Czy cytat pochodzi z ISAP z dnia bieżącej kontroli? TAK/NIE
 ```
+

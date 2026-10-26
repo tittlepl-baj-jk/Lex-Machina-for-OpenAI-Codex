@@ -5,8 +5,8 @@
 
 | Akt | Dz.U. | Status | Uwaga |
 |---|---|---|---|
-| Prawo o ruchu drogowym (PRD) | Dz.U. 2024 poz. 1251 t.j. ze zm. | ze zm.: Dz.U. 2025 poz. 1676, 1734, 1843, Dz.U. 2026 poz. 180 | Weryfikuj aktualny t.j. — ELI (RZĄD 1) |
-| Ustawa o kierujących pojazdami (u.k.p.) | Dz.U. 2025 poz. 1226 t.j. ze zm. | ze zm.: Dz.U. 2025 poz. 1676 | Aktualny t.j. — weryfikuj ISAP |
+| Prawo o ruchu drogowym (PRD) | Dz.U. 2024 poz. 1251 t.j. ze zm. | ze zm. po t.j. (w mocy do 2026-10-06): Dz.U. 2025 poz. 1676, 1734, 1843, Dz.U. 2026 poz. 180, 982; zapowiedź Dz.U. 2026 poz. 875 (01.01.2027) | Weryfikuj aktualny t.j. i brzmienie art. — ELI (RZĄD 1) |
+| Ustawa o kierujących pojazdami (u.k.p.) | Dz.U. 2025 poz. 1226 t.j. ze zm. | ze zm. po t.j.: Dz.U. 2025 poz. 1676, Dz.U. 2026 poz. 180, 982 | Aktualny t.j. i brzmienie art. — weryfikuj ELI |
 | Ustawa o zmianie PRD (BRD I) | Dz.U. 2025 poz. 1676 | W życie od 01.2026 (różne daty) | Prawo jazdy od 17 lat, cofnięcie za jazdę po zatrzymaniu |
 | Ustawa o poprawie BRD (BRD II) | Dz.U. 2025 poz. 1872 | W życie 29.01.2026 (cz. od 30.03.2026, 03.06.2026) | Nielegalne wyścigi, drift, brawurowa jazda — KK i KW |
 | Rozp. MSWiA ws. ewidencji kierujących | Dz.U. 2026 poz. 724 (nowe) | W życie 03.06.2026 | **ZASTĄPIONE**: Dz.U. 2023 poz. 1897 ze zm. Dz.U. 2026 poz. 144 → nowe rozporządzenie 29.05.2026 |
@@ -312,7 +312,14 @@ OD DECYZJI STAROSTY (zatrzymanie/cofnięcie uprawnień):
   1. Błędy formalne decyzji (brak uzasadnienia, zły organ, naruszenie KPA)
   2. Punkty już skasowane / błędnie naliczone → wniosek o aktualizację CEPiK
   3. Zdarzenie na drodze niepublicznej (droga wewnętrzna ≠ droga publiczna)
-  4. Wadliwość pomiaru prędkości (brak aktualnego świadectwa legalizacji radaru)
+  4. Wadliwość pomiaru prędkości (brak aktualnego świadectwa legalizacji radaru) —
+     art. 8a ust. 1 ustawy Prawo o miarach (t.j. Dz.U. 2022 poz. 2063): przyrządy
+     pomiarowe podlegające prawnej kontroli metrologicznej mogą być użytkowane tylko,
+     jeżeli posiadają ważną decyzję zatwierdzenia typu lub ważną legalizację.
+     ✅ [VER: ELI DU/2022/2063 text.pdf; ELI /references DU/2001/636 — brak aktów
+     zmieniających po t.j.; odczyt 2026-10-04]. Czy dany przyrząd podlega prawnej
+     kontroli metrologicznej — przepisy wykonawcze do ustawy; odczytaj w ELI przed
+     powołaniem w piśmie.
   5. Zastosowanie nowych wyłączeń automatycznego kasowania → weryfikuj datę i kod naruszenia
 
 Strategie dla: drift/wyścig/zakaz sądowy/brawurowa jazda →
@@ -324,7 +331,7 @@ Strategie dla: drift/wyścig/zakaz sądowy/brawurowa jazda →
 ## 7. QUALITY GATE
 
 ```
-□ Aktualne t.j. PRD (Dz.U. 2024 poz. 1251 ze zm.) i u.k.p. (Dz.U. 2025 poz. 1226 ze zm.)
+□ Aktualne t.j. PRD (Dz.U. 2024 poz. 1251 ze zm.) i u.k.p. (Dz.U. 2025 poz. 1226 ze zm.) 
   zweryfikowane w ISAP?
 □ Rozporządzenie Dz.U. 2026 poz. 724 — nowe kody i wyłączenia sprawdzone?
 □ Czy zdarzenie jest PRZED czy PO 29.01.2026 / 30.03.2026 / 03.03.2026 / 03.06.2026?

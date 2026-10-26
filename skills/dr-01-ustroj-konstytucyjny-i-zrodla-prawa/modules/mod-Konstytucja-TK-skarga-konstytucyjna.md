@@ -1,6 +1,6 @@
 # mod-Konstytucja-TK-skarga-konstytucyjna
 
-**Stan operacyjny:** 2026-08-28
+**Stan operacyjny:** 2026-08-28  
 **Źródła kanoniczne:** ELI — Konstytucja RP, Dz.U. 1997 nr 78 poz. 483 (status: obowiązujący); ustawa o organizacji i trybie postępowania przed TK, Dz.U. 2019 poz. 2393 t.j.; ustawa o statusie sędziów TK — tekst jednolity Dz.U. 2018 poz. 1422.
 
 ## Zakres

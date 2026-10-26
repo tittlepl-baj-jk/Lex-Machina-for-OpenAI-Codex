@@ -10,7 +10,7 @@ source_policy: "RZĄD 1 only"
 
 ## 1. Źródło
 
-Ustawa z 5 czerwca 1998 r. o samorządzie województwa.
+Ustawa z 5 czerwca 1998 r. o samorządzie województwa.  
 Aktualny tekst jednolity: **Dz.U. 2026 poz. 720**, stan prawny tekstu jednolitego **25.05.2026**.
 
 Źródło urzędowe:

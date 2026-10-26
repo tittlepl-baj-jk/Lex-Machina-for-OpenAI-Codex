@@ -2,33 +2,22 @@
 
 > **Plik:** `shared/DOSTEP-MASZYNOWY-API.md`
 > **Wersja:** 1.11 (2026-09-26, F-204) — §4: adapter kodu `tools/adapter_krs_vat.py` (KRS + WL, bez serwerów zewnętrznych); schemat JSON KRS zmierzony live tą sesją, WL zablokowana WAF-em Incapsula z tego środowiska (objaw zapisany, nie ukryty).
-> **Wersja poprzednia:** 1.10 (2026-09-26, F-201) — §2: struktura HTML ELI (obwieszczenie: część 1 = przepisy ustaw zmieniających, część 2 = tekst jednolity; jednostki `data-id`) i narzędzie `tools/eli_art_extract.py`; najnowszy t.j. bez HTML → odczyt PDF przed ✅.
-> **Wersja poprzednia:** 1.9 (2026-09-23c) — §0 przepisana: ZASADA INNEJ DROGI — robots.txt i blokada jednego narzędzia nie przesądzają; granice: logowanie, licencja, CAPTCHA, zabezpieczenia, masowe pobieranie.
-> **Wersja poprzednia:** 1.8 (2026-09-23)
-> **Wersja poprzednia:** 1.7 (2026-09-22) — §2: pole `entryIntoForce` w metadanych ELI podaje tylko termin GŁÓWNY; terminy etapowe wyłącznie z przepisu o wejściu w życie (F-193).
-> **Wersja poprzednia:** 1.6 (2026-09-14) — CBOSA retrieval/snapshot: `site:` tylko discovery; obowiązkowy POST-CHECK HOSTA, exact-match i content_scope bez promocji snapshotu do DIRECT_LIVE.
-> **Wersja poprzednia:** 1.5 (2026-09-14) — CBOSA: historyczny pomiar 503 oddzielony
 > od bieżącej reguły wykonawczej; dodano fresh-probe + deterministyczny
 > formularz HTML (/cbo/search, /cbo/find, /doc/{ID}) i exact-match.
 > Fallback indeksowy pozostaje tylko po niedostępności direct CBOSA.
-> **Wersja poprzednia:** 1.4 (2026-09-13d) — §1: trzeci reżim UA (SAOS i cała rodzina
 > `orzeczenia.*.gov.pl` odrzucają łańcuch przeglądarkowy) + odnotowany fałszywy
 > alarm „awaria MS"; §3: dosłowny 17-pozycyjny kontekst Tapestry, portale sądów
 > jako warstwa rozstrzygania AMBIGUOUS, zamienniki CBOSA odrzucone na
 > `robots.txt`, sprostowanie statusu `www.sn.pl`; §4: REGON/BIR — blokada
 > proceduralna (F-158c zamknięta). Flagi F-187…F-192, AUDYT-2026-09-13d.
-> **Wersja poprzednia:** 1.3 (2026-09-13c) — ponowny pomiar listy dozwolonych domen
 > (T25, 52 sondy): odblokowane 6 hostów, w tym `wl-api.mf.gov.pl` (F-157b);
 > sprostowana ścieżka HUDOC (F-186a); CBOSA potwierdzona jako regresja
 > niezależna od listy. AUDYT-2026-09-13c.
-> **Wersja poprzednia:** 1.2 (2026-09-13b) — §3: kanał zdegradowany CBOSA przez indeks
 > wyszukiwarki (F-183a) oraz sprostowanie statusu `nsa.gov.pl`.
-> **Wersja poprzednia:** 1.1 (2026-09-13) — §1: wyjątek `sn.pl` od reguły neutralnego UA
 > oraz rozróżnienie „403 proxy vs 403 WAF"; §3: przepisany inwentarz
 > orzecznictwa na pomiarze (SN snproxy, GET po sygnaturze w `orzeczenia.ms.gov.pl`,
 > okno pokrycia SAOS, CBOSA martwa w obu kanałach, KIO bez filtra).
 > Flagi F-182…F-186, AUDYT-2026-09-13.
-> **Wersja poprzednia:** 1.0 (2026-09-04c) — utworzony po wykryciu, że instrukcje dostępu
 > istniały wyłącznie w `audyt-systemu-v4/references/PORTALE-ORZECZNICZE-API.md`,
 > czyli w skillu narzędziowym, **którego żaden skill produkcyjny nie wczytuje**
 > (zależność sprawdzona: `audyt-systemu-v4` nie występuje w `dependencies.requires`
@@ -329,8 +318,9 @@ dowodem niedostępności ani nieistnienia orzeczenia.
 ⚠️ Pokrycie potwierdzone ponownie: `III CZP 88/15` (SN, 2015) → 1 trafienie;
 `III OSK 1959/22` i `II SAB/Wa 678/21` (NSA/WSA, 2021–2023) → 0 trafień = **OUT_OF_SCOPE**,
 nie „nie istnieje".
-⛔ SAOS to RZĄD 2A — ustala, że orzeczenie istnieje i co zawiera; **nie
-zastępuje sprawdzenia sygnatury u źródła** przy powołaniu w piśmie.
+⛔ SAOS to RZĄD 3 (agregator akademicki, od 2026-10-06; wcześniej 2A) — pomaga ustalić,
+że orzeczenie istnieje i co zawiera; **nie zastępuje sprawdzenia sygnatury w bazie
+urzędowej sądu**; zastępczo tylko przy jej awarii albo braku trwałego linku.
 
 ⛔⛔ **SAOS jest korpusem CZĘŚCIOWO ZAMROŻONYM.** Żywy jest wyłącznie pion sądów
 powszechnych. Zmierzone 2026-09-13 (przedziałem dat, nie sortowaniem — baza
@@ -345,6 +335,32 @@ zawiera daty `3013-12-04` i `0208-03-14`):
 | `NATIONAL_APPEAL_CHAMBER` | 22 168 | 2018-09-06 ⛔ |
 
 Zero trafień poza tym oknem to **OUT_OF_SCOPE, nigdy NOT_FOUND** (K-SYG-1).
+
+⛔ **ZASIĘG CZASOWY SAOS (zmierzony 2026-09-28, AUDYT-2026-09-27t; totalResults rok po roku):**
+
+| Sąd w SAOS | Ostatni rok z danymi | Skutek |
+|---|---|---|
+| sądy powszechne | 2026 (bieżąco) | źródło aktualne |
+| **Sąd Najwyższy** | **2016** (0 od 2017) | sygnatura SN z 2017+ → OUT_OF_SCOPE; źródło: sn.pl (sekcja SN niżej) |
+| **Trybunał Konstytucyjny** | **2015** (0 od 2016) | → ipo.trybunal.gov.pl |
+| **KIO** | **2018 częściowo** (855; ostatnie 2018-09-06), 0 od 2019 | → `kio_sprawdz_sygnature` / `kio_szukaj` (wyszukiwarka UZP, od 2026-10-02) |
+
+Brak trafienia SAOS dla sygnatury SN/TK/KIO spoza tych lat NIE jest dowodem nieistnienia (serwer `saos-example`
+≥1.2 zwraca wtedy OUT_OF_SCOPE). Wyszukiwarka zwraca w `textContent` tylko FRAGMENT (~400 zn.; pełna treść:
+`/api/judgments/{id}`, pole `data.textContent`, HTML). Fraza/sygnatura w `all=` wymaga CUDZYSŁOWU — bez niego
+słowa są wyszukiwane osobno („IV CKN 1525/00” → 42 tys. trafień zamiast 53).
+
+⛔ **Pomiar 2026-09-27j (AUDYT-2026-09-27j) — dwie korekty tej sekcji:**
+1. **NSA/WSA w SAOS: zero, nie „okno 2021–2023”.** `courtType=ADMINISTRATIVE` zwraca
+   `totalResults: 0` dla KAŻDEGO zapytania — bez frazy, z frazą „podatek”, z frazą „decyzja” —
+   przy 74 571 trafieniach frazy „podatek” bez filtra. Każdy brak trafienia dla NSA/WSA w SAOS
+   = **OUT_OF_SCOPE** (snapshot 🟨), nigdy „brak orzecznictwa”. Źródło: CBOSA.
+2. **Kształt odpowiedzi (pola trafienia):** sygnatura w `courtCases[].caseNumber` (NIE
+   `caseNumber` na poziomie trafienia — ten parametr istnieje tylko w ZAPYTANIU); izba SN w
+   `division.chambers[].name`; sąd powszechny w `division.court.name`; TK i KIO nie mają
+   `division`. `textContent` zawiera znaczniki `<em>` z podświetlenia. Kod, który czytał
+   `item.caseNumber`, zwracał sygnaturę `null` dla każdego trafienia (`saos-example` ≤1.0.0).
+   Zmierzone także: `pageSize=1` → 200 (ostrzeżenie „≥10, inaczej 400” wyżej jest nieaktualne).
 
 ### ⭐ SN — `sn.pl`, proxy AJAX `snproxy` (JSON, nieudokumentowane, zmierzone 2026-09-13)
 
@@ -364,6 +380,11 @@ GET https://sn.pl/index.php?option=com_ajax&plugin=snproxy&format=json&task=…
 
 task=searchOrzeczenia&sygnatura=III CZP 25/11&strona=1&rozmiar_strony=25
      → data[0].data[] : sygnatura_sprawy, data_wydania, forma_orzeczenia, id
+     pola formularza (kod widżetu sn.pl, 2026-10-06): q + tresc (ta sama treść), sygnatura,
+     forma_orzeczenia (tekst opcji, np. „uchwała siedmiu sędziów SN”), data_wydania_od, data_wydania_do
+     (RRRR-MM-DD; „w dniu” = od = do), izba (nazwa, np. „Izba Cywilna”), sklad_sedziowski, sedzia_w_skladzie,
+     przewodniczacy, sprawozdawca, wspolsprawozdawca, autor_uzasadnienia, strona, rozmiar_strony (10/25/50/100).
+     API nie zwraca liczby wszystkich trafień — „następna strona” póki strona jest pełna. MCP `sn_szukaj`.
 task=detailsOrzeczenie&id=…
      → jednostka_obslugujaca_sprawe, izby_sn, rodzaj_skladu_orzekajacego,
        sklad_orzekajacy[], przewodniczacy, sprawozdawca, autor_uzasadnienia
@@ -398,7 +419,7 @@ NOT_FOUND:  „Nie znaleziono żadnego wyniku pasującego do zapytania"
 ```
 
 Zmierzone: `I C 100/15` → 9 trafień (poprawny **AMBIGUOUS** — sygnatura SR/SO
-nie jest unikalna krajowo); `I C 999999/15` → NOT_FOUND; `XI P 27/26` → NOT_FOUND.
+nie jest unikalna krajowo); `I C 999999/15` → NOT_FOUND; `[SYGN-SPRAWY-2]` → NOT_FOUND.
 Odtworzone niezależnie 2026-09-13d: `I C 100/15` → `big_number=9`, 18 odnośników
 `/details/` — liczba zgadza się co do jednostki.
 
@@ -552,9 +573,10 @@ z `shared/WERYFIKACJA-SLAD.md`.
 
 ⛔ Brak exact-hit w retrieval = `OUT_OF_SCOPE`, nigdy `NOT_FOUND`.
 Pełny kontrakt: `shared/SYGNATURY.md`, V-SYG-0.5.
-| `ipo.trybunal.gov.pl`, `otkzu.trybunal.gov.pl` | HTML | osiągalne (`/ipo/Szukaj` → 200). ⛔ Wyszukiwarka to JSF/PrimeFaces z `ViewState` — **POST-only**, `Sprawa?sygnatura=` nie jest kluczem. Brak kontroli po sygnaturze (F-184) |
+| `ipo.trybunal.gov.pl`, `otkzu.trybunal.gov.pl` | HTML | osiągalne (`/ipo/Szukaj` → 200). Wyszukiwarka to JSF/PrimeFaces z `ViewState` — **POST-only**, `Sprawa?sygnatura=` nie jest kluczem. Stały adres karty sprawy (GET, bez sesji): `ipo.trybunal.gov.pl/ipo/view/sprawa.xhtml?pokaz=dokumenty&sygnatura=K+28%2F05`; dokumenty `Sprawa?dokument=…&sprawa=…`. OTK ZU: `otkzu.trybunal.gov.pl/Wyszukiwanie` (pole Sygnatura), pozycje `/{rok}/{A\|B}/{poz}`, PDF `downloadOTK?mpo=`. Konektor `tk` (2026-10-06): karta IPO → OTK ZU → formularz JSF IPO; **SAOS nie jest źródłem TK**. Pomiar na żywo: `test_poprawnosci.mjs` (10c) |
+| `etpcz.ms.gov.pl` | HTML | Baza MS orzeczeń ETPCz (polskie tłumaczenia, wybrane orzeczenia; ten sam silnik co Portal Orzeczeń). Stałe linki: treść `/etpccontent/$N/{id}`, metryka `/detailsetpc/$N/{id}`; id `990000000000001_I_ETPC_{nr skargi 6 cyfr}_{20RR}_{Wy\|De}_{data}_{nr}` (rok zawsze „20”+RR: 34503/97 → `2097`). Konektor `etpcz` (2026-10-06): formularz wyszukiwarki odczytywany z HTML; pomiar na żywo: G40B |
 | `hudoc.echr.coe.int` | ⚠️ HTML | ⛔ **Sprostowanie (F-186a, zamknięta 2026-09-13c):** ścieżka `/app/query/results` zwraca **404** (zmierzone w dwóch wariantach zapytania) — zapis z wersji 1.0 był nieprawdziwy. ✅ Działa pobranie dokumentu po `itemid`: `GET /app/conversion/docx/html/body?library=ECHR&id=001-57619` → 200, pełny tekst HTML (zmierzone: 177 kB). Wyszukiwanie po frazie pozostaje nierozstrzygnięte maszynowo |
-| `orzeczenia.uzp.gov.pl` | HTML | ⛔ **`Sign=` NIE FILTRUJE.** Formularz `GET /Home/Search` ma pola `Sign, Phrase, Dt, Fle, SCnt, Art, ThIdx`, ale zmierzone `Sign=KIO 827/18` i `Sign=KIO 99999/18` zwracają **tę samą stronę** (57 635 vs 57 637 B — różnica to echo wpisanej wartości), 0 odnośników do wyników. Brak kontroli po sygnaturze (F-185) |
+| `orzeczenia.uzp.gov.pl` | HTML (fragment przez XHR) | ✅ **od 2026-10-02 (AUDYT-2026-10-02) — konektor `kio-example`.** `GET /Home/Search` nie zawiera wyników (stąd wcześniejszy wniosek F-185 „Sign nie filtruje” — dotyczył złego endpointu); wyniki: **`POST /Home/GetResults`** (`Phrase`, `Fle`, `SCnt`, `Sign`, `Dt` „DD-MM-YYYY - DD-MM-YYYY”, `Kind` KIO/SO/SA/SN, `Pg`, `CountStats`). `Sign` filtruje dokładnie (KIO 82/18 → 1, KIO 99999/18 → 0). Sprawy łączone: sygnatury rozdzielone `\|`. Metryka `/Home/Details/{id}`; wyrok sądu na skargę ma pole „Sygnatura KIO” (kontrola sądowa, art. 579–580 Pzp). ⚠️ Daty w źródle bywają błędne (KIO 4983/25: „7 grudnia 2026”, pomiar 2026-10-02) |
 
 ### ⭐ UODO — `orzeczenia.uodo.gov.pl`
 
@@ -579,7 +601,7 @@ w `refid` (`urn:ndoc:gov:pl:uodo:…`). Okno: `1M`, `1Y`.
 | Źródło | Kanał | Wymóg |
 |---|---|---|
 | **KRS** | ✅ `api-krs.ms.gov.pl/api/krs/{OdpisAktualny\|OdpisPelny}/{nr}?rejestr=P\|S&format=json` | bez klucza; numer dopełniony zerami do 10 cyfr |
-| **CEIDG v3** | ⛔ `dane.biznes.gov.pl/api/ceidg/v3/firmy` | **Bearer JWT** z konta biznes.gov.pl; 401 bez tokenu = API żyje, nie awaria. Limit ~50/180 s liczony od OSTATNIEGO żądania — ponawianie **przedłuża** blokadę |
+| **CEIDG v3** | ✅ z tokenem `dane.biznes.gov.pl/api/ceidg/v3/firmy?nip=` (zmierzone 2026-09-29, F-214; ponownie 2026-10-01) | **Bearer JWT** — klucz: Hurtownia danych CEIDG `https://dane.biznes.gov.pl/pl/portal/034872` (wniosek o dostęp, Profil Zaufany). 401 bez tokenu = API żyje, nie awaria. **200** → `firmy[]` z NIP/REGON w `wlasciciel.{nip,regon}` (nie w `firmy[].nip`); **204 bez treści** = brak wpisu (np. spółka z KRS); **400** `NIEPOPRAWNY_NUMER_NIP` = zła suma kontrolna. Limit ~50/180 s liczony od OSTATNIEGO żądania — ponawianie **przedłuża** blokadę. ⛔ Ładunek JWT (base64) zawiera PESEL właściciela — tokenu nie zapisuje się w repozytorium (T40) |
 | **KW** | `ekw.ms.gov.pl/eukw_ogol/menu.do` | root pętli; brak API |
 | **KRZ**, **wyszukiwarka KRS** | ⛔ 403 WAF | odczyt KRS i tak przez `api-krs` |
 | **SUDOP** | ✅ `sudop.uokik.gov.pl` | pomoc publiczna, NIE decyzje |
@@ -630,7 +652,7 @@ weryfikacji razem z datą.
 | **BZP** | `bzp.uzp.gov.pl/Default.aspx` | ⚠️ ~20% żądań → 404, ponawiaj |
 | **EUR-Lex** | `eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:…` | HTML |
 | **Cellar SPARQL** | ✅ `publications.europa.eu/webapi/rdf/sparql` | ⛔ tylko ta ścieżka; root → 301 poza listę |
-| **EUREKA (interpretacje MF)** | ⚠️ `eureka.mf.gov.pl/api/public/v1/informacje/{id}` | pobieranie po ID działa; **wyszukiwanie po treści nie** — POST `wyszukiwarka/informacje` o nieustalonym schemacie |
+| **EUREKA (interpretacje MF)** | ✅ **zmierzone 2026-09-27k** | Wyszukiwarka: **POST** `eureka.mf.gov.pl/api/public/v1/wyszukiwarka/informacje/?size=&page=&sort=DT_WYD%2Cdesc` z ciałem JSON (`filter`, `columns`, `searchQuery`) — sesje F-158(b) próbowały GET i dostawały powłokę SPA. Dokument: GET `/informacje/{ID}` (treść w `dokument.fields[]`). ⛔ Filtr `SYG` jest **prefiksowy** („…678.2026” trafia „…678.2026.1.WK”) — kontrola istnienia wymaga post-checku tożsamości. ⛔ `STATUS_INFORMACJI`: 27 Aktualna, 29 Nieaktualna/Zmieniona/Wygaszona/Archiwalna (**22 328** dok.), 30 Nieaktualna, 33 Usunięta — sprawdzaj przed powołaniem. Konektor: `audyt-systemu-v4/mcp-servers/eureka-example`. |
 | **RCL** | ⛔ `legislacja.rcl.gov.pl` | 503 `connection timeout` (2026-09-13c) — host NA liście, nie odpowiada. **Brak zamiennika** dla przebiegu prac legislacyjnych |
 
 ---

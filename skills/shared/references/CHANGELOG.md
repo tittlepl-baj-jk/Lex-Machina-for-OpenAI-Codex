@@ -1,5 +1,124 @@
 # CHANGELOG — Biblioteka shared
 
+- 2026-10-14 (wersja stabilna 07.10.2026, poprawka): usunięto tools/mcp-servers/mcp-servers-examples.zip — ZIP w ZIP-ie psuje instalację skilla; serwery MCP działają z audyt-systemu-v4/mcp-servers/. Wpis w CHECKSUMS.sha256 usunięty. Odpowiada 3.99.22 linii rozwojowej.
+- 3.99.16 (2026-10-06): HIERARCHIA-ZRODEL i DOSTEP-MASZYNOWY-API: ETPCz (baza MS etpcz.ms.gov.pl, stałe linki, id dokumentu); Portal Orzeczeń tylko po sygnaturze albo frazie
+
+- 3.99.15 (2026-10-06): HIERARCHIA-ZRODEL i DOSTEP-MASZYNOWY-API: TK wyłącznie ze źródeł urzędowych (karta sprawy IPO po sygnaturze, OTK ZU, formularz IPO); SAOS nie jest źródłem TK
+
+- 3.99.14 (2026-10-06): DOSTEP-MASZYNOWY-API: pełne pola wyszukiwarki SN (snproxy searchOrzeczenia) z kodu widżetu sn.pl
+
+- 3.99.13 (2026-10-06): HIERARCHIA-ZRODEL: SR/SO/SA — link do samego orzeczenia (/content/$N/{id}), konektor sp; TK — konektor tk (wyszukiwanie proste)
+
+- 3.99.12 (2026-10-06): HIERARCHIA-ZRODEL: wyjątek SN — karta sprawy; SAOS RZĄD 3; kolejność baz wg repertorium sygnatury; DOSTEP/SYGNATURY/KONEKTORY/ORZECZENIA-OUTPUT-SCHEMA ujednolicone
+
+- 3.99.11 (2026-10-05m, AUDYT-2026-10-05m): ACTIVATION-MATRIX: wiersz pisma-procesowe-v3 — „skarga do WSA”, „odwołanie do KIO” (pełne pismo, nie schemat pisma prostego).
+
+- 3.99.10 (2026-10-05k, AUDYT-2026-10-05k): ACTIVATION-MATRIX: „oceń szanse”, „szanse wygrania”, „przeanalizuj akta”, „analiza akt” → analiza-sadowa-v6.
+
+- 3.99.9 (2026-10-05i, AUDYT-2026-10-05i): HIERARCHIA-ZRODEL: KANON KOLEJNOŚCI E-1…E-5 i REALIA DOSTĘPNOŚCI RZĘDU 1 oznaczone WERYFIKACJA-ELI; MOD-STEP-TRACKER: FAZA 0 i FAZA 1 oznaczone REJESTR-KROKOW. Treść reguł bez zmian.
+
+- 3.99.8 (2026-10-05, AUDYT-2026-10-05b): Znaczniki `<!-- lex:wykonuje-aplikacja: DISCLAIMER -->` w `DISCLAIMER.md` (ZASADA GŁÓWNA, KIEDY STOSOWAĆ, TREŚĆ, POZYCJA, INTEGRACJA ZE SKILLAMI, SELF-CHECK ROUTERA): aplikacja Lex Machina sama dokłada kanoniczny wariant po bramkach, więc przy odpowiedzi tekstowej modelu nielokalnego sekcje trafiają do modelu jako odesłanie; przy modelu lokalnym, dokumencie AST, trybie mechanicznym i raportach — w całości. Treść reguł bez zmian; poza aplikacją znacznik jest niewidocznym komentarzem.
+
+- 3.99.7 (2026-10-04n, AUDYT-2026-10-04n): Historia zmian SKILL.md i modułów przeniesiona z plików roboczych do `references/HISTORIA-ZMIAN-PLIKOW.md` (plik historyczny, niewczytywany przez model). Treść robocza bez zmian.
+
+- 3.99.6 (2026-10-04m, AUDYT-2026-10-04m): Znaczniki `<!-- lex:wykonuje-aplikacja: … -->` (komentarz HTML, niewidoczny poza aplikacją Lex Machina): HIERARCHIA-ZRODEL — metryczka wersji ujęta w sekcję „METRYCZKA PLIKU” (HISTORIA); MOD-STEP-TRACKER „HISTORIA ZMIAN” i MOD-WYJATEK-GATE „HISTORIA NAZWY” (HISTORIA); DISCLAIMER „MECHANIZM AWARYJNY” (PROFIL — aplikacja zawsze wczytuje plik); UNIVERSAL-RUNTIME-ADAPTER §1A RESOLVER-SKILLI (RESOLVER). Treść reguł bez zmian. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04m.
+
+- 3.99.5 (2026-10-04c, AUDYT-2026-10-04c): **Osiągalność z zewnętrznych skilli (AUDYT-2026-10-04c).** Pomiar grafu odwołań od SKILL.md 30 skilli produkcyjnych (bez audytu i bez rejestrów: `SKILL.md`, `DEPENDENCY-GRAPH.md`, `PORTABILITY-MANIFEST.md`, `tools/README.md`): 137 plików bezpośrednio, 33 pośrednio, 19 nieosiągalnych — w tym 5 metadanych hosta. Powiązane: `MOD-GENERATOR-AKTU.md` (oznaczony „KANONICZNY — obowiązkowa ścieżka tworzenia każdego modułu”, a niewołany przez nic poza rejestrami) — odesłanie z `MODULE-STANDARD-POLISH-LAW.md` i z audytu (ZASADA 13, FAZA 3E Krok 5 pkt 6); `AUDIT-TRAIL-SPEC.md` + narzędzia hash-chain i bramka eksportu (`export_gate.py`, `extract_api_verification_log.py`, `walidator_cytowan.py`) — wiersze w tabeli `MOD-AUDIT-BUNDLE.md`; `tools/przyklad-adapter-normalizujacy.md` — odesłanie z `MCP-INTEGRACJA.md`. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04c.
+
+- 3.99.4 (2026-10-04b, AUDYT-2026-10-04b): **Sieroty i relikty (F-225).** Usunięte 7 reliktów wskrzeszonych nakładką (commity `6dbe7a0` 2026-09-08 i `f0a5e67`/`b4ef0d7` 2026-09-27) po usunięciu w 3.19/2.6, którym dopisano sumy kontrolne: `STATUS.md`, `MOD-WALIDACJA.md`, `AKTY-PRAWNE-MASTER.md`, `checklists/final-pleading-audit-v8.md`, `checklists/contradiction-intelligence-checklist-v10.md`, `portale-branzowe-rzad-2b/czesc-05-changelog.md`, `MOD-DOKUMENT-ANOMALIE_v1.0.0.md` (katalog `checklists/` znika). Powiązane dwie sieroty świadome z 3.19: `ORKA-BAS-001-125.json` (odesłanie w `ORKA-BAS-LEKSYKON.md` — 41 rekordów bez odpowiednika w .md) i `MOD-AUDIT-BUNDLE.md` (wołany przez `pisma-procesowe-v3` po ST-FINAL w trybie PRAWNIK; wiersz w tabeli SKILL.md). Licznik plików 197 → 190. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04b.
+
+- 3.99.3 (2026-10-04, AUDYT-2026-10-04): `ISAP-METRYKI-AKTOW.md` — oba wiersze Prawa budowlanego: zmiany po t.j. 2026/524 (605, 646, **1161** — w mocy 2.10.2026, rozdz. 10a od 2.09.2026), status w tabeli zbiorczej `AKTUALNY-ISAP` → `PO-TJ-ZMIANY` (t.j. nie obejmuje zmian 2026/605, 646, 1161); adnotacja o utracie mocy rozp. WT budynków z 2002 r. z upływem 19.09.2026 (art. 66 ustawy o dostępności, 84 mies.) i braku nowego rozp. w ELI na 2026-10-04 (F-224). RZĄD 1 ELI. Kopia w `prawny-router-v3/references/` nie zawiera wierszy Prawa budowlanego — bez zmian.
+
+- 3.99.2 (2026-10-03c, AUDYT-2026-10-03c, F-220): **DISCLAIMER 2.2.** Szablony LAIK i PRAWNIK oraz akapit ZASADA GŁÓWNA podawały „Dz.U. z 2024 r. poz. 1564 (t.j.)” i „poz. 499 (t.j.)” bez „ze zm.”, choć ELI wykazuje nowelizacje po obu t.j. (Pr. adw.: 2025/1172, 2026/370, 2026/846; u.r.p.: te same + 2026/731) — format niezgodny z PRAWO-HARDGATE, powielany w każdej odpowiedzi prawnej. Poprawiono w 3 miejscach; jednostki zawężone do art. 4 ust. 1 i art. 6 ust. 1 (definicje pomocy prawnej; ust. 1 bez zmian po t.j. — 2025/1172 dodała tylko ust. 1c / ust. 4). W pliku dopisana metryka z datą odczytu i procedura po nowym t.j. ✅ [VER: api.sejm.gov.pl ELI DU/1982/124, DU/1982/145 /references; DU/2024/1564, DU/2024/499, DU/2025/1172 text.pdf; 2026-10-03].
+
+- 3.99.1 (2026-10-02, AUDYT-2026-10-02): **Rewizja ekspercka modelu przyczynowo-skutkowego i wykluczeniowego.** MOD-GRAF-PRZYCZYNOWY 1.1.0: (1) granica testu csqn — przyczynowość kumulatywna/nadmiarowa (`csqn: NESS`, krawędź nie jest zerowana; do 3.99 dwie przyczyny wystarczające wzajemnie się „znosiły”); (2) zaniechanie = związek hipotetyczny (`dzialanie_hipotetyczne`, p = prawdopodobieństwo zapobieżenia); (3) karne — obiektywne przypisanie (`ryzyko`, `realizacja_ryzyka`) i art. 5 § 2 KPK dla wątpliwości na ścieżce; cywilne — art. 6 KC, art. 232 KPC, art. 231 KPC (brzmienia z ELI, nowelizacje po t.j. sprawdzone); (4) §5a model wykluczeniowy — flaga przy połączeniu pośrednim/korelacyjnym bez zbadanych przyczyn alternatywnych; flaga zależności dowodów w bramie LUB. MET-ACH przepisany wg 8 kroków Heuera (wszystkie hipotezy, skala ++/+/0/−/−−, niediagnostyczne odrzucane, ważona niespójność, dowody krytyczne, nakładka procesowa); silnik `graf_przyczynowy.py --ach`; selftest 20/20. DOSTEP-MASZYNOWY-API: orzeczenia.uzp.gov.pl — POST /Home/GetResults filtruje po sygnaturze (korekta F-185), SAOS-KIO → konektor KIO.
+
+- 3.99 (2026-10-01b, AUDYT-2026-10-01b): **Graf przyczynowy.** Nowy `MOD-GRAF-PRZYCZYNOWY.md` (sieć zdarzeń: bramy I/LUB, krawędzie WYWOŁUJE/WARUNKUJE/WZMACNIA/OSŁABIA/PRZERYWA, trzy ustalenia na krawędź — dowód połączenia MET-PT, csqn, przypisanie prawne art. 361 § 1/362/441 KC i art. 2 KK (brzmienia z ELI), ogniwa krytyczne, scenariusze „co jeśli”, sprzężenia zwrotne) + silnik `tools/graf_przyczynowy.py` (MD/JSON/Mermaid, selftest). ⛔ `MOD-LANCUCH-DOWODOWY` 1.0.1: odwrócony rachunek („lista 3 dowodów po 0,9 daje 0,27”, „łańcuch silniejszy niż suma”) zastąpiony poprawnym (szereg 0,729 — słabszy niż ogniwo; równolegle 0,999). MET-PT: integracja zadeklarowana jednostronnie (żaden konsument nie wczytywał pliku) — teraz atrybut krawędzi grafu. Dane osób trzecich z prawdziwej sprawy (imię i nazwisko świadka z zarzutem, kontekst) zanonimizowane w CLAIM-VALIDATION, MOD-REJESTR-ZALACZNIKOW-CHECKPOINT, MOD-SKAN-DOWODOW-KOMPLETNY. (+) **Odtworzone wydanie z 2026-09-29 (AUDYT-2026-09-29, F-214/F-215), które nie trafiło do repozytorium:** `tools/kontrakt_rachunek.py` + `tools/test_kontrakt_rachunek.py` (z zapisu sesji: utworzenie, poprawka wykazu załączników w 2 liniach, podkomenda `cytaty`; 13 testów — tamten wpis podawał 14, zapis sesji zawiera 13) — T39 PASS na korpusie posiane-wady; wiersz CEIDG v3 w `DOSTEP-MASZYNOWY-API.md` (kształt odpowiedzi, link do klucza, ostrzeżenie o PESEL w JWT). Bez tego `analizator-umow-v1` 1.44 odwoływał się do nieistniejącego narzędzia. 193 → 197 plików.
+
+- 3.98 (2026-09-27t, AUDYT-2026-09-27t): DOSTEP-MASZYNOWY-API: zasięg czasowy SAOS (SN do 2016, TK do 2015, KIO do 2018); fraza w cudzysłowie; MCP-INTEGRACJA i KONEKTORY zaktualizowane.
+
+- 3.97 (2026-09-27s, AUDYT-2026-09-27s): MCP-INTEGRACJA i KONEKTORY: biała lista VAT (wl_sprawdz_nip, wl_sprawdz_rachunek).
+
+- 3.96 (2026-09-27r, AUDYT-2026-09-27r): MCP-INTEGRACJA: narzędzia UODO; KONEKTORY: UODO w tabelach kanałów i porównania.
+
+- 3.95 (2026-09-27q, AUDYT-2026-09-27q): MCP-INTEGRACJA: mapa +4 narzędzia (isap_tekst, eurlex_tsue, krs_reprezentacja, saos_cytator); KONEKTORY: porównanie — luki zamknięte.
+
+## 3.94 — 2026-09-27o — AUDYT-2026-09-27o: czy skille wywołają serwery MCP po instalacji
+
+- `PRAWO-HARDGATE.md` POZIOM A / ŹRÓDŁO-0 i `PRAWO-HARDGATE-ORZECZENIA.md` KROK 0/0A wymieniały
+  WYŁĄCZNIE narzędzia obce (`get_act`, `verify_article`, `mcp-nsa`, `cbosa_search`) — żadnego z nich nie
+  ma w `audyt-systemu-v4/mcp-servers/`. Reguła „jeśli dostępny `mcp-nsa` → MCP-FIRST” nie trafiłaby
+  nigdy w `mcp__plugin_audyt-systemu-v4_lex-cbosa__cbosa_sprawdz_sygnature`. Teraz: narzędzia Lex Machina
+  jako pierwszy wybór, obce jako alternatywa.
+- `SCHEMAT-ODPOWIEDZI-MCP.md`: piąty status `OUT_OF_SCOPE` (= kontrakt `SYGNATURY.md`). Do 3.93 serwery
+  CBOSA/SAOS zwracały `status: NOT_FOUND` + `zakres: OUT_OF_SCOPE`; HARDGATE-ORZECZENIA czyta NOT_FOUND jako
+  „sygnatura prawdopodobnie zmyślona” — prawdziwe orzeczenie NSA mogło zostać tak zakwalifikowane.
+- `MCP-INTEGRACJA.md`: mapa 14 narzędzi (sufiks nazwy → zdolność → krok HARDGATE → decyzja) + nazewnictwo
+  hosta (Claude Code plugin: `mcp__plugin_audyt-systemu-v4_lex-<serwer>__<narzędzie>`).
+
+## 3.93 — 2026-09-27m — AUDYT-2026-09-27m: serwery MCP przeniesione do audyt-systemu-v4
+
+Decyzja użytkownika: serwer musi być rozpakowany, żeby host go uruchomił — miejsce w pluginie
+`audyt-systemu-v4`. Usunięte `tools/mcp-servers/` (archiwum + instalator z 3.92); 194 → 192
+pliki. Odwołania w 6 plikach przekierowane na `audyt-systemu-v4/mcp-servers/`. `KONEKTORY-REKOMENDOWANE.md`: rozszerzenie Claude Desktop
+`lex-machina.mcpb` jako zalecana instalacja; CBOSA (`cbosa-example`) i korekta wniosku 27k o 503.
+
+## 3.92 — 2026-09-27l — AUDYT-2026-09-27l: instalator serwerów MCP
+
+- `tools/mcp-servers/instaluj_serwery_mcp.py` (nowy, poza archiwum): rozpakowanie, `npm ci`,
+  test protokołu, `mcp-config.json`, polecenia `claude mcp add`, opcjonalne scalenie z
+  `claude_desktop_config.json` (z kopią zapasową), przepisanie zmiennych proxy. Zmierzony: 7/7
+  od zera; każdy serwer uruchomiony wyłącznie z wpisu konfiguracji odpowiada na żywym API.
+- `KONEKTORY-REKOMENDOWANE.md` § GDZIE SIĘ KONFIGURUJE: procedura instalacji.
+
+## 3.91 — 2026-09-27k — AUDYT-2026-09-27k: EUREKA; porównanie z konkurencją na żywo
+
+- `tools/mcp-servers/eureka-example` 1.0.0: `eureka_sprawdz_sygnature` (post-check tożsamości —
+  filtr SYG jest prefiksowy), `eureka_szukaj` (status aktualności każdej pozycji, filtr
+  `tylkoAktualne`), `eureka_pobierz` (treść z `dokument.fields[]`, porcjowana). F-158(b):
+  dostęp był możliwy od początku — wymagany POST z ciałem JSON, sesje próbowały GET.
+- `test_na_zywo.mjs`: 11 → 15 przypadków (15/15).
+- `KONEKTORY-REKOMENDOWANE.md`: porównanie z `@matematicsolutions/*` uruchomione na tych samych
+  przypadkach; luki własne: cytator SAOS, TSUE, treść aktu ISAP, reprezentacja KRS (F-212).
+- `DOSTEP-MASZYNOWY-API.md`: EUREKA — metoda, pułapka prefiksu SYG, słownik statusów.
+
+## 3.90 — 2026-09-27j — AUDYT-2026-09-27j: pomiar TREŚCI wszystkich przykładów MCP; 4 naprawy; manifest pluginu
+
+⛔ **Przyczyna, dla której 3.87–3.89 nie docierały do użytkowników:** `.claude-plugin/plugin.json`
+pozostał na `3.86`, a pole `changelog:` we frontmatterze też podawało 3.86. Host porównuje wersję
+z manifestu — trzy wydania z rzędu były dla niego niewidoczne. Wykrywał to T38 (KRYTYCZNY) i T12,
+ale suita nie jest uruchamiana na `main` (F-197). Oba pola zsynchronizowane.
+
+⛔ **Pomiar 3.89 mierzył kod HTTP, nie treść.** Nowy `tools/mcp-servers/test_na_zywo.mjs`
+(11 asercji na polach odpowiedzi, przez protokół MCP, na żywym API): **3.89 → 3/11, 3.90 → 11/11**.
+
+- `saos-example` 1.1.0: sygnatura czytana z `item.caseNumber` → `null` dla KAŻDEGO trafienia;
+  poprawnie `courtCases[].caseNumber`. Błąd przeniesiony z `orzeczenia-sadowe-v2` § 1-T.1 pkt 2
+  (poprawione w 2.21). Dodany parametr `sygnatura` (kontrola istnienia V-SYG-0 — wcześniej
+  niedostępna przez MCP); `courtType` + `CONSTITUTIONAL_TRIBUNAL`, `NATIONAL_APPEAL_CHAMBER`
+  (twierdzenie 3.89 o KIO „jednym parametrem” nie było prawdziwe dla kodu); NSA/WSA →
+  `zakres: OUT_OF_SCOPE` (SAOS ma 0 orzeczeń administracyjnych); 3 próby × 45 s.
+- `nbp-example` 1.1.0: NOT_FOUND w każdy dzień bez publikacji, także bez podanej daty
+  (`/today` → 404 w niedzielę). Nota 3.89 odsyłała do „pluginu mcp-nbp”, którego nie ma w repo.
+  Teraz zapytanie zakresem i ostatnia tabela ≤ data z jawnym `przesuniecie_dni`.
+- `eurlex-example` 1.1.0: diagnoza 3.89 („406 przy Accept: application/json”) BŁĘDNA —
+  zmierzone 200 przy tym nagłówku. Przyczyna: niezakodowany `+` w `format=`. Pod spodem:
+  literał bez typu → puste wyniki (sama naprawa 406 dałaby „RODO nie istnieje”). Dodatkowo
+  wstrzyknięcie SPARQL przez CELEX. Teraz: status obowiązywania, data końca, tytuł PL.
+- `sudop-example` 1.1.0: crash na parsowaniu JSON; teraz zlecenie + odbiór z kolejki
+  (`PENDING` + `kolejka_id`). Wynik końcowy nieoddany w >30 min — F-210.
+- Wszystkie 7 `test_protokol_mcp.mjs` uznawały `status: ERROR` za „SELF-TEST OK”; teraz
+  sprawdzają wyłącznie protokół i mówią to wprost. Testy jednostkowe SAOS/NBP/EUR-Lex
+  opierały się na WYMYŚLONYCH fixture'ach o tym samym błędnym kształcie co kod (NBP:
+  „weekend → NOT_FOUND” jako asercja pozytywna) — zastąpione prawdziwymi odpowiedziami API.
+  Test mutacyjny: nowy test SAOS pada na kodzie 1.0.0.
+
+`KONEKTORY-REKOMENDOWANE.md`: tabela „stan wszystkich kanałów” (3.89) wskazywała 7 „konektorów
+produkcyjnych” (`mcp-isap-eli` … `mcp-nbp`), których nie ma w repozytorium ani w
+`marketplace.json` (F-211) — zastąpiona pomiarem treści; kolumna „pewność kształtu” zastąpiona
+wynikiem pomiaru. `DOSTEP-MASZYNOWY-API.md` § SAOS: NSA/WSA = 0, kształt pól trafienia.
+Archiwum `mcp-servers-examples.zip`: 42 → 50 plików, hashe w `PORTABILITY-MANIFEST.md`.
+
 ## 3.89 — 2026-09-27i — AUDYT-2026-09-27i: przegląd wszystkich 7 przykładowych serwerów + tabela stanu kanałów
 
 ⛔ **Wszystkie siedem przykładów w `tools/mcp-servers/` zmierzone wobec żywych API** (dotąd
@@ -83,7 +202,7 @@ claude.ai po dodaniu marketplace instalował wyłącznie 4 z 32 pluginów (share
 2026-09-27: po instalacji z marketplace pluginy leżą w `/mnt/skills/plugins/<plugin>:<skill>/`
 (np. `shared:shared`), a obok nich pozostała wcześniejsza instalacja pod
 `/mnt/skills/plugins/<skill>/` — `shared` 3.84 i 3.81 jednocześnie. Adres `shared/…` czytany
-dosłownie trafiał w starą kopię 3.81; 142 ścieżki `../../…` w 47 plikach nie trafiały
+dosłownie trafiał w starą kopię 3.81; 142 ścieżki `/mnt/skills/user/…` w 47 plikach nie trafiały
 w nic. W Claude Code plugin ląduje w `~/.claude/plugins/cache/<marketplace>/<skill>/<hash>/`,
 więc `shared` nie jest rodzeństwem routera.
 
@@ -493,7 +612,7 @@ gdyby model uznał, że wywołanie „w zasadzie było". Pomiar — F-113.
 podziałem: `PRAWO-HARDGATE.md` **967 linii** (flaga otwarta była przy 808 — plik
 urósł o 159 przez v2.5, v2.6, KROK 2C/F-120 i KOTWICĘ; do progu ZASADY 13 zostały
 33 linie). Ścieżka wczytania: **114 plików, 212 wystąpień, 26 skilli**
-(`grep -rl PRAWO-HARDGATE --include=*.md ../.. | wc -l`).
+(`grep -rl PRAWO-HARDGATE --include=*.md /mnt/skills/user | wc -l`).
 
 **Znalezisko, którego flaga nie odnotowała:** 88 pierwszych linii pliku to była
 HISTORIA WERSJI (2.0–2.6) — stała POWYŻEJ pierwszej normy. Pierwsza norma
@@ -779,7 +898,7 @@ changelog:
     pliku' z MOD-DOKUMENT-ANOMALIE (otwarty w 2.5). Plik przemianowano z
     MOD-DOKUMENT-ANOMALIE_v1.0.0.md na MOD-DOKUMENT-ANOMALIE_v1.1.0.md, żeby
     nazwa fizyczna zgadzała się z deklarowaną w treści wersją 1.1.0.
-    Zweryfikowano całą bazę (grep całego ../../) — tylko dwa
+    Zweryfikowano całą bazę (grep całego /mnt/skills/user/) — tylko dwa
     miejsca odwoływały się do tego pliku po pełnej ścieżce z rozszerzeniem:
     pisma-procesowe-v3/references/MODULY-MAPA.md i
     pisma-procesowe-v3/references/AUTOMAT-STANOW.md — oba zaktualizowane.

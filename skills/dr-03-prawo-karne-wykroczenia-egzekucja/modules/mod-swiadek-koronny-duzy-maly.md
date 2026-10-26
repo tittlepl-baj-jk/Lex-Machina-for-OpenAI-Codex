@@ -204,7 +204,7 @@ konkretnej sprawie karnoskarbowej, NIE zakładaj identyczności reżimów.
   się potrzeba obu instytucji; ZASTĘPUJE dotychczasową dwuliniową
   wzmiankę pełną treścią tutaj — rozważ w przyszłym audycie dodanie
   odesłania zwrotnego z BLOK H do tego modułu.
-- **`mod-KK-art291-pranie-pieniedzy.md`** — czynny żal z art. 299 §6 KK
+- **`mod-KK-art291-pranie-pieniedzy.md`** — czynny żal z art. 299 §8 KK (✅ ELI DU/2025/383; wcześniej błędnie „§6" — korekta 2026-10-04i)
   to INNY, samodzielny mechanizm (nie świadek koronny), ale bywa mylony
   — sprawdź, czy klient nie ma na myśli tej instytucji zamiast art. 60.
 
@@ -224,17 +224,3 @@ konkretnej sprawie karnoskarbowej, NIE zakładaj identyczności reżimów.
 - bip.brpo.gov.pl — publikacja RPO nt. instytucji małego świadka
   koronnego, krytyka rozbieżności KK/KKS, postulat ujednolicenia i
   obowiązkowego nagrywania przesłuchań.
-
----
-
-## CHANGELOG
-
-**1.0 (2026-07-18):** Utworzenie modułu na wyraźne żądanie użytkownika
-("mały i duży świadek koronny"), rozbudowa dwuliniowej wzmianki w BLOK
-H. Zweryfikowano online: pełną konstrukcję ustawy o świadku koronnym
-(przesłanki, immunitet, program ochrony, umorzenie i ryzyko wznowienia
-w ciągu 5 lat), pełną treść art. 60 §3-4 KK (charakter obligatoryjny
-ale uznaniowa ocena przesłanek, najczęstsze powody niepowodzenia w
-praktyce), rozróżnienie od świadka incognito (często mylonego pojęcia),
-odnotowaną krytykę doktrynalną RPO dot. rozbieżności między KK a KKS.
-Dodano tabelę porównawczą i checklist strategiczny.

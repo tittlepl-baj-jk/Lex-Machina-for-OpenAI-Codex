@@ -12,7 +12,7 @@ source_policy: "RZĄD 1 only"
 
 Ustawa z 30 listopada 2016 r. o organizacji i trybie postępowania przed Trybunałem Konstytucyjnym.
 
-**Tekst jednolity:** Dz.U. 2019 poz. 2393.
+**Tekst jednolity:** Dz.U. 2019 poz. 2393.  
 **Status ELI sprawdzony 2026-08-28:** obowiązujący.
 
 RZĄD 1:

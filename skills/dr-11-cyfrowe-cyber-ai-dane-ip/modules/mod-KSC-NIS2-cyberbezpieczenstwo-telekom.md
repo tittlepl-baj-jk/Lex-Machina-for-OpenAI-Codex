@@ -190,7 +190,7 @@ Kluczowe zmiany wdrażające NIS2 (Dyrektywa 2022/2555):
     Wyjątek MSSP (zarządzane usługi cyberbezpieczeństwa): próg już od małego przedsiębiorcy
   → Mechanizm SAMOIDENTYFIKACJI: podmioty rejestrują się samodzielnie (nie decyzja)
   → CSIRT sektorowe: dla każdego sektora/podsektora
-
+  
 ✅ [VER] RZĄD 1 2026-09-16k — odczyt treści `Dz.U. 2026 poz. 252` (ogłoszona 2.03.2026,
 w życie 3.04.2026) na tle t.j. `Dz.U. 2026 poz. 20`. Brak dalszych nowelizacji w metryce ELI.
 

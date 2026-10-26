@@ -1,8 +1,8 @@
 # KKS — Kodeks karny skarbowy — moduł operacyjny
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity bazowy:** Dz.U. 2025 poz. 633
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity bazowy:** Dz.U. 2025 poz. 633  
+**Źródło kanoniczne:** ELI/ISAP  
 **Status pokrycia:** **B+ / COV** — aktualna struktura kodeksu, główne instytucje materialne, procesowe i wykonawcze oraz routing są zmapowane; brak deklaracji `FULL` artykuł-po-artykule.
 
 ## 1. Bramka źródłowa

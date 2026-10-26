@@ -1,6 +1,6 @@
 # MOD-LANCUCH-DOWODOWY — Budowa, wzmacnianie i atak na łańcuch dowodowy
 
-> **Wersja:** 1.0.0 | **Status:** PRODUKCJA — plik kanoniczny shared/
+> **Wersja:** 1.0.1 (2026-10-01b: poprawiony rachunek szereg/równolegle) | **Status:** PRODUKCJA — plik kanoniczny shared/
 > **Wywoływany z:**
 >   - `pisma-procesowe-v3` W1.3 (budowa łańcuchów do tez głównych)
 >   - `pisma-procesowe-v3` W1.2c MACIERZ (po MT4 — sprawdź czy łańcuchy zamknięte)
@@ -31,14 +31,24 @@ Dowód C wykazuje fakt Z.              Dowód B (kl.A) potwierdza Y niezależnie
 Roszczenie = X + Y + Z → wniosek.     Fakty X+Y → domniemanie faktyczne Z
                                         (art. 231 KPC) wzmocnione D-C (kl.C).
 Problem: przeciwnik atakuje           Z + przesłanka prawna → roszczenie.
-każdy dowód osobno. Obalenie
-jednego = dziura w fundamencie.       Przeciwnik musi obalić KAŻDE ogniwo.
-                                       Siła = mnożnik, nie suma.
+każdy dowód osobno. Obalenie          
+jednego = dziura w fundamencie.       Przeciwnik obala łańcuch JEDNYM ogniwem.
+                                       Ogniwa wzmacniaj redundancją (ŁO-WZM).
 
-ZASADA KLUCZOWA:
-  Łańcuch z 3 ogniw × 0.9 odporności = 0.73 → szansa obalenia 27%
-  Lista 3 niezależnych dowodów × 0.9 = 0.27 → szansa obalenia 73%
-  → Łańcuch jest silniejszy niż suma składowych.
+ZASADA KLUCZOWA (poprawiona 2026-10-01b — do 1.0.0 rachunek był odwrócony):
+  ⛔ Do shared 3.98 stało tu: że lista trzech niezależnych dowodów po 0.9 daje 0.27 (szansa obalenia 73%)
+     i wniosek „łańcuch jest silniejszy niż suma składowych”. Oba nieprawdziwe — patrz niżej.
+
+  SZEREG (każde ogniwo konieczne — łańcuch A → B → C):
+    0.9 × 0.9 × 0.9 = 0.729 → szansa obalenia 27%
+    → łańcuch jest SŁABSZY niż każde jego ogniwo; jedno zerwane ogniwo obala całość (MP13 §13.2).
+  RÓWNOLEGLE (3 niezależne dowody TEGO SAMEGO faktu — każdy wystarcza):
+    1 − 0.1 × 0.1 × 0.1 = 0.999 → szansa obalenia 0.1% (przeciwnik musi obalić WSZYSTKIE)
+  → Siłę daje REDUNDANCJA: każde ogniwo łańcucha wzmacniaj niezależnymi dowodami (ŁO-WZM),
+    a łańcuch skracaj — każde dodatkowe ogniwo konieczne obniża jego odporność.
+  → Gdy ogniwa się rozgałęziają lub zbiegają (kilka przyczyn, kilka skutków, alternatywne
+    wyjaśnienia), przejdź do sieci: shared/MOD-GRAF-PRZYCZYNOWY.md (silnik
+    shared/tools/graf_przyczynowy.py liczy szereg i równoległość w jednym modelu).
 ```
 
 ---
@@ -422,23 +432,4 @@ OUTPUT:
 □ Sekcja "Na dowód": każde ogniwo z przesłanką prawną (ad-X §Y)?
 □ Triangulacja P+: ≥2 niezależne źródła dla ogniw kl. C/D?
 Którykolwiek = NIE → wróć do brakującego kroku.
-```
-
----
-
-## HISTORIA ZMIAN
-
-```
-1.0.0 (2026-06-24) — Pierwsza wersja.
-Przyczyna: system miał fragmentaryczne pokrycie łańcucha:
-  MOD-DOWODY D2 (prosty schemat A→B→wniosek), MOD-POSZLAKI-KONTEKST
-  (poszlaki L-X bez architektury budowy i ataku), MOD-ATAK-NA-DOWOD
-  §AD-12 SY (atak systemowy bez procedury łańcucha).
-Luki wypełnione: 5 typów łańcuchów (ŁB-3), 4 typy ogniw (ŁB-1),
-  schemat ŁD-n (ŁB-2), BRAMKA EQG (ŁB-5), 4 strategie ataku ŁA-1..ŁA-4,
-  schemat sekcji w piśmie (CZĘŚĆ III), pipeline ŁD-1..ŁD-7.
-Źródła: KPC art. 231, 233; MOD-POSZLAKI-KONTEKST (istniejący);
-  MacCarthy §12 (atak na najsłabsze ogniwo); Garner/Scalia §27 (łańcuch
-  argumentacji); MOD-NEGACJA §N2 (odporność ogniwa); MOD-ATAK-NA-DOWOD
-  SHIELD (szczepienie); MOD-PROWENIENCJA §PR2 (triangulacja P+).
 ```

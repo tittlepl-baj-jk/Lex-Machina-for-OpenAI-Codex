@@ -1,7 +1,7 @@
 # Kodeks karny — current-state COV
 
-**Stan operacyjny:** 2026-08-28
-**Status:** B+ / COV
+**Stan operacyjny:** 2026-08-28  
+**Status:** B+ / COV  
 **Źródło kanoniczne:** ELI, Dz.U. 2025 poz. 383, tekst ujednolicony + akty zmieniające po t.j.
 
 ## Struktura
@@ -13,6 +13,12 @@ Kodeks jest obsługiwany jako trzy części:
 | ogólna — rozdz. I–XV | odpowiedzialność, formy czynu, wyłączenia, kary, środki, wymiar kary, powrót do przestępstwa, zbieg, środki zabezpieczające, przedawnienie, zatarcie, definicje | B+/COV |
 | szczególna — rozdz. XVI–XXXVII | typy przestępstw | B+/COV, routing do kwalifikatora i modułów tematycznych |
 | wojskowa — rozdz. XXXVIII–XLIV | odpowiedzialność i przestępstwa wojskowe | B+/COV, aktywowana tylko przy właściwym statusie sprawcy |
+
+### Moduły tematyczne — rozdz. XXXV (dodane 2026-10-04i)
+
+| Rozdział | Zakres | Moduł |
+|---|---|---|
+| XXXV — przestępstwa przeciwko mieniu | art. 278–295 (kradzież, rozbój, przywłaszczenie, oszustwo, oszustwo komputerowe, zniszczenie mienia, pojazd, paserstwo, kwalifikacje wartościowe, naprawienie szkody) | `mod-KK-art278-295-przestepstwa-przeciwko-mieniu.md` (+ schematy w `kwalifikator-karnomaterialny/part-01`, `part-03`) |
 
 ## Runtime
 

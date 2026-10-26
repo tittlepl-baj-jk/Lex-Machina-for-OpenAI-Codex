@@ -1,8 +1,8 @@
 # KPW — Kodeks postępowania w sprawach o wykroczenia
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity:** Dz.U. 2025 poz. 860
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity:** Dz.U. 2025 poz. 860  
+**Źródło kanoniczne:** ELI/ISAP  
 **Status pokrycia:** B+/COV — wszystkie działy mają mapę operacyjną; przed użyciem jednostki obowiązuje fresh gate.
 
 ## 1. Bramka źródłowa

@@ -52,7 +52,7 @@ narzędzi „nazwanych wg wzorca z `KONEKTORY-REKOMENDOWANE.md` (np. `isap_looku
   konwencji, której ten plik nigdy nie zawierał (jego tabela operuje kategoriami
   funkcjonalnymi, nie nazwami narzędzi);
 - (b) nazwa `isap_lookup` **istnieje** — to `registerTool("isap_lookup", …)`
-  w `shared/tools/mcp-servers/` (`isap-eli-example`). ⚠️ Korekta wobec wydania 3.87,
+  w `audyt-systemu-v4/mcp-servers/` (`isap-eli-example`). ⚠️ Korekta wobec wydania 3.87,
   które twierdziło, że „narzędzia MCP nie nazywają się w ten sposób" — twierdzenie
   było za szerokie i niezmierzone wobec własnych serwerów tego repozytorium;
 - (c) **czego brakowało i co jest faktyczną przyczyną awarii wykrywania:** w hoście
@@ -74,6 +74,40 @@ Przykłady zmierzone w środowisku: mcp__memory__memory_list,
    (co narzędzie robi wg swojego opisu), nie po nazwie własnej.
 ```
 
+**⭐ Narzędzia Lex Machina (`audyt-systemu-v4/mcp-servers/`, od shared 3.94) — dopasowanie po
+SUFIKSIE nazwy.** Prefiks zależy od hosta — zmierzone/udokumentowane:
+Claude Code + plugin: `mcp__plugin_audyt-systemu-v4_lex-<serwer>__<narzędzie>` (dokumentacja
+plugins-reference); instalator (`--scal-desktop`, `claude mcp add`): `mcp__lex-<serwer>__<narzędzie>`;
+rozszerzenie Claude Desktop (`lex-machina.mcpb`, jeden serwer `lex-machina`): prefiks hosta + nazwa
+narzędzia. **Rozpoznawaj narzędzie, gdy nazwa KOŃCZY SIĘ nazwą z tabeli** (po `__` albo w całości).
+
+| Narzędzie (sufiks) | Zdolność | Krok HARDGATE | Status → decyzja |
+|---|---|---|---|
+| `isap_lookup` (`eli`: DU/RRRR/PPP) | akt Dz.U./M.P. po ELI; status; **aktualny t.j.** | ŹRÓDŁO-0 (`PRAWO-HARDGATE.md`) | FOUND+`obowiazuje` → MCP-VERIFIED metryki; `tekst_jednolity_nieaktualny` → powołuj `result.aktualny_tekst_jednolity` |
+| `isap_tekst` (`eli`, `artykul` / `szukaj`) | **obowiązujące brzmienie** artykułu z PDF aktualnego t.j. (automatyczne przejście z pozycji pierwotnej); pkt 2 obwieszczenia („t.j. nie obejmuje”); akty zmieniające ogłoszone po t.j. | ŹRÓDŁO-0 — TREŚĆ przepisu | `wersja_tekstu` = `tekst_jednolity` + brak `zmiany_po_tj` → brzmienie do cytowania dosłownie; `tekst_ogloszony` → brzmienie z dnia ogłoszenia, nie stan obecny; indeksy górne jako `Art. N[k]` |
+| `isap_lookup` (`query`: tytuł) | identyfikacja aktu po tytule | ŹRÓDŁO-1 (zamiast web_search) | AMBIGUOUS → wybierz kandydata po tytule i statusie, potem `eli` |
+| `saos_search` (`sygnatura`) | istnienie sygnatury: SP (bieżąco), SN do 2016, TK do 2015, KIO do 2018 | `PRAWO-HARDGATE-ORZECZENIA.md` KROK 0 (SAOS) | kontrakt SYGNATURY; NSA/WSA oraz SN/TK/KIO spoza zasięgu → OUT_OF_SCOPE (nie „zmyślona”) |
+| `saos_cytator` (`sygnatura`) | późniejsze orzeczenia cytujące (fraza w cudzysłowie, pełne treści) + sygnały odstąpienia w TYM SAMYM zdaniu, z kierunkiem (cytowane orzeczenie jako przedmiot vs aktor odstąpienia) | ocena aktualności linii orzeczniczej | KANDYDACI; próba 27t: 6/6 trafień z sygnałem prawdziwych; ⚠️ SN po 2016 i TK po 2015 niewidoczne — brak sygnału nie wyklucza zmiany linii |
+| `cbosa_sprawdz_sygnature` | istnienie sygnatury NSA/WSA (exact-match, fail-closed) | KROK 0A pkt 1 (MCP-FIRST) | FOUND = snapshot 🟨 bez awansu; OUT_OF_SCOPE → KROK 0A pkt 2 |
+| `cbosa_szukaj`, `cbosa_pobierz` | research NSA/WSA, treść orzeczenia | research, nie weryfikacja | KANDYDAT |
+| `eureka_sprawdz_sygnature` | istnienie i AKTUALNOŚĆ interpretacji podatkowej | weryfikacja interpretacji | FOUND+`uchylony` → nie powołuj jako aktualnego stanowiska |
+| `eureka_szukaj`, `eureka_pobierz` | research interpretacji, treść | research | KANDYDAT ze statusem |
+| `eurlex_tsue` (sygnatura C-/T-/F-, ECLI, CELEX, fraza) | orzeczenia TSUE: wyrok + opinia RG/postanowienia, tytuł PL, strony | powołanie orzecznictwa TSUE | FOUND = identyfikacja sprawy; treść wyroku — EUR-Lex (`url_zrodlowy`) |
+| `eurlex_lookup` (CELEX) | akt UE: status obowiązywania, data końca | ŹRÓDŁO-0 dla prawa UE | FOUND+`uchylony` → nie powołuj jako obowiązującego |
+| `krs_lookup` | podmiot w KRS — rejestr P **i S** (fundacje, stowarzyszenia) | KROK 0D / PODMIOT-GATE | NOT_FOUND dopiero po P i S |
+| `krs_reprezentacja` | organ, sposób reprezentacji, skład (z zawieszeniem), prokurenci, organ nadzoru, stan rejestru | umocowanie osób podpisujących | nazwiska zamaskowane przez rejestr — tożsamość osoby potwierdza odpis/dokument; wnioski w toku niewidoczne |
+| `nbp_kurs_waluty` | kurs średni tabeli A | przeliczenia walutowe | `przesuniecie_dni` > 0 → podstawę tabeli ustal z przepisu |
+| `uodo_sprawdz_sygnature` | istnienie decyzji Prezesa UODO (post-check — wyszukiwarka prefiksowa) i AKTUALNA prawomocność | weryfikacja decyzji UODO (RODO) | `prawomocnosc` ≠ „prawomocna” → nie powołuj jako utrwalonego stanowiska; prawomocność z metryki, nie z daty ogłoszenia |
+| `uodo_szukaj`, `uodo_pobierz` | research decyzji UODO (filtr prawomocności, daty), treść | research RODO | KANDYDAT z prawomocnością |
+| `wl_sprawdz_nip` | biała lista VAT: status (Czynny / Zwolniony / Niezarejestrowany), rachunki, `dowod_sprawdzenia.requestId` | PODMIOT-GATE; weryfikacja kontrahenta | NIP spoza wykazu → NOT_FOUND **z** requestId (dowód sprawdzenia negatywnego); `ma_rachunki_wirtualne` → rachunek tylko przez `wl_sprawdz_rachunek` |
+| `wl_sprawdz_rachunek` | czy rachunek jest przypisany do NIP na dzień | weryfikacja rachunku przed płatnością | TAK → FOUND, NIE → NOT_FOUND; requestId do akt; NIP/NRB walidowane lokalnie (mod 11 / mod 97) |
+| `sudop_szukaj_pomocy` / `sudop_odbierz_wynik` | pomoc publiczna / de minimis | analiza pomocy | ERROR/`PENDING` ≠ brak pomocy |
+| `ceidg_szukaj_firmy` | JDG w CEIDG (wymaga klucza) | PODMIOT-GATE | bez klucza ERROR = kanał niedostępny |
+
+Konektory obce (`mcp-isap`, `mcp-nsa`, `legal-cite-pl`, …) — dopasowanie po zdolności jak wyżej;
+nazwy z tabeli mają pierwszeństwo, bo ich zachowanie jest zmierzone (`test_na_zywo.mjs`, walidator
+schematu).
+
 **Zmierzone 2026-09-27g/h — serwery ELI/ISAP** (`@matematicsolutions/mcp-isap` 1.3.0,
 protokół MCP 2024-11-05, `initialize` + `tools/list` + `tools/call` wykonane
 realnie, źródło danych: api.sejm.gov.pl/eli — ten sam publikator, co RZĄD 1):
@@ -84,9 +118,10 @@ realnie, źródło danych: api.sejm.gov.pl/eli — ten sam publikator, co RZĄD 
 | `get_act` | `eli` (np. `DU/2018/1000`) | metryka aktu po identyfikatorze ELI |
 | `get_act_text` | `eli` | tekst aktu stronami po 5000 znaków |
 
-**Serwer własny repozytorium** (`shared/tools/mcp-servers/isap-eli-example/`,
+**Serwer własny repozytorium** (`audyt-systemu-v4/mcp-servers/isap-eli-example/`,
 zmierzony 2026-09-27h): jedno narzędzie `isap_lookup` (arg `query`), zwraca schemat
-FOUND / NOT_FOUND / AMBIGUOUS / ERROR wg `SCHEMAT-ODPOWIEDZI-MCP.md`. W hoście:
+FOUND / NOT_FOUND / AMBIGUOUS / ERROR wg `SCHEMAT-ODPOWIEDZI-MCP.md` (wzorzec cienkiej warstwy
+normalizującej dla dewelopera: `shared/tools/przyklad-adapter-normalizujacy.md` — ilustracja, nie serwer). W hoście:
 `mcp__<nazwa-serwera-z-konfiguracji>__isap_lookup`.
 
 ⚠️ Tabela jest **przykładem zmierzonym**, nie kontraktem: inny serwer ELI wystawi

@@ -93,7 +93,7 @@ KAT-I: BŁĄD FORMALNY PRACODAWCY
   Konsekwencja procesowa:
     → ZASTOSUJ WARSTWA 0 (dane większościowe) — to najsilniejszy argument dla KAT-I
     → ⛔ ZAKAZ-R1: NIE buduj argumentu "jeden podmiot bo ten sam KRS" — obalany przez
-      "literówkę". Gdy pozwana sama podnosi "literówka" → PRZYZNAJE że stroną była HPG.
+      "literówkę". Gdy pozwana sama podnosi "literówka" → PRZYZNAJE że stroną była [SPÓŁKA-B].
     → Warstwy 1–4 opcjonalne dla KAT-I (stosuj gdy potrzebne do zliczenia umów)
 
 KAT-II: CELOWA ZMIANA PODMIOTU (reset limitów)
@@ -254,15 +254,15 @@ Konkluzja: podmiot X = pracodawca rzeczywisty / niejednoznaczne / brak podstaw
 
 ---
 
-## PRZYKŁAD — VII P 94/25 (case study po naprawie v2.0.0)
+## PRZYKŁAD — [SYGN-SPRAWY] (case study po naprawie v2.0.0)
 
 ```
-PODMIOT_A: Human Park sp. z o.o.
-  KRS: 0000796445 | NIP: 8971869561 | Prezes: Juneyoung Park | Adres: Pukowca 15, Katowice ✅
-PODMIOT_B: Human Park Global sp. z o.o.
-  KRS: 0001025052 | NIP: 6343021499 | Prezes: Juneyoung Park | Adres: Pukowca 15, Katowice ✅
+PODMIOT_A: [SPÓŁKA-A] sp. z o.o.
+  KRS: [KRS-A] | NIP: [NIP-A] | Prezes: Juneyoung Park | Adres: Pukowca 15, Katowice ✅
+PODMIOT_B: [SPÓŁKA-B] sp. z o.o.
+  KRS: [KRS-B] | NIP: [NIP-B] | Prezes: Juneyoung Park | Adres: Pukowca 15, Katowice ✅
 POWIĄZANIA: Ten sam prezes ✅ | Ten sam adres ✅ | Ta sama branża PKD 78.x ✅
-KATEGORIA: KAT-II (celowa zmiana — HPG zarejestrowana 14.03.2023, powód przeniesiony od 01.07.2023)
+KATEGORIA: KAT-II (celowa zmiana — [SPÓŁKA-B] zarejestrowana 14.03.2023, powód przeniesiony od 01.07.2023)
 WARSTWY: W1 (PR1✅ PR2✅ PR6✅ PR7✅) + W2 (obejście art.25¹) + W3 (KRS błędny na 3 umowach) + W4
 HEDGE: OPCJA A (obie spółki aktywne — pozwanie współpozwanych)
 ```
@@ -288,61 +288,6 @@ Zasilaj PO tym module:
   W3.2 (orzeczenia) — weryfikuj PR-O1, PR-O2, PR-O3 na sn.pl
   Wnioski dowodowe — lista warstwa-4 z R3
 ```
-
----
-
-## HISTORIA ZMIAN
-
-```
-2.2.0 (2026-06-27) — WARSTWA 0 zamieniona na pointer do MOD-IDENTYFIKACJA-STRONY-UMOWY:
-  Logikę W0 (dane większościowe) wydzielono do osobnego modułu shared
-  `MOD-IDENTYFIKACJA-STRONY-UMOWY.md` (WARN-19 zamknięty). Moduł jest teraz
-  wywoływany przez W0 jako view + ISU-1→ISU-5. Powód wydzielenia: mechanika
-  danych większościowych jest użyteczna poza sprawami pracowniczymi — działa
-  na umowach B2B, fakturach VAT, polisach, zamówieniach, pismach procesowych.
-  Wpływ: MOD-DOKUMENT-ANOMALIE DA-3 → ISU → MOD-PRACODAWCA-RZECZYWISTY W1–W4
-  (sekwencja: identyfikacja strony PRZED scaleniem pracodawców).
-
-2.1.0 (2026-06-27) — Dodano WARSTWA 0 (dane większościowe):
-  Propozycja dewelopera: zamiast budować argument na doktrynie prawnej,
-  zaczynać od empirycznego odczytu — który podmiot jest wskazany przez większość
-  elementów identyfikacyjnych dokumentu. KRS błędny = błąd pisarski, gdy NIP,
-  nazwa, adres i podpis zgodnie wskazują na podmiot_B.
-  Ocena: bardziej uniwersalna (działa na każdym typie umowy), trudniejsza do obalenia
-  (pozwana nie może powiedzieć "literówka" bo tym samym przyznaje tożsamość kontrahenta),
-  zgodna z art. 65 §1 KC (wykładnia oświadczeń woli).
-  Ograniczenie: W0 identyfikuje stronę umowy, nie scala pracodawców dla art. 25¹ KP —
-  do zliczania umów nadal konieczne warstwy 1–4.
-  Architektura: W0 = "kto jest stroną każdej umowy" → W1-W4 = "czy liczyć razem".
-  Naprawa KAT-I: zaktualizowano konsekwencję — ZASTOSUJ W0 (nie "zastosuj venire").
-  Wbudowanie w system: brak nowego pliku — W0 jest warstwą w R3 istniejącego modułu.
-
-2.0.0 (2026-06-27) — Upgrade po błędzie krytycznym VII P 94/25:
-  Root cause: moduł nie miał triggera w PRE-W2; pipeline generował pismo bez
-  wywołania modułu gdy rozbieżność wykryta dopiero po wygenerowaniu tekstu.
-  Skutek: pismo v3 opierało argument na błędnym KRS z umów ("ten sam KRS"),
-  co pozwana mogła obalić jednym zdaniem ("to literówka").
-  Naprawy v2.0.0:
-  (1) Dodano ⛔ TRIGGER PRE-W2 na początku pliku — moduł teraz wywołany explicite
-      z PRE-W2-VERIFICATION-GATE gdy PRE-W2.C/D wykryje T1/T2/T3/T4.
-  (2) Dodano protokół R1–R5 (wcześniej tylko PR1–PR4) — obejmuje klasyfikację
-      KAT-I/II/III i hedge procesowy (OPCJA A/B/C).
-  (3) Dodano 4-warstwowy argument R3: pracodawca rzeczywisty (art.3 KP) +
-      obejście prawa (art.58§1 KC) + venire (art.8 KP) + dowody tożsamości.
-  (4) Dodano ⛔ LISTA ZAKAZÓW (R1-R4) — w szczególności ZAKAZ-R1 zakazuje
-      argumentu "ten sam KRS" gdy KRS w umowach jest błędny.
-  (5) Dodano przykład VII P 94/25 jako case study.
-  (6) Scalono z nowym plikiem /home/claude/MOD-PRACODAWCA-RZECZYWISTY.md
-      (duplikat stworzony w tej samej sesji — eliminacja zgodnie z CHECKLIST-DEDUP).
-
-1.0.0 (2026-06-21) — Pierwsza wersja.
-  Przyczyna: brak dedykowanego modułu do obsługi spraw wielopodmiotowych.
-  System posiadał MOD-STRATEGIA-WYBOR (identyfikacja ścieżek, z przykładem VII P 94/25),
-  ale brakowało szczegółowej sekwencji z tabelą kryteriów i orzecznictwem.
-```
-
-
----
 
 ## WARUNEK AKTYWACJI
 
@@ -430,7 +375,7 @@ KRYTERIUM 5: Tożsamość systemu kadrowego (jeden system = jeden pracodawca)
   → Czy baza danych była prowadzona przez powoda dla obu podmiotów JEDNOCZEŚNIE?
   → Czy numeracja wewnętrzna była ciągła między podmiotami?
   Dowód: arkusze XLS, zrzuty ekranu systemu, protokoły zeznań
-  Siła: ★★★ (por. sekcja IV pisma VII P 94/25 — arkusz z ciągłą numeracją)
+  Siła: ★★★ (por. sekcja IV pisma [SYGN-SPRAWY] — arkusz z ciągłą numeracją)
 
 KRYTERIUM 6: Tożsamość personelu kierowniczego
   → Czy ta sama osoba była przełożoną przed i po formalnej zmianie?
@@ -490,7 +435,7 @@ Dowód: [lista z PR2 — kryteria spełnione + konkretne dokumenty]
 
 Przesłanka FAKTYCZNA: podmiot X był pracodawcą rzeczywistym przez cały okres
 Dowód A: [kryteria 1-8 z PR2 — które są spełnione i jak]
-Dowód B: [tabela z MOD-DOWODY D6.3.D — ciągłość korespondencji HP→HPG]
+Dowód B: [tabela z MOD-DOWODY D6.3.D — ciągłość korespondencji [SPÓŁKA-A]→[SPÓŁKA-B]]
 
 Podstawa: art. 22 §1 KP w zw. z art. 3 KP + orzecznictwo SN (PR-O1, PR-O2)
 
@@ -536,18 +481,4 @@ Zasilaj PO tym module:
   W1.3 (mapa cel→przesłanka→dowód) — używaj tabeli z PR4
   W2.2 (sekcja B uzasadnienia) — wstaw antycypację z D7
   W3.2 (orzeczenia) — weryfikuj PR-O1, PR-O2, PR-O3 na sn.pl
-```
-
----
-
-## HISTORIA ZMIAN
-
-```
-1.0.0 (2026-06-21) — Pierwsza wersja.
-Przyczyna: brak dedykowanego modułu do obsługi spraw wielopodmiotowych.
-System posiadał MOD-STRATEGIA-WYBOR (identyfikacja ścieżek, z przykładem VII P 94/25),
-ale brakowało szczegółowej sekwencji PR1–PR4 z tabelą kryteriów i orzecznictwem.
-Zidentyfikowano po analizie porównawczej pisma generowanego i pisma poprawionego
-przez użytkownika w sprawie VII P 94/25: różnica w jakości opracowania tematu
-pracodawcy rzeczywistego była krytyczna dla oceny (6,8 vs 9,1/10).
 ```

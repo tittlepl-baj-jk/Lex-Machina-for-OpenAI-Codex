@@ -1,14 +1,15 @@
 ---
-name: "dr-03-prawo-karne-wykroczenia-egzekucja"
+name: dr-03-prawo-karne-wykroczenia-egzekucja
+version: "3.57"
 description: "Prawo karne, wykroczenia i egzekucja: KK, KPK, KKW, KW, KPW, KKS, kwalifikacja karnomaterialna, tryby ścigania i wykonanie orzeczeń."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "dr-03-prawo-karne-wykroczenia-egzekucja"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +18,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedzinowa, mapy aktów, hard gate’y, kolejność modułów i kryteria jakości tego DR-skilla pozostają bez zmian.
 
-1. `view dr-03-prawo-karne-wykroczenia-egzekucja/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `..` nie jest wymagana.
+1. `view dr-03-prawo-karne-wykroczenia-egzekucja/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `/mnt/skills/user` nie jest wymagana.
 2. `view shared/<plik>` oznacza świeży odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu shared = fail-closed, nie substytucja pamięcią modelu.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt wskazanego osobnego skilla. Nie vendoryzuj innych skilli do tego ZIP-a.
 4. `web_search` / `web_fetch` i podobne nazwy oznaczają świeże wyszukanie/odczyt online przez równoważną funkcję hosta. Zachowaj wymagane źródła oficjalne, statusy weryfikacji i zakaz cytowania prawa z pamięci.
@@ -119,7 +120,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   obrona obligatoryjna art. 79 §1 pkt 2-4 KPK (→ mod-niewidomy-prawa-prawne.md,
   mod-niepelnosprawnosc-intelektualna-gluchota.md)
 
-## Moduły (70 łącznie — ✓ 70 OK, ☐ 0 STUB; 1 przeniesiony do shared/)
+## Moduły (71 łącznie — ✓ 71 OK, ☐ 0 STUB; 1 przeniesiony do shared/)
 
   [✓] OK    mod-KK-current-state-COV
   [✓] OK    mod-KKW-current-state-COV
@@ -261,6 +262,13 @@ AUDIT-JOURNAL.md`.
               (nadrobienie 2026-07-21: trzy różne "fałszerstwa"
                [dokumentów/pieniędzy/papierów wartościowych], dodany
                2026-07-16)
+  [✓] NOWY  mod-KK-art278-295-przestepstwa-przeciwko-mieniu
+              (2026-10-04i, zamknięcie luki z AUDYT-2026-10-04g: rozdz. XXXV KK —
+               kradzież 278–283, przywłaszczenie 284, oszustwo 286, oszustwo
+               komputerowe 287, zniszczenie 288, pojazd 289, paserstwo 291–293,
+               kwalifikacje wartościowe 294, naprawienie szkody 295; tabela
+               trybu ścigania, przedawnienie, granica z KW; brzmienie z ELI
+               DU/2025/383, żadna z 4 nowelizacji po t.j. nie zmienia art. 278–295)
   [✓] OK    mod-KK-art296-naduzycie-zaufania
               (nadrobienie 2026-07-21: działanie na szkodę majątkową,
                dodany 2026-07-16)
@@ -398,7 +406,8 @@ AUDIT-JOURNAL.md`.
   [✓] OK    mod-grzywny-mandaty-szczegolowe
               (systematyka: grzywna sądowa/mandat/kara adm./grzywna porządkowa/UPEA;
                uchylenie mandatu art.101 KPSW; KPA Dział IVa kary adm.; egzekucja UPEA;
-               taryfikator mandatów Dz.U. 2026 poz. 724; przedawnienie; orzecznictwo SN)
+               taryfikator mandatów: rozp. PRM 24.11.2003, t.j. Dz.U. 2013 poz. 1624 ze zm.;
+               przedawnienie; orzecznictwo SN)
   [✓] OK    mod-PRD-prawo-jazdy-punkty-karne
               (PRD + u.k.p. + rozp. ewidencji Dz.U. 2026 poz. 724; punkty karne,
                limity, taryfikator, zatrzymanie/cofnięcie uprawnień przez starostę)

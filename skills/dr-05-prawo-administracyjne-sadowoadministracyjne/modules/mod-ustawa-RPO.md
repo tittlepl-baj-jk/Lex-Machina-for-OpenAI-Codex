@@ -1,8 +1,8 @@
 # Ustawa o Rzeczniku Praw Obywatelskich — RPO
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity:** Dz.U. 2024 poz. 1264
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity:** Dz.U. 2024 poz. 1264  
+**Źródło kanoniczne:** ELI/ISAP  
 **Zakres:** ustawa z 15.07.1987 r. o Rzeczniku Praw Obywatelskich + konstytucyjny kontekst art. 208–212 Konstytucji RP.
 
 ## 1. Bramka źródłowa

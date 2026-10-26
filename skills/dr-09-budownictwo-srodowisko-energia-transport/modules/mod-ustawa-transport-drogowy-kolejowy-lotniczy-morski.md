@@ -7,7 +7,7 @@
 - Specustawa drogowa ZRID: Dz.U. 2024 poz. 311 t.j. ze zm. ✅ VER: 2026-06-05
 - Transport kolejowy: **Dz.U. 2025 poz. 1234 t.j.** z 01.09.2025 ✅ VER: 2026-06-05
 - Prawo lotnicze: Dz.U. 2025 poz. 1431 t.j. — VER RZĄD 1: ELI, 2026-08-26
-- Elektromobilność: Dz.U. 2024 poz. 1289 t.j. ze zm.
+- Elektromobilność: **Dz.U. 2026 poz. 1243 t.j.** (obwieszczenie z 1.09.2026; poprzedni t.j. 2024/1289 wygasł) ✅ [VER] RZĄD 1 2026-10-04
 - Kodeks morski: Dz.U. 2023 poz. 1309 t.j. ze zm. ⛔ [POPRAWKA 2026-08-15n — BYŁO 2023.1523; poz. 1523/2023 to ustawa o delegowaniu kierowców w transporcie drogowym, nie Kodeks morski]
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
@@ -41,7 +41,11 @@ Licencje:
 Kara administracyjna: decyzja → odwołanie do GITD (14 dni) → WSA (30 dni)
 Typowe naruszenia: czas jazdy/odpoczynku (tachograf), przekroczenie masy, brak dokumentów
 Kara pieniężna: do 15 000 PLN (weryfikuj aktualny taryfikator)
-Mandat karny: do 5 000 PLN (w trybie wykroczeniowym)
+Mandat karny (art. 96 KPW): naruszenia z art. 92f ust. 1 i zał. nr 1 ustawy
+  o transporcie drogowym (ITD, Policja, KAS, SG) — do 2 000 zł (§ 1a pkt 2);
+  wykroczenia z rozdziału XI KW — do 5 000 zł, przy zbiegu 6 000 zł (§ 1ad)
+  ✅ [VER: ELI DU/2025/860 art. 96 + DU/2026/473, DU/2025/1814; 2026-10-04]
+  (korekta AUDYT-2026-10-04f: było „do 5 000 PLN” bez rozróżnienia)
 ```
 
 ---
@@ -86,7 +90,7 @@ Odpowiedzialność zarządcy za szkodę z nieutrzymania drogi:
 ### Decyzja ZRID — jedna decyzja zastępuje trzy
 
 ```
-ZRID (Zezwolenie na Realizację Inwestycji Drogowej) =
+ZRID (Zezwolenie na Realizację Inwestycji Drogowej) = 
   pozwolenie na budowę + podział nieruchomości + wywłaszczenie (w jednej decyzji)
 
 Organ I instancji:
@@ -183,7 +187,7 @@ Rozporządzenie UE 261/2004 (odszkodowania za opóźnienia/odwołania):
 
 ---
 
-## 7. ELEKTROMOBILNOŚĆ (Dz.U. 2024 poz. 1289 t.j.)
+## 7. ELEKTROMOBILNOŚĆ (Dz.U. 2026 poz. 1243 t.j.)
 
 ### Strefy Czystego Transportu (SCT)
 

@@ -38,7 +38,7 @@ KLUCZOWY PRZEPIS — Art. 28 ust. 3 RODO:
   □ Pomoc przy naruszeniach bezpieczeństwa danych (art. 33–34 RODO)
   □ Usunięcie lub zwrot danych po zakończeniu przetwarzania
   □ Udostępnienie wszelkich niezbędnych informacji + prawo do audytu
-
+  
   SANKCJA za brak DPA: art. 83 ust. 4 RODO → do 10 000 000 EUR, a w przypadku przedsiębiorstwa do 2 % całkowitego rocznego światowego obrotu z poprzedniego roku obrotowego, **kwota wyższa** (obowiązki z art. 8, 11, 25–39, 42 i 43). ⚠️ Przy kilku naruszeniach w tych samych lub powiązanych operacjach — łączna kara nie przekracza pułapu za najpoważniejsze naruszenie (ust. 3). ✅ [VER] RZĄD 1 2026-09-17u — Cellar (Urząd Publikacji UE), polska wersja CELEX 32016R0679
   Przykłady kar UODO za brak/wadliwą umowę powierzenia — zweryfikuj aktualne decyzje: uodo.gov.pl/pl/decyzje-prezesa-uodo
 ```

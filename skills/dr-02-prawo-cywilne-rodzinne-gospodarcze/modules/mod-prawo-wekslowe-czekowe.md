@@ -1,6 +1,6 @@
 # mod-prawo-wekslowe-czekowe
 
-**Stan operacyjny:** 2026-08-28
+**Stan operacyjny:** 2026-08-28  
 **Źródła kanoniczne:** ELI — Prawo wekslowe, Dz.U. 2022 poz. 282 t.j.; Prawo czekowe, Dz.U. 2016 poz. 462 t.j. Oba akty mają status obowiązujący.
 
 ## 1. Rozdzielenie reżimów

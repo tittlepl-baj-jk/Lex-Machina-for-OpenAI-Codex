@@ -303,3 +303,4 @@ terminów], vademecumksiegowego.pl, archiwizacjadokumentow.com.pl
 [maj 2026, NAJŚWIEŻSZE źródło, z odniesieniem do formy
 elektronicznej sprawozdań]).
 ```
+

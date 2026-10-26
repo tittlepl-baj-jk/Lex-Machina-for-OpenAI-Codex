@@ -51,7 +51,7 @@ AND przetwarzalny przez model przy wklejeniu w kolejnej sesji.
 ```markdown
 # KONTEKST SESJI — [skrócona nazwa sprawy]
 Wygenerowano: [data i czas UTC]
-Sprawa: [identyfikator, np. "VII P 94/25" lub "Sprawa o nadgodziny"]
+Sprawa: [identyfikator, np. "[SYGN-SPRAWY]" lub "Sprawa o nadgodziny"]
 Sesja nr: [n — jeśli użytkownik podał, inaczej "nieznana"]
 
 ---
@@ -228,11 +228,11 @@ KROK I2 — Zbuduj struktury wewnętrzne:
 KROK I3 — Potwierdź wczytanie użytkownikowi:
   "[Imię jeśli znane] — wczytałem kontekst sprawy [nazwa].
   Kontynuujemy od: [etap z §8 lub 'nowy etap'].
-
+  
   Aktywne roszczenia: [n] | Zatwierdzone dowody: [n] | Luki: [n] ⬛
   Ostrzeżenia krzyżowe z poprzedniej sesji: [n] 🔴 [jeśli >0: wymień]
   Otwarte kwestie: [n] — najważniejsza: [pierwsza z §7]
-
+  
   Od czego zaczynamy?"
 
 KROK I4 — Integracja z modułami:

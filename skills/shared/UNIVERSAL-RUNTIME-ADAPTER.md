@@ -16,10 +16,11 @@
 - Ścieżki względne `references/...`, `modules/...`, `assets/...` dotyczą bieżącego skilla.
 - Historyczne ścieżki w changelogach i dziennikach audytu są dokumentacją, nie instrukcją runtime.
 
+<!-- lex:wykonuje-aplikacja: RESOLVER -->
 ## 1A. RESOLVER-SKILLI — instalacja z marketplace, kilka kopii tego samego skilla
 
 **Adres logiczny, nie ścieżka hosta.** Zapisy `shared/X`, `<skill>/X`,
-`../<skill>/X`, `/mnt/skills/plugins/<skill>/X` i `skill/path` w każdym
+`/mnt/skills/user/<skill>/X`, `/mnt/skills/plugins/<skill>/X` i `skill/path` w każdym
 pliku systemu oznaczają zasób `X` skilla `<skill>`. Katalog zapisany w ścieżce nie jest
 faktem o bieżącym hoście — rozwiązuje go ta sekcja.
 
@@ -28,7 +29,7 @@ faktem o bieżącym hoście — rozwiązuje go ta sekcja.
 | Host i sposób instalacji | Katalog skilla |
 |---|---|
 | claude.ai / Cowork — plugin z marketplace | `/mnt/skills/plugins/<plugin>:<skill>/` (np. `shared:shared`) |
-| claude.ai — skill wgrany lub organizacyjny | `../<skill>/`, `/mnt/skills/plugins/<skill>/` |
+| claude.ai — skill wgrany lub organizacyjny | `/mnt/skills/user/<skill>/`, `/mnt/skills/plugins/<skill>/` |
 | Claude Code — marketplace z GitHuba | `~/.claude/plugins/cache/<marketplace>/<skill>/<wersja-lub-hash>/` |
 | Claude Code — marketplace lokalny | katalog źródłowy, rodzeństwo wołającego skilla |
 | Claude Code — skill osobisty / projektu | `~/.claude/skills/<skill>/`, `.claude/skills/<skill>/` |

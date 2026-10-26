@@ -1,14 +1,15 @@
 ---
-name: "dr-09-budownictwo-srodowisko-energia-transport"
+name: dr-09-budownictwo-srodowisko-energia-transport
+version: "3.45"
 description: "Budownictwo, środowisko, energia i transport: prawo budowlane, planowanie, odpady, ochrona środowiska, energetyka, drogi i regulacje transportowe."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "dr-09-budownictwo-srodowisko-energia-transport"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +18,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedzinowa, mapy aktów, hard gate’y, kolejność modułów i kryteria jakości tego DR-skilla pozostają bez zmian.
 
-1. `view dr-09-budownictwo-srodowisko-energia-transport/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `..` nie jest wymagana.
+1. `view dr-09-budownictwo-srodowisko-energia-transport/<plik>` oraz `view modules/...` / `view references/...` oznaczają świeży odczyt odpowiedniego lokalnego pliku tego skilla. Literalna ścieżka `/mnt/skills/user` nie jest wymagana.
 2. `view shared/<plik>` oznacza świeży odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu shared = fail-closed, nie substytucja pamięcią modelu.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt wskazanego osobnego skilla. Nie vendoryzuj innych skilli do tego ZIP-a.
 4. `web_search` / `web_fetch` i podobne nazwy oznaczają świeże wyszukanie/odczyt online przez równoważną funkcję hosta. Zachowaj wymagane źródła oficjalne, statusy weryfikacji i zakaz cytowania prawa z pamięci.
@@ -110,7 +111,8 @@ BUDOWNICTWO:
                transformatorowe → część 3])
   [✓] OK    mod-PrBud-prawo-budowlane
   [✓] NOWY  mod-PrBud-uzupelnienie-pokrycia-2026
-              (funkcje techniczne, roboty, EDB/c-KOB, katastrofa, e-Budownictwo, organy i odpowiedzialność zawodowa)
+              (funkcje techniczne, roboty, EDB/c-KOB, katastrofa, e-Budownictwo, organy i odpowiedzialność zawodowa;
+               § 9a: WT po 19.09.2026 — art. 102a–102c PrBud, Dz.U. 2026 poz. 1161)
               (samowola, PINB/WINB, pozwolenie, zgłoszenie, WZ/MPZP, umowa z wykonawcą,
                uchwała NSA 7 sędziów luty 2026 — art. 49f i wcześniejszy nakaz rozbiórki)
   [✓] OK    mod-UGN-gospodarka-nieruchomosciami
@@ -120,7 +122,7 @@ BUDOWNICTWO:
   [✓] OK    mod-ustawa-planowanie-przestrzenne
               (Plan Ogólny Gminy, MPZP, WZ, ZPI — reforma 2023)
   [✓] NOWY  mod-ustawa-architekci-inzynierowie-budownictwa-zawod
-              (Dz.U. 2025 poz. 1783 t.j.; zawody zaufania publicznego —
+              (Dz.U. 2025 poz. 1783 t.j. ze zm. — 2026/1161 w mocy 2.10.2026; zawody zaufania publicznego —
                samorządy IARP/PIIB; uprawnienia budowlane art. 14 PrBud,
                tytuł rzeczoznawcy budowlanego; ⚠️ URBANISTA — samorząd
                zniesiony 2014, obecnie tylko dobrowolne stowarzyszenia)
@@ -533,6 +535,16 @@ view dr-09-budownictwo-srodowisko-energia-transport/modules/[nazwa-modulu].md
 
 ```
 view dr-09-budownictwo-srodowisko-energia-transport/MAPA-AKTOW.md
+```
+
+## Mapa pokrycia treściowego (planowanie rozwoju skilla)
+
+Rejestr informacyjny — NIE krok obowiązkowy przy obsłudze konkretnej sprawy.
+Jedyne bieżące źródło statusu pokrycia tego DR (por. `prawny-router-v3/references/pokrycie-dziedzinowe.md`);
+przy nowelizacji pokazuje, czy dotknięty fragment ma treść do zaktualizowania:
+
+```
+view dr-09-budownictwo-srodowisko-energia-transport/MAPA-POKRYCIA.md
 ```
 
 ---

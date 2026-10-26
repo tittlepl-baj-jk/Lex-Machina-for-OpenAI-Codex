@@ -1,5 +1,23 @@
 # CHANGELOG — prawny-router-v3
 
+- 3.67 (2026-10-06): HARD-GATES-ORZECZNICTWO: karta SN; SAOS RZĄD 3 tylko zastępczo
+
+- 3.66 (2026-10-05m, AUDYT-2026-10-05m): KROK 2: [3] odwołanie do KIO, skarga do WSA; [6] jako dowód / czy to dowód / moc dowodowa.
+
+- 3.65 (2026-10-05l, AUDYT-2026-10-05l): KROK 2: [3] odwołanie od wypowiedzenia / od decyzji / do sądu; [6] policz termin, termin na wniesienie; [1] „na umowie zlecenie / o pracę” to podstawa zatrudnienia → [10]; [6] maile/SMS/nagrania tylko przy pytaniu o dowód.
+
+- 3.64 (2026-10-05k, AUDYT-2026-10-05k): KROK 2 [2]: frazy „oceń szanse”, „szanse wygrania”, analiza akt (spójnie z macierzą aktywacji).
+
+- 3.63 (2026-10-05i, AUDYT-2026-10-05i): PROFIL-LEKKI: „PO CO ISTNIEJE” jako HISTORIA, „DEKLARACJA PROFILU” i „KIEDY PROFIL LEKKI JEST ZAKAZANY” jako PROFIL — aplikacja wybiera profil, pisze KROK 3A i przy niewczytanym zasobie ogłasza TRYB ZDEGRADOWANY. Treść reguł bez zmian.
+
+- 3.62 (2026-10-04n, AUDYT-2026-10-04n): Historia zmian SKILL.md i modułów przeniesiona z plików roboczych do `references/HISTORIA-ZMIAN-PLIKOW.md` (plik historyczny, niewczytywany przez model). Treść robocza bez zmian.
+
+- 3.61 (2026-10-04m, AUDYT-2026-10-04m): KROK0A-anonimizer.md oznaczony `<!-- lex:wykonuje-aplikacja: ANONIMIZACJA -->`, „PATH-SELFTEST — RESOLVER” oznaczony RESOLVER (aplikacja rozwiązuje adresy korpusu sama) — w aplikacji Lex Machina pseudonimizacja działa zawsze lokalnie przed wysłaniem do modelu. Treść bez zmian; poza aplikacją znacznik jest niewidocznym komentarzem. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04m.
+
+- 3.60 (2026-10-04c, AUDYT-2026-10-04c): **F-226 (zamknięta) — usunięte archiwum `references/legacy-material-router/` (8 plików, 1 722 linie).** Porównanie z modułami wskazanymi przez mosty: zgodność linii 87–100% (cyberprzestępstwa, przemoc domowa, przesłuchanie, stalking, tryby ścigania); kwalifikator — archiwum v1.0 (589 l.) wobec v3.0 w DR-03 (indeks + 8 części); mobbing i wykroczenia — DR przebudowane. Kotwice prawne bez odpowiednika w całym DR: 4 (art. 287 § 4 KK, art. 43a § 1 KK, art. 92a § 1 KW, art. 8a ustawy Prawo o miarach) — NIE przeniesione (treść archiwum była wyłączona z T28, niezweryfikowana), przekazane do FAZY 3E jako F-228. `stalking-nekanie.md` był bajtowo równy `shared/STALKING-NEKANIE.md`. Odesłanie w SKILL.md i rejestr mostów w `pokrycie-dziedzinowe.md` zaktualizowane. Historia: git `main` do `f66715f`. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04c.
+
+- 3.59 (2026-10-04b, AUDYT-2026-10-04b): **Sieroty (F-225).** (1) Reguła 15 wczytuje `references/HARD-GATES-ORZECZNICTWO.md` — standard istnienia orzeczenia (3.54) żył dotąd wyłącznie w pliku bez ścieżki wywołania. (2) Reguła 17 wczytuje `ROUTING-OPPONENT-ANALYSIS-V9.md` i `ROUTING-CONTRADICTION-INTELLIGENCE-V10.md`; listy silników z pełnymi ścieżkami, `final-pleading-audit-v8` → `shared/AUDYT-KONCOWY.md`, `core-burden-of-proof-v9` oznaczony jako nieistniejący, dodany `contradictory-evidence-engine-v10`. (3) Rejestr MOSTY DZIEDZINOWE I ARCHIWUM w `references/pokrycie-dziedzinowe.md` (odesłanie z SKILL.md; korpus ≤500 — T17) — 8 mostów; zerwane cele w mostach `przesluchanie-swiadkow` i `stalking-nekanie` (moduły scalone do shared 2026-07-12) poprawione; `legacy-material-router/` = archiwum (F-226). (4) Usunięte stuby `references/MOD-WALIDACJA.md`, `HYBRID-VALIDATION.md`, `ISAP-AUDIT-PROTOCOL.md` (deklarowane jako usunięte 2026-07-12) i pusty `references/modules/ROUTING-TO-DOMAIN-SKILLS.md`. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04b.
+
 - 3.58 (2026-09-27e, AUDYT-2026-09-27e): claude.ai po dodaniu marketplace instalował wyłącznie 4 z 32 pluginów (shared, prawny-router-v3, analizator-dowodow-v3, przesluchanie-swiadkow-v2-min90); jedyna cecha wspólna tych 4, nieobecna w żadnym z 28 pozostałych, to klucz `dependencies` we frontmatterze SKILL.md. Ten skill już go miał; oraz jawny manifest pluginu (name, description = description z SKILL.md, author, repository, license) — host nie musi niczego wnioskować z SKILL.md. `version` w manifeście = `version:` z SKILL.md (pilnuje T38 w audyt-systemu-v4) — host rozpoznaje aktualizację po podbiciu wersji. Treść skilla bez zmian.
 - 3.57 (2026-09-27c, AUDYT-2026-09-27c): **RESOLVER przy instalacji z marketplace.** PATH-SELFTEST przepisany: bootstrap `shared` (lista kopii z `version:`, najwyższa wygrywa), potem `shared/UNIVERSAL-RUNTIME-ADAPTER.md` §1A R-1…R-5 dla każdego skilla; ostrzeżenie `⚠️ DUPLIKAT SKILLA`. KROK 3A: nowe pole `RESOLVER`. `dependencies.requires` uzupełnione z 19 do 31 skilli (= `dependencies` wpisu routera w `.claude-plugin/marketplace.json`; dotąd brakowało dr-01, dr-02, dr-04–dr-07, dr-13–dr-15, audyt-systemu-v4, raport-sytuacyjny-v2, raport-klienta-v1, a reguła PATH-SELFTEST wymaga obecności nazwy na tej liście). **Odtworzone** wywołanie `shared/MOD-WEJSCIE-DOKUMENTU.md` w ŁADOWANE ZAWSZE (F-200) — jedyna zmiana routera z wydania 3.56, które nie dotarło do repozytorium (F-207). T35 dla routera: PASS.
 - 3.56 — WYDANIE NIEDOSTARCZONE (F-207): odnotowane w AUDIT-JOURNAL, AUDYT-2026-09-26 §7 (wywołanie `shared/MOD-WEJSCIE-DOKUMENTU.md`, F-200), w historii git `michaleiatrak-star/Lex-Machina` nieobecne na żadnej gałęzi (`git log --all -S`; na `main` router 3.55 od `9c4088f2` do `56a7eefc`). Zakres odtworzony w 3.57; numer 3.56 nie jest używany ponownie.
@@ -391,7 +409,7 @@
   wyłącznie od obecności treści prawnej w odpowiedzi, nie od gatunku tury.
   Dodatkowo odnotowana (nie naprawiona w tej sesji, ⬛ NIEPOTWIERDZONA —
   wymaga testu kontrolowanego) hipoteza uboczna: sekcja ADAPTER RUNTIME
-  (ścieżki semantyczne zamiast bezwzględnych `../../...`) mogła
+  (ścieżki semantyczne zamiast bezwzględnych `/mnt/skills/user/...`) mogła
   dołożyć koszt pośredniości zwiększający ryzyko pominięcia wykonania —
   patrz `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, wpis AUDYT-2026-08-25,
   sekcja 3-4 dla pełnej analizy i zastrzeżenia metodologicznego.
@@ -472,8 +490,8 @@
 
 **3.9 (2026-06-26) — naprawa [POV-D-TRIGGER] i zasady "dane z akt ≠ zweryfikowane":**
 - Root cause: model traktował KRS/NIP z umów/akt jako zweryfikowane online.
-  Skutek: KRS 0000796445 (HP sp. z o.o.) wpisany przy Human Park Global sp. z o.o.
-  (która ma KRS 0001025052) w piśmie procesowym VII P 94/25 (sesja 2026-06-26).
+  Skutek: KRS [KRS-A] ([SPÓŁKA-A] sp. z o.o.) wpisany przy [SPÓŁKA-B] sp. z o.o.
+  (która ma KRS [KRS-B]) w piśmie procesowym [SYGN-SPRAWY] (sesja 2026-06-26).
 - SELF-CHECK: blok POV-B/C/D rozbudowany o:
   (a) zasadę explicite "dane z akt ≠ zweryfikowane"
   (b) [POV-D] jako osobny krok z triggerem przy ≥2 różnych numerach KRS/NIP

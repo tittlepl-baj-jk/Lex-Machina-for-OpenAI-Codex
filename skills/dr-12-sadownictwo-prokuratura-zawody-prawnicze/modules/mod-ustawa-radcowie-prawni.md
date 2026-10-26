@@ -1,8 +1,8 @@
 # Ustawa o radcach prawnych — moduł bieżący
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity bazowy:** Dz.U. 2024 poz. 499
-**Stan obowiązujący:** tekst bazowy + późniejsze zmiany, w tym **Dz.U. 2026 poz. 731**, obowiązujący od 18.06.2026.
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity bazowy:** Dz.U. 2024 poz. 499  
+**Stan obowiązujący:** tekst bazowy + późniejsze zmiany, w tym **Dz.U. 2026 poz. 731**, obowiązujący od 18.06.2026.  
 **Źródła kanoniczne:** ELI/ISAP + Krajowa Izba Radców Prawnych dla aktów korporacyjnych.
 
 ## 1. Bramka źródłowa

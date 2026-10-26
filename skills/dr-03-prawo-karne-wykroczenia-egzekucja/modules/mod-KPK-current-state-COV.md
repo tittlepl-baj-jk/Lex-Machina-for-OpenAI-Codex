@@ -1,7 +1,7 @@
 # Kodeks postępowania karnego — current-state COV
 
-**Stan operacyjny:** 2026-08-28
-**Status:** B+ / COV
+**Stan operacyjny:** 2026-08-28  
+**Status:** B+ / COV  
 **Źródło kanoniczne:** ELI, Dz.U. 2026 poz. 490, stan prawny tekstu jednolitego 16.03.2026, z późniejszymi aktami zmieniającymi.
 
 ## Funkcja

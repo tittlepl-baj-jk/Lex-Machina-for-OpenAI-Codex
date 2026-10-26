@@ -151,3 +151,4 @@ napięć, 4 pojęcia odległości, rekomendacja weryfikacji u OSD) —
 KONKRETNE wartości liczbowe dla poszczególnych napięć MAJĄ pewien
 rozrzut między źródłami, jawnie odnotowany wyżej, nie ukryty.
 ```
+

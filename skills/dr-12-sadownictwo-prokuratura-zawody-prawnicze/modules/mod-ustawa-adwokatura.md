@@ -1,7 +1,7 @@
 # Prawo o adwokaturze — moduł bieżący
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity bazowy:** Dz.U. 2024 poz. 1564
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity bazowy:** Dz.U. 2024 poz. 1564  
 **Źródła kanoniczne:** ELI/ISAP + Naczelna Rada Adwokacka dla aktów korporacyjnych.
 
 ## 1. Bramka źródłowa

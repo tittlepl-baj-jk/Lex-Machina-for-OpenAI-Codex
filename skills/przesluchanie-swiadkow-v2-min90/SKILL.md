@@ -1,14 +1,74 @@
 ---
-name: "przesluchanie-swiadkow-v2-min90"
+name: przesluchanie-swiadkow-v2-min90
+version: "3.32"
+type: legal-skill
+domain: litigation-witness-examination
+status: production
+default_mode: text
+graphic_mode: on_request_only
+performance_profile: staged-intake-first
+compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_document_and_interactive_ui; modular Agent Skills environment"
+entrypoint: SKILL.md
 description: "Przygotowanie przesłuchania świadków: analiza akt i dowodów, cele dowodowe, sprzeczności, pytania główne i kontrolne oraz rozbudowane zestawy pytań do świadków."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "przesluchanie-swiadkow-v2-min90"
+dependencies:
+  required:
+    - shared
+    - analizator-dowodow-v3
+    - MOD-SKAN-DOWODOW-KOMPLETNY
+    - MOD-REJESTR-ZALACZNIKOW-CHECKPOINT
+    - MOD-STEP-TRACKER
+    - MOD-ATAK-NA-SWIADKA   # źródło siatki pojęć dla FUNDAMENT-A w BLOKU A
+                            # (SW-P1 relacja, SW-P3 źródło wiedzy, SW-A1 interes,
+                            # SW-A6 upływ czasu) — dodane 2026-08-23g, flaga F-122
+  optional:
+    - chronologia-sprawy-v1
+    - analiza-sadowa-v6
+    - raport-sytuacyjny-v2
+    - MOD-KONTEKST-SESJI
+    - MOD-PRIORYTETY-ASPEKTOW
+    - MOD-SELEKCJA-DOWODOW
+    - MOD-MAPA-PRZEPISOW
+validation:
+  required_gates:
+    - SD-VER-GATE-WITNESS
+    - PRAWO-HARDGATE
+    - PRIOR-TESTIMONY-GATE
+    - WITNESS-TYPE-GATE
+    - INTAKE-COMPLETENESS-GATE
+    - QUESTION-ADMISSIBILITY-GATE
+    - WITNESS-SCORING
+    - WITNESS-INTELLIGENCE
+    - FACT-EVIDENCE-MAPPING
+    - MODEL-SELECTION-GATE
+    - CROSS-EXAMINATION-GATE
+    - TEXT-FIRST-UI-GATE
+    - HARDGATE-SD-01
+    - HARDGATE-SD-02
+    - RZ-SHOW-GATE
+    - STEP-TRACKER-WITNESS
+    - PRZESLANKI-GATE
+    - FORMALNA-ZGODNOSC-GATE
+pipeline:
+  stages:
+    - PRE-W1a-SD-VER
+    - PRE-W1a.4-RZ-SHOW
+    - KROK-PRE-W1-INTELLIGENCE
+    - KROK-0-KONTEKST
+    - W1-INTAKE
+    - W1-SUPPLEMENT
+    - W2-THESES-AND-MODEL
+    - CHECKPOINT-W2
+    - W3-QUESTIONS
+    - W4-REHEARSAL
+    - W5-BINDER
+    - W6-LIVE-DIRECT
+changelog: |
+  Wersja bieżąca: 3.32 (2026-10-06): PRAWO-HARDGATE-WITNESS: sn.pl wyszukiwarka-orzeczen, link = karta
+  Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +77,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Metodologia merytoryczna, routing, hard gate’y, checklisty, schematy danych i kryteria finalizacji tego skilla pozostają bez zmian.
 
-1. `view przesluchanie-swiadkow-v2-min90/<plik>` oraz względne `view modules/...`, `view references/...`, `view assets/...` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalny katalog `..` nie jest wymagany.
+1. `view przesluchanie-swiadkow-v2-min90/<plik>` oraz względne `view modules/...`, `view references/...`, `view assets/...` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalny katalog `/mnt/skills/user` nie jest wymagany.
 2. `view shared/<plik>` oznacza odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu = fail-closed.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt osobnego skilla. Nie vendoryzuj innych skilli.
 4. `web_search` / `web_fetch` oznaczają świeże wyszukanie i odczyt źródła przez równoważną funkcję hosta; zachowaj istniejące wymogi źródeł oficjalnych i statusów weryfikacji.
@@ -336,7 +396,7 @@ WYNIK:
 > własne pismo procesowe użytkownika ORAZ transkrypt zeznań świadka strony
 > przeciwnej — oba już dostępne w aktach — wprost tę przesłankę potwierdzają.
 
-> 🔴 **ROZRÓŻNIENIE 3.18 (naprawa incydentu — sprawa XI P 27/26, pismo 7.10.2024):**
+> 🔴 **ROZRÓŻNIENIE 3.18 (naprawa incydentu — sprawa [SYGN-SPRAWY-2], pismo 7.10.2024):**
 > PRAWO-HARDGATE (weryfikacja treści/numeracji przepisu przez web_search) i
 > PRZESŁANKI-GATE (dopasowanie faktów z dokumentu do przesłanek tego przepisu)
 > to DWA NIEZALEŻNE obowiązki. Wykonanie web_search potwierdzającego treść
@@ -468,8 +528,8 @@ tabelę przypisania dokumentów i faktów do konkretnych podmiotów, np.:
 
 | Podmiot | NIP | Dokumenty/maile z tego podmiotu | Osoby podpisujące |
 |---|---|---|---|
-| Human Park sp. z o.o. | [nr] | [lista] | [imiona] |
-| Human Park Global sp. z o.o. | [nr] | [lista] | [imiona] |
+| [SPÓŁKA-A] sp. z o.o. | [nr] | [lista] | [imiona] |
+| [SPÓŁKA-B] sp. z o.o. | [nr] | [lista] | [imiona] |
 
 Aktualizuj tę tabelę przy każdym nowym dokumencie odnoszącym się do
 któregokolwiek z podmiotów. Udostępnij ją użytkownikowi, gdy:
@@ -1109,6 +1169,7 @@ przy wyraźnym żądaniu natychmiastowych pytań, system:
 
 ---
 
+<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## SELF-CHECK-PRZED-W3 — OBOWIĄZKOWE PONOWNE WCZYTANIE (dodane w audycie 3.16)
 
 > ⛔ Ta sekcja uruchamia się NA STARCIE wiadomości zawierającej W3 (pytania),
@@ -1137,7 +1198,7 @@ przy wyraźnym żądaniu natychmiastowych pytań, system:
 Wynik tego self-checku pokazujesz użytkownikowi jako krótki nagłówek
 przed właściwymi pytaniami W3 (2–4 linijki, nie rozbudowany raport) —
 np.: "Potwierdzone: tezy+chronologia (Twoja wiadomość z [opis]), świadek:
-Maria Koroleva (postanowienie sądu z 8.07.2026). Pominięte etapy: brak."
+[ŚWIADEK-K] (postanowienie sądu z 8.07.2026). Pominięte etapy: brak."
 Jeśli coś pominięto — wpisz to zamiast "brak".
 
 ---
@@ -1202,6 +1263,7 @@ wynagrodzenie i świadectwo pracy), nawet dotyczącym tych samych stron.
 
 ---
 
+<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## ETAP W3 — PYTANIA
 
 ### Cel etapu
@@ -1504,6 +1566,7 @@ Zmiana względem W2: [bez zmiany / podniesiony / obniżony + powód]
 
 ---
 
+<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## ETAP W4 — PRÓBA GENERALNA (przed rozprawą)
 
 > Aktywowany na żądanie lub automatycznie gdy użytkownik mówi
@@ -1526,6 +1589,7 @@ LISTA KONTROLNA W4:
 
 ---
 
+<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## ETAP W5 — BINDER SĄDOWY
 
 > Instrukcja do użycia NA SALI. Aktywowana na żądanie lub przy W4.
@@ -1547,6 +1611,7 @@ NAWIGACJA NA SALI:
 
 ---
 
+<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## ETAP W6 — SŁUCHANIE DIRECT I ADAPTACJA
 
 > Etap w trakcie rozprawy: przed Twoim cross świadek zeznaje na wprost.
@@ -1631,7 +1696,7 @@ Nie wolno domyślnie:
 - **traktować web_search weryfikujący treść/numerację przepisu jako zakończenie obowiązku
   PRZESŁANKI-GATE — to dwa niezależne kroki, weryfikacja treści nie zwalnia z zestawienia
   przesłanek z faktami (KROKI 3-5)** —
-  patrz ROZRÓŻNIENIE 3.18 (audyt 3.18, KRYTYCZNA — incydent XI P 27/26),
+  patrz ROZRÓŻNIENIE 3.18 (audyt 3.18, KRYTYCZNA — incydent [SYGN-SPRAWY-2]),
 - **pomijać ocenę zgodności FORMALNEJ (proceduralnej) dokumentu stanowiącego karę porządkową
   lub inną sformalizowaną czynność, czekając aż użytkownik zapyta wprost o zgodność z prawem/
   wymogami formalnymi** —

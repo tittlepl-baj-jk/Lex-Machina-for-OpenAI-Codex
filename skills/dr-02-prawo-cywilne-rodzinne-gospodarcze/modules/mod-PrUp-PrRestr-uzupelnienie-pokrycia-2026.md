@@ -10,11 +10,11 @@ source_policy: "RZĄD 1 only"
 
 ## 1. Źródła
 
-**Prawo upadłościowe:** Dz.U. 2026 poz. 913 t.j., stan prawny 10.06.2026.
+**Prawo upadłościowe:** Dz.U. 2026 poz. 913 t.j., stan prawny 10.06.2026.  
 ELI: https://eli.gov.pl/eli/DU/2026/913/ogl
 
 **Prawo restrukturyzacyjne:** Dz.U. 2026 poz. 533 t.j., stan prawny
-25.03.2026.
+25.03.2026.  
 ELI: https://eli.gov.pl/eli/DU/2026/533/ogl
 
 Przed zastosowaniem jednostki sprawdź późniejsze zmiany oraz daty wejścia

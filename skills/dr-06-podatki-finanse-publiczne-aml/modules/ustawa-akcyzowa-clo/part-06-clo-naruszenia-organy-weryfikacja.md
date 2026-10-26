@@ -162,3 +162,4 @@ Typowe ryzyka i kontrargumenty:
 - brak dokumentacji przemieszczeń;
 - ryzyko KKS;
 - przedawnienie i zabezpieczenie;
+

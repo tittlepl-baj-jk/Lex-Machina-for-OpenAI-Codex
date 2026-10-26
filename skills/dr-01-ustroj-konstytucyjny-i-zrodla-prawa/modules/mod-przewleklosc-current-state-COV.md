@@ -1,7 +1,7 @@
 # Skarga na przewlekłość postępowania — current-state COV
 
-**Stan operacyjny:** 2026-08-28
-**Status:** B+ / COV
+**Stan operacyjny:** 2026-08-28  
+**Status:** B+ / COV  
 **Źródło kanoniczne:** ELI, Dz.U. 2023 poz. 1725.
 
 ## Zakres

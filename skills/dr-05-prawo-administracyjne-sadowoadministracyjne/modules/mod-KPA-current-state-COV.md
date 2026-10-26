@@ -1,9 +1,9 @@
 # KPA — current-state COV
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity:** Dz.U. 2025 poz. 1691
-**Stan prawny tekstu jednolitego:** 2025-11-03
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity:** Dz.U. 2025 poz. 1691  
+**Stan prawny tekstu jednolitego:** 2025-11-03  
+**Źródło kanoniczne:** ELI/ISAP  
 **Status:** **B+ / COV** — aktualna struktura kodeksu jest zmapowana do istniejącej rodziny modułów KPA; brak deklaracji `FULL` artykuł-po-artykule.
 
 ## 1. Bramka źródłowa

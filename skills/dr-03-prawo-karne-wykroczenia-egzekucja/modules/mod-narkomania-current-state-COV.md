@@ -1,7 +1,7 @@
 # Ustawa o przeciwdziałaniu narkomanii — current-state COV
 
-**Stan operacyjny:** 2026-08-28
-**Status:** B+ / COV
+**Stan operacyjny:** 2026-08-28  
+**Status:** B+ / COV  
 **Baza:** Dz.U. 2023 poz. 1939 t.j. + obowiązująca od 27.08.2026 nowelizacja Dz.U. 2026 poz. 1004.
 
 ## Aktualna mapa ustawy

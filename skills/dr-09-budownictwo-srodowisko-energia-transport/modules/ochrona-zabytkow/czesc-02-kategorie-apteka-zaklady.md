@@ -157,3 +157,4 @@ reżimów, każdy z WŁASNĄ bazą/rejestrem:
   najczęstszym błędem praktycznym, prowadzącym do wstrzymania
   inwestycji na późnym etapie
 ```
+

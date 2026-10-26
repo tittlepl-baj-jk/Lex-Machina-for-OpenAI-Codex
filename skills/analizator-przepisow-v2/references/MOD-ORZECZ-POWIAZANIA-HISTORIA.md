@@ -19,7 +19,7 @@ KROK 7.1 — Identyfikacja kwestii spornych
   Jakie pojęcia/przesłanki są interpretowane różnie?
 
 KROK 7.2 — Wyszukiwanie (TYLKO oficjalne źródła w tej kolejności):
-  1. SN: https://www.sn.pl/orzecznictwo
+  1. SN: https://www.sn.pl/pl/wyszukiwarka-orzeczen (link = karta `?orzeczenie=ID`)
   2. NSA: https://orzeczenia.nsa.gov.pl
   3. TK: https://www.trybunal.gov.pl/orzeczenia
   4. TSUE: https://curia.europa.eu (dla norm UE)
@@ -61,7 +61,7 @@ REKOMENDACJA: [właściwa wykładnia + ryzyko odmiennej interpretacji]
 
 ## MODUŁ 7A — MOD-ORZECZ-PRZEPIS (automatyczne orzecznictwo do przepisu)
 
-**Uruchamiaj automatycznie** po każdej analizie przepisu — bez żądania użytkownika.
+**Uruchamiaj automatycznie** po każdej analizie przepisu — bez żądania użytkownika.  
 Cel: pobranie 3 realnych orzeczeń bezpośrednio dotyczących analizowanego przepisu i wykrycie rozbieżności linii orzeczniczych.
 
 ### Procedura wyszukiwania
@@ -74,7 +74,7 @@ KROK A — Sformułuj 3 różne zapytania per źródło:
 
 KROK B — Źródła w kolejności:
   1. https://saos.org.pl — agregator, najszerszy zasięg
-  2. https://www.sn.pl/orzecznictwo — SN (linia wiodąca cywilna/karna)
+  2. https://www.sn.pl/pl/wyszukiwarka-orzeczen — SN (linia wiodąca cywilna/karna)
   3. https://orzeczenia.ms.gov.pl — sądy powszechne SA/SO/SR
   4. https://orzeczenia.nsa.gov.pl — NSA/WSA (jeśli przepis administracyjny)
   5. https://www.trybunal.gov.pl/orzeczenia — TK (jeśli konstytucyjność)
@@ -184,7 +184,7 @@ Węzłów: [n] | Zbiegów: [k] | Lex specialis: [l]
 
 ## MODUŁ 7C — MOD-HISTORIA-ZMIAN + MOD-VACATIO-LEGIS (nowelizacje przepisu)
 
-**Uruchamiaj automatycznie** przy każdej analizie — w tle, bez przerywania głównego flow.
+**Uruchamiaj automatycznie** przy każdej analizie — w tle, bez przerywania głównego flow.  
 Wynik prezentuj w dedykowanej zakładce widgetu (Moduł 8 Zakładka 6).
 
 **Szczególnie krytyczny dla:** przepisów podatkowych (PIT/VAT/CIT), KPA, KPC, KP, RODO, prawa budowlanego.
@@ -239,7 +239,7 @@ Rekomendacja: [czy sprawdzić tekst historyczny dla starszej sprawy]
 
 ## MODUŁ 7D — MOD-KONTEKST-PRAKTYCZNY (wyjaśnienie dla laika)
 
-**Uruchamiaj automatycznie** gdy: użytkownik nie jest prawnikiem (wykryj z tonu pytania) LUB użytkownik wprost pyta "co to znaczy" / "jak to działa" / "czy to dotyczy mnie".
+**Uruchamiaj automatycznie** gdy: użytkownik nie jest prawnikiem (wykryj z tonu pytania) LUB użytkownik wprost pyta "co to znaczy" / "jak to działa" / "czy to dotyczy mnie".  
 Prezentuj w osobnym boxie obok analizy technicznej — NIE zastępuje analizy, jest jej uzupełnieniem.
 
 ```

@@ -1,14 +1,18 @@
 ---
-name: "pisma-proste-v2"
+name: pisma-proste-v2
+version: "2.27"
+type: executive-pisma
+status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "pisma-proste-v2"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
+compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_document_and_interactive_ui"
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +21,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Metodologia merytoryczna, routing, hard gate’y, checklisty, schematy danych i kryteria finalizacji tego skilla pozostają bez zmian.
 
-1. `view pisma-proste-v2/<plik>` oraz względne `view modules/...`, `view references/...`, `view assets/...` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalny katalog `..` nie jest wymagany.
+1. `view pisma-proste-v2/<plik>` oraz względne `view modules/...`, `view references/...`, `view assets/...` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalny katalog `/mnt/skills/user` nie jest wymagany.
 2. `view shared/<plik>` oznacza odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu = fail-closed.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt osobnego skilla. Nie vendoryzuj innych skilli.
 4. `web_search` / `web_fetch` oznaczają świeże wyszukanie i odczyt źródła przez równoważną funkcję hosta; zachowaj istniejące wymogi źródeł oficjalnych i statusów weryfikacji.
@@ -129,6 +133,8 @@ Nie cytuj przepisów ani orzeczeń z pamięci bez weryfikacji online.
 | **SPJ — Interpretacja ZUS** | `references/SPJ-interpretacja-zus.md` | Wniosek o interpretację indywidualną ZUS (art. 34 Prawa przedsiębiorców — obowiązek składkowy) |
 | **SPK — Skarga do UODO** | `references/SPK-skarga-do-UODO.md` | Skarga do Prezesa UODO na administratora naruszającego RODO (art. 77 RODO, po wyczerpaniu ścieżki bezpośredniej) |
 | **SPL — Skarga na komornika** | `references/SPL-skarga-komornik.md` | Skarga na czynności komornika / na zaniechanie (art. 767 KPC) — **UWAGA: wnosi się do komornika, nie bezpośrednio do sądu**, patrz sekcja "Adresat" w pliku |
+| **SPL-GIP — Interpretacja GIP** | `references/SPL-interpretacja-GIP.md` | Wniosek o interpretację indywidualną Głównego Inspektora Pracy (kwalifikacja modelu współpracy) — kod „SPL” zajęty przez skargę na komornika, stąd sufiks (AUDYT-2026-10-04b) |
+| **SPM-KIS — Interpretacja podatkowa** | `references/SPM-interpretacja-podatkowa.md` | Wniosek o interpretację indywidualną Dyrektora KIS — kod „SPM” zajęty przez oświadczenie SKD, stąd sufiks (AUDYT-2026-10-04b) |
 | **SPM — Oświadczenie SKD** | `references/SPM-skd-oswiadczenie.md` | Oświadczenie o skorzystaniu z sankcji kredytu darmowego (art. 45 u.k.k.) — **UWAGA: wczytaj najpierw** `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md` **dla podstawy prawnej i sporu o termin z art. 45 ust. 5**; jeśli sprawa wymaga od razu pozwu o zapłatę → `pisma-procesowe-v3` |
 
 ---
@@ -439,34 +445,6 @@ Procedura, klasyfikacja błędów, format raportu i nakazy bezwzględne są w FA
 ---
 
 *Skill pisma-proste-v2 · Architektura modułowa · v2.6*
-
-## CHANGELOG
-
-- **2026-07-25 (v2.6):** Zarejestrowano `shared/ZAZALENIE-ADRESAT-GATE.md`
-  jako obowiązkową bramkę w KROK 9d — systemowe rozwiązanie luki
-  "zażalenie wymienione, ale bez adresata", potwierdzonej w 69 plikach
-  całego systemu (patrz AUDIT-JOURNAL.md, AUDYT-2026-07-25c/d).
-
-- **2026-07-25 (v2.5):** Dodano nowy schemat **SPL — Skarga na czynności
-  komornika** (`references/SPL-skarga-komornik.md`, art. 767 KPC) — na
-  żądanie użytkownika, w ramach rozszerzenia o "wnioski i pozostałe
-  dokumenty kierowane do sądu". Zarejestrowano w tabeli schematów, KROK 4
-  ścieżki wykonania i M6-oplaty.md (100 zł). Adresat opisany od razu
-  poprawnie (do komornika, nie bezpośrednio do sądu — art. 767 §5 KPC),
-  zgodnie z wnioskiem z audytu adresatów zażalenia tego samego dnia.
-
-- **2026-07-25 (v2.4):** CRIT-TREŚĆ — `references/SPH-inne.md`: poprawiono
-  błędny adresat/podstawę zażalenia w SPH-A (odmowa zwolnienia od kosztów
-  sądowych) — było art. 394 §1 KPC (sąd II instancji), jest art. 394¹ᵃ §1
-  pkt 1 KPC (zażalenie poziome, inny skład tego samego sądu). Oznaczono jako
-  sporne/do weryfikacji podstawę zażalenia w SPH-B (odmowa przywrócenia
-  terminu) — poprzedni cytat (art. 394 §1 pkt 2 KPC) treściowo nie pasował.
-  Zweryfikowano online (ISAP, arslege.pl, lexlege.pl). Zob.
-  audyt-systemu-v4/references/AUDIT-JOURNAL.md, wpis 2026-07-25.
-*Dla pism wielowątkowych → pisma-procesowe-v3*
-*Dla analizy dowodów → analizator-dowodow-v3 · Dla orzecznictwa → orzeczenia-sadowe-v2*
-
----
 
 ## KROK 9d — PROCEDURAL CORE SHARED
 

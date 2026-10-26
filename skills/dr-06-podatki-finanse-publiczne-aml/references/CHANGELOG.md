@@ -1,5 +1,11 @@
 # CHANGELOG — dr-06-podatki-finanse-publiczne-aml
 
+- 3.96 (2026-10-05l, AUDYT-2026-10-05l): mod-CIT-podatek-dochodowy-prawne: linia „Hasła spraw”. Treść prawna bez zmian.
+
+- 3.95 (2026-10-04n, AUDYT-2026-10-04n): Historia zmian SKILL.md i modułów przeniesiona z plików roboczych do `references/HISTORIA-ZMIAN-PLIKOW.md` (plik historyczny, niewczytywany przez model). Treść robocza bez zmian.
+
+- 3.94 (2026-10-04b, AUDYT-2026-10-04b): **Sieroty (F-225).** `references/BAZA-AKTOW-OKOLOPODATKOWYCH.md` i `BAZA-AKTOW-OKOLOAKCYZOWYCH.md` odsyłały wyłącznie do siebie nawzajem — podpięte pod „Lokalna mapa aktów prawnych” w SKILL.md. Odwołania do `shared/AKTY-PRAWNE-MASTER.md` (usunięty w shared 3.19) przeredagowane. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04b.
+
 - 3.93 (2026-09-27e, AUDYT-2026-09-27e): claude.ai po dodaniu marketplace instalował wyłącznie 4 z 32 pluginów (shared, prawny-router-v3, analizator-dowodow-v3, przesluchanie-swiadkow-v2-min90); jedyna cecha wspólna tych 4, nieobecna w żadnym z 28 pozostałych, to klucz `dependencies` we frontmatterze SKILL.md. Dodano go (`requires: [shared]` — zgodnie ze stanem faktycznym) oraz jawny manifest pluginu (name, description = description z SKILL.md, author, repository, license) — host nie musi niczego wnioskować z SKILL.md. `version` w manifeście = `version:` z SKILL.md (pilnuje T38 w audyt-systemu-v4) — host rozpoznaje aktualizację po podbiciu wersji. Treść skilla bez zmian.
 - 3.92 (2026-09-23, AUDYT-2026-09-23c): SKILL.md: „Źródło podstawowe” — LEX/Legalis → ArsLege gdy aktu nie da się pobrać z RZĘDU 1 (awaria serwera, timeout, blokada); korekta użytkownika do warunku E-3.
 - 3.91 (2026-09-23, AUDYT-2026-09-23b): kanon E-1…E-5 (`shared/HIERARCHIA-ZRODEL.md` 1.10): instrukcje weryfikacji „w ISAP” / „isap.sejm.gov.pl →” zamienione na „w ELI (RZĄD 1)” (28 plików); ISAP pozostaje adresem dla człowieka; wpisy historyczne („zweryfikowano w ISAP …”) bez zmian.

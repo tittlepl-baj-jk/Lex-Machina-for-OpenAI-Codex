@@ -4,7 +4,7 @@
 
 Przedmiot: benchmark 52 aktów wskazanych w `F-108-lista-MS-egzamin-2026.md` w najnowszej wersji rozwojowej rozpakowanej.
 
-Tryb prawny: `prawny-router-v3` → routing [11] (weryfikacja cudzego materiału) → `analizator-przepisow-v2` + `prawo-polskie-v2` + właściwe DR.
+Tryb prawny: `prawny-router-v3` → routing [11] (weryfikacja cudzego materiału) → `analizator-przepisow-v2` + `prawo-polskie-v2` + właściwe DR.  
 Źródła prawa: ELI/ISAP dla prawa polskiego, EUR-Lex dla TUE/TFUE. Metryka Dz.U. nie zastępuje fresh/temporal gate dla konkretnej jednostki.
 
 ## Wynik pokrycia

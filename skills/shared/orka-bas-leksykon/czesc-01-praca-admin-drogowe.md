@@ -204,3 +204,4 @@ na publicznych — brak automatycznego mandatowania.
 ```
 
 ---
+

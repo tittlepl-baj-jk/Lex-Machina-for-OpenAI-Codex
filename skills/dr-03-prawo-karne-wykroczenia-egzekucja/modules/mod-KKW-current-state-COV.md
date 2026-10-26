@@ -1,7 +1,7 @@
 # Kodeks karny wykonawczy — current-state COV
 
-**Stan operacyjny:** 2026-08-28
-**Status:** B+ / COV
+**Stan operacyjny:** 2026-08-28  
+**Status:** B+ / COV  
 **Źródło kanoniczne:** ELI, Dz.U. 2025 poz. 911, stan prawny tekstu jednolitego 04.06.2025, z późniejszymi zmianami.
 
 ## Struktura current-state

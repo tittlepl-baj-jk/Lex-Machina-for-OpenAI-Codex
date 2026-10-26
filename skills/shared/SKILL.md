@@ -1,14 +1,61 @@
 ---
-name: "shared"
+name: shared
+version: "3.99.16"   # ⛔ CUDZYSŁÓW OBOWIĄZKOWY: niecytowane `3.17` YAML parsuje
+                  # jako float 3.17, a 3.17 < 3.9 — porządek wersji odwraca się
+                  # dla każdego narzędzia porównującego liczbowo. Wykryte
+                  # testem T12 (check_wersje_changelog.py), 2026-08-20z.
+type: library
+entrypoint: SKILL.md
+compatibility: "wszystkie skille prawne systemu"
 description: "Kanoniczna biblioteka Lex Machina: hardgate, walidacja, definicje, terminy i moduły wspólne. Nie odpowiada użytkownikowi samodzielnie; zasoby wczytują inne skille."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "shared"
+dependencies:
+  requires: []
+  # `shared` z definicji powinien być warstwą bazową bez zależności
+  # zwrotnych do skili nadrzędnych — patrz limitations poniżej dla
+  # ODSTĘPSTWA znanego i zweryfikowanego ręcznie 2026-07-04.
+  called_by:
+    - wszystkie 31 pozostałych skille systemu (in-degree najwyższy w systemie)
+inputs:
+  - żadne bezpośrednie — pliki wczytywane (`view`) przez inne skille w
+    trakcie ich własnych pipeline'ów
+outputs:
+  - treść modułu wczytana do kontekstu skilla wywołującego (nie generuje
+    samodzielnego outputu)
+confidence: n/a
+  # moduły proceduralne (walidacja, hardgate, śledzenie kroków) — nie
+  # zawierają samodzielnych twierdzeń merytorycznych podlegających ocenie
+  # wiarygodności; PRAWO-HARDGATE.md wymusza weryfikację online dla treści
+  # dodawanej PRZEZ skille wywołujące, nie przez shared samo
+escalation:
+  - plik kanoniczny nieznaleziony/uszkodzony → skill wywołujący MUSI
+    zatrzymać się i zgłosić błąd, nie kontynuować z pamięci
+limitations:
+  - "ZNANE ODSTĘPSTWO od zasady 'shared = warstwa bazowa bez zależności
+    zwrotnych', zweryfikowane ręcznie 2026-07-04 (FAZA 2E audyt-systemu-v4):
+    5 plików zawiera instrukcję `view` wprost do konkretnego skilla
+    nadrzędnego — MOD-METODY-BADAWCZE.md → analizator-dowodow-v3/SKILL.md;
+    PRE-W2-VERIFICATION-GATE.md i MOD-IDENTYFIKACJA-STRONY-UMOWY.md →
+    pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md;
+    MOD-MAPA-PRZEPISOW.md → analizator-przepisow-v2/SKILL.md;
+    ORZECZENIA-OUTPUT-SCHEMA.md → orzeczenia-sadowe-v2/SKILL.md;
+    raport-sytuacyjny-integracja.md → raport-sytuacyjny-v2/SKILL.md.
+    NIE scalone/wydzielone w tej sesji — pole `dependencies.requires`
+    zostawione jako [] (zgodnie z zasadą architektoniczną), ODSTĘPSTWO
+    opisane tu jawnie, żeby FAZA 2E w trybie deklarowanym go NIE zgubiła.
+    Decyzja architektoniczna (uznać jako świadomy wzorzec 'plik-most' czy
+    wydzielić poza shared/) pozostaje OTWARTA — do następnego audytu."
+  - rozmiar (189 plików — stan 2026-10-14 po usunięciu archiwum mcp-servers-examples.zip (ZIP w ZIP-ie); 190 — stan 2026-10-04b po usunięciu 7 reliktów, F-225; wcześniej 197 — stan 2026-10-01b, z .claude-plugin/plugin.json) — każda zmiana pliku kanonicznego ma
+    potencjalnie systemowy promień rażenia; edytować tylko przez
+    audyt-systemu-v4 z pełną weryfikacją CHECKLIST-DEDUP.md
+required_modules: []
+  # nie ma zastosowania — shared jest wczytywany, nie wczytuje sam siebie
+changelog: |
+  Wersja bieżąca: 3.99.16 (2026-10-06): HIERARCHIA-ZRODEL i DOSTEP-MASZYNOWY-API: ETPCz (baza MS etpcz.ms.gov.pl, stałe linki, id dokumentu); Portal Orzeczeń tylko po sygnaturze albo frazie
+  Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,13 +64,14 @@ metadata:
 
 `shared` pozostaje JEDYNYM kanonicznym SSOT. Adapter nie zmienia treści modułów prawnych, tylko sposób rozumienia operacji technicznych.
 
-1. `view shared/<plik>` oznacza świeży odczyt `<plik>` z rootu zainstalowanego skilla `shared`. Literalna ścieżka `..` nie jest wymagana. Obowiązkowego odczytu nie zastępuj pamięcią modelu.
+1. `view shared/<plik>` oznacza świeży odczyt `<plik>` z rootu zainstalowanego skilla `shared`. Literalna ścieżka `/mnt/skills/user` nie jest wymagana. Obowiązkowego odczytu nie zastępuj pamięcią modelu.
 2. Udokumentowane pliki-mosty mogą wskazywać inny osobny skill. `view <skill>/<plik>` oznacza świeży odczyt zasobu z tego skilla przez mechanizm hosta. Brak obowiązkowego zasobu = fail-closed; NIE kopiuj go do `shared`.
 3. `web_search` / `web_fetch` oznaczają świeże wyszukanie lub odczyt źródła. Jeśli host ma inną nazwę narzędzia, użyj równoważnej funkcji. PRAWO-HARDGATE, hierarchia źródeł i statusy pozostają bez zmian.
 4. `/mnt/user-data/...` oznacza rzeczywiste pliki użytkownika dostępne w hoście; wymagany ponowny odczyt jest faktycznym odczytem źródła.
 5. `show_widget`, `present_files`, `create_file`, shell/Python i podobne operacje wykonuj równoważną natywną funkcją hosta, jeśli literalna nazwa nie istnieje. Nie pomijaj bramek jakości.
 6. `tools/` to kod integracyjny portalu. `extract_api_verification_log.py` przyjmuje neutralne `events` i zachowuje zgodność z Claude legacy, generycznymi tool-call oraz Responses-style.
-7. Ze względu na twardy limit 200 plików, 42 technicznych plików przykładowych serwerów MCP jest zachowanych bezstratnie w `tools/mcp-servers/mcp-servers-examples.zip` (SHA-256 `ff4dd9ba5e8036f096c928c3047a56fad27bf22dae24d52fa1a3530339fe7692`, przebudowany 2026-09-26d, F-206 — poprzednio wpisany hash `6b16d446e...` pochodził z innej kompresji tej samej treści i nie jest odtwarzalny przy ponownym pakowaniu identycznych plików, bo ZIP nie jest deterministyczny bajt-w-bajt; zamiast porównywać hash archiwum, zweryfikowano treść wprost: `diff` każdego z 42 rozpakowanych plików przeciw blobom z historii git repozytorium — zero rozbieżności). Gdy potrzebujesz kodu przykładowego serwera, rozpakuj ten plik; moduły promptowe nie zależą od jego rozwinięcia.
+7. Serwery MCP (przykładowe, zmierzone na żywym API) leżą od 3.93 ROZPAKOWANE w `audyt-systemu-v4/mcp-servers/`;
+   plugin audytu startuje je z `.mcp.json` (`dist/lex-mcp.mjs`, jeden plik z zależnościami). Shared ich nie zawiera.
 
 **Zasada nadrzędna:** jeśli istniejąca instrukcja jest zrozumiała i wykonalna w bieżącym hoście, wykonaj ją bez konwersji. Adapter działa tylko na granicy runtime.
 
@@ -88,11 +136,15 @@ Wszystkie pliki są kanoniczne — nie istnieją stuby ani kopie w innych lokali
 | Plik | Rola |
 |------|------|
 | `tools/eli_art_extract.py` | Deterministyczny odczyt jednostki redakcyjnej z ELI po strukturze HTML (`data-id`), z pominięciem treści obwieszczenia i przypisów; pole `aktualnosc` wykrywa najnowszy t.j. dostępny tylko w PDF. Statusy FOUND/NOT_FOUND/AMBIGUOUS/OUT_OF_SCOPE. Testy: `tools/test_eli_art_extract.py` (unittest, tryb live `LEX_LIVE=1`). Dodane 2026-09-26, F-201 |
+| `tools/kontrakt_rachunek.py` | Deterministyczny rachunek i kontrole liczbowe umowy (stdlib, offline): `oblicz`, `ekspozycja` (R-EKS E1–E4; liczba bez `zrodlo` = BRAK_ZRODLA), `slownie` (kwota cyfrą ↔ słownie, polska odmiana), `odeslania` (martwe odesłania §/ust./załączniki), `cytaty` (WD-2: dosłowność cytatu). Testy: `tools/test_kontrakt_rachunek.py` (13); regresja T39. Dodane 2026-09-29 (F-215), do repozytorium dopiero 2026-10-01b (odtworzone z zapisu sesji) |
+| `tools/graf_przyczynowy.py` | Silnik `MOD-GRAF-PRZYCZYNOWY.md`: wsparcie węzłów (bramy I/LUB), ścieżki i najsłabsze ogniwa, ogniwa krytyczne, scenariusze „co jeśli”, sprzężenia (cykle), flagi art. 361 § 1/362/441 KC i art. 2 KK; MD/JSON/Mermaid; `--selftest`; parytet z widgetem chronologii — T42. Dodane 2026-10-01b |
 | `tools/adapter_krs_vat.py` | Własny adapter KRS (`api-krs.ms.gov.pl`) + Biała lista VAT (`wl-api.mf.gov.pl`), bez serwerów zewnętrznych, bez klucza (F-204). Waliduje NIP (suma kontrolna) i dopełnia numer KRS zerami; zwraca FOUND/NOT_FOUND/INVALID_INPUT/ERROR — nigdy sam nie awansuje do statusu weryfikacji prawnej. ⚠️ Schemat KRS zmierzony LIVE 2026-09-26; schemat WL NIE zmierzony ponownie w tej sesji (blokada WAF Incapsula na kanale kodu z tego środowiska — zob. nagłówek pliku), przejęty z pomiaru zapisanego w `DOSTEP-MASZYNOWY-API.md` §4. Testy: `tools/test_adapter_krs_vat.py` (22 testy, w tym 2 live `LEX_LIVE=1`) |
 | `tools/walidator_cytowan.py` | Deterministyczna bramka: sprawdza, czy każde powołanie w gotowym piśmie ma odpowiadający log web_fetch. Pełny opis: `tools/README.md`. ✅ **F-206 ZAMKNIĘTA 2026-09-26d** — przywrócony bajt-w-bajt z historii git repozytorium (usunięty z drzewa rozwojowego mergem `d3385b9`, 2026-08-27; odzyskany z równoległej migawki stabilnej sprzed jej osobnego usunięcia w `6dbe7a0`, 2026-09-08 — potwierdzona identyczność treści `diff`), usunięty wraz z 7 innymi narzędziami; zweryfikowany na fixture'ach `tools/przyklady/` (4/4 przypadki zgodne z opisem w `tools/README.md`) |
 | `tools/extract_api_verification_log.py` | Buduje `sesja.json` (log zdarzeń weryfikacji) z surowej konwersacji API; wejście dla `walidator_cytowan.py`. ✅ Przywrócony 2026-09-26d (F-206), `--self-test` PASS (2/2 zdarzenia poprawnie wydobyte) |
 | `tools/export_gate.py` | Łączy `extract_api_verification_log.py` + `walidator_cytowan.py` w jedną bramkę eksportu (exit 1 = zablokuj eksport). ✅ Przywrócony 2026-09-26d (F-206), `--self-test` PASS |
 | `tools/append_event.py` + `tools/hash_chain_verify.py` + `tools/router_event_parser.py` | Log audytowy hash-chain: zapis zdarzenia, weryfikacja integralności łańcucha, parsowanie znaczników. Referencyjne dla developera portalu (`shared/AUDIT-TRAIL-SPEC.md`). ✅ Przywrócone 2026-09-26d (F-206) — dodatkowo znalezione jako NIEOBECNE poza zakresem pierwotnego opisu F-206 w `WARN-OTWARTE.md` (ten sam commit usuwający, ta sama data). Zweryfikowane end-to-end: `append_event.py` zapisał 3-wpisowy łańcuch, `hash_chain_verify.py` potwierdził integralność, a po ręcznym spreparowaniu naruszenia (zmiana `payload` we wpisie seq=2) poprawnie wykrył pierwszy niezgodny wpis |
+| `MOD-AUDIT-BUNDLE.md` | Paczka audytowa outputu (AI Act art. 12) — składa wyniki WERYFIKACJA-SLAD, MOD-STEP-TRACKER i bramek walidacji w jeden artefakt z manifestem; deliverable dla audytora, nigdy dla sądu. Wołany przez `pisma-procesowe-v3` po ST-FINAL (tryb PRAWNIK / żądanie użytkownika) — podpięty 2026-10-04b (F-225; od 3.19 bez wywołania) |
+| `ORKA-BAS-001-125.json` | Dane maszynowe leksykonu ORKA (125 rekordów `id/haslo/modul/definicja`; 41 bez odpowiednika w `orka-bas-leksykon/*.md`) — wskazany z `ORKA-BAS-LEKSYKON.md` (2026-10-04b, F-225) |
 | `tools/test_mcp_protocol.py` + `tools/connector_health_check.py` | Klasyfikacja odpowiedzi connectora MCP (testy jednostkowe) + health-check dostępności connectorów. Referencyjne, poza LLM (`shared/MCP-INTEGRACJA.md`). ✅ Przywrócone 2026-09-26d (F-206) — jak wyżej, poza pierwotnym zakresem F-206. `test_mcp_protocol.py`: 6/6 testów PASS (`python3 -m unittest test_mcp_protocol`). `connector_health_check.py --self-test`: PASS |
 
 ## Jak korzystać

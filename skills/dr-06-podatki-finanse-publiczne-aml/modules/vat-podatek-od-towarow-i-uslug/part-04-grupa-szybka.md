@@ -268,3 +268,4 @@ szczególne Działu XIII, centralizacja JST) POZOSTAJĄ do kolejnych
 etapów — patrz CHANGELOG poniżej i MAPA-AKTOW.md.
 
 ---
+

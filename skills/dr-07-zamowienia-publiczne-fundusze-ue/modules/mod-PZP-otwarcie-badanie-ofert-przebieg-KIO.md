@@ -9,7 +9,7 @@ przed KIO [art. 531-568a] — czyli TEGO, co faktycznie dzieje się na
 sali/w systemie podczas rozpoznawania odwołania.)
 
 > ⛔ HARDGATE — zweryfikuj aktualny t.j. na ISAP przed użyciem w piśmie.
-> **RZĄD 1 / VER 2026-08-28:** Prawo zamówień publicznych, t.j. Dz.U. 2026 poz. 793 (obwieszczenie Marszałka Sejmu z 27.05.2026, stan t.j. 25.05.2026). Zakres art. 218-226 i 531-568a odczytano z urzędowego tekstu ELI.
+> **RZĄD 1 / VER 2026-08-28:** Prawo zamówień publicznych, t.j. Dz.U. 2026 poz. 793 (obwieszczenie Marszałka Sejmu z 27.05.2026, stan t.j. 25.05.2026). Zakres art. 218-226 i 531-568a odczytano z urzędowego tekstu ELI. 
 > NOWELIZACJA: art. 28 ustawy deregulacyjnej z 21.05.2025 r. zmienił m.in. art. 534, 535 i 541 PZP; zgodnie z przypisami urzędowego t.j. zmiany te obowiązują od **13.03.2026 r.**. Dla postępowań wszczętych wcześniej stosuj przepisy przejściowe nowelizacji.
 
 **Rola w systemie:** uzupełnia `mod-PZP-zamowienia-publiczne-KIO.md`

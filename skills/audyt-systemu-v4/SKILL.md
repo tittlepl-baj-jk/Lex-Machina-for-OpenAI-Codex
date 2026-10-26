@@ -1,14 +1,123 @@
 ---
-name: "audyt-systemu-v4"
+name: audyt-systemu-v4
 description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych skilli: zależności, wersje, mapy Dz.U., treść merytoryczna, propagacja zmian, deduplikacja i bramki jakości."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "audyt-systemu-v4"
+dependencies:
+  requires:
+    - shared
+version: "6.202"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+type: governance-audit
+compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
+entrypoint: SKILL.md
+modules:
+  - modules/MOD-INTERLINIE.md
+  - modules/MOD-WSTAWKI.md
+  - modules/MOD-DESCRIPTION.md
+  - modules/MOD-TRESC-MERYTORYCZNA.md
+  - modules/MOD-PROPAGACJA-NOWELIZACJI.md
+widgets:
+  - widgets/WIDGET-MENU.md
+references:
+  - references/AUDIT-JOURNAL.md
+  - references/F-113-PREFLIGHT-2026-08-26.md
+  - references/HISTORIA-ZMIAN-PLIKOW.md
+  - references/CHANGELOG.md
+  - references/F-104-lista-robocza-roczniki-starsze.md
+  - references/F-136-zakres-DzU-2022-2600.md
+  - references/F-171-pomiar-domen-2026-09-09.md
+  - references/F-152-pomiar-domen-2026-09-04.md
+  - references/PORTALE-ORZECZNICZE-API.md
+  - references/WARN-OTWARTE.md
+  - references/SPROSTOWANIE-LM-2026-08-23.md
+  - references/CHECKLIST-DEDUP.md
+  - references/mapa_dzu_2026-10-04.md
+  - references/mapa_dzu_2026-09-22.md
+  - references/mapa_dzu_2026-09-10.md
+  - references/mapa_dzu_2026-09-09.md
+  - references/mapa_dzu_2026-08-28.md
+  - references/mapa_dzu_2026-08-26.md
+  - references/mapa_dzu_2026-07-15.md
+  - references/ALIASY-NAZW-AKTOW.md
+  - references/SKRYPTY-RECZNE.md
+  - references/PROTOKOL-WYKONAWCZY-F113.md
+  - references/PLAN-TESTU-BRAMEK-F113.md
+  - references/REGRESSION-TEST-PLAN.md
+  - references/SYNC-DZU-AUTOMATYCZNY.md
+  - references/HARMONOGRAM-CRON.md
+  - references/SCHEDULED-TASK-COWORK.md
+  - references/PAMIEC-TRWALA-ROUTER.md
+  - references/FORMAT-RAPORTU-ROZNIC.md
+  - references/mapa_dzu_2026-07-04.md
+  - references/mapa_dzu_2026-07-02.md
+  - references/F-108-lista-MS-egzamin-2026.md
+  - references/F-108-verification-2026-08-28.md
+  - references/COWORK-HARMONOGRAM-NATYWNY.md
+  - references/F-104-lista-robocza-mapa-dzu.md
+  - references/raporty-pokrycia-2026-08-13/
+  - references/PLAN-POMIARU-BRAMEK-UNIWERSALNY.md
+  - references/REJESTR-BRAMEK-POMIAR.json
+  - references/REJESTR-KORPUSU-POMIAROWEGO.md
+scripts:
+  - scripts/check_wartosci_prawne.py
+  - scripts/check_oplaty_mapa.py
+  - scripts/check_utrata_tresci.py
+  - scripts/check_wydanie.py
+  - scripts/check_archiwa_repo.py
+  - scripts/check_wejscie_dokumentu.py
+  - scripts/check_eli_extract.py
+  - scripts/check_plugin_manifest.py
+  - scripts/check_kontrakt_rachunek.py
+  - scripts/check_sekrety.py
+  - scripts/check_graf_przyczynowy.py
+  - scripts/check_mapy_aktow.py
+  - scripts/test_mac_ce_litery.py
+  - scripts/napraw_tekst_dzu.py
+  - scripts/check_osiagalnosc_shared.py
+  - scripts/check_sieroty.py
+  - scripts/check_limit_plikow.py
+  - scripts/check_tabele_satelickie.py
+  - scripts/check_podmiana_aktu.py
+  - scripts/check_widmowe_pokrycie.py
+  - scripts/weryfikator_sygnatur.py
+  - scripts/test_pokrycie_orkiestratora.py
+  - scripts/test_module_registration.py
+  - scripts/test_module_count.py
+  - scripts/test_cross_map_dzu.py
+  - scripts/test_header_snapshot.py
+  - scripts/test_title_scope_match.py
+  - scripts/test_moved_to_shared.py
+  - scripts/check_wersje_changelog.py
+  - scripts/check_dlugosc_modulow.py
+  - scripts/build_ramie_kontrolne_f113.py
+  - scripts/build_ramie_kontrolne.py
+  - scripts/ocena_transkryptow_f113.py
+  - scripts/check_description.py
+  - scripts/check_sync_aktow.py
+  - scripts/run_regression_suite.py
+  - scripts/ci_check_shared.py
+  - scripts/check_rejestracja_modulow.py
+  - scripts/check_coverage_coherence.py
+  - scripts/sync_dzu_eli.py
+  - scripts/audit_tj_inventory.py
+  - scripts/audit_amendment_scope.py
+  - scripts/check_status_podstaw.py
+  - scripts/check_wyjatek_gate_eli.py
+  - scripts/check_checksums.py
+  - scripts/check_nowelizacje_po_tj.py
+  - scripts/check_frontmatter_yaml.py
+  - scripts/check_domeny_allowlist.py
+  - scripts/test_router_contract.py
+  - scripts/check_frontmatter_rejestracja.py
+  - scripts/test_f108_trade.py
+  - scripts/test_f108_consistency.py
+  - scripts/mock_eli_server_test.py
+  - scripts/bootstrap_last_sync_date.py
+  - scripts/dostarcz_skill.sh
+  - scripts/install_precommit_hook.sh
+  - scripts/README.md
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,12 +126,12 @@ metadata:
 
 Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Tryby audytu, zasady kontroli merytorycznej, map Dz.U., deduplikacji, propagacji zmian, rejestrów i bramek jakości pozostają bez zmian.
 
-1. `view audyt-systemu-v4/<plik>` oraz względne odwołania do `modules/`, `references/`, `scripts/` i `widgets/` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalna ścieżka `..` nie jest wymagana.
+1. `view audyt-systemu-v4/<plik>` oraz względne odwołania do `modules/`, `references/`, `scripts/` i `widgets/` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalna ścieżka `/mnt/skills/user` nie jest wymagana.
 2. `view shared/<plik>` oznacza świeży odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do paczki audytora. Brak obowiązkowego zasobu = fail-closed.
 3. `view <inny-skill>/<plik>` oznacza odczyt/aktywację osobnego skilla przez mechanizm hosta. Audyt może kontrolować zależności między skillami, ale nie vendoryzuje ich.
 4. `web_search` / `web_fetch` oznaczają świeże wyszukanie i odczyt źródła przez równoważną funkcję hosta. Przy audycie prawa zachowaj wymóg źródeł oficjalnych i nie traktuj pamięci modelu jako weryfikacji.
 5. `present_files`, `create_file`, `show_widget`, `visualize:read_me`, Cowork i podobne nazwy są operacjami semantycznymi. Użyj równoważnej natywnej funkcji hosta, jeśli istnieje; jeśli nie, zastosuj tekstowy/plikowy fallback bez fikcyjnego raportowania wykonania.
-6. Skrypty w `scripts/` mają wykrywać root repo względnie lub z `REPO_ROOT`/`LEX_MACHINA_ROOT`; nie zakładaj `..`. Twardy limit wydania pozostaje 200 plików na skill.
+6. Skrypty w `scripts/` mają wykrywać root repo względnie lub z `REPO_ROOT`/`LEX_MACHINA_ROOT`; nie zakładaj `/mnt/skills/user`. Twardy limit wydania pozostaje 200 plików na skill.
 7. Audyt treści i narzędzi może raportować Claude-specific lub ChatGPT-specific tokeny jako portability warnings; sama obecność legacy nazwy nie jest automatycznie błędem, jeśli adapter semantyczny zapewnia równoważne wykonanie.
 8. Nie ujawniaj prywatnego chain-of-thought jako produktu audytu. Raportuj wykryte fakty, ślady weryfikacji, testy, różnice, ryzyka i rekomendowane poprawki.
 
@@ -211,12 +320,9 @@ Celem jest ustalenie:
 
 Gdy użytkownik wywołuje audyt **bez precyzowania zakresu** (np. "przeprowadź audyt", "audytuj system"):
 
-1. Wczytaj widget:
-```
-view audyt-systemu-v4/widgets/WIDGET-MENU.md
-```
+1. Wyrenderuj menu wielokrotnego wyboru: `show_widget(path="audyt-systemu-v4/widgets/WIDGET-MENU.md")` — host czyta kod JSX z pliku; nie przepisuj go.
 
-2. Wyrenderuj menu wielokrotnego wyboru przez `show_widget` (kod JSX z WIDGET-MENU.md).
+2. Host bez `path`: `view audyt-systemu-v4/widgets/WIDGET-MENU.md` → `show_widget` z kodem JSX z pliku.
 
 3. Czekaj na wybór użytkownika. Po otrzymaniu — uruchom **tylko wskazane fazy/moduły**.
 
@@ -246,6 +352,8 @@ dołączaj do promptu wyłącznie po **zamknięciu flagi F-83**; dopóki otwarta
 pomiń i odnotuj. Wynik (utworzono / odmowa / już istniało) zapisz w
 AUDIT-JOURNAL.md jednym zdaniem.
 
+Wariant natywny (harmonogram wbudowany w Cowork, bez infrastruktury developera): `references/COWORK-HARMONOGRAM-NATYWNY.md` (do 6.146 plik bez odwołania z treści).
+
 W trybie graficznym ta sama funkcja jest **pozycją 11** menu
 (`widgets/WIDGET-MENU.md`, id `harmonogram`) i może być wybrana samodzielnie
 albo razem z pozycjami audytowymi.
@@ -267,6 +375,78 @@ Po wyborze pozycji 13 albo poleceniu „zsynchronizuj pamięć routera”:
 produkcyjnej: klasyfikator pamięci odrzuca treść sterującą zachowaniem modelu —
 zapis jest niewykonalny z założenia, a ponowienie lub przeformułowanie
 stanowiłoby obchodzenie zabezpieczenia. Wynik stały: `ZAPIS: NIEOBSŁUGIWANE W HOŚCIE`.
+
+## FAZA 0E — INSTALACJA SERWERÓW MCP (POZYCJA 14; wybór serwerów i klucz CEIDG od 6.152)
+
+Po wyborze pozycji 14 menu („Instalacja serwerów MCP”, plakietka 🖥️ *działa w Claude Desktop*)
+albo poleceniu „zainstaluj serwery MCP”. Narzędzie: `mcp-servers/instaluj_serwery_mcp.py` (ten skill).
+Przebieg ma **trzy tury**: (1) lista wyboru → (2) instalacja wybranych + prośba o klucz CEIDG, jeśli
+wybrano CEIDG → (3) sam klucz w kolejnej wiadomości → uzupełnienie. Tura 3 jest opcjonalna.
+
+⛔ **Działa w Claude Desktop.** claude.ai w przeglądarce nie uruchamia serwerów lokalnych — tam
+wynikiem jest plik rozszerzenia do zainstalowania w Desktopie. Nie obiecuj działania w przeglądarce.
+
+**0. LISTA WYBORU (tura 1) — zanim cokolwiek zbudujesz.** Jedynym źródłem listy jest
+`python mcp-servers/instaluj_serwery_mcp.py --lista` (stan 6.202: 16 serwerów w 3 grupach, numeracja
+stała); nie przepisuj jej z pamięci. Zapytaj jednym zdaniem, które serwery zainstalować:
+   - host z przyciskami wyboru (np. `ask_user_input_v0`, limit 3 pytania × 4 opcje): **jedno pytanie
+     multi_select na poziomie GRUP** z `--lista` — „Akty prawne i orzecznictwo”, „Rejestry podmiotów
+     (CEIDG wymaga klucza)”, „Podatki, finanse, dane osobowe”, „Wybiorę numerami”. Pojedynczych serwerów
+     nie rozpisuj na przyciski: grupa orzecznicza ma 9 pozycji, więcej niż mieści pytanie (korekta 6.202 —
+     dawny opis „trzy pytania = trzy grupy, ≤4 opcje” był niewykonalny od dodania sn/sp/tk/kio/etpcz).
+     „Wybiorę numerami” → pokaż wynik `--lista` i poproś o numery;
+   - host bez przycisków: pokaż wynik `--lista` i poproś o odpowiedź numerami, nazwami albo „wszystkie”;
+   - użytkownik od razu napisał „wszystkie” / wymienił serwery → pomiń pytanie.
+   **Przy CEIDG zawsze** (także w pytaniu z przyciskami — w zdaniu wprowadzającym) podaj link do
+   klucza: **https://dane.biznes.gov.pl/pl/portal/034872** (Hurtownia danych CEIDG: „wypełnij wniosek
+   o dostęp i zarejestruj się”, logowanie Profilem Zaufanym; token JWT = klucz API).
+   Po wysłaniu pytania zakończ turę.
+
+1. **Ścieżka pomiarem, nie domysłem (tura 2).** `python mcp-servers/instaluj_serwery_mcp.py --diagnoza`.
+   `WYBÓR` = numery/nazwy z tury 1 (argument `--serwery` przyjmuje jedne i drugie).
+   - **kod 0 — „ŚCIEŻKA: --scal-desktop”** (komputer z Claude Desktop: Claude Code, terminal lokalny).
+     Jednym zdaniem uprzedź, że skrypt dopisze wybrane serwery `lex-*` do `claude_desktop_config.json`
+     i zrobi kopię `.kopia-przed-lex`; następnie `… --scal-desktop --serwery WYBÓR --bez-pytan`.
+     Przekaż wynik dosłownie (✅/⛔, ścieżka kopii); poproś o restart Claude Desktop.
+   - **kod 3 — „ŚCIEŻKA: --mcpb”** (piaskownica: claude.ai, czat Desktop, Cowork):
+     `… --mcpb <katalog wyjściowy hosta> --serwery WYBÓR` → `lex-machina.mcpb` tylko z wybranymi
+     serwerami (manifest wymienia wyłącznie ich narzędzia); udostępnij plik (`present_files`).
+     Instrukcja: Claude Desktop → Ustawienia → Rozszerzenia → zainstaluj z pliku.
+     ⛔ Przy kodzie 3 NIGDY nie uruchamiaj `--scal-desktop` i nie raportuj „zainstalowano”.
+   - **Bez wykonania kodu:** podaj polecenie do uruchomienia u siebie
+     (`python <katalog skilla>/mcp-servers/instaluj_serwery_mcp.py --scal-desktop --serwery WYBÓR`)
+     — bez fikcyjnego raportu wykonania (adapter hosta, zasada 5).
+   - **Wybrano CEIDG, a klucza jeszcze nie ma** → na końcu odpowiedzi DOKŁADNIE ta treść w sensie:
+     „Klucz CEIDG uzyskasz tu: https://dane.biznes.gov.pl/pl/portal/034872. Gdy go dostaniesz, **wklej
+     w kolejnej wiadomości sam klucz** — sprawdzę go i uzupełnię instalację o CEIDG.” (Na ścieżce
+     `.mcpb` dodaj: albo wpisz go sam w polu „Klucz API CEIDG” rozszerzenia.) Bez klucza serwer
+     CEIDG jest nieaktywny — pozostałe działają normalnie.
+
+2. **KLUCZ W KOLEJNEJ WIADOMOŚCI (tura 3).** Wyzwalacz: wiadomość, której treścią jest (prawie)
+   wyłącznie token JWT (`eyJ….eyJ….…`), w rozmowie, w której trwa FAZA 0E albo padła prośba z pkt 1.
+   ⛔ Token to dane osobowe — ładunek (base64, nie szyfrowanie) zawiera PESEL, imię i nazwisko:
+   - NIE powtarzaj tokenu ani jego fragmentów w odpowiedzi, NIE dekoduj na głos PESEL-u, NIE zapisuj
+     go w pamięci rozmów ani w plikach skilla; w myśleniu nie przepisuj go ponad potrzebę polecenia;
+   - zapisz go do pliku POZA katalogiem skilla z uprawnieniami 600 (piaskownica: plik roboczy hosta,
+     np. `~/.ceidg_token`; komputer użytkownika: `~/.lex-machina/ceidg.token`);
+   - `… --ceidg-test --ceidg-klucz-plik PLIK` (jedno żądanie; 204/200 = działa, 401 = zły lub wygasły
+     → podaj link ponownie i poproś o nowy klucz; 429 → poproś o ponowienie za kilka minut, nie ponawiaj sam);
+   - po teście 204/200:
+     • kod 0 → `… --scal-desktop --serwery ceidg --ceidg-klucz-plik PLIK` (uzupełnia istniejącą
+       instalację wyłącznie o CEIDG; konfiguracja z tokenem ląduje w `~/.lex-machina/`, nie w repo);
+     • kod 3 → `… --mcpb <katalog wyjściowy> --serwery WYBÓR --ceidg-klucz-plik PLIK` →
+       **`lex-machina-osobisty.mcpb`** z kluczem wpisanym na stałe (CEIDG dołączany automatycznie).
+       Powiedz wprost: przed instalacją odinstaluj wcześniejsze „Lex Machina”; plik jest OSOBISTY
+       (zawiera token) — nie udostępniać, nie wrzucać do repozytorium;
+     • w piaskownicy usuń plik z tokenem po zbudowaniu rozszerzenia;
+   - przypomnij jednym zdaniem, że token pozostaje w historii tej rozmowy (decyzja użytkownika, czy ją usunąć).
+   Brak wybranego wcześniej zestawu (tura 3 bez tur 1–2) → przyjmij „wszystkie”.
+
+3. **Kontrola po instalacji** (nowa rozmowa w Claude Desktop): narzędzia `lex-*` widoczne; wywołanie
+   `nbp_kurs_waluty` dla EUR (jeśli wybrany) zwraca FOUND; `ceidg_szukaj_firmy` dla NIP spółki
+   → NOT_FOUND z odesłaniem do KRS (dowód, że klucz działa). `cbosa_sprawdz_sygnature` „III OSK 1959/22”
+   → FOUND zamyka **F-213** (z sandboxa Claude CBOSA jest nieosiągalna).
+4. Zapisz w AUDIT-JOURNAL.md jednym zdaniem: ścieżka, wybrane serwery, CEIDG tak/nie — **bez tokenu**.
 
 ---
 
@@ -771,6 +951,19 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
    > (plik wynikowy). Żadna z nich nie może być ścieżką założoną dla jednego
    > hosta.
    >
+   > ⛔ **`SKILL_SOURCE` = repozytorium (`main`), NIGDY kopia zainstalowana
+   > w hoście (F-221/F-223, od 6.158).** claude.ai przy imporcie z marketplace
+   > serializuje frontmatter `SKILL.md` ponownie: usuwa komentarze YAML, zdejmuje
+   > wcięcia list, zamienia skalary blokowe na ciągi z literalnym `\n`. Pozostałe
+   > pliki są bajtowo zgodne z `main`. Wydanie 6.157 zbudowane z takiej kopii
+   > straciło 181 linii frontmatteru audytu i podniosło T22 na `main` z 6 do 113
+   > rozjazdów. Gdy repozytorium nie jest dostępne, a kopia zainstalowana tak —
+   > pobierz `SKILL.md` z `main` (raw GitHub) i nanieś zmiany na niego.
+   > `dostarcz_skill.sh` odmawia spakowania skilla, który nie przechodzi T22.
+   > Audyt prowadzony NA kopii zainstalowanej: T21 i T22 przełączają się same
+   > w tryb kopii (układ `plugin:skill`); `SKILL.md` weryfikuje wtedy wyłącznie
+   > T21 z `--repo-ref <katalog skilli repozytorium>` (od 6.159).
+   >
    > ```bash
    > # 1. Stan wejściowy
    > find "$SKILL_SOURCE" -type f | sort > before.files
@@ -795,6 +988,15 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
    > zakaz pakietu zbiorczego i zakaz dostarczania pojedynczego `SKILL.md`.
    > Sposób udostępnienia (`present_files`, instalacja skilla lub równoważna
    > funkcja hosta) nie zmienia wymogu kompletności.
+   >
+   > ⛔ **Pliki kanału pluginów NIE wchodzą do paczki skilla (F-230, od 6.187).**
+   > `.claude-plugin/` i `.mcp.json` w korzeniu skilla służą wyłącznie instalacji
+   > z marketplace (repozytorium, T38); claude.ai odrzuca wgrywany skill z
+   > manifestem pluginu („Umiejętność nie może zawierać manifestu wtyczki”).
+   > Kompletny skill do wgrania = wszystkie pliki skilla bez tych dwóch pozycji;
+   > `CHECKSUMS.sha256` ich nie wymienia (T21 i tak pomija pliki ukryte).
+   > `dostarcz_skill.sh`, `repack_development_archives.py` i T34 liczą pliki
+   > przed/po bez nich; T34 i weryfikator paczek zgłaszają plik pluginu w ZIP-ie.
 8. ⛔ **ZASADA WERYFIKACJI NUMERU NIEZALEŻNIE OD NAZWY (dodana 2026-07-02s,
    na wyraźny nakaz użytkownika) — "jeśli nazwy różnią się choć trochę,
    sprawdzaj w ISAP" (od 6.125 czytaj: w RZĘDZIE 1 — najpierw ELI).**
@@ -816,6 +1018,12 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
    sip.lex.pl, gofin.pl) tylko pomocniczo, gdy aktu nie da się pobrać z RZĘDU 1.
    Dostarczanie wyłącznie zmodyfikowanego pliku bez reszty struktury grozi nieodwracalną
    utratą danych przy wgraniu (nadpisanie katalogu bez pozostałych plików).
+
+   ⛔ **Limit i relikty (od 6.153):** skill ma mieć < 200 plików (T41). Instalację wydania
+   wykonuje się przez ZASTĄPIENIE katalogu skilla w całości, nie nałożenie paczki na stary katalog —
+   nałożenie wskrzesza pliki usunięte w poprzednich wydaniach (zmierzone: 6 plików z 6.146 i 30 z 6.149
+   w jednej instalacji; AUDYT-2026-09-29c). Plik zgłoszony przez T21 jako „BRAK WPISU” najpierw
+   sprawdź w CHANGELOG — dopisanie mu sumy legalizuje relikt.
 
    **Reguła:** po każdej naprawie → `find <skill>/ -not -path "*/archive/*"` →
    skopiuj WSZYSTKIE pliki do `/home/claude/<skill>/` z zachowaniem podfolderów →
@@ -914,7 +1122,8 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
     użytkownika) — moduł przekraczający 1000 linii MUSI zostać
     podzielony wg rozdziałów aktu, który opisuje.**
 
-    **Kiedy sprawdzać:** (a) po KAŻDYM utworzeniu nowego modułu — `wc -l`
+    **Kiedy sprawdzać:** (a) po KAŻDYM utworzeniu nowego modułu (budowa wg
+    `shared/MOD-GENERATOR-AKTU.md` G-1…G-8) — `wc -l`
     na plik zaraz po `create_file`, PRZED rejestracją w SKILL.md/mapie/
     ROUTING-MAP; (b) po KAŻDYM rozbudowaniu istniejącego modułu (kolejna
     sesja FAZA 3E, dopisanie nowego rozdziału/artykułów) — sprawdzić
@@ -1052,6 +1261,15 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
 > plików aktualizuj OBA miejsca — YAML i to drzewo** (rozjazd jednego z drugim
 > to ten sam wzorzec luki, który wykrywa `check_rejestracja_modulow.py`).
 
+> ⚡ **2026-09-27m:** +`.mcp.json` (serwery MCP pluginu) i +`mcp-servers/` (74 pliki: źródła 9 serwerów z CBOSA,
+> `dist/lex-mcp.mjs`, manifest rozszerzenia MCPB, instalator, skrypt budowy, README) — łącznie **192 pliki** (6.144: +`mcp-servers/LICENSE`). Drzewo niżej nie
+> rozpisuje `mcp-servers/` — opis w `mcp-servers/README.md`. Licznik w pierwszej linii drzewa jest
+> historyczny (stan 2026-09-09b).
+> ⚡ **2026-10-04e:** +`scripts/check_mapy_aktow.py` (T45) — **189 plików**.
+> ⚡ **2026-10-04d:** +`scripts/check_osiagalnosc_shared.py` (T44) — **188 plików**.
+> ⚡ **2026-10-04b:** usunięte 40 reliktów (30 `mcp-servers/*-example/*`, 2 `.pyc`, 6 `references/` z 6.146, raporty pokrycia KPK/KRO), dodany `scripts/check_sieroty.py` (T43) — **187 plików**.
+> ⚡ **2026-09-27s:** `mcp-servers/` scalony — wspólne `package.json`/`package-lock.json` i jeden `test_protokol.mjs` zamiast 10 kopii; 11 serwerów (+`wl-example`). Liczba plików skilla: `find . -type f | wc -l` (limit wydania 200).
+
 ```
 audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b; licznik sprawdzony
 │                                                  `find . -type f`, bez __pycache__. ⚡ Drzewo podawało
@@ -1069,7 +1287,7 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 │   ├── MOD-TRESC-MERYTORYCZNA.md               ← FAZA 3E, treść modułów DR po zmianie przepisu
 │   └── MOD-PROPAGACJA-NOWELIZACJI.md           ← propagacja nowelizacji przez CAŁY system
 ├── widgets/
-│   └── WIDGET-MENU.md                          ← menu interaktywne (FAZA 0B)
+│   └── WIDGET-MENU.md                          ← menu interaktywne (FAZA 0B; 14 pozycji, poz. 14 → FAZA 0E)
 ├── scripts/                                    ← 47 plików (stan 2026-09-27e): testy T1-T4, T8, T9, T11-T36, T38,
 │   │                                             orkiestrator, ci_check_shared (T6/T7),
 │   │                                             check_rejestracja_modulow, sync ELI (3 pliki),
@@ -1093,33 +1311,16 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
     ├── F-108-verification-2026-08-28.md         ← raport źródłowy re-audytu F-108
     ├── F-104-lista-robocza-mapa-dzu.md         ← lista robocza F-104, rocznik 2026
     ├── F-104-lista-robocza-roczniki-starsze.md ← lista robocza F-104, roczniki 2013-2025 (F-124)
-    ├── mapa_dzu_2026-09-22.md                  ← mapa Dz.U. AKTUALNA (F-193)
+    ├── mapa_dzu_2026-10-04.md                  ← mapa Dz.U. AKTUALNA (AUDYT-2026-10-04, 2026/1161)
+    ├── mapa_dzu_2026-09-22.md                  ← generacja poprzednia (F-193)
     ├── mapa_dzu_2026-09-10.md                  ← generacja poprzednia (F-148a)
     ├── mapa_dzu_2026-09-09.md                  ← generacja poprzednia (F-172)
     ├── mapa_dzu_2026-08-28.md                  ← POPRZEDNIA generacja
     ├── mapa_dzu_2026-08-26.md                  ← POPRZEDNIA generacja
-    ├── mapa_dzu_2026-07-15 / 07-04 / 07-02 / 06-14.md  ← POPRZEDNIE generacje, cytowane w dzienniku
+    ├── mapa_dzu_2026-07-15 / 07-04 / 07-02.md  ← POPRZEDNIE generacje, cytowane w dzienniku (06-14 usunięta w 6.146)
     └── raporty-pokrycia-2026-08-13/            ← 12 raportów + indeks = 13 plików
 ```
 
 ---
 
-*Wersja: 6.139 | Ostatnia aktualizacja: 2026-09-27i (siedem konektorów MCP wydanych łącznie: +mcp-uodo, +mcp-eurlex, +mcp-nbp; przegląd wszystkich 7 przykładów w shared/tools/mcp-servers wobec żywych API — trzy odpowiadały błędem, w tym ceidg 404/401 i eurlex 406; ⭐ KIO rozstrzygnięte: 22 168 orzeczeń w SAOS, osobny konektor zbędny; ⛔ dwie wady wykryte pomiarem mimo SELF-TEST OK; F-158b potwierdzona jako otwarta. Wcześniej 2026-09-27h: 2026-09-27h (cztery własne konektory MCP zbudowane i zmierzone na żywym API — mcp-isap-eli, mcp-saos, mcp-krs, mcp-wl-vat, każdy jako osobny plugin gotowy do instalacji; przegląd 59 repozytoriów matematicsolutions z decyzją o własnym kodzie zamiast forku; ⛔ dwa błędy we własnym kodzie wykryte przed wydaniem mimo przechodzącego self-testu; ⭐ biała lista VAT odpowiada 200 wbrew zapisom F-157b/F-204; F-8 zawężona do hostingu HTTPS, F-94 rozstrzygnięta faktycznie. Wcześniej 2026-09-27g: 2026-09-27g (⛔ korekta własnego błędu: F-208 opierała się na niezmierzonym wniosku oceniającego — pomiar ELI wykazał, że wszystkie kwestionowane pozycje Dz.U. są prawdziwe; flaga przeformułowana na niekompletność list nowelizacji [KKS 2026: ELI podaje cztery, przebiegi podały trzy i jedną]. F-8 zmierzona realnym protokołem MCP 2024-11-05 na mcp-isap 1.3.0. ⛔ Naprawione wykrywanie MCP w shared 3.87 — KROK 1 szukał nazw, których nigdy nie było w pliku, do którego odsyłał, więc MCP-FIRST nie włączyłby się nigdy. Wcześniej 2026-09-27f: 2026-09-27f (mechanizm uniwersalny pomiaru bramek: rejestr bramek jako dane + jedna implementacja buildera + kontrola resztkowa nazw krótkich [wada, przez którą ramię A zachowywało bramkę — dotyczy też B1–B5] + plan pomiaru i rejestr korpusu bez treści; pilot T1 na PL-04/PL-06: Δ=+2,0 pkt na korzyść bramek, ocena O-2, n=2/ramię — F-167 NIE zamknięta, brak oceny O-1 i konieczna decyzja o zmianie kryterium, bo K-02 okazał się skażony przez CN-2, a K-01/02/06 przez MIEDZYNARODOWE-GATES; nowe F-208 konfabulacja pozycji Dz.U. i F-209 luki pokrycia; kontrola repo/marketplace: 32/32 spójne, validate PASS, drzewo stabilne bez manifestów i 5–9 wydań wstecz; wcześniej 2026-09-27e: 2026-09-27e (import z marketplace w claude.ai: 4 z 32 pluginów; wszystkie 32 skille dostały `.claude-plugin/plugin.json`, 28 — `dependencies.requires: [shared]` we frontmatterze; treść bez zmian; nowy test T38 — plugin.json ↔ SKILL.md ↔ marketplace, BLOKER); wcześniej 2026-09-27d (WARN-CLOSE: F-207 — wywołanie WD odtworzone w 7 skillach z utraconego wydania AUDYT-2026-09-26, nowe numery; T35 PASS, T12 czysty; WARN-OTWARTE 22→21); wcześniej 2026-09-27c (RESOLVER-SKILLI: `shared` 3.85 — UNIVERSAL-RUNTIME-ADAPTER §1A, adresy logiczne rozwiązywane do faktycznej kopii przy instalacji z marketplace; router 3.57 — RESOLVER w PATH-SELFTEST, `requires` 31, odtworzone wywołanie WD z niedoręczonego 3.56; nowa flaga F-207 — wydanie AUDYT-2026-09-26 utracone w 7 skillach; WARN-OTWARTE 21→22); wcześniej 2026-09-27b (WARN-CLOSE: F-189 zamknięta — mechanizm nadpisań ustalony jako wiele równoległych sesji/urządzeń pushujących bez pull/rebase, potwierdzone wprost przez użytkownika, powiązane z F-197; F-167 pozostaje otwarta, zablokowana — materiał kazusów testowych K-0X nie istnieje w repozytorium, użytkownik zapytany wybrał zostawić otwartą; WARN-OTWARTE 22→21; wcześniej tego samego dnia 2026-09-27 (WARN-CLOSE: F-205 — FAZA 3E, 3/3 jednostek U-14 zweryfikowane fresh RZĄD 1: AI Act art. 25/art. 6 ust. 3/art. 13 ust. 3 dodane od zera w dr-11 (+ naprawiona błędna numeracja zał. III, brakujący pkt 1 Biometria i błędny pkt 8 „urządzenia medyczne"); nowa sekcja G.1D w analizator-umow-v1 (umowa ramowa zlecenia, konstrukcja oferta-przyjęcie, test realności, + art. 22 §1² KP dotąd niecytowany); art. 52 PrAut (IP-6) w mod-J9, poprzednio nieodczytany; odesłanie w dr-04. Wersje: dr-11 3.18→3.19, analizator-umow-v1 1.41→1.42, dr-04 3.40→3.41; WARN-OTWARTE 23→22; wcześniej 2026-09-26d (WARN-CLOSE: F-206 — 8 narzędzi `shared/tools/*.py` przywrócone bajt-w-bajt z historii git prawdziwego repozytorium użytkownika (pierwszy raz w tej serii sesji z dostępem do pełnej historii, nie tylko zamontowanej kopii bez `.git`); poprawiony błędny commit-hash odziedziczony przez samą flagę (`ec3f530b`→ w rzeczywistości `d3385b9`/`6dbe7a0`); znalezione 5 dodatkowych brakujących narzędzi poza pierwotnym opisem flagi; wszystkie zweryfikowane funkcjonalnie, nie tylko obecnością bajtów; `shared` 3.83→3.84 (178→192 plików); dodatkowo poza zakresem F-: naprawiony `.claude-plugin/marketplace.json` (błędne ścieżki source), zweryfikowany end-to-end na klonie repo; wcześniej tego samego dnia 2026-09-26c (WARN-CLOSE: F-203(a) — korpus regresyjny `analizator-umow-v1/benchmark/posiane-wady/` (5 umów pisane od zera, manifest złotego standardu 30 wad, instrukcja sędziego z metryką WD-1), zaadaptowany z atrybucją Apache 2.0 z apiotrowski-afk/commercial-legal-pl (treść umów/manifestu własna); wpięte jako T37 w REGRESSION-TEST-PLAN.md; analizator-umow-v1 1.40→1.41; WARN-OTWARTE 25→24; wcześniej 2026-09-26b: F-204 — adapter_krs_vat.py zbudowany i zweryfikowany live dla KRS, WL zablokowana WAF-em z tego środowiska — objaw zapisany; F-198 zamknięta wariantem adnotacji; marketplace.json dostarczony osobno; wcześniej 2026-09-26: T34–T36, F-196/F-199–F-202 zamknięte, F-206 otwarta; wcześniej 2026-09-23: przegląd rejestru żywego wg ZASADY 10: 25 bloków flag zamkniętych przeniesionych z WARN-OTWARTE.md do AUDIT-JOURNAL.md, wpis AUDYT-2026-09-23; pięć usterek samego rejestru zapisanych, w tym równoległe statusy O-5/O-6/O-7 i duplikat F-156; praca na drzewie z repozytorium GitHub; F-195 ZAMKNIĘTA, F-194 zawężona do CBOSA; wcześniej 2026-09-22c: F-195 — Ordynacja: sześć nowelizacji po t.j., trzy dotąd nieśledzone; wcześniej 2026-09-22b: F-195 — przegląd MONITORING przez art. końcowe: 8 wierszy zamkniętych, podmiana aktu 2025/1390 usunięta; F-194 częściowo — Zasada 2B w orzeczenia-sadowe-v2; wcześniej 2026-09-22: F-193 — L4: Dz.U. 2026 poz. 26 w MONITORING, nowa generacja mapy; F-194 — NSA I OSK 590/26 jako 🟨; wcześniej 2026-09-17u: ⭐⭐ F-135 zamknięta — Cellar; wcześniej 2026-09-17t: F-113 — ramię kontrolne; wcześniej 2026-09-17s: pomiar kanałów: SAOS wrócił; wcześniej 2026-09-17r: T33 — kontrola po wydaniu; wcześniej 2026-09-17q: ⭐ EUR-Lex odblokowany, RODO; wcześniej 2026-09-17p: domknięcie pozycji 17o; niewyjaśniona zmiana kopii roboczej; wcześniej 2026-09-17o: F-135 — prawo pracy, ustawy szczególne; wcześniej 2026-09-17n: F-135 — sprawy rodzinne; wcześniej 2026-09-16m: F-135 — KPA/PPSA; wcześniej 2026-09-16l: F-135 — u.o.d.o.; wcześniej 2026-09-16k: F-135 — KSC/NIS2; wcześniej 2026-09-16j: F-135 — PZP; wcześniej 2026-09-16i: T15 — t.j. ogłoszony w dniu audytu; wcześniej 2026-09-16h: F-135 — postępowanie spadkowe; wcześniej 2026-09-16g: F-135 — terminy KKS; wcześniej 2026-09-16f: F-135 — terminy KC; wcześniej 2026-09-16e: T32, T27 ZASTĄPIONY_TJ — O-11 zamknięta; wcześniej 2026-09-16d: T31 — podmiany aktu, O-11(d); 2026-09-16c: T30 — utrata treści, F-190 zamknięta; 2026-09-16b: T5 skrypt kandydatów, F-190, F-OP-2026-09 zamknięta; wcześniej 2026-09-16: F-189 — regresje dyskowe w 10 skillach, T12/T22/T28/T29. Poprzednio: 2026-09-14 (CBOSA snapshot/retrieval: host post-check, exact-match, provenance≠status; 10/10 prób metryka+sentencja. Poprzednio: 2026-09-14 (CBOSA: direct adapter spięty z RZĄD 2A/shared; F-183a zawężona do live-probe środowiska docelowego; 22/22 regresje adaptera. Poprzednio: 2026-09-13b (weryfikacja luk PPWR/EUDR: polska ustawa opakowaniowa NIE dostosowana do PPWR, który stosuje się od 12.08.2026; trzy luki, trzy różne wyniki, każdy zapisany z zakresem. Poprzednio: 2026-09-13 (PPWR i EUDR — dwa rozporządzenia UE bezpośrednio stosowane, nieobecne w systemie; EUDR jako podręcznikowy przypadek O-12: ten sam CELEX, ten sam status, data stosowania przesunięta o dwa lata. Poprzednio: 2026-09-12r (T13 — ta sama ślepa plamka drugi raz: satelity z podziału 12q wypadły poza zakres testu; zakres naprawiony rekurencyjnie + dodany selftest 5/5, którego T13 nie miał od powstania. Poprzednio: 2026-09-12q (podział TABELE-OPLAT na rdzeń 159 linii i siedem satelitów; nowy test T29 jako WARUNEK dopuszczalności podziału. Poprzednio: 2026-09-12p (T13 miał ślepą plamkę — mierzył tylko modules/mod-*.md, więc shared/TABELE-OPLAT.md urósł do 1472 linii poza zasięgiem testu; nowa kategoria raportowana + spisy treści zamiast podziału. Poprzednio: 2026-09-12o (KC — art. 118 zd. 2 i trzy pułapki art. 442¹; roszczenie posesoryjne WYGASA, nie przedawnia się. Poprzednio: 2026-09-12n (KP — granice dla pracodawcy z art. 52 § 2 i 109 § 1 mieszane z terminami pracownika; milcząca zgoda z art. 112 § 1 zd. 3. Poprzednio: 2026-09-12m (KSH — cztery reżimy zaskarżania uchwał zamiast jednego; RODZINA TERMINY ZAMKNIĘTA co do reżimów: 11 kodeksów, terminy.md 88 → 489 linii. Poprzednio: 2026-09-12l (upadłość — zły adresat zgłoszenia i zły skutek spóźnienia; trzecia kotwica wartości: przeciętne wynagrodzenie w sektorze przedsiębiorstw. Poprzednio: 2026-09-12k (KRO — termin prekluzyjny dziecka zawyżony trzykrotnie; wszystkie terminy biegną od dowiedzenia się, nie od urodzenia. Poprzednio: 2026-09-12j (KKW — moduł na 772 linie bez jednego terminu; karencja jako osobna konstrukcja od terminu zawitego; otwarta flaga F-OP-2026-09 dla pięciu nowelizacji Ordynacji w kolejce. Poprzednio: 2026-09-12i (Ordynacja podatkowa — pięć nowelizacji ogłoszonych po t.j., trzy wchodzą w ciągu trzech tygodni; twierdzenie o uchyleniu art. 70 § 6 pkt 1 niepotwierdzone. Poprzednio: 2026-09-12h (UPEA — termin zarzutu „7 dni od TW" nie istnieje; katalog podstaw sprzed nowelizacji; pierwszy udokumentowany przypadek, w którym RZĄD 2B potwierdził nieprawdę. Poprzednio: 2026-09-12g (terminy KPA i PPSA — dwa reżimy miały po jednym wierszu; obsadzone z odczytu treści. Poprzednio: 2026-09-12f (O-12 — wdrożony T28: kontrola wartości i cytatów, nie aktów; pierwszy przebieg znalazł 8 usterek, których ręczny przegląd nie znalazł; otwarta MON-4. Poprzednio: 2026-09-12e (O-11 ZAMKNIĘTA — trzecia rodzina wartości: odsetki, składki, skala PIT; doktryna „formuła zamiast procentu"; otwarta O-12: kontrola aktualności aktu nie jest kontrolą aktualności wartości. Poprzednio: 2026-09-12d (O-11 — rodzina TERMINY: uchylony art. 503 KPC w pliku kanonicznym, termin zarzutów od nakazu to MIESIĄC z art. 480² § 2 pkt 3, szóste wystąpienie nieistniejącej jednostki „art. 328¹ KPC". Poprzednio: 2026-09-12c (O-11 — domknięcie rodzin opłat poza KSCU: komornicze, skarbowe, notarialne, wieczystoksięgowe, KIO, koszty procesu karnego; wykryta nowa klasa ryzyka — wartość zmieniona przez rozporządzenie UCHYLAJĄCE poprzednie, poza zasięgiem KROK 2C. Poprzednio: 2026-09-12 (O-11 — pomiar rodziny „opłaty sądowe": 4 tabele satelickie naprawione, TABELE-OPLAT 1.5 z rozwodem, pracą, sprawami karnymi, wpisem WSA, zwrotem opłaty z art. 79 i wyłączeniem zwolnień z art. 104a; nowy rejestr tabel satelickich. Poprzednio: 2026-09-10x (O-11 — POWIĄZANIE tabeli opłat z systemem. Dotąd `TABELE-OPLAT` znały tylko dwa moduły; teraz: `required_modules` routera, warstwa odroczona PROFIL-LEKKI z wyzwalaczem „zamierzasz podać kwotę", nowa pozycja **KWOTA-GATE** w SELF-CHECK (trzy pytania przy każdej kwocie) oraz cztery dalsze skille — dr-12 (kanoniczny moduł KSCU), pisma-proste-v2, pisma-procesowe-v3, analiza-sadowa-v6. Poprzednio: 2026-09-10w)*
-
-*(Stopka podawała „5.0 | 2026-07-04" przy `version: 6.8` w YAML — rozjazd
-9 wersji, naprawiony 2026-08-20y. **Stopkę aktualizuj razem z polem `version`**;
-jeśli znów zacznie się rozjeżdżać, kandyduje do usunięcia jako pole martwe —
-tak jak stopkę AUDIT-JOURNAL.md w korekcie 2026-08-15p.)*
-
-## CHANGELOG
-
-⛔ **Historia zmian tego skilla NIE mieszka w tym pliku.** Pełny changelog:
-
-```
-view audyt-systemu-v4/references/CHANGELOG.md
-```
-
-Skrót bieżącej wersji — pole `changelog:` we frontmatterze powyżej.
-Standard systemowy (2026-08-20z4): `references/CHANGELOG.md` jest jedyną
-lokalizacją kanoniczną historii; zakaz odtwarzania sekcji changelogu w korpusie
-SKILL.md i zakaz trzymania pełnej listy wpisów w YAML.
+*Wersja: 6.202 | Ostatnia aktualizacja: 2026-10-06 (AUDYT-2026-10-06m). Stopkę aktualizuj razem z polem `version`.*

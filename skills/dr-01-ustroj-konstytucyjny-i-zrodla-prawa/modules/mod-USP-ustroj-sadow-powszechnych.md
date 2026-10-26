@@ -1,7 +1,7 @@
 # mod-USP-ustroj-sadow-powszechnych
 
-**Stan operacyjny:** 2026-08-28
-**Źródło kanoniczne:** ELI — Prawo o ustroju sądów powszechnych, tekst jednolity Dz.U. 2024 poz. 334, z późniejszymi zmianami.
+**Stan operacyjny:** 2026-08-28  
+**Źródło kanoniczne:** ELI — Prawo o ustroju sądów powszechnych, tekst jednolity Dz.U. 2024 poz. 334, z późniejszymi zmianami.  
 **Istotna zmiana obowiązująca:** Dz.U. 2026 poz. 370 — ustawa z 27.02.2026 r., obowiązująca po 14 dniach od ogłoszenia 19.03.2026; dotyczy m.in. stanowisk asystenckich i przepisów powiązanych.
 
 ## Zakres

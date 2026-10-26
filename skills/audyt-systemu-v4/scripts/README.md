@@ -60,3 +60,36 @@ Deterministyczny guard bieżącego benchmarku 52 aktów. Chroni rozdzielenie
 current-state modułów domykających F-108 oraz zestaw krytycznych korekt metryk
 Dz.U. z audytu 2026-08-28. Jest uruchamiany przez
 `run_regression_suite.py` i jego FAIL jest blockerem strukturalnym.
+
+## check_sieroty.py — T43 sieroty (pliki bez ścieżki wywołania)
+
+Dodany 2026-10-04b (AUDYT-2026-10-04b, F-225). Dla każdego pliku każdego skilla
+szuka odwołania z pliku, który nie jest zapisem historycznym. Nazwy nieunikalne
+w systemie wymagają ścieżki rozstrzygającej — skan po samej nazwie był ślepy na
+pary typu `prawny-router-v3/references/HYBRID-VALIDATION.md` / `shared/HYBRID-VALIDATION.md`.
+
+```
+python3 check_sieroty.py --repo-root "$LEX_MACHINA_SKILLS_ROOT"
+```
+
+FAIL = plik do powiązania (żywa treść) albo do usunięcia z wpisem w CHANGELOG
+(relikt wskrzeszony nakładką, duplikat). Allowlista z uzasadnieniem — w skrypcie.
+
+## check_osiagalnosc_shared.py — T44 osiągalność `shared`
+
+Dodany 2026-10-04d. Graf odwołań od SKILL.md skilli produkcyjnych (bez audytu i rejestrów);
+każdy plik `shared` musi być osiągalny. Uzupełnia T43: T43 łapie plik bez żadnego odwołania,
+T44 — plik wymieniony wyłącznie w rejestrze.
+
+```
+python3 check_osiagalnosc_shared.py --repo-root "$LEX_MACHINA_SKILLS_ROOT"
+```
+
+## check_mapy_aktow.py — T45 mapy aktów czytelne maszynowo
+
+Dodany 2026-10-04e (F-229). Mapy aktów są czytane nie tylko przez model, ale i przez aplikacje
+parsujące Markdown — tabela bez nagłówka albo wiersz z nadmiarową komórką „gubi” moduł.
+
+```
+python3 check_mapy_aktow.py --repo-root "$LEX_MACHINA_SKILLS_ROOT"
+```

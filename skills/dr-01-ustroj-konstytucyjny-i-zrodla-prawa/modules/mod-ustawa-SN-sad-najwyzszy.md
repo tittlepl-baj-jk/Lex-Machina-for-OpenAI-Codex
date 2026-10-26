@@ -10,7 +10,7 @@ source_policy: "RZĄD 1 only"
 
 ## Źródło
 
-Ustawa z 8 grudnia 2017 r. o Sądzie Najwyższym.
+Ustawa z 8 grudnia 2017 r. o Sądzie Najwyższym.  
 **Tekst jednolity:** Dz.U. 2024 poz. 622; status ELI: obowiązujący; stan prawny tekstu jednolitego 27.03.2024.
 
 RZĄD 1: https://eli.gov.pl/eli/DU/2024/622/ogl

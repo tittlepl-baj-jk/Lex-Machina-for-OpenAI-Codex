@@ -1,77 +1,5 @@
 # HIERARCHIA-ZRODEL.md — Kanoniczna Kategoryzacja Źródeł (RZĄD 1/2/3)
 
-> **Plik:** `shared/HIERARCHIA-ZRODEL.md`
-> **Wersja:** 1.11 (2026-09-23c) — E-3 uruchamia BRAK-AKTU (akt niepobieralny z RZĘDU 1: awaria serwera, timeout, blokada) — wtedy obowiązkowo; przy awarii ELI próba odczytu z ISAP.
-> **Wersja poprzednia:** 1.10 (2026-09-23) — ⭐ KANON KOLEJNOŚCI E-1…E-5 dla aktów polskich: ELI pierwszy, ISAP wyłącznie adres dla człowieka, LEX/Legalis → ArsLege dopiero po porażce ELI w obu kanałach; reguła interpretacyjna „ISAP” w pozostałych plikach; RZĄD 1 przeuporządkowany.
-> **Wersja poprzednia:** 1.9 (2026-09-14) — CBOSA: oddzielono provenance kanału (DIRECT_LIVE / CRAWLED_OR_INDEXED) od kanonicznego statusu weryfikacji; snapshot może nieść sentencję/uzasadnienie, ale nie tworzy piątego statusu i nie awansuje sam do ✅ [VER].
-> **Wersja poprzednia:** 1.8 (2026-09-14) — RZĄD 2A orzecznictwa powiązany z kanonicznym
->              routingiem wykonawczym: SN / Portal Orzeczeń / CBOSA / SAOS.
->              Dla NSA/WSA direct CBOSA (formularz HTML + /doc/{ID}) jest
->              preferowany po fresh-probe; fallback indeksowy dopiero przy
->              niedostępności. Exact-match i fail-closed są obowiązkowe.
-> **Wersja poprzednia:** 1.7 (2026-09-04) — REALIA DOSTĘPNOŚCI uzupełnione o wymogi
->              kształtu żądania w kanale kodu (F-157); potwierdzone API UODO
->              jako pierwszy maszynowy kanał orzeczniczy po stronie organu (F-158).
->              ⛔ Numer skorygowany z 1.6 na 1.7 — 1.6 była już zajęta przez
->              wpis z 2026-09-01f; kolizja wykryta 2026-09-04c.
-> **Wersja:** 1.6 (2026-09-01f) — uzupełnienie LUK PUBLIKATORÓW. RZĄD 1:
->              dodano Monitor Polski, Dziennik Ustaw RCL, dzienniki urzędowe
->              ministrów i urzędów centralnych oraz wojewódzkie dzienniki
->              urzędowe — jedyny publikator aktów prawa miejscowego, bez
->              którego DR-08 i DR-09 nie miały skąd wziąć brzmienia uchwały
->              czy planu miejscowego. RZĄD 2A: interpretacje organów
->              (EUREKA, BIP GIP — art. 14b ustawy o PIP), rejestry urzędowe
->              i publikatory ogłoszeń (KRS, KRZ, EKW, CEIDG, REGON, SUDOP,
->              BZP) oraz materiały legislacyjne (RCL, druki sejmowe) —
->              te ostatnie z zakazem cytowania brzmienia.
-> **Wersja:** 1.5 (2026-09-01c) — korekta sekcji REALIA DOSTĘPNOŚCI RZĘDU 1
->              (F-151): rozdzielono blokadę narzędzia od zakazu serwera,
->              dodano kolumnę kanału kodu, dopisano odesłanie do pułapki
->              `/text.html` (F-150) oraz nowy RZĄD 2A dla orzecznictwa
->              organów (UODO, KIO, UKE) z jawnym statusem dostępu.
-> **Wersja:** 1.4 (2026-08-23) — dodano `eli.gov.pl` do RZĘDU 1 (nie było go
->              tam mimo urzędowego charakteru), sekcję REALIA DOSTĘPNOŚCI
->              RZĘDU 1 (moc źródła ≠ osiągalność źródła), zamknięcie
->              hierarchii statusów na czterech pozycjach oraz ostrzeżenie
->              o wersjach archiwalnych na portalach 2B. Wdrożone po analizie
->              przyczyn testu 3 pilotażu LEX MACHINA.
-> **Wersja:** 1.3 (2026-07-24e) — dodano ZASADĘ OTWARTEJ LISTY w sekcji
->              Rzędu 3: brak wpisu domeny w tym pliku lub w
->              `PORTALE-BRANZOWE-RZAD-2B.md` nie blokuje cytowania —
->              rejestry są przykładowe/pomocnicze, nie zamkniętą listą
->              dopuszczonych źródeł. Na wyraźne polecenie użytkownika.
-> **Wersja:** 1.2 (2026-07-24) — rozdzielono sekcję 3B na 3B-i
->              (nieustalone/inne wydawnictwo → Rząd 3) i 3B-ii
->              (jednoznacznie C.H.Beck/Wolters Kluwer w próbce →
->              Rząd 2B-równoważne, dziedziczony po marce wydawniczej już
->              uznanej w 2B przez legalis.pl/lex.pl), na uwagę
->              użytkownika. Dodano wymóg sprawdzenia aktualności wydania
->              względem nowelizacji (książka nie jest aktualizowana jak
->              portal).
-> **Wersja:** 1.1 (2026-07-24) — dodano sekcję 3B: próbki/fragmenty
->              książek z księgarni cyfrowych (nexto.pl i analogiczne), na
->              wyraźne polecenie użytkownika. Odróżnia legalne, wydawniczo
->              udostępnione PRÓBKI (spis treści + fragment stron) od
->              flagi F-12 (pełne, nieautoryzowane pliki PDF) w
->              `audyt-systemu-v4/references/WARN-OTWARTE.md`.
-> **Wersja:** 1.0 (2026-07-15) — wydzielone z `analizator-przepisow-v2/SKILL.md`
->              (Moduł 1, sekcja "Hierarchia źródeł") na kanoniczną lokalizację
->              współdzieloną, na wyraźne polecenie użytkownika po tym, jak
->              w rozmowie ujawniono, że kategoryzacja obowiązywała TYLKO
->              lokalnie w jednym skillu i nie była wymuszana przy linkach/
->              kotwicach generowanych poza tym skillem (np. w WERYFIKACJA-SLAD,
->              PRAWO-HARDGATE, dowolnym web_search poza kontekstem analizy
->              przepisu).
-> **Status:** KANONICZNY — konsumenci: `analizator-przepisow-v2` (Moduł 1),
->              `shared/PRAWO-HARDGATE.md` (KROK 5/5A/5B, BRAMKA WTÓRNE-
->              ŹRÓDŁO-STOP), `shared/WERYFIKACJA-SLAD.md` (KOTWICA-TEKSTOWA,
->              tabela statusów śladu) — oraz KAŻDY inny skill/moduł, który
->              podaje użytkownikowi link/URL/kotwicę do źródła internetowego.
-> **Zasada dedup:** to jest JEDYNA kanoniczna treść tej kategoryzacji.
->              Żaden inny plik nie powiela tej listy — odwołuje się tutaj.
-
----
-
 ## ZASADA NACZELNA
 
 > ⛔ **OBOWIĄZEK KATEGORYZACJI** — każdy link/URL/kotwica podana użytkownikowi
@@ -85,6 +13,7 @@
 
 ---
 
+<!-- lex:wykonuje-aplikacja: WERYFIKACJA-ELI -->
 ## ⭐ KANON KOLEJNOŚCI — AKTY POLSKIE (od v1.10, 2026-09-23) — NADRZĘDNY
 
 To jest **jedyne** miejsce, które ustala kolejność źródeł dla brzmienia i stanu
@@ -180,8 +109,8 @@ Kolejność użycia — KANON E-1…E-5 wyżej. Lista mocy źródeł:
     ⚠️ Publikatory wojewódzkie NIE są objęte API ELI Sejmu (zmierzone
     2026-09-01: `api.sejm.gov.pl/eli/acts` zwraca wyłącznie `DU` i `MP`).
 
-### ⛔ REALIA DOSTĘPNOŚCI RZĘDU 1 (v1.4 2026-08-23, skorygowane v1.5 2026-09-01c,
-### uzupełnione v1.7 2026-09-04 o wymogi kształtu żądania — F-157)
+<!-- lex:wykonuje-aplikacja: WERYFIKACJA-ELI -->
+### ⛔ REALIA DOSTĘPNOŚCI RZĘDU 1 (v1.4 2026-08-23, skorygowane v1.5 2026-09-01c, uzupełnione v1.7 2026-09-04 o wymogi kształtu żądania — F-157)
 
 Przynależność do RZĘDU 1 mówi o **mocy** źródła, nie o jego **osiągalności**.
 Osiągalność zależy od KANAŁU, którym host sięga po sieć — i to jest korekta
@@ -247,21 +176,36 @@ ryzyku dezaktualizacji, redakcja profesjonalna).
 **2A — oficjalne, wykonawcze/orzecznicze (znacznik ✅ [VER: ...]):**
 - **Orzecznictwo z oficjalnych baz sądowych — RZĄD 2A dla treści
   rozstrzygnięcia**: `sn.pl`, `orzeczenia.ms.gov.pl`,
-  `orzeczenia.nsa.gov.pl` (CBOSA), `trybunal.gov.pl` /
-  `ipo.trybunal.gov.pl`; `saos.org.pl` wyłącznie pomocniczo / jako kontrola
-  krzyżowa. Orzeczenie NIE jest źródłem brzmienia przepisu, więc nie awansuje
-  do RZĘDU 1; RZĄD 2A oznacza tu autentyczne źródło rozstrzygnięcia.
-
+  `orzeczenia.nsa.gov.pl` (CBOSA), `orzeczenia.uzp.gov.pl` (KIO),
+  `trybunal.gov.pl` / `ipo.trybunal.gov.pl`. Orzeczenie NIE jest źródłem
+  brzmienia przepisu, więc nie awansuje do RZĘDU 1; RZĄD 2A oznacza tu
+  autentyczne źródło rozstrzygnięcia.
+- ⛔ **WYJĄTEK SN — link = KARTA SPRAWY (od 2026-10-06).** Źródłem orzeczenia SN
+  podawanym użytkownikowi jest karta `https://www.sn.pl/pl/wyszukiwarka-orzeczen?orzeczenie=ID`
+  (zwraca ją `verify_case_reference` / `sn_sprawdz_sygnature`), nigdy adres tekstu:
+  `blob:https://www.sn.pl/…` żyje tylko w jednej karcie przeglądarki, a stary katalog
+  `/sites/orzecznictwo/Orzeczenia3/*.pdf` nie serwuje orzeczeń (brak pliku tam ≠ brak
+  publikacji). Cytat i zaznaczenie — na kopii pobranej do aplikacji.
+- ⛔ **SAOS (`saos.org.pl`) = RZĄD 3** — agregator akademicki (ICM UW), nie urzędowa
+  baza sądu. Kolejność: najpierw baza urzędowa właściwego sądu (wg repertorium
+  sygnatury: SN → sn.pl, NSA/WSA → CBOSA, KIO → UZP, sądy powszechne →
+  orzeczenia.ms.gov.pl, TK → ipo.trybunal.gov.pl); SAOS tylko gdy serwer urzędowy
+  nie działa albo portal nie daje trwałego linku do orzeczenia (SN ma kartę —
+  dla SN SAOS wyłącznie przy awarii sn.pl). Sygnatury nie szuka się w bazie innego
+  sądu (II CSKP → nigdy CBOSA).
+  
   **Routing wykonawczy jest obowiązkowy i nie wolno zastępować go dowolnym
-  web_search:**
-
+  web_search:** 
+  
   | Rodzina | Źródło rozstrzygające | Kanał / mechanizm |
   |---|---|---|
-  | SN | `sn.pl` | `shared/DOSTEP-MASZYNOWY-API.md` + `shared/SYGNATURY.md`; `snproxy` JSON po świeżym pomiarze runtime |
-  | SR/SO/SA | `orzeczenia.ms.gov.pl` + portal konkretnego sądu | deterministyczny GET po sygnaturze; portal lokalny rozstrzyga AMBIGUOUS |
+  | SN | `sn.pl` | `snproxy` JSON (`searchOrzeczenia` → id → `OrzeczeniePlikHtml`); **link = karta `…/wyszukiwarka-orzeczen?orzeczenie=ID`**; MCP `sn_*`, w aplikacji `verify_case_reference` |
+  | SR/SO/SA | `orzeczenia.ms.gov.pl` + portal konkretnego sądu | wyszukiwanie wyłącznie po sygnaturze albo frazie (bez filtrów dat); deterministyczny GET po sygnaturze; portal lokalny rozstrzyga AMBIGUOUS; **link = samo orzeczenie `/content/$N/{id}` (stały)**; MCP `sp_*` |
+  | TK | `ipo.trybunal.gov.pl` / `otkzu.trybunal.gov.pl` | tylko źródła urzędowe, **bez SAOS**: karta sprawy IPO GET `view/sprawa.xhtml?pokaz=dokumenty&sygnatura=K+33%2F07` → wyszukiwarka OTK ZU (`/Wyszukiwanie`, pozycja `/{rok}/{A\|B}/{poz}`) → formularz JSF `Szukaj?cid=1` (bywa niesprawny); brak trafienia = OUT_OF_SCOPE z linkami urzędowymi; MCP `tk_*`, odczyt dokumentu z kontrolą sygnatury; link = dokument orzeczenia |
+  | ETPCz | `etpcz.ms.gov.pl` (baza MS, polskie tłumaczenia; wybrane orzeczenia) / `hudoc.echr.coe.int` (pełny zbiór) | formularz wyszukiwarki odczytany ze strony; numer skargi kontrolowany po id dokumentu (`…_ETPC_{nr 6 cyfr}_{20RR}_…`); **link = treść `/etpccontent/$N/{id}` (stały)**; brak trafienia ≠ brak orzeczenia (HUDOC); MCP `etpcz_*` |
   | **NSA/WSA** | **`orzeczenia.nsa.gov.pl` / CBOSA** | **fresh-probe → direct HTML: `POST /cbo/search` → sesyjna paginacja `/cbo/find?p=N` → `/doc/{ID}` → exact-match**; implementacja: `shared/CBOSA-ADAPTER.md` + `tools/cbosa_parser.py`. Gdy direct CBOSA niedostępna → `shared/SYGNATURY.md` V-SYG-0.5 |
-  | SAOS | `saos.org.pl` | discovery / kontrola krzyżowa wg okna pokrycia; nie zastępuje źródła rozstrzygającego |
-
+  | SAOS | `saos.org.pl` | **RZĄD 3** (agregator akademicki): discovery / kontrola krzyżowa; zastępczo tylko przy awarii bazy urzędowej albo braku trwałego linku w portalu |
+  
   ⛔ **Adapter/konektor nie ma własnego RZĘDU.** RZĄD dziedziczy treść ze
   źródła docelowego. MCP/HTML/parser to wyłącznie kanał transportowy.
 
@@ -306,7 +250,7 @@ gdy wyszukiwarka zwróciła go na zapytanie z `site:orzeczenia.nsa.gov.pl`.
   `OUT_OF_SCOPE`, nigdy `NOT_FOUND`. Gdy dokument jest kompletny, ale
   portal nie publikuje sekcji uzasadnienia, wolno użyć metryki i sentencji;
   tezy z uzasadnienia są zakazane (`reasoning_available=False`).
-
+  
   Pełny kontrakt statusów: `shared/SYGNATURY.md`; kanały:
   `shared/DOSTEP-MASZYNOWY-API.md`; hard gate:
   `shared/PRAWO-HARDGATE-ORZECZENIA.md`.

@@ -1,9 +1,9 @@
 # Kodeks cywilny — current-state COV
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity:** Dz.U. 2026 poz. 795
-**Stan prawny tekstu jednolitego:** 2026-05-19
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity:** Dz.U. 2026 poz. 795  
+**Stan prawny tekstu jednolitego:** 2026-05-19  
+**Źródło kanoniczne:** ELI/ISAP  
 **Status:** **B+ / COV** — Księgi I–IV są zmapowane do istniejących modułów tematycznych; brak deklaracji `FULL` artykuł-po-artykule.
 
 ## 1. Bramka źródłowa

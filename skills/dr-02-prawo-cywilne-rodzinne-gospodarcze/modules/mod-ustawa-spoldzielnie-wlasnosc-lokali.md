@@ -1,6 +1,6 @@
 # mod-ustawa-spoldzielnie-wlasnosc-lokali
 
-**Stan operacyjny:** 2026-08-28
+**Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne dla tego modułu:** ELI — ustawa z 24.06.1994 r. o własności lokali, Dz.U. 2026 poz. 232 t.j., status obowiązujący.
 
 > Ten moduł obsługuje przede wszystkim **odrębną własność lokali i wspólnoty mieszkaniowe**. Prawo spółdzielcze i ustawa o spółdzielniach mieszkaniowych mają własne moduły i nie są tu odtwarzane.

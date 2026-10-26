@@ -117,7 +117,7 @@ N/A NIGDY nie może wynikać z:
   - braku explicite prośby użytkownika o macierz/łańcuch
 
 WERYFIKACJA przed oznaczeniem N/A — model MUSI odpowiedzieć:
-  □ [CP-FSL-D]:       Czy SD-VER=KOMPLET i czy istnieje ≥1 teza?
+  □ [CP-FSL-D]:       Czy SD-VER=KOMPLET i czy istnieje ≥1 teza? 
                         TAK → AKTYWNY. NIE oznaczaj N/A.
   □ [CP-1c-macierz]:  Czy użytkownik dostarczył ≥2 dowody (pliki)?
                         TAK → AKTYWNY. NIE oznaczaj N/A.
@@ -164,10 +164,10 @@ CP-CHECK (obligatoryjny — nie można pominąć):
 
 CP-CHECK FAIL — komunikat obowiązkowy:
   ⛔ CP-CHECK FAIL — nie mogę wygenerować wersji FINAL.
-
+  
   Otwarte checkpointy blokujące:
     [lista otwartych CP z opisem co jest wymagane]
-
+  
   Mogę wygenerować wersję DRAFT (poglądową) — czy chcesz?
   Wersja DRAFT będzie oznaczona "NIE SKŁADAĆ" w nagłówku.
   Odpowiedz: "tak draft" / "nie"
@@ -340,25 +340,4 @@ DZIAŁANIE NAPRAWCZE (obligatoryjne, natychmiast):
   4. Po zamknięciu wszystkich CP wygeneruj wersję FINAL
 
 Tej naprawy nie można pominąć ani odroczyć.
-```
-
----
-
-## HISTORIA WERSJI
-
-```
-v1.1.0  2026-06-27  Naprawy z audytu VII P 94/25:
-                    1. Dodano [CP-FSL-D] do CP-REJESTRU (aktywny gdy SD-VER=KOMPLET i ≥1 teza)
-                    2. Dodano §3A REGUŁA ZAKAZU FAŁSZYWEGO N/A (CRIT-NA):
-                       N/A wyłącznie gdy techniczny warunek aktywacji = NIE;
-                       zakaz N/A z powodu "typ pisma" / "prosta sprawa" / "brak prośby"
-                    3. Dodano kontrolę CP-FSL-D w bramce CP-CHECK (§4)
-                    Root cause: w sprawie VII P 94/25 CP-1c-macierz i CP-1c-lancuch
-                    oznaczono N/A "pismo rozszerzające" — mimo 35 plików i 3 tez.
-                    FSL-D nie istniał w rejestrze → nie blokował .docx.
-
-v1.0.0  2026-06-24  Pierwsza wersja — lekcja z sesji VII P 94/25.
-                    Przyczyna: model wygenerował .docx (15 stron) bez
-                    żadnego z 14 wymaganych checkpointów, co grozi
-                    złożeniem niezweryfikowanego pisma do sądu.
 ```

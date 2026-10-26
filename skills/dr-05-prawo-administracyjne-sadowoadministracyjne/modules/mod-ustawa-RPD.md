@@ -1,8 +1,8 @@
 # Ustawa o Rzeczniku Praw Dziecka — RPD
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity:** Dz.U. 2023 poz. 292
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity:** Dz.U. 2023 poz. 292  
+**Źródło kanoniczne:** ELI/ISAP  
 **Zakres:** ustawa z 6.01.2000 r. o Rzeczniku Praw Dziecka + konstytucyjny kontekst art. 72 ust. 4 Konstytucji RP.
 
 ## 1. Bramka źródłowa

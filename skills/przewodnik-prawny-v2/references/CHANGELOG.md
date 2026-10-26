@@ -8,3 +8,4 @@
 
 > Lokalizacja kanoniczna historii wersji (ZASADA 15). Plik założony 2026-08-23i;
 > wersje wcześniejsze nieodtworzone — ślad w audyt-systemu-v4/references/AUDIT-JOURNAL.md.
+

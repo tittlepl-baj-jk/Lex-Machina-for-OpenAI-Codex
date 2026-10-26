@@ -1,8 +1,8 @@
 # KSCU — koszty sądowe w sprawach cywilnych
 
-**Stan weryfikacji:** 2026-08-28
-**Tekst jednolity:** Dz.U. 2025 poz. 1228
-**Źródło kanoniczne:** ELI/ISAP
+**Stan weryfikacji:** 2026-08-28  
+**Tekst jednolity:** Dz.U. 2025 poz. 1228  
+**Źródło kanoniczne:** ELI/ISAP  
 **Zakres modułu:** ustawa z 28.07.2005 r. o kosztach sądowych w sprawach cywilnych. Moduł nie obejmuje opłat w sprawach karnych ani prawa pomocy w PPSA.
 
 ## 1. Bramka źródłowa

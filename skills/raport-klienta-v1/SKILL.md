@@ -1,14 +1,18 @@
 ---
-name: "raport-klienta-v1"
+name: raport-klienta-v1
+version: "1.8"
+type: ux-raport
+status: production
+compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_document_and_interactive_ui"
 description: "Raport dla klienta: przekłada analizę prawną na zrozumiały stan sprawy, ryzyka, warianty działania, priorytety i następne kroki bez utraty podstaw źródłowych."
-metadata:
-  port: "lex-machina-codex"
-  source-tree: "development-2026-09-27"
-  source-directory: "raport-klienta-v1"
+dependencies:
+  requires:
+    - shared
+  # 2026-09-27e: jawna zależność (każdy skill systemu korzysta z `shared`); pole czytane przy imporcie z marketplace
 ---
 
-> [!IMPORTANT]
-> Port Codex: przed wykonaniem wczytaj `../shared/CODEX-ADAPTER.md`. Oryginalne metadane są w `references/CODEX-SOURCE-FRONTMATTER.yaml`.
+<!-- Codex integration: source frontmatter preserved. -->
+> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
 
 > **Universal runtime:** przed wykonaniem zastosuj kanoniczny `shared/UNIVERSAL-RUNTIME-ADAPTER.md` z osobnego skilla `shared`. Lokalna sekcja adaptera poniżej jedynie go doprecyzowuje.
 
@@ -17,7 +21,7 @@ metadata:
 
 Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Metodologia merytoryczna, routing, hard gate’y, checklisty, schematy danych i kryteria finalizacji tego skilla pozostają bez zmian.
 
-1. `view raport-klienta-v1/<plik>` oraz względne `view modules/...`, `view references/...`, `view assets/...` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalny katalog `..` nie jest wymagany.
+1. `view raport-klienta-v1/<plik>` oraz względne `view modules/...`, `view references/...`, `view assets/...` oznaczają świeży odczyt lokalnego zasobu tego skilla. Literalny katalog `/mnt/skills/user` nie jest wymagany.
 2. `view shared/<plik>` oznacza odczyt z osobnego, kanonicznego skilla `shared`. NIE kopiuj `shared` do tej paczki. Brak obowiązkowego zasobu = fail-closed.
 3. `view <inny-skill>/<plik>` oznacza aktywację/odczyt osobnego skilla. Nie vendoryzuj innych skilli.
 4. `web_search` / `web_fetch` oznaczają świeże wyszukanie i odczyt źródła przez równoważną funkcję hosta; zachowaj istniejące wymogi źródeł oficjalnych i statusów weryfikacji.
@@ -65,19 +69,18 @@ raport-klienta-v1/
 
 ---
 
-## REGUŁA RENDEROWANIA — JEDYNA POPRAWNA METODA
+## REGUŁA RENDEROWANIA
 
-Raport dla klienta **ZAWSZE** renderuj przez `show_widget` z HTML (vanilla JS).
+Raport dla klienta renderuj szablonem `assets/widget-raport-klienta.html` przez `show_widget(path=…, data=DANE)` (KROK 5). Dane wyłącznie wg `references/BLUEPRINT-SCHEMA.md`.
+
+<!-- lex:wykonuje-aplikacja: WIDGET-DANE -->
+## RENDEROWANIE BEZ POLA `data`
 
 ```
-NIE WOLNO:
-  ✗ używać present_files z plikiem .jsx (nie renderuje się w claude.ai)
-  ✗ używać cp, str_replace, bash do generowania tego widgetu
-  ✗ używać window.__INJECTED__ (mechanizm React/bundler, nie działa w show_widget)
-
-WOLNO TYLKO:
-  ✓ show_widget z widget_code zawierającym HTML + vanilla JS + CSS variables
-  ✓ dane sprawy jako literały JS wbudowane bezpośrednio w HTML
+1. visualize:read_me z modules=["interactive","mockup"] (raz na sesję)
+2. view raport-klienta-v1/assets/widget-raport-klienta.html → wpisz DANE w literał
+   po /* lex:dane */, resztę pliku bez zmian → show_widget(widget_code=<treść>)
+NIE WOLNO: present_files z .jsx, cp/str_replace/bash, window.__INJECTED__
 ```
 
 ---
@@ -345,10 +348,12 @@ KROK 4 — Przeanalizuj rozmowę → wyciągnij dane (BLUEPRINT-SCHEMA.md)
           W przeciwnym razie → wyciągnij bezpośrednio z historii rozmowy
           Sprawdź, czy istnieje poprzedni raport dla tej sprawy → wypełnij
           pole delta (patrz "ZMIANY OD OSTATNIEGO RAPORTU")
-KROK 5 — Wywołaj visualize:read_me z modules=["interactive","mockup"]
-          (tylko jeśli nie załadowano w tej sesji)
-KROK 6 — Wywołaj show_widget z kompletnym HTML widgetu — struktura zależna
-          od trybu:
+KROK 5 — show_widget(path="raport-klienta-v1/assets/widget-raport-klienta.html",
+                      data=DANE, title="raport_klienta") — bez kodu; szablon sam
+          układa sekcje wg profile i tryb (struktura niżej), ma „Eksportuj PDF”
+          (window.print()); host dokłada pasek eksportu/importu.
+          Host bez pola `data` → § RENDEROWANIE BEZ POLA `data`.
+KROK 6 — Struktura sekcji (realizuje ją szablon):
           STANDARD, IND:  Delta (jeśli jest) | Sytuacja | Co dalej |
                           Potwierdzenie odbioru (jeśli wymagane) | Terminy | Kontakt
           STANDARD, BIZ:  Delta (jeśli jest) | Sytuacja | Ekspozycja finansowa |
@@ -359,7 +364,6 @@ KROK 6 — Wywołaj show_widget z kompletnym HTML widgetu — struktura zależna
           OGRANICZENIE_SZKOD: Wynik | Co jest zamknięte | Do rozliczenia |
                           Działania natychmiastowe | Ryzyka rezydualne |
                           (BIZ: rekomendacja końcowa + poufność)
-          + przycisk "Eksportuj PDF" → window.print()
 KROK 7 — Po wygenerowaniu: zaproponuj "Czy chcesz eksportować do PDF?"
 ```
 

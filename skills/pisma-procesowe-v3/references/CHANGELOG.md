@@ -1,5 +1,17 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.37 (2026-10-06): MOD-ORZE: sn.pl wyszukiwarka-orzeczen, link = karta
+
+- 5.36 (2026-10-05k, AUDYT-2026-10-05k): Pozew SKD: warunek przy module dr-02 mod-ustawa-kredyt-konsumencki-SKD zapisany wprost („gdy sankcja kredytu darmowego”), żeby aplikacja wydawała moduł tylko w tej sprawie.
+
+- 5.35 (2026-10-05c, AUDYT-2026-10-05c): Znaczniki `<!-- lex:wczytaj-gdy: KOLEJNA-TURA -->` nad PRE-W2-VERIFICATION-GATE, WIADOMOŚĆ 2 i WIADOMOŚĆ 3: zgodnie z MODELEM TRZECH WIADOMOŚCI (STOP po W1, czekaj na użytkownika) sekcje te nie mają zastosowania w pierwszej odpowiedzi wątku; aplikacja Lex Machina dołącza je od drugiej tury. Treść bez zmian; poza aplikacją znacznik jest niewidocznym komentarzem.
+
+- 5.34 (2026-10-04n, AUDYT-2026-10-04n): Historia zmian SKILL.md i modułów przeniesiona z plików roboczych do `references/HISTORIA-ZMIAN-PLIKOW.md` (plik historyczny, niewczytywany przez model). Treść robocza bez zmian.
+
+- 5.33 (2026-10-04b, AUDYT-2026-10-04b): **Sieroty (F-225).** Usunięty stub `modules/MOD-WALIDACJA.md` (deklarowany jako usunięty 2026-07-12 w DEDUPLICATION-POLICY). Powiązane: `references/engines/pleading-engine-v8.md` (SKILL.md W1.2 + MODULY-MAPA), szablony eksperckie `references/templates/` (MOD-SZABLONY SZ1/SZ3), `modules/MOD-ROUTE.md` (MODULY-MAPA — wyłącznie informacyjnie), `shared/MOD-AUDIT-BUNDLE.md` po ST-FINAL w trybie PRAWNIK. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04b.
+
+- 5.32 (2026-09-27o, AUDYT-2026-09-27o): W3-WERYFIKACJA — nazwa narzędzia MCP do weryfikacji sygnatur: `verify_signature` (konektor obcy, nieobecny w systemie) → `saos_search` / `cbosa_sprawdz_sygnature` (Lex Machina), obce jako alternatywa.
+
 - 5.31 (2026-09-27e, AUDYT-2026-09-27e): claude.ai po dodaniu marketplace instalował wyłącznie 4 z 32 pluginów (shared, prawny-router-v3, analizator-dowodow-v3, przesluchanie-swiadkow-v2-min90); jedyna cecha wspólna tych 4, nieobecna w żadnym z 28 pozostałych, to klucz `dependencies` we frontmatterze SKILL.md. Dodano go (`requires: [shared]` — zgodnie ze stanem faktycznym) oraz jawny manifest pluginu (name, description = description z SKILL.md, author, repository, license) — host nie musi niczego wnioskować z SKILL.md. `version` w manifeście = `version:` z SKILL.md (pilnuje T38 w audyt-systemu-v4) — host rozpoznaje aktualizację po podbiciu wersji. Treść skilla bez zmian.
 - 5.30 (2026-09-27d, AUDYT-2026-09-27d, F-207): **odtworzone** wywołanie `shared/MOD-WEJSCIE-DOKUMENTU.md` (bramka WD-1…WD-3, F-200) — jedyna zmiana tego skilla z wydania 5.29, które nie dotarło do repozytorium. Treść reguł nie jest kopiowana; obecność wywołania pilnuje T35.
 - 5.29 — WYDANIE NIEDOSTARCZONE (F-207): odnotowane w AUDIT-JOURNAL, AUDYT-2026-09-26 §7 (wywołanie WD, F-200), nieobecne na żadnej gałęzi `michaleiatrak-star/Lex-Machina`. Zakres odtworzony w 5.30; numer 5.29 nie jest używany ponownie.
@@ -30,7 +42,7 @@
 
 **5.7 (2026-06-26) — NAPRAWA KRYTYCZNA: MOD-MACIERZ-DOWOD-TEZA przeniesiona z W2.1 do W1.2c + WBUDOWANIE W PISMO**
 
-Root cause (sprawa VII P 94/25, sesja 2026-06-26):
+Root cause (sprawa [SYGN-SPRAWY], sesja 2026-06-26):
 Dwa niezależne błędy powodowały, że tabela D×T nigdy nie trafiała do pisma:
 
 BŁĄD 1 — Zła pozycja w pipeline:
@@ -55,12 +67,12 @@ Naprawy:
 
 **5.9 (2026-06-27) — NAPRAWA: FSL-D (Fact-Source-Lock Dokumentów) — per-teza weryfikacja z zakazem cytowania z pamięci**
 
-Root cause (sprawa VII P 94/25, sesja 2026-06-27):
+Root cause (sprawa [SYGN-SPRAWY], sesja 2026-06-27):
 Po SD-VER = KOMPLET (wszystkie pliki odczytane) macierz D×T była budowana
 z pamięci modelu, nie z per-teza przeszukania SD-FAKTY. Pliki o mylących
 nazwach (Szef.odt → wiadomości RCS z gotowością, Zatrudnienie.odt → WhatsApp
 z kartami pobytu, Pracownicy13.08.2024.xlsx → status powoda jako aktywny
-pracownik HPG) były pomijane w skanowaniu tez bo „intuicyjnie nie pasowały".
+pracownik [SPÓŁKA-B]) były pomijane w skanowaniu tez bo „intuicyjnie nie pasowały".
 Skutek: teza gotowości do pracy — 1 dowód zamiast 4. Teza pracodawcy
 faktycznego — argumenty ogólne zamiast dowodów dokumentowych.
 
@@ -173,7 +185,7 @@ Naprawa w KROK MT (W1.2c):
 > pominięć) — nie wymagały zmian. Pełny opis: audyt-systemu-v4/
 > AUDIT-JOURNAL.md, AUDYT-2026-07-15e.
 
-> **5.12 (2026-07-14, sprawa XI P 27/26 — dziedziczenie naprawy SD-GATE-TRUNC):**
+> **5.12 (2026-07-14, sprawa [SYGN-SPRAWY-2] — dziedziczenie naprawy SD-GATE-TRUNC):**
 > Ten skill pobiera SD-REJ z `shared/MOD-SKAN-DOWODOW-KOMPLETNY.md` jako HARD
 > GATE (patrz linia ~471, blok PRZED-MACIERZ). Naprawa wprowadzona w module
 > współdzielonym (1.4.0 → 1.5.0: bramka SD-GATE-TRUNC — obowiązkowe domykanie
@@ -186,7 +198,7 @@ Naprawa w KROK MT (W1.2c):
 > Pełna historia napraw (5.7...5.11, każda z root cause i opisem naprawy)
 > wyniesiona do `references/CHANGELOG.md` (redukcja kosztu kontekstu,
 > 2026-07-12 runda 2) — treść zachowana w 100%, tylko przeniesiona:
-> `view ../../pisma-procesowe-v3/references/CHANGELOG.md`
+> `view /mnt/skills/user/pisma-procesowe-v3/references/CHANGELOG.md`
 >
 > Najnowsza pozycja (kontekst do bieżącej pracy): **5.11 (2026-07-12)** —
 > naprawiono 7 martwych odwołań do modułów ⛔ obowiązkowych w W2.2

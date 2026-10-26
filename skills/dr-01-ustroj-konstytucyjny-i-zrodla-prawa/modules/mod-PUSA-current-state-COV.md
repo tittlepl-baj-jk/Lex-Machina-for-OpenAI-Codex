@@ -1,7 +1,7 @@
 # Prawo o ustroju sądów administracyjnych — current-state COV
 
-**Stan operacyjny:** 2026-08-28
-**Status:** B+ / COV
+**Stan operacyjny:** 2026-08-28  
+**Status:** B+ / COV  
 **Źródło kanoniczne:** ELI, Dz.U. 2024 poz. 1267, stan prawny tekstu jednolitego 14.08.2024.
 
 ## Struktura

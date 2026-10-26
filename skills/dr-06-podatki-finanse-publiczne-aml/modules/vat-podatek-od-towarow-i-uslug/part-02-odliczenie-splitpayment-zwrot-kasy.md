@@ -229,3 +229,4 @@ bizky.ai [marzec 2026], taxology.co [marzec 2026], superbiz.se.pl
 [grudzień 2025], mico.pl [luty 2026, Z pełnym odesłaniem DO § 4
 rozporządzenia], edk-consulting.pl [styczeń 2026], salesystem.pl).
 ```
+

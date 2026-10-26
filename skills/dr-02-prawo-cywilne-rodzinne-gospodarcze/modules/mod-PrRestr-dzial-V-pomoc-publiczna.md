@@ -120,7 +120,7 @@ numeracyjnego zazębienia z Działem IV.
 ⭐⭐⭐ ART. 143 — DWA odrębne warunki dodatkowe:
 
   **GRUPA KAPITAŁOWA — art. 143 ust. 3-7, RZĄD 1:** co do zasady przy wcześniejszej pomocy w grupie działa okres 10 lat liczony od najpóźniejszego ze zdarzeń ustawowych. Ustawa dopuszcza pomoc innemu przedsiębiorcy z grupy przed upływem tego okresu, jeżeli planowana pomoc nie zostanie przekazana beneficjentowi wcześniejszej pomocy; odrębne reguły dotyczą nabywcy aktywów i testu braku kontynuacji działalności.
-
+  
   **ONE TIME, LAST TIME — art. 143 ust. 1-2:** wcześniejsza pomoc co do zasady blokuje kolejną do upływu 10 lat; wyjątki obejmują m.in. ten sam proces restrukturyzacji, upływ co najmniej 5 lat przy spełnieniu dalszych warunków albo nieprzewidywalne okoliczności, za które przedsiębiorca nie odpowiada.
 ```
 

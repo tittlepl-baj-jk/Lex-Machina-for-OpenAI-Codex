@@ -1,6 +1,6 @@
 # mod-ustawa-KRS-rejestr-sadowy
 
-**Stan operacyjny:** 2026-08-28
+**Stan operacyjny:** 2026-08-28  
 **Źródło kanoniczne:** ELI — ustawa z 20.08.1997 r. o Krajowym Rejestrze Sądowym, Dz.U. 2025 poz. 869 t.j., status obowiązujący. ELI wskazuje cztery akty zmieniające po tym tekście jednolitym — przed użyciem konkretnej jednostki trzeba uwzględnić obowiązujące zmiany.
 
 ## Zakres

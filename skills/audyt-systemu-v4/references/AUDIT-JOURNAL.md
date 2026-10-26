@@ -887,9 +887,9 @@ Po wpisaniu tego wyniku kontrola finalnego wydania jest wykonywana ponownie.
 Na wyraźne żądanie użytkownika zewnętrzny ZIP zawiera osobne pełne ZIP-y
 wszystkich 31 skilli — nie połączono ich we wspólny katalog instalacyjny.
 
-**Plik:** `AUDIT-JOURNAL.md`
-**Opis:** Chronologiczny rejestr wszystkich audytów systemu — wyniki, naprawy, status.
-**Format wpisu:** jedna sekcja `## AUDYT-YYYY-MM-DD` per sesja audytowa.
+**Plik:** `AUDIT-JOURNAL.md`  
+**Opis:** Chronologiczny rejestr wszystkich audytów systemu — wyniki, naprawy, status.  
+**Format wpisu:** jedna sekcja `## AUDYT-YYYY-MM-DD` per sesja audytowa.  
 
 ## AUDYT-2026-08-23i — F-115 zawężona do P3: self-check ANTY-FASADA jako moduł; F-126 otwarta
 
@@ -980,13 +980,13 @@ ZASADĘ 15 w drugą stronę.
 trzech przedstawionych. ZASADA 11 — audyt skilla współdzielonego, nie mapy Dz.U.
 
 **Zgłoszenie wg ZASADY 14** (status / źródło / reprodukcja):
-- **STATUS:** ✅ [VER: pomiar na drzewie `../..`, 2026-08-23h] —
+- **STATUS:** ✅ [VER: pomiar na drzewie `/mnt/skills/user`, 2026-08-23h] —
   ustalenia o własnym korpusie, weryfikowalne bezpośrednio.
 - **ŹRÓDŁO:** `shared/PRAWO-HARDGATE.md` (967 l. przed podziałem), w. 1-90
   (historia), w. 91 (pierwsza norma), w. 516-887 i 902-967 (treść orzecznicza).
 - **REPRODUKCJA:** `wc -l shared/PRAWO-HARDGATE.md` ·
-  `grep -rl "PRAWO-HARDGATE" --include=*.md ../.. | wc -l` → 114 ·
-  `grep -ro "PRAWO-HARDGATE\.md" --include=*.md ../.. | wc -l` → 212.
+  `grep -rl "PRAWO-HARDGATE" --include=*.md /mnt/skills/user | wc -l` → 114 ·
+  `grep -ro "PRAWO-HARDGATE\.md" --include=*.md /mnt/skills/user | wc -l` → 212.
 
 ---
 
@@ -1217,7 +1217,7 @@ Zgłoszenie wg ZASADY 14 (pola: status / źródło / reprodukcja):
   źródła prawnego.
 - **ŹRÓDŁO:** `scripts/check_sync_aktow.py` w. 56-79 (`RE_POZ` + `artefakt()`),
   `scripts/test_cross_map_dzu.py` w. 65 (`DZU_PATTERN`).
-- **REPRODUKCJA:** `grep -roE "Dz\.U\.[0-9]{4}\.0\.[0-9]+" --include=*.md ../.. | wc -l`
+- **REPRODUKCJA:** `grep -roE "Dz\.U\.[0-9]{4}\.0\.[0-9]+" --include=*.md /mnt/skills/user | wc -l`
   → **95 wystąpień**.
 
 **Mechanizm:** notacja LEX `Dz.U.RRRR.NN.PPPP` (środkowy człon = numer dziennika,
@@ -1239,7 +1239,7 @@ surowej linii. Wykryte dopiero przy weryfikacji (`grep -n DZU_PATTERN`). To
 dokładnie ta klasa pozornej naprawy, przed którą ostrzega F-113: obecność reguły
 w pliku ≠ zmiana zachowania.
 
-**Pomiar kontrolny (przed = `../..`, po = drzewo robocze):**
+**Pomiar kontrolny (przed = `/mnt/skills/user`, po = drzewo robocze):**
 
 | Test | Przed | Po |
 |---|---|---|
@@ -1324,7 +1324,7 @@ i nie zadziałała.
    + zamknięta hierarchia statusów + sekwencja B-1/B-2.
 
 **Ustalenie negatywne (istotne):** ani znacznik „MEM", ani określenie
-„pamięć normatywna" NIE występują nigdzie w `../../` (grep
+„pamięć normatywna" NIE występują nigdzie w `/mnt/skills/user/` (grep
 całego drzewa). Zewnętrzny raport błędu cytował regułę systemu o statusie
 „MEM" jako istniejącą — reguła ta nie istnieje. Raport oskarżający system
 o konfabulowanie szczebla źródła sam zacytował nieistniejący przepis
@@ -1343,7 +1343,7 @@ własnego systemu. Odnotowane, by nie stało się podstawą dalszych zmian.
 > halucynacja i nie powinna była zostać tak nazwana.
 >
 > ⭐ LEKCJA METODOLOGICZNA (ważniejsza niż samo sprostowanie): ustalenie
-> „X nie występuje w `../../`" dowodzi WYŁĄCZNIE, że X nie jest
+> „X nie występuje w `/mnt/skills/user/`" dowodzi WYŁĄCZNIE, że X nie jest
 > wdrożone. NIE dowodzi, że X nie istnieje jako dokument, propozycja,
 > gałąź robocza ani ustalenie z innej sesji. Wniosek „cytował nieistniejącą
 > regułę" wykroczył poza to, co grep mógł wykazać — to ten sam typ
@@ -7840,7 +7840,7 @@ faktycznej tezy pisma. Naprawa: BLOK D0 TEZA-GATE dodany przed D1-D6.
 chronologię BEZPOŚREDNIO z dokumentów ("Sekwencja dla każdego dokumentu"),
 ale nie wywoływał NIGDZIE (grep 0 wyników) `shared/MOD-SKAN-DOWODOW-
 KOMPLETNY.md` jako bramki kompletności — dokładnie ten sam mechanizm luki,
-co udokumentowany incydent AUDYT-2026-07-14b (sprawa XI P 27/26): częściowo
+co udokumentowany incydent AUDYT-2026-07-14b (sprawa [SYGN-SPRAWY-2]): częściowo
 odczytany dokument generuje chronologię z CICHĄ LUKĄ, nieodróżnialną od
 braku zdarzenia w źródle. Naprawa: SD-GATE dodany jako HARD GATE przed
 sekwencją ekstrakcji. Wzorce (a)/(b)/(d) nieistotne w tym samym stopniu dla
@@ -7876,7 +7876,7 @@ reaktywne i (d) milczące-przyjmowanie były systematycznie dobrze pokryte
 CG-GATE, ST-INIT, MOD-STEP-TRACKER). Wzorce (b) rekonstrukcja-tezy i (c)
 skan-dokumentów były NIEOBECNE w większości skilli (grep 0 wyników) — to
 są dokładnie te dwa wzorce, które ujawnił oryginalny incydent w
-przesluchanie-swiadkow-v2 (sprawa XI P 27/26) i które nie zostały
+przesluchanie-swiadkow-v2 (sprawa [SYGN-SPRAWY-2]) i które nie zostały
 automatycznie odziedziczone przez inne skille, bo każdy implementuje
 własną ścieżkę obsługi "materiału gotowego" niezależnie.
 
@@ -7913,7 +7913,7 @@ i `dr-13/mod-ustawa-straz-graniczna`.
 ### KONTEKST
 
 Na wyraźne polecenie użytkownika sprawdzono, czy temat "mały ruch graniczny"
-(MRG) jest już skatalogowany w systemie. Grep po całym `../../`
+(MRG) jest już skatalogowany w systemie. Grep po całym `/mnt/skills/user/`
 nie znalazł żadnego wystąpienia — temat był całkowicie nieobecny.
 
 ### USTALENIA (web search wobec ISAP, Wikipedia jako indeks cytowań
@@ -8174,7 +8174,7 @@ wybrał wyłącznie F-12 do objęcia w tej rundzie).
 **Zakres:** Skill proceduralny `przesluchanie-swiadkow-v2-min90` +
 zależność `shared/MOD-SKAN-DOWODOW-KOMPLETNY.md`. Nie dotyczy mapy Dz.U.
 
-**Sprawa:** XI P 27/26, świadek Maria Koroleva.
+**Sprawa:** [SYGN-SPRAWY-2], świadek [ŚWIADEK-K].
 
 ### 1. INCYDENT
 
@@ -8557,7 +8557,7 @@ realny connector MCP.
 
 ### 1. NAPRAWA F-12
 
-Dodano jawne odwołanie `view ../../shared/MCP-INTEGRACJA.md`
+Dodano jawne odwołanie `view /mnt/skills/user/shared/MCP-INTEGRACJA.md`
 (KROK 1) w dwóch miejscach:
 - `orzeczenia-sadowe-v2/SKILL.md`, Zasada 1 (PERMANENT GATE) — przed
   web_search/web_fetch dla orzeczeń.
@@ -8623,7 +8623,7 @@ rozmowy, ujawniło realną lukę.
 
 ### USTALENIE
 
-`grep -rl "MCP-INTEGRACJA" ../.. --include="*.md"` zwraca tylko:
+`grep -rl "MCP-INTEGRACJA" /mnt/skills/user --include="*.md"` zwraca tylko:
 `prawny-router-v3/SKILL.md`, `CHECKLIST-DEDUP.md`, `AUDIT-JOURNAL.md`,
 `DOKUMENTACJA-WDROZENIOWA-2026-07-13.md`. **Ani `orzeczenia-sadowe-v2/SKILL.md`
 ani `analizator-przepisow-v2/SKILL.md` nie zawierają żadnej wzmianki o
@@ -8727,7 +8727,7 @@ zaktualizowane/nowe wiersze kanonicznych lokalizacji).
 
 ### 3. WERYFIKACJA
 
-- `ci_check_shared.py --repo-root ../..`: **615 plików .md
+- `ci_check_shared.py --repo-root /mnt/skills/user`: **615 plików .md
   przeskanowanych, 0 zerwanych odwołań, 0 duplikatów bajtowych** — konsolidacja
   nie wprowadziła regresji.
 - Pełny przebieg 8 self-testów/testów w nowych lokalizacjach (`shared/tools/`:
@@ -8903,7 +8903,7 @@ rozszerzony o 2 nowe wiersze.
 
 **Zakres:** Użytkownik zapytał: "a co z wcześniejszymi py, które już powinny być
 obecne w skilach w user." Odpowiedź wymagała weryfikacji, nie zgadywania —
-zgodnie z ogólną zasadą systemu. Wykonano pełne przeszukanie `../..`
+zgodnie z ogólną zasadą systemu. Wykonano pełne przeszukanie `/mnt/skills/user`
 pod kątem plików `*.py` oraz wzmianek `.py` w treści `*.md`, żeby ustalić co
 faktycznie istnieje na dysku (a nie tylko co jest wzmiankowane).
 
@@ -9001,7 +9001,7 @@ działania programisty na portalu."
 
 ### 5. Dokumentacja wdrożeniowa
 
-`DOKUMENTACJA-WDROZENIOWA-2026-07-13.md` (katalog główny `../../`)
+`DOKUMENTACJA-WDROZENIOWA-2026-07-13.md` (katalog główny `/mnt/skills/user/`)
 zawiera: diagram architektury (przepływ router → MCP/HARD GATE → audit-trail;
 oraz równoległy przepływ harmonogram → sync-dzu → sesja audytowa), tabele
 plik→rola dla każdego z 3 skilli, checklistę wdrożenia produkcyjnego (9 pozycji),
@@ -9222,7 +9222,7 @@ shared/SKILL.md jako "nie wczytuj przez view()"). README rozdzielone:
 
 `ci_check_shared.py` uruchomiony ponownie po wszystkich zmianach — patrz
 wynik w commicie git tej sesji. Wszystkie zmiany zacommitowane z opisowymi
-komunikatami w repozytorium `../../` (wdrożonym w AUDYT-2026-07-12f).
+komunikatami w repozytorium `/mnt/skills/user/` (wdrożonym w AUDYT-2026-07-12f).
 
 **Status:** ZAMKNIĘTE.
 
@@ -9240,13 +9240,13 @@ duplikat na poziomie routera zgłoszony w prawny-router-v3 limitations
 |---|---|
 | Ryzyko krytyczne (audyt komercyjny) | 1 (brak wersjonowania — incydent odzyskiwania 7 plików z archiwum zip, shared/SKILL.md changelog 2.3) |
 | Duplikat plikowy | 1 (kwalifikator karnomaterialny, MD5 identyczny) |
-| Nowe pliki | 0 treściowych — 1 repozytorium git (`../../.git`) |
+| Nowe pliki | 0 treściowych — 1 repozytorium git (`/mnt/skills/user/.git`) |
 | Usunięte pliki | 1: `prawny-router-v3/references/kwalifikator-karnomaterialny.md` |
 | Zmodyfikowane pliki | 4: `prawny-router-v3/SKILL.md` (v3.13→3.14), `dr-03/.../mod-KW-kodeks-wykroczen.md`, `dr-03/.../mod-KK-KPK-framework-karne.md`, `audyt-systemu-v4/references/CHECKLIST-DEDUP.md` (NOTA-11) |
 
 ### 2. NAPRAWA — punkt 3 (wersjonowanie)
 
-`git init` w `../../`, commit bazowy obejmujący cały bieżący stan
+`git init` w `/mnt/skills/user/`, commit bazowy obejmujący cały bieżący stan
 (34 katalogi skilli, ~7.5 MB, 721 obiektów). Od tego commita każda zmiana
 w plikach kanonicznych (w tym `shared/`, o najwyższym in-degree w systemie)
 jest diffowalna i odwracalna przez `git log`/`git diff`/`git revert` —
@@ -9254,7 +9254,7 @@ zamiast rekonstrukcji z ręcznych archiwów zip przy podejrzeniu utraty pliku.
 Naprawa duplikatu (punkt 4, niżej) zakomitowana jako osobny, opisany commit
 na tym samym repozytorium — pierwszy realny przykład użycia.
 
-**Uwaga dla przyszłych sesji audytowych:** ten plik (`../../`)
+**Uwaga dla przyszłych sesji audytowych:** ten plik (`/mnt/skills/user/`)
 jest teraz repozytorium git. Sesje `audyt-systemu-v4` powinny commitować
 swoje naprawy z opisowym komunikatem zamiast polegać wyłącznie na wpisach
 w tym dzienniku — dziennik i git się uzupełniają (dziennik = uzasadnienie
@@ -9278,7 +9278,7 @@ NOTA-11.
 
 **Status:** ZAMKNIĘTE (oba punkty).
 
-## AUDYT-2026-07-12e — Reguła 22: TWARDY trigger słowny "pytania do świadka" (naprawa F-8b, kontynuacja F-8) — sprawa XI P 27/26
+## AUDYT-2026-07-12e — Reguła 22: TWARDY trigger słowny "pytania do świadka" (naprawa F-8b, kontynuacja F-8) — sprawa [SYGN-SPRAWY-2]
 
 **Zakres:** Naprawa strukturalna (CRIT — ścieżka routingu pominięta mimo istniejącej
 reguły 21), na wyraźne polecenie użytkownika: model dostarczył pytania do świadka
@@ -9314,11 +9314,11 @@ zleceniach złożonych) — reguła 22 jest zabezpieczeniem niezależnym, nie za
 **Status:** ZAMKNIĘTE. Flaga F-8b niewymagana w WARN-OTWARTE.md (naprawiona w tej
 samej sesji, w której została wykryta).
 
-## AUDYT-2026-07-12d — Nowy moduł: MOD-REJESTR-ZALACZNIKOW-CHECKPOINT (widoczność skanu dowodów + checkpoint kontynuacji) — sprawa XI P 27/26
+## AUDYT-2026-07-12d — Nowy moduł: MOD-REJESTR-ZALACZNIKOW-CHECKPOINT (widoczność skanu dowodów + checkpoint kontynuacji) — sprawa [SYGN-SPRAWY-2]
 
 **Zakres:** Naprawa punktowa (WARN — brak mechanizmu widoczności, nie CRIT
 strukturalny), na wyraźne polecenie użytkownika po incydencie w sprawie
-XI P 27/26: model przeanalizował materiał dowodowy wybiórczo i nie
+[SYGN-SPRAWY-2]: model przeanalizował materiał dowodowy wybiórczo i nie
 zasygnalizował tego użytkownikowi — 2 kluczowe zrzuty WhatsApp (zwroty
 pieniędzy dla cudzoziemców) ujawniły się dopiero po pytaniu kontrolnym
 użytkownika.
@@ -9360,7 +9360,7 @@ pytania o zgodę na etapowanie, gdy analiza pozostawała niekompletna.
   widoczność + zgoda użytkownika na etapowanie).
 
 **Weryfikacja końcowa:** `grep -rn "MOD-REJESTR-ZALACZNIKOW-CHECKPOINT"
-../..` — 3 wystąpienia (plik własny + 2 odwołania), brak
+/mnt/skills/user` — 3 wystąpienia (plik własny + 2 odwołania), brak
 odwołań do nieistniejącej ścieżki.
 
 ---
@@ -9423,7 +9423,7 @@ mimo że CHECKLIST-DEDUP.md sugerował, że jest wdrożona i zweryfikowana.
 - `CHECKLIST-DEDUP.md` zachowuje status "✅ wdrożone" dla obu wierszy — teraz
   faktycznie prawdziwe, bo odwołanie wskazuje na istniejący krok.
 
-**Weryfikacja końcowa:** `grep -rn "KROK 4a" ../..` zwraca WYŁĄCZNIE
+**Weryfikacja końcowa:** `grep -rn "KROK 4a" /mnt/skills/user` zwraca WYŁĄCZNIE
 3 wystąpienia w `analizator-dowodow-v3/SKILL.md`, wszystkie w jawnej notce
 historycznej wyjaśniającej dawną nazwę — zero martwych odwołań gdzie indziej.
 
@@ -9712,12 +9712,12 @@ jako string). Dostarczono jako kompletne archiwum `.zip`.
 
 
 **Zakres:** kontynuacja audytu tej samej sesji, na wyraźne polecenie
-użytkownika po analizie protokołów rozpraw (VII P 94/25) i pisma
+użytkownika po analizie protokołów rozpraw ([SYGN-SPRAWY]) i pisma
 procesowego dot. Sharmy/rekrutacji.
 
 ### Zidentyfikowane luki
 
-1. **[KRYTYCZNA]** Sąd w postępowaniu VII P 94/25 systematycznie uchylał
+1. **[KRYTYCZNA]** Sąd w postępowaniu [SYGN-SPRAWY] systematycznie uchylał
    pytania o upomnienie/kary porządkowe jako wykraczające poza tezę
    dowodową ("nie jest to przedmiotem tego postępowania") — mechanizm nie
    sprawdzał wcześniej, czy przygotowywane pytania mieszczą się w
@@ -9725,11 +9725,11 @@ procesowego dot. Sharmy/rekrutacji.
    to kryterium konsekwentnie i bezwzględnie, niezależnie od jakości
    pytania.
 2. Brak rozróżnienia między wieloma równolegle toczącymi się
-   postępowaniami (VII P 94/25, XI P 27/26, V P 566/24, I C 1200/25, VIII
+   postępowaniami ([SYGN-SPRAWY], [SYGN-SPRAWY-2], V P 566/24, I C 1200/25, VIII
    W 633/25) — pytania właściwe w jednym mogą być nieadmisyjne w innym.
 3. Ocena przesłanki "czy oferowanie pracy było w zakresie obowiązków"
    pominęła własne pismo procesowe użytkownika oraz transkrypt zeznań
-   Marii Koroleva, oba już dostępne w tym samym archiwum, oba wprost
+   [ŚWIADEK-K], oba już dostępne w tym samym archiwum, oba wprost
    potwierdzające tę przesłankę.
 4. Brak systematycznego wydobywania z dostępnych transkryptów wcześniejszych
    przesłuchań tego samego świadka: przyznanych faktów, sprzeczności i
@@ -9830,8 +9830,8 @@ w tej samej, wieloetapowej sesji.
    zwrotu należności opisane w piśmie z 7.10.2024 jako "szantaż"/"groźba
    bezprawna" (art. 191 §1 KK) — niezgodność ze znamionami przepisu
    możliwa do zauważenia bez dodatkowych dokumentów.
-5. **Brak systematycznego rozróżnienia powiązanych podmiotów** (Human Park
-   vs. Human Park Global, różne NIP) — analizowano dokumenty pod kątem
+5. **Brak systematycznego rozróżnienia powiązanych podmiotów** ([SPÓŁKA-A]
+   vs. [SPÓŁKA-B], różne NIP) — analizowano dokumenty pod kątem
    treści bez prowadzenia zestawienia, który dokument pochodzi od którego
    podmiotu.
 
@@ -9870,8 +9870,8 @@ potwierdzona przed spakowaniem. Dostarczono jako kompletne archiwum `.zip`.
 
 
 **Zakres:** na wyraźne polecenie użytkownika, po zakończeniu wielogodzinnej,
-wieloetapowej sesji przygotowania przesłuchań świadków (sprawa Wiatrak /
-Human Park Global) — pełna retrospektywna analiza całej sesji pod kątem:
+wieloetapowej sesji przygotowania przesłuchań świadków (sprawa Nowakowski /
+[SPÓŁKA-B]) — pełna retrospektywna analiza całej sesji pod kątem:
 gdzie skill zadziałał reaktywnie zamiast proaktywnie, jakich bramek
 zabrakło, jakie sygnały zignorowano. To jest **częściowa realizacja flagi
 F-7** (patrz WARN-OTWARTE.md) — dla jednego konkretnego skilla
@@ -9917,7 +9917,7 @@ z konwencją całego dokumentu.
 
 ### Weryfikacja kompletności (ZASADA 7 / PRE-DELIVERY-COMPLETENESS-CHECK)
 
-KROK 1 (oryginał, `../../przesluchanie-swiadkow-v2-min90/`): 29 plików.
+KROK 1 (oryginał, `/mnt/skills/user/przesluchanie-swiadkow-v2-min90/`): 29 plików.
 KROK 4 (kopia robocza po edycji): 29 plików. **Zgodność potwierdzona przed spakowaniem.**
 Dostarczono jako kompletne archiwum `.zip` (45 wpisów w archiwum, w tym
 katalogi), nie jako pojedynczy plik.
@@ -9999,7 +9999,7 @@ mechanizm audytowy ma odtąd obejmować **wszelkie skille prawne w systemie**
 ### 1. ZMIANA STRUKTURALNA — ZASADA 11 (SKILL.md audyt-systemu-v4, v5.2 → v5.3)
 
 Zakres audytu rozszerzony z "mapa Dz.U. + DR-01...DR-16" na "wszystkie
-skille prawne w `../../`", w tym proceduralne (pisma-procesowe-v3,
+skille prawne w `/mnt/skills/user/`", w tym proceduralne (pisma-procesowe-v3,
 przesluchanie-swiadkow-v2-min90, analizator-dowodow-v3, chronologia-sprawy-v1
 i inne). Dla skilli proceduralnych przedmiotem audytu jest domyślne (nie
 tylko na żądanie) stosowanie wbudowanych bramek jakości, nie poprawność
@@ -10030,7 +10030,7 @@ zamiast jawnie potwierdzane na starcie.
 
 **Plik zmieniony:** `przesluchanie-swiadkow-v2-min90/SKILL.md` (v3.5 → v3.6,
 872 → 998 linii). Dostarczony użytkownikowi jako plik do samodzielnej
-podmiany (mount `../../` jest read-only dla środowiska
+podmiany (mount `/mnt/skills/user/` jest read-only dla środowiska
 wykonawczego — nie można zapisać zmiany "na żywo").
 
 ### 3. NOWA FLAGA OTWARTA — F-7
@@ -10328,7 +10328,7 @@ AUDIT-JOURNAL"*). Użytkownik wprost odrzucił określenie tego jako
 
 Literalna procedura Zasady 7 (SKILL.md pkt 7, "Reguła"):
 ```
-find ../../<skill>/ ... → skopiuj WSZYSTKIE pliki →
+find /mnt/skills/user/<skill>/ ... → skopiuj WSZYSTKIE pliki →
 zip -r <skill>.zip <skill>/ → present_files pliku ZIP.
 ```
 — jeden ZIP na jeden skill, nazwany po tym skillu. W sesji dot. trzech
@@ -12033,7 +12033,7 @@ i tabela dyscyplinarna), ROUTING-MAP.md, mapa_dzu.
 | Pozycja | Ustalenie |
 |---|---|
 | WARN-11 (DR-12 dead ref do DR-03 komornik) | Sprawdzono na dysku — WARN-11 był już formalnie zamknięty w sesji AUDYT-2026-06-27e. Wpis "NADAL OTWARTE" widoczny głębiej w dzienniku pochodzi z WCZEŚNIEJSZEJ sesji (2026-06-23), sprzed zamknięcia — brak realnej niespójności, tylko artefakt chronologii dziennika. |
-| CRIT-1 (5 brakujących plików shared/: MOD-TIMING, MOD-INTRO, MOD-KONCENTRACJA, MOD-PEER-REVIEW, MOD-DOKTRYNA) | Sprawdzono `find`/`ls` na `../../shared/` — **wszystkich 5 plików istnieje**. CRIT-1 był faktycznie naprawiony w międzyczasie, ale zamknięcie nie zostało odnotowane w dzienniku po sesji 2026-06-23. Odnotowuję retroaktywnie jako zamknięty. |
+| CRIT-1 (5 brakujących plików shared/: MOD-TIMING, MOD-INTRO, MOD-KONCENTRACJA, MOD-PEER-REVIEW, MOD-DOKTRYNA) | Sprawdzono `find`/`ls` na `/mnt/skills/user/shared/` — **wszystkich 5 plików istnieje**. CRIT-1 był faktycznie naprawiony w międzyczasie, ale zamknięcie nie zostało odnotowane w dzienniku po sesji 2026-06-23. Odnotowuję retroaktywnie jako zamknięty. |
 
 ### 4. NOWA OTWARTA FLAGA (świadomie, bez zgadywania)
 
@@ -12127,14 +12127,14 @@ nie nowa regulacja.
 Podczas tej sesji stwierdzono, że naprawa z kroku 14/16 (dr-16,
 obywatelstwo/paszporty/ewidencja) została poprawnie dostarczona jako ZIP
 użytkownikowi, ale **nigdy nie została skopiowana z powrotem do
-zamontowanego katalogu `../../dr-16.../`** — plik na dysku
+zamontowanego katalogu `/mnt/skills/user/dr-16.../`** — plik na dysku
 nadal zawierał błędny numer Dz.U. 2024.80. Naprawiono retroaktywnie w tej
 sesji (skopiowano poprawioną wersję roboczą). Wykonano kontrolę `diff`
 kopia robocza ↔ plik zamontowany dla wszystkich 4 dotkniętych plików
 (dr-16, dr-13, ROUTING-MAP, mapa_dzu) — potwierdzono pełną zgodność.
 **Wniosek na przyszłość:** po każdej naprawie via `str_replace` na kopii
 w `/home/claude/`, plik musi być skopiowany z powrotem do
-`../../` PRZED zamknięciem kroku, nie tylko spakowany do ZIP
+`/mnt/skills/user/` PRZED zamknięciem kroku, nie tylko spakowany do ZIP
 dla użytkownika — inaczej zmiana istnieje wyłącznie w dostarczonym
 archiwum, a nie w systemie źródłowym.
 
@@ -17253,7 +17253,7 @@ scalenie duplikatu, aktualizacja CHECKLIST-DEDUP.
 
 **CRIT-18 — Brak triggera MOD-PRACODAWCA-RZECZYWISTY w PRE-W2-VERIFICATION-GATE:**
 
-Root cause wykryty przez dewelopera w sesji VII P 94/25 (2026-06-27):
+Root cause wykryty przez dewelopera w sesji [SYGN-SPRAWY] (2026-06-27):
 PRE-W2.C/D wykrywały rozbieżność podmiotową (T1-T4) i zatrzymywały pipeline (GATE-STOP),
 ale nie wskazywały na MOD-PRACODAWCA-RZECZYWISTY — moduł który buduje właściwy
 4-warstwowy argument prawny. Skutek: pismo v3 opierało tezę 1 na "ten sam KRS we wszystkich
@@ -17267,7 +17267,7 @@ Naprawa 1 — `pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md` (v1.0.0
 - Warstwa 3 — venire contra factum proprium (art. 8 KP) — nowa
 - Warstwa 4 — dowody tożsamości operacyjnej (ZUS/PIT-11/przelewy) — nowa
 - ZAKAZ-R1: zakaz argumentu "ten sam KRS" gdy KRS błędny
-- Przykład VII P 94/25 jako case study błędu i korekty
+- Przykład [SYGN-SPRAWY] jako case study błędu i korekty
 - Scalono z duplikatem `/home/claude/MOD-PRACODAWCA-RZECZYWISTY.md`
 
 Naprawa 2 — `shared/PRE-W2-VERIFICATION-GATE.md` (v1.2.0→v1.3.0):
@@ -17336,7 +17336,7 @@ budowana z pamięci zamiast z per-teza przeszukania SD-FAKTY.
 
 **Przyczyna naprawy:**
 
-Sprawa VII P 94/25 (sesja 2026-06-27). Diagnoza dewelopera: po SD-VER = KOMPLET
+Sprawa [SYGN-SPRAWY] (sesja 2026-06-27). Diagnoza dewelopera: po SD-VER = KOMPLET
 (wszystkie 35 plików odczytane) model budował macierz D×T z pamięci bez per-teza
 przeszukiwania SD-FAKTY. Dwie tezy nie miały adekwatnych dowodów w piśmie:
 
@@ -17344,7 +17344,7 @@ przeszukiwania SD-FAKTY. Dwie tezy nie miały adekwatnych dowodów w piśmie:
   do prezesa, odpowiedź na Lorica, zeznania Nawrota o dostępie do maila).
 - Teza pracodawcy faktycznego: argumenty ogólne (art. 23¹ KP) zamiast dowodów
   dokumentowych (XLSX Pracownicy13.08.2024 z powodem jako aktywnym pracownikiem
-  HPG w VIII.2024, Eksport-Pracownicy z HPG jako agencją pracy).
+  [SPÓŁKA-B] w VIII.2024, Eksport-Pracownicy z [SPÓŁKA-B] jako agencją pracy).
 
 Root cause: pliki Szef.odt, Zatrudnienie.odt, Pracownicy13.08.2024.xlsx miały
 mylące nazwy — model nie przeszukiwał ich per tezę gotowości/pracodawcy bo
@@ -17378,7 +17378,7 @@ Trzy poziomy gwarancji kompletności (wzorzec projektowy):
 **Naprawa 2 — `pisma-procesowe-v3/SKILL.md` (v5.8 → v5.9):**
 
 Dodano sekcję W1.2c-FSL-D przed KROK KD w W1.2c-PRE:
-- Opis root cause (VII P 94/25, 2026-06-27)
+- Opis root cause ([SYGN-SPRAWY], 2026-06-27)
 - KROK FSL-D z pełną sekwencją (FSL-D-INIT → FSL-D-SCAN → FSL-D-ORPHAN →
   FSL-D-REPORT → rozgałęzienie)
 - ⛔ ZAKAZ-FSL-D: nie przystępuj do KROK KD bez FSL-D-REPORT
@@ -17435,7 +17435,7 @@ Zalecenia na kolejny audyt:
 
 ## AUDYT-2026-06-25 — Wzmocnienie weryfikacji podmiotów online [POV-B][POV-C]
 
-**Zakres:** Targeted — naprawa pominięcia weryfikacji online danych podmiotów w piśmie procesowym VII P 94/25.
+**Zakres:** Targeted — naprawa pominięcia weryfikacji online danych podmiotów w piśmie procesowym [SYGN-SPRAWY].
 
 ### 1. STATUS OGÓLNY
 
@@ -17449,7 +17449,7 @@ Zalecenia na kolejny audyt:
 ### 2. NAPRAWY WYKONANE
 
 **Przyczyna naprawy:**
-Pismo procesowe w sprawie VII P 94/25 wygenerowano bez wywołania `web_search`/`web_fetch`
+Pismo procesowe w sprawie [SYGN-SPRAWY] wygenerowano bez wywołania `web_search`/`web_fetch`
 dla danych podmiotowych i sądu — mimo istniejącego PRE-W2-VERIFICATION-GATE.
 Model potraktował dane z dokumentów akt (umowy, protokoły, SUDOP) jako wystarczające.
 
@@ -17585,8 +17585,8 @@ shared/MOD-ATAK-NA-SWIADKA.md: v1.0.0 → v1.0.1 (WARN-15 ✅ → CRIT → napra
 
 --- — MOD-STEP-TRACKER + MOD-ATAK-NA-SWIADKA + pisma-procesowe-v3 v5.1
 
-**Zakres:** Targeted — naprawa krytyczna systemu checkpointów + 2 nowe moduły shared + ZAKAZ-13.
-Przyczyna: Sesja VII P 94/25 (2026-06-24) — model wygenerował pismo procesowe pomijając
+**Zakres:** Targeted — naprawa krytyczna systemu checkpointów + 2 nowe moduły shared + ZAKAZ-13.  
+Przyczyna: Sesja [SYGN-SPRAWY] (2026-06-24) — model wygenerował pismo procesowe pomijając
 10+ obowiązkowych kroków pipeline (CLAIM-VALIDATION, STRATEGIA, MACIERZ, PRE-W2, PODMIOT-GATE,
 LEGAL-QUALITY-GATE, AUDYT-KOŃCOWY, PEER-REVIEW) bez żadnej informacji dla użytkownika.
 Drugie pominięcie: ogniwa zeznaniowe w łańcuchu (świadek Nawrot — zeznanie o premii PFRON)
@@ -17937,7 +17937,7 @@ Wywołanie: "czy wszystkie powiązania wewnętrzne między skilami są prawidło
 
 Skill deklaruje w changelog wersję 3.3 z pięcioma modułami eksperckimi,
 które są wywoływane przez `view` w kilku miejscach SKILL.md (linie 255, 346,
-510, 524, 589–593), ale pliki nie istnieją w `../../shared/`:
+510, 524, 589–593), ale pliki nie istnieją w `/mnt/skills/user/shared/`:
 
 - `shared/MOD-TIMING.md` — strategia timing, macierz T1–T5
 - `shared/MOD-INTRO.md` — executive summary str. 1
@@ -18946,7 +18946,7 @@ KROK 2B/5B już wykonane przed tym audytem — patrz wpis poniżej).
 **CRIT-1 — przewodnik-prawny-v2/SKILL.md, sekcja "MAPA WYWOŁAŃ"**
 8 z 9 wpisów wywołania innych skilli używało ścieżek względnych
 (`view analizator-umow-v1/SKILL.md` itp.) niezgodnych ze standardem
-absolutnym `../../...` używanym w pozostałych 14 miejscach
+absolutnym `/mnt/skills/user/...` używanym w pozostałych 14 miejscach
 tego samego pliku. Ujednolicono wszystkie 9 wpisów (analizator-umow-v1,
 analiza-sadowa-v6, analizator-dowodow-v3, pisma-proste-v2, pisma-procesowe-v3,
 orzeczenia-sadowe-v2, analizator-przepisow-v2, przesluchanie-swiadkow-v2-min90
@@ -19033,7 +19033,7 @@ mapa_dzu: bez zmian (ostatnia: mapa_dzu_2026-06-07.md).
 ### 5. STRUKTURA SYSTEMU — SNAPSHOT (2026-06-14)
 
 ```
-../../  — 544 plików / 90 katalogów / 5.1 MB (bez archive/)
+/mnt/skills/user/  — 544 plików / 90 katalogów / 5.1 MB (bez archive/)
 33 skille + shared/ (78 plików w shared/)
 Bez zmian liczby skilli względem 06-04/06-07.
 audyt-systemu-v4: wersja 4.3
@@ -19136,8 +19136,8 @@ PRAWO-HARDGATE.md: 194 → 257 linii (+63, oba nowe kroki). Fences code-block:
 
 *Wpis zamknięty: 2026-06-13*
 
-**Data:** 2026-06-09
-**Zakres:** Targeted — weryfikacja online WARN-4, WARN-5b, WARN-6 + pełna weryfikacja Dz.U. w DR-05 i DR-08
+**Data:** 2026-06-09  
+**Zakres:** Targeted — weryfikacja online WARN-4, WARN-5b, WARN-6 + pełna weryfikacja Dz.U. w DR-05 i DR-08  
 **Źródła:** uzp.gov.pl (KIO), isap.sejm.gov.pl, inforlex.pl, atlasprzetargow.pl
 
 ---
@@ -19159,7 +19159,7 @@ Naprawy w dr-07/mod-PZP-zamowienia-publiczne-KIO.md:
 
 Akt **nadal obowiązuje** — ale identyfikacja w audycie była błędna (opisano jako „stawki komornicze"). Dz.U. 2015 poz. 1800 to **Rozp. MS w sprawie opłat za czynności adwokackie**, a koszty komornicze reguluje odrębna Ustawa o kosztach komorniczych (Dz.U. 2024 poz. 377 t.j.).
 
-Nowy tekst jednolity: **Dz.U. 2026 poz. 215** (obwieszczenie MS z 12.02.2026 r.).
+Nowy tekst jednolity: **Dz.U. 2026 poz. 215** (obwieszczenie MS z 12.02.2026 r.).  
 Rozporządzenie dla radców: **Dz.U. 2026 poz. 118** t.j.
 
 Naprawy:
@@ -19248,7 +19248,7 @@ Naprawy: dr-08/MAPA-AKTOW.md, ROUTING-MAP.md, mapa_dzu — zaktualizowane do 202
 | DR-05 Dz.U. | ✅ Wszystkie zweryfikowane online |
 | DR-08 Dz.U. | ✅ Wszystkie zweryfikowane online |
 
-**Status systemu: ✅ ZIELONY — brak otwartych WARN**
+**Status systemu: ✅ ZIELONY — brak otwartych WARN**  
 *Wpis zamknięty: 2026-06-09*
 
 ---
@@ -19326,8 +19326,8 @@ Naprawy: dr-08/MAPA-AKTOW.md, ROUTING-MAP.md, mapa_dzu — zaktualizowane do 202
 
 ## AUDYT-2026-06-07b — Wdrożenie protokołu integracji DR↔prawo-polskie↔audyt
 
-**Data:** 2026-06-07
-**Zakres:** Targeted — architektura integracji, ROUTING-MAP v5.0, protokół pull
+**Data:** 2026-06-07  
+**Zakres:** Targeted — architektura integracji, ROUTING-MAP v5.0, protokół pull  
 **Pliki zmienione:**
 
 | Plik | Zmiana | Wersja |
@@ -19344,7 +19344,7 @@ Naprawy: dr-08/MAPA-AKTOW.md, ROUTING-MAP.md, mapa_dzu — zaktualizowane do 202
 
 3. **sekcja MONITORING** — obecna w: (a) mapa_dzu_*.md, (b) ROUTING-MAP.md, (c) każdym DR-MAPA-AKTOW który ma akty z vacatio (DR-09, DR-13, DR-03, DR-08, DR-10). Reguły przejścia ⏳→✅ są spójne w całym systemie.
 
-**Status po zmianach: ✅ ZIELONY**
+**Status po zmianach: ✅ ZIELONY**  
 *Wpis zamknięty: 2026-06-07*
 
 ---
@@ -19483,10 +19483,10 @@ Bez zmian strukturalnych względem audytu 2026-06-04/05.
 
 ## AUDYT-2026-06-04 / AUDYT-2026-06-05
 
-**Data audytu:** 2026-06-04 (naprawy) + 2026-06-05 (weryfikacja Dz.U.)
-**Zakres:** 33 skille + shared/ (bez archive/); 355 aktów Dz.U.
-**Narzędzie:** audyt-systemu-v3 (wywołany ręcznie)
-**Audytor:** sesja deweloperska
+**Data audytu:** 2026-06-04 (naprawy) + 2026-06-05 (weryfikacja Dz.U.)  
+**Zakres:** 33 skille + shared/ (bez archive/); 355 aktów Dz.U.  
+**Narzędzie:** audyt-systemu-v3 (wywołany ręcznie)  
+**Audytor:** sesja deweloperska  
 **Pliki źródłowe:**
 - `SKILLS-MAP-AND-FIXES-2026-06-04.md`
 - `mapa_dzu_2026-06-05.md`
@@ -19630,8 +19630,8 @@ Rozporządzenie oznaczone "weryfikuj" — może istnieć nowelizacja.
 
 ### 4. WERYFIKACJA MAPY Dz.U. (2026-06-05)
 
-**Metoda:** Przegląd online ISAP + analiza kontekstu skilli
-**Łączna liczba unikalnych Dz.U.:** 355
+**Metoda:** Przegląd online ISAP + analiza kontekstu skilli  
+**Łączna liczba unikalnych Dz.U.:** 355  
 **Zakres weryfikacji:** wszystkie wpisy
 
 | Kategoria | Liczba |
@@ -19657,7 +19657,7 @@ Rozporządzenie oznaczone "weryfikuj" — może istnieć nowelizacja.
 ### 5. STRUKTURA SYSTEMU — SNAPSHOT (2026-06-04)
 
 ```
-../../
+/mnt/skills/user/
 ├── shared/                          120 pl. / 5 kat. / ~354 KB  ✅
 ├── analizator-umow-v1/               26 pl. / 1 kat. / ~331 KB  ✅ (CRIT-1, CRIT-2)
 ├── prawny-router-v3/                 28 pl. / 6 kat. / ~203 KB  ✅
@@ -19717,10 +19717,10 @@ Kopiuj poniżej przy kolejnym audycie:
 ```markdown
 ## AUDYT-YYYY-MM-DD
 
-**Data audytu:** YYYY-MM-DD
-**Zakres:**
-**Narzędzie:**
-**Audytor:**
+**Data audytu:** YYYY-MM-DD  
+**Zakres:**  
+**Narzędzie:**  
+**Audytor:**  
 **Pliki źródłowe:**
 
 ### 1. STATUS OGÓLNY
@@ -19745,15 +19745,15 @@ Kopiuj poniżej przy kolejnym audycie:
 
 ---
 
-*Ostatnia aktualizacja: 2026-06-09* ⛔ **ARTEFAKT HISTORYCZNY — NIE AKTUALIZOWAĆ.** Pole nietknięte od 2026-06-09 mimo ok. 100 późniejszych audytów; zdiagnozowane 2026-08-15p. Datę ostatniego audytu odczytuj z TYTUŁU OSTATNIEGO WPISU na końcu pliku (FAZA 7A, reguła kanoniczna od 2026-08-15p).
+*Ostatnia aktualizacja: 2026-06-09* ⛔ **ARTEFAKT HISTORYCZNY — NIE AKTUALIZOWAĆ.** Pole nietknięte od 2026-06-09 mimo ok. 100 późniejszych audytów; zdiagnozowane 2026-08-15p. Datę ostatniego audytu odczytuj z TYTUŁU OSTATNIEGO WPISU na końcu pliku (FAZA 7A, reguła kanoniczna od 2026-08-15p).  
 *Powiązany plik referencyjny: `AUDIT-REFERENCES.md`*
 
 ---
 
 ## AUDYT-2026-06-09 — Deduplication & Dependency Cleanup
 
-**Data audytu:** 2026-06-09
-**Zakres:** Audyt zależności między skilami — orphan files, duplikaty modułów, scalenia
+**Data audytu:** 2026-06-09  
+**Zakres:** Audyt zależności między skilami — orphan files, duplikaty modułów, scalenia  
 **Pliki źródłowe:**
 - Wszystkie SKILL.md, MAPA-AKTOW.md, ROUTING-MAP, shared/
 
@@ -19823,7 +19823,7 @@ Kopiuj poniżej przy kolejnym audycie:
 
 #### 1. Disclaimer w DR-skillach — NAPRAWIONE ✅
 - Wszystkie 16 plików `dr-*/SKILL.md` otrzymały sekcję `## ⚖️ DISCLAIMER (obowiązkowy)`
-- Wywołanie: `view ../../shared/DISCLAIMER.md`
+- Wywołanie: `view /mnt/skills/user/shared/DISCLAIMER.md`
 - Warianty: PRAWNIK/kancelaria + LAIK/pro se
 - Pozycja: ostatni element każdej odpowiedzi z analizą prawną
 
@@ -19861,8 +19861,8 @@ Kopiuj poniżej przy kolejnym audycie:
 
 ## AUDYT-2026-06-09c — Prawo jazdy, punkty karne, nowe przepisy drogowe
 
-**Data:** 2026-06-09
-**Zakres:** Kompletna aktualizacja modułu PRD + nowe przepisy BRD I/II + rozp. 2026
+**Data:** 2026-06-09  
+**Zakres:** Kompletna aktualizacja modułu PRD + nowe przepisy BRD I/II + rozp. 2026  
 **Weryfikacja:** Online (policja.pl, pbd.org.pl, gazetaprawna.pl, word.czest.pl, regulis.pl, isap.sejm.gov.pl)
 
 ### Weryfikowane akty prawne
@@ -19901,8 +19901,8 @@ Kopiuj poniżej przy kolejnym audycie:
 
 ## AUDYT-2026-06-09d — Grzywny, mandaty, opłaty parkingowe SPP/ŚSPP
 
-**Data:** 2026-06-09
-**Zakres:** Grzywny/mandaty/kary adm. (nowy moduł DR-03) + Strefy płatnego parkowania (nowy moduł DR-08)
+**Data:** 2026-06-09  
+**Zakres:** Grzywny/mandaty/kary adm. (nowy moduł DR-03) + Strefy płatnego parkowania (nowy moduł DR-08)  
 **Weryfikacja online:** arslege.pl, infor.pl, orzeczenia.nsa.gov.pl, lexlege.pl, prawo.pl
 
 ### Weryfikowane akty prawne
@@ -19949,8 +19949,8 @@ Kopiuj poniżej przy kolejnym audycie:
 
 ## AUDYT-2026-06-09e — Interpretacje i definicje podatkowe (enrichment DR-06)
 
-**Data:** 2026-06-09
-**Zakres:** Nowy moduł interpretacji i definicji podatkowych dla DR-06; wzbogacenie PIT/CIT/VAT/OP
+**Data:** 2026-06-09  
+**Zakres:** Nowy moduł interpretacji i definicji podatkowych dla DR-06; wzbogacenie PIT/CIT/VAT/OP  
 **Weryfikacja online:** podatki.gov.pl/EUREKA, MF, orzeczenia.nsa.gov.pl, infor.pl, PwC, KPMG, gofin.pl
 
 ### Kluczowe ustalenia z weryfikacji
@@ -20643,7 +20643,7 @@ mod-grzywny: fences=22 (parzyste). DEF-BUDOWLANE-DROGOWE: fences=8 (parzyste).
 ### 1. Nowe moduły shared — REJESTRACJA
 
 Zbudowane w tej sesji, spakowane do ZIP-ów delta, oczekują na wdrożenie
-do `../../shared/`:
+do `/mnt/skills/user/shared/`:
 
 | Moduł | Opis | Rozmiar |
 |---|---|---|
@@ -20655,7 +20655,7 @@ do `../../shared/`:
 | MOD-SELEKCJA-DOWODOW.md | Selekcja dowodów do tez + ryzyko własne/krzyżowe/ujawnienia | ~350 linii |
 | MOD-KONTEKST-SESJI.md | Generator i import pliku kontekstu .md między sesjami | ~270 linii |
 
-⚠️ STATUS: **OCZEKUJE NA WDROŻENIE** — pliki w ZIP-ach delta, nie w ../../shared/.
+⚠️ STATUS: **OCZEKUJE NA WDROŻENIE** — pliki w ZIP-ach delta, nie w /mnt/skills/user/shared/.
 Skille odwołujące się do tych modułów przez `view` zwrócą błąd "Path not found"
 do czasu faktycznego wdrożenia.
 
@@ -20704,14 +20704,14 @@ Po wdrożeniu ZIP-ów i naprawach: prognoza 9.0+.
 **Zakres:** (1) Nowy moduł shared MOD-SKAN-DOWODOW-KOMPLETNY; (2) Integracja w 3 skillach;
 (3) Naprawy ślepych linków AI Act i UP-3; (4) Przebudowa pokrycie-dziedzinowe.md;
 (5) Ocena komercyjna silnika 8.1/10; (6) Generacja ZIP wszystkich zmienionych skilli.
-**Trigger:** Błąd krytyczny w sprawie VII P 94/25 — pominięcie stron ODT i zeznań
+**Trigger:** Błąd krytyczny w sprawie [SYGN-SPRAWY] — pominięcie stron ODT i zeznań
 świadka Nawrota o premii PFRON → pismo wygenerowane z błędną kwotą roszczenia.
 
 ---
 
 ### 1. NOWY MODUŁ — shared/MOD-SKAN-DOWODOW-KOMPLETNY.md
 
-**Status:** ✅ WDROŻONY do `../../shared/`
+**Status:** ✅ WDROŻONY do `/mnt/skills/user/shared/`
 **Rozmiar:** 342 linii, 16 499 B
 **Wersja:** 1.0.0
 
@@ -20780,7 +20780,7 @@ Sprzeczność między UP-3 (dead) a KROK1 (poprawny) — UP-3 naprawiony.
 
 ### 4. PRZEBUDOWA pokrycie-dziedzinowe.md
 
-**Plik:** `../../prawny-router-v3/references/pokrycie-dziedzinowe.md`
+**Plik:** `/mnt/skills/user/prawny-router-v3/references/pokrycie-dziedzinowe.md`
 
 **Problem:** Stara tabela używała kolumny `Moduł` z nazwami mod-A..mod-Z
 wskazującymi na `references/modules/` — pliki które nie istniały i nigdy nie były
@@ -20829,7 +20829,7 @@ Pełna ocena wszystkich 28 skilli pod kątem gotowości do wdrożenia B2B
 
 | ZIP | Status |
 |---|---|
-| shared/ 7 nowych MOD- | ⚠️ NADAL OCZEKUJE na wdrożenie — pliki nie w ../../shared/ |
+| shared/ 7 nowych MOD- | ⚠️ NADAL OCZEKUJE na wdrożenie — pliki nie w /mnt/skills/user/shared/ |
 | przewodnik-prawny-v2-delta.zip | ⚠️ NADAL OCZEKUJE — KROK-M.md i KROK-F.md poza systemem |
 
 ---
@@ -20863,13 +20863,13 @@ Pełna ocena wszystkich 28 skilli pod kątem gotowości do wdrożenia B2B
 ## AUDYT-2026-06-23 — MOD-POSZLAKI-KONTEKST: warstwy 2/3 dowodów + universalizacja D6/D7 + CV-ALT
 
 **Zakres:** Na żądanie dewelopera — analiza porównawcza pisma generowanego (AI, D1)
-vs pisma poprawionego przez dewelopera (AI+człowiek, D2) w sprawie VII P 94/25
+vs pisma poprawionego przez dewelopera (AI+człowiek, D2) w sprawie [SYGN-SPRAWY]
 wykazała, że system operuje wyłącznie na Warstwie 1 dokumentów (fakty wprost).
 Wdrożono model trójwarstwowy (fakty / kontekst / poszlaki) jako standard universalny.
 
-**Trigger:** Sesja porównawcza 4 pism procesowych w sprawie VII P 94/25.
+**Trigger:** Sesja porównawcza 4 pism procesowych w sprawie [SYGN-SPRAWY].
 Oceny: D1=7,0 / D2=8,7 (AI+człowiek) / D3=7,6 / D4=7,8.
-Delta D1→D2: tabele graniczne HP→HPG, walory 1/2/3 aktu Prezesa, antycypacja
+Delta D1→D2: tabele graniczne [SPÓŁKA-A]→[SPÓŁKA-B], walory 1/2/3 aktu Prezesa, antycypacja
 zarzutów, ścieżka alternatywna art. 23¹+25¹ §3 KP, walor PRZYZNANIA z dok. pozwanej.
 
 ### 1. NOWE PLIKI
@@ -20917,11 +20917,11 @@ problematyki pracodawcy rzeczywistego.
 - Trigger zmieniony: z "XLS/komunikatory" na "≥1 dokument w materiale — ZAWSZE"
 - Cel zmieniony: z "pracodawca rzeczywisty/gotowość do pracy" na "trzy warstwy każdego dok."
 - D6.1: "tożsamość pracodawcy" → "ciągłość operacyjna i schematy" (dowolna sprawa)
-- D6.2: "rekrutacja/zezwolenia" → "tabele operacyjne" (bez specyfiki HP/HPG)
+- D6.2: "rekrutacja/zezwolenia" → "tabele operacyjne" (bez specyfiki [SPÓŁKA-A]/[SPÓŁKA-B])
 - D6.3: "WhatsApp/RCS" → "korespondencja dowolnym kanałem"; dodano walor PRZYZNANIA i ORGANU
 - D6.4: "akta osobowe" → "spisy/rejestry/protokoły" (dowolny typ)
 - D6.5: zasilenie W1.3 uogólnione; pointer do MOD-POSZLAKI-KONTEKST dla pełnego protokołu
-- Usunięte: wszystkie referencje do HP sp. z o.o., HPG, Kwangjin, nazwy konkretnych świadków
+- Usunięte: wszystkie referencje do [SPÓŁKA-A] sp. z o.o., [SPÓŁKA-B], [OSOBA-Q], nazwy konkretnych świadków
 
 **MOD-DOWODY D7 v1.2 — universalizacja:**
 - Trigger zmieniony: z "≥2 ścieżki LUB atak 🔴/🟠" na "ZAWSZE — każde pismo"
@@ -20931,7 +20931,7 @@ problematyki pracodawcy rzeczywistego.
 **pisma-procesowe-v3/SKILL.md v4.7:**
 - W1.2d: nowy obowiązkowy krok po W1.2c-MACIERZ, przed W1.3
   Sekwencja: PK0→PK1→PK2→PK3→PK4→PK5→PK6→PK7
-  Wywołanie: `view ../../shared/MOD-POSZLAKI-KONTEKST.md`
+  Wywołanie: `view /mnt/skills/user/shared/MOD-POSZLAKI-KONTEKST.md`
 - [CP-1d]: nowy checkpoint po PK7; STOP → raport rejestr [A]–[E] → czekaj
 - ZAKAZ-1D: zakaz przejścia do W1.3 bez PK7 gdy ≥1 dokument
 - MAPA CHECKPOINTÓW: 8+4 → 9+4 (dodano CP-1d jako 9. obowiązkowy)
@@ -21667,7 +21667,7 @@ AUDYT-2026-07-26. Ten wpis je domyka.
 
 ### FAZA 2A — Spójność ścieżek: ✅ ZAMKNIĘTE
 
-Skrypt Python zliczył 719 odwołań `view ../../...` w całym
+Skrypt Python zliczył 719 odwołań `view /mnt/skills/user/...` w całym
 systemie (poza archive/). **22 nie wskazywały na istniejący plik** — ale
 wszystkie 22 to PLACEHOLDERY dokumentacyjne (`[nazwa-modulu].md`,
 `X.md`, `NAZWA.md`, `[XX...`, `[skill...`) pokazujące WZORZEC ścieżki,
@@ -22294,7 +22294,7 @@ wartość?" — uzupełnienie MOD-TRESC-MERYTORYCZNA (które działa 1 akt →
 30→40 lat, w życie 1.10.2023.
 
 **KROK 2 (przeszukanie CAŁEGO systemu):** `grep -rn "zabójstw\|art\.
-148" ../../ | grep -i "30 lat"` — 5 trafień w 2 plikach.
+148" /mnt/skills/user/ | grep -i "30 lat"` — 5 trafień w 2 plikach.
 
 **KROK 3-4 (klasyfikacja i naprawa):**
 
@@ -23348,7 +23348,7 @@ przed podjęciem decyzji o przypisaniu.
 
 Decyzje o ROUTINGU/PRZYPISANIU dziedziny do DR powinny być
 poprzedzone przeszukaniem CAŁEGO systemu pod kątem istniejących
-modułów treściowych (np. `grep -rl "słowo kluczowe" ../../`),
+modułów treściowych (np. `grep -rl "słowo kluczowe" /mnt/skills/user/`),
 nie tylko sprawdzeniem, czy dany temat "pasuje" koncepcyjnie do opisu
 danego DR. Decyzja z 2026-07-25 była logicznie spójna (DR-04 dla pracy,
 DR-08 dla statusu zawodowego), ale ODERWANA od stanu faktycznego
@@ -24112,11 +24112,11 @@ odpowiednikami (Python, iteracyjna weryfikacja do zera pozostałości):
 - Wszystkie imiona/nazwiska (7 osób) → fikcyjne polskie/koreańskie/
   nepalskie odpowiedniki, zachowujące spójność (w tym warianty
   błędnych zapisów nazwisk, które były same w sobie dowodem w sprawie
-  — np. "Michał Wiatr" vs "Michał Wiatrak" → zachowano analogiczną
+  — np. "Michał Nowak" vs "Jan Nowakowski" → zachowano analogiczną
   parę "Jan Kowal" vs "Jan Kowalski", żeby NIE ZNISZCZYĆ merytorycznej
   wartości demonstracyjnej pliku jako przykładu wykrywania
   niespójności nazwisk)
-- Nazwa spółki pozwanej (Human Park Global / Human Park / skrót HPG)
+- Nazwa spółki pozwanej ([SPÓŁKA-B] / [SPÓŁKA-A] / skrót [SPÓŁKA-B])
   → Alpha Solutions / ALPHA
 - Nazwa i adres kancelarii przeciwnej + domena e-mail
 - Nazwa trzeciej spółki (Trabahante) → Fictus Sp. z o.o.
@@ -32901,7 +32901,7 @@ prostsza korekta (sama zmiana liczby 75000→100000) POMIJAŁA.
 2026 (sprawy CHF w toku, posiedzenia niejawne). Podczas budowy
 nowego modułu WYKRYTO poważny problem infrastrukturalny.
 
-**⚠️⚠️ ZNALEZISKO: KATALOG ROBOCZY (../../) UŁEGŁ RESETOWI
+**⚠️⚠️ ZNALEZISKO: KATALOG ROBOCZY (/mnt/skills/user/) UŁEGŁ RESETOWI
 do stanu z ok. 05.08.2026, godz. ~11:00-12:00** — wszystkie zmiany
 wykonane W TEJ ROZMOWIE między tym momentem a chwilą wykrycia
 problemu (08.08.2026, ok. 05:50 UTC) — ZNIKNĘŁY z katalogu roboczego.
@@ -32928,7 +32928,7 @@ TYLKO stan roboczy w kontenerze.
 6 dotkniętych domen (dr-02, dr-03, audyt-systemu-v4, prawo-polskie-v2,
 przewodnik-prawny-v2, pisma-procesowe-v3) przez ROZPAKOWANIE
 ostatnio dostarczonych archiwów Z /mnt/user-data/outputs/ z powrotem
-DO ../../ — zweryfikowano PEŁNE odzyskanie (WARN-OTWARTE:
+DO /mnt/skills/user/ — zweryfikowano PEŁNE odzyskanie (WARN-OTWARTE:
 8 flag, AUDIT-JOURNAL: 483 nagłówki, wszystkie trzy "zagubione"
 moduły obecne).
 
@@ -33426,7 +33426,7 @@ do PDF-ów dziennikustaw.gov.pl (RCL — Rządowe Centrum Legislacji):
 http://www.dziennikustaw.gov.pl/DU/{ROK}/{POZYCJA}/D{ROK}{POZYCJA
   na 6 cyfr z zerami wiodącymi}{SUFIKS 2-cyfrowy, zwykle "01"}.pdf
 
-Przykład potwierdzony (2022 r.):
+Przykład potwierdzony (2022 r.): 
   http://www.dziennikustaw.gov.pl/DU/2022/1072/D2022000107201.pdf
 Przykład potwierdzony (2026 r., inna pozycja):
   https://www.dziennikustaw.gov.pl/DU/2026/20/D2026000002001.pdf
@@ -35051,7 +35051,7 @@ pytał wprost, czy poprzednia weryfikacja dotyczyła `/mnt/skills/
 user/` (katalog roboczy edycji), nie jakiegoś INNEGO katalogu
 "roboczego" (np. `/home/claude/full_skills2/`, gdzie pakuję archiwa
 ZIP). Potwierdzono JEDNOZNACZNIE: TAK, weryfikacja BYŁA i JEST
-wykonywana bezpośrednio na `../../`.
+wykonywana bezpośrednio na `/mnt/skills/user/`.
 
 **Przy tej okazji wykonano PONOWNE, LUŹNIEJSZE wyszukiwanie
 (wzorzec "328¹" BEZ wymogu następującego " KPC")** — CO ujawniło
@@ -35316,7 +35316,7 @@ tą samą, sprawdzoną metodą co poprzednie dwa).
 
 **USTALENIE:** ta praca jest GENUINE i AUTORYTATYWNA — pochodzi z
 TEJ SAMEJ, ciągłej sesji użytkownika, wykonanej w turach spoza
-BIEŻĄCEGO zakresu widoczności. Stan na dysku (../../) TRAKTOWANY
+BIEŻĄCEGO zakresu widoczności. Stan na dysku (/mnt/skills/user/) TRAKTOWANY
 jest jako ŹRÓDŁO PRAWDY, NADRZĘDNE względem własnej, ograniczonej
 pamięci. Zweryfikowano PRZYKŁADOWO: shared/ISAP-METRYKI-AKTOW.md
 zawiera POPRAWNĄ, świeżą korektę (Prawo ochrony środowiska: Dz.U.
@@ -35380,7 +35380,7 @@ przeciwnego "Ciecierski", konkretny numer KRS, ścieżka "przejście
 zakładu pracy — art. 23¹ KP") — TO NIE błąd systemowy, tylko
 oczekiwana personalizacja tego systemu jako NARZĘDZIA do zarządzania
 WŁASNĄ sprawą użytkownika (spójne z wcześniej analizowanymi w tej
-sesji protokołami rozpraw VII P 94/25 / XI P 27/26). Sam przepis
+sesji protokołami rozpraw [SYGN-SPRAWY] / [SYGN-SPRAWY-2]). Sam przepis
 art. 23¹ KP już wielokrotnie zweryfikowany wcześniej w tej sesji
 (mod-PRACODAWCA-RZECZYWISTY.md) — zgodny.
 
@@ -38506,13 +38506,13 @@ zadanie audytowe.
 
 **WAŻNE — różnica metodologiczna:** BEZ naprawy treści na podstawie tych raportów, zgodnie z wyraźnym poleceniem użytkownika ("będziemy później pracować nad uzupełnianiami i zamykaniem").
 
-## AUDYT-2026-08-13q-NAPRAWA-PERSYSTENCJI — Odkrycie i naprawa krytycznego błędu procesowego: ../../ jest źródłem WYŁĄCZNIE do odczytu i nie akumuluje zmian między turami tej rozmowy — rekonstrukcja pełnego skumulowanego stanu WARN-OTWARTE.md i AUDIT-JOURNAL.md
+## AUDYT-2026-08-13q-NAPRAWA-PERSYSTENCJI — Odkrycie i naprawa krytycznego błędu procesowego: /mnt/skills/user/ jest źródłem WYŁĄCZNIE do odczytu i nie akumuluje zmian między turami tej rozmowy — rekonstrukcja pełnego skumulowanego stanu WARN-OTWARTE.md i AUDIT-JOURNAL.md
 
-**Odkryty problem:** każda z tur od DR-03 do importu raportów zewnętrznych rozpoczynała pracę od `cp -r ../../audyt-systemu-v4` — ŹRÓDŁA TYLKO-DO-ODCZYTU, które nigdy nie zmienia się w trakcie rozmowy (odzwierciedla wyłącznie stan sprzed sesji, z flagami do F-19 włącznie). Ponieważ każda tura kasowała (`rm -rf`) lokalną kopię roboczą i kopiowała FRESH z tego statycznego źródła zamiast kontynuować z poprzedniej tury, KAŻDY dostarczony dotąd ZIP zawierał WYŁĄCZNIE przyrost z JEDNEJ, bieżącej tury — nie skumulowany stan wszystkich poprzednich flag (F-21 do F-63) i wpisów dziennika. Błąd wykryty przy próbie dodania F-74 (PrBud), gdy `cp` do katalogu `raporty-pokrycia-2026-08-13/` zawiodło, ujawniając że katalog ten (utworzony "poprzednią turą") nie istniał w bazowym źródle.
+**Odkryty problem:** każda z tur od DR-03 do importu raportów zewnętrznych rozpoczynała pracę od `cp -r /mnt/skills/user/audyt-systemu-v4` — ŹRÓDŁA TYLKO-DO-ODCZYTU, które nigdy nie zmienia się w trakcie rozmowy (odzwierciedla wyłącznie stan sprzed sesji, z flagami do F-19 włącznie). Ponieważ każda tura kasowała (`rm -rf`) lokalną kopię roboczą i kopiowała FRESH z tego statycznego źródła zamiast kontynuować z poprzedniej tury, KAŻDY dostarczony dotąd ZIP zawierał WYŁĄCZNIE przyrost z JEDNEJ, bieżącej tury — nie skumulowany stan wszystkich poprzednich flag (F-21 do F-63) i wpisów dziennika. Błąd wykryty przy próbie dodania F-74 (PrBud), gdy `cp` do katalogu `raporty-pokrycia-2026-08-13/` zawiodło, ujawniając że katalog ten (utworzony "poprzednią turą") nie istniał w bazowym źródle.
 
 **Naprawa:** odtworzono W CAŁOŚCI treść wszystkich flag F-22 do F-74 (53 flagi) oraz wszystkich 18 wpisów dziennika z tej rozmowy (DR-02 naprawa ×3, DR-03 do DR-15 badanie ×13, import raportów ×1, ten wpis) na podstawie pełnej historii tej rozmowy zachowanej w kontekście, i wstawiono JEDNORAZOWO do świeżej kopii pliku źródłowego. Zweryfikowano ciągłość numeracji: F-5, F-8, F-9, F-10, F-11, F-13 do F-74 bez luk (F-1-4/6/7/12/20/21 to numery historycznie zamknięte/nigdy nieużyte w oryginalnym systemie sprzed tej sesji — F-21 zamknięta w ramach tej sesji, patrz AUDYT-2026-08-13c).
 
-**Wniosek na przyszłość:** przy kolejnych sesjach tego typu (wieloturowa praca na tym samym pliku w ramach jednej rozmowy) NIE kasować i nie odtwarzać roboczej kopii z `../..` w KAŻDEJ turze — zamiast tego kontynuować z ostatnio zbudowanej kopii roboczej w `/home/claude/full_skills`, o ile wciąż istnieje w tej samej sesji bash. Kopiowanie ze źródła `../..` jest właściwe TYLKO na początku pierwszej tury danej rozmowy (lub gdy jest wiadomo, że użytkownik faktycznie zainstalował dostarczony wcześniej ZIP w swoim środowisku i chce kontynuować z NOWEJ, prawdziwej wersji źródłowej — co wymaga jawnego potwierdzenia, nie założenia).
+**Wniosek na przyszłość:** przy kolejnych sesjach tego typu (wieloturowa praca na tym samym pliku w ramach jednej rozmowy) NIE kasować i nie odtwarzać roboczej kopii z `/mnt/skills/user` w KAŻDEJ turze — zamiast tego kontynuować z ostatnio zbudowanej kopii roboczej w `/home/claude/full_skills`, o ile wciąż istnieje w tej samej sesji bash. Kopiowanie ze źródła `/mnt/skills/user` jest właściwe TYLKO na początku pierwszej tury danej rozmowy (lub gdy jest wiadomo, że użytkownik faktycznie zainstalował dostarczony wcześniej ZIP w swoim środowisku i chce kontynuować z NOWEJ, prawdziwej wersji źródłowej — co wymaga jawnego potwierdzenia, nie założenia).
 
 **Weryfikacja liczby plików (ZASADA 7):** audyt-systemu-v4: baza źródłowa 33 pliki → po odtworzeniu i dodaniu 12 raportów = 45 plików (33 + 12; katalog `raporty-pokrycia-2026-08-13/` zawiera teraz 12 plików: 11 raportów + 1 indeks, po nadpisaniu starszego indeksu nowszą wersją z 12-pozycyjną tabelą).
 
@@ -38520,7 +38520,7 @@ zadanie audytowe.
 
 ## AUDYT-2026-08-13r-RAPORT-KKW — Import raportu pokrycia KKW (najsłabszy wynik z 13 zbadanych aktów) + polityka czyszczenia katalogu raportów referencyjnych, BEZ naprawy treści
 
-**Kontekst:** kontynuacja importu raportów zewnętrznych (po turze AUDYT-2026-08-13p) — na TEJ SAMEJ, kontynuowanej kopii roboczej w `/home/claude/full_skills`, ZGODNIE z wnioskiem z poprzedniej tury (AUDYT-2026-08-13q) — NIE kopiowano ponownie z `../..` (co spowodowałoby utratę F-22 do F-74). Potwierdzone przed rozpoczęciem: kopia robocza zawierała 45 plików i 65 wierszy flag — zgodne ze stanem po poprzedniej turze.
+**Kontekst:** kontynuacja importu raportów zewnętrznych (po turze AUDYT-2026-08-13p) — na TEJ SAMEJ, kontynuowanej kopii roboczej w `/home/claude/full_skills`, ZGODNIE z wnioskiem z poprzedniej tury (AUDYT-2026-08-13q) — NIE kopiowano ponownie z `/mnt/skills/user` (co spowodowałoby utratę F-22 do F-74). Potwierdzone przed rozpoczęciem: kopia robocza zawierała 45 plików i 65 wierszy flag — zgodne ze stanem po poprzedniej turze.
 
 **Dodano:** `raport-pokrycia-KKW.md` + zaktualizowany `00-indeks-raportow-pokrycia.md` (13 raportów w zestawieniu).
 
@@ -38606,7 +38606,7 @@ polegać na samym komunikacie "successfully replaced".
 - dr-02: PRZED = 41, PO = 41 (edycja treści 1 pliku, mod-ustawa-
   kredyt-konsumencki-SKD.md; SPM-skd-oswiadczenie.md w pisma-proste-v2
   NIE wymagał zmian — deleguje merytorykę do DR-02).
-- dr-03: PRZED = 59 (świeża kopia z ../..), PO = 60
+- dr-03: PRZED = 59 (świeża kopia z /mnt/skills/user), PO = 60
   (+1 nowy moduł mod-KPK-srodki-zapobiegawcze-tymczasowe-aresztowanie.md;
   edycja treści SKILL.md i MAPA-AKTOW.md).
 - audyt-systemu-v4: PRZED = 46, PO = 46 (edycja treści WARN-OTWARTE.md
@@ -38769,17 +38769,17 @@ nie liczy się do aktywnych F-). Otwartych flag: 57→56.
 
 ### BILANS CAŁOŚCIOWY (dr-15: bez zmian liczbowych [treść]; audyt-systemu-v4: 46 bez zmian liczbowych — trzecia sesja naprawcza w cyklu WARN, 56 flag pozostaje otwartych)
 
-## AUDYT-2026-08-13v-NAPRAWA-F59-SKW-SWW — Nowy moduł DR-13 (wojskowe służby specjalne) zamyka F-59 — plus naprawa własnego błędu procesowego (przypadkowe nadpisanie F-58 świeżą kopią z ../..)
+## AUDYT-2026-08-13v-NAPRAWA-F59-SKW-SWW — Nowy moduł DR-13 (wojskowe służby specjalne) zamyka F-59 — plus naprawa własnego błędu procesowego (przypadkowe nadpisanie F-58 świeżą kopią z /mnt/skills/user)
 
 **Kontekst:** kontynuacja pracy nad WARN. Cel: F-59 (DR-13, SKW/SWW —
 luka strukturalna, 2 z 6 polskich służb specjalnych bez pokrycia).
 
 **Błąd własny wykryty i naprawiony w trakcie:** przy przygotowaniu
-kopii roboczej DR-13 wykonano `cp -r ../../dr-13...`
+kopii roboczej DR-13 wykonano `cp -r /mnt/skills/user/dr-13...`
 (przyzwyczajenie z wcześniejszych tur, gdy DR-13 nie było jeszcze
 tknięte w tej sesji) — ALE DR-13 BYŁO już edytowane wcześniej w TEJ
 SAMEJ rozmowie (naprawa F-58, tura poprzednia) i dostarczone jako ZIP.
-Kopiowanie z pristine `../..` NADPISAŁO tę wcześniejszą
+Kopiowanie z pristine `/mnt/skills/user` NADPISAŁO tę wcześniejszą
 naprawę. Wykryte NATYCHMIAST przez grep-weryfikację ("czy F-58 fix
 nadal obecny?") — PRZED wykonaniem jakiejkolwiek dalszej edycji.
 NAPRAWIONE: przywrócono poprawną wersję z OSTATNIO DOSTARCZONEGO ZIP-a
@@ -39474,7 +39474,7 @@ weryfikacja: WSZYSTKIE 12 modułów potwierdzone we właściwych sekcjach.
 początku `WARN-OTWARTE.md` (zaraz po nagłówku pliku, przed pierwszą
 flagą) — 5 REGUŁ skodyfikowanych z incydentów tej sesji: (1) źródło
 kopii roboczej — zawsze sprawdzać `/mnt/user-data/outputs/` przed
-`../../`; (2) weryfikacja per-modułowa rejestracji (lekcja
+`/mnt/skills/user/`; (2) weryfikacja per-modułowa rejestracji (lekcja
 F-33); (3) synchronizacja z ROUTING-MAP.md, w tym WŁAŚNIE odkryta
 lekcja o automatycznej weryfikacji sekcyjnej po wstawieniu; (4)
 weryfikacja bajtowa przed dostawą (przypomnienie ZASADY 7); (5)
@@ -39956,7 +39956,7 @@ zawiera komplet modułów DR-11 (brak rozjazdu wg REGUŁY 3).
 **REGUŁA 1:** kopie robocze `audyt-systemu-v4` i `prawo-polskie-v2` przywrócone
 z ZIP-ów tury 1 (markery kontrolne potwierdzone: F-33/F-50 usunięte z rejestru,
 3 wpisy dziennika obecne, 11 wierszy sync w ROUTING-MAP). `dr-09` nietknięty
-w tej rozmowie → kopia z `../..` (KROK C).
+w tej rozmowie → kopia z `/mnt/skills/user` (KROK C).
 **Flaga:** F-41 (priorytet **wysoki**, otwarta 2026-07-18/21) — **CZĘŚCIOWO ZAMKNIĘTA**.
 
 **Ustalone numery (ZASADA 1 — żaden nie pochodzi z pamięci; ZASADA 12 — Rząd
@@ -40162,7 +40162,7 @@ zamiast oczekiwanego 1. Bez weryfikacji PO KAŻDEJ edycji (REGUŁA 5) uszkodzeni
 zostałoby spakowane do ZIP-a i dostarczone jako „naprawa" — z utratą całego
 SKILL.md dziedziny DR-02.
 
-**Naprawa:** plik odtworzony z `../..`, potwierdzony `diff -q` jako
+**Naprawa:** plik odtworzony z `/mnt/skills/user`, potwierdzony `diff -q` jako
 identyczny bajtowo ze źródłem. MAPA-AKTOW.md nietknięta (wyjątek poleciał przed
 jej zapisem). Żadna praca z wcześniejszych tur nie ucierpiała — dr-02 był w tej
 rozmowie kopiowany po raz pierwszy, więc źródło pierwotne było właściwym punktem
@@ -40409,7 +40409,7 @@ w samym skrypcie, NIE są błędem i nie zostały usunięte.
 DR-02, DR-03, DR-04) osobno: KROK 1 policzono pliki PRZED, KROK 4 policzono
 PO (zgodne, 0 nowych/usuniętych) → KROK 5 zip osobno per skill → KROK 4b
 `diff -rq` zip vs drzewo robocze: exit 0 dla wszystkich 4 → `diff -rq` zip
-vs oryginał `../..` pokazał WYŁĄCZNIE zamierzone zmiany (pliki
+vs oryginał `/mnt/skills/user` pokazał WYŁĄCZNIE zamierzone zmiany (pliki
 MAPA-AKTOW.md + moduły faktycznie edytowane, żaden inny plik) →
 `present_files`.
 
@@ -40645,7 +40645,7 @@ użytkownika: „zajmij się warn otwarte […] zgodnie ze wskazanymi tam
 regułami zamykaj je". Wejście: `references/WARN-OTWARTE.md` (ZASADA 10 —
 NIE grep całego dziennika). REGUŁA 1 (HARDGATE-AUDYT): sprawdzono
 `/mnt/user-data/outputs/` — PUSTY, brak ZIP-ów z wcześniejszych tur tej
-rozmowy, więc kopie robocze wykonano z `../..` (KROK C).
+rozmowy, więc kopie robocze wykonano z `/mnt/skills/user` (KROK C).
 
 **1. F-16 ZAMKNIĘTA — ustawa z 15.05.2026 (druk 2319) = Dz.U. 2026 poz. 739.**
 Flaga była otwarta od 2026-08-08 z jedną nierozstrzygniętą próbą; hipoteza
@@ -40741,7 +40741,7 @@ MONITORING. Wywołanie: „dodaj do monitorowania informacje o opłatach od
 podatku, kontynuuj zamykanie warn". REGUŁA 1: w `/mnt/user-data/outputs/`
 istniały ZIP-y z tury 08-15a (audyt-systemu-v4, prawny-router-v3, dr-05) —
 kopie robocze tych skilli przywrócone **Z ZIP-ÓW** (KROK B), nie z
-`../..`; obecność markerów poprzedniej naprawy potwierdzona
+`/mnt/skills/user`; obecność markerów poprzedniej naprawy potwierdzona
 grepem przed dalszą pracą (wpis AUDYT-2026-08-15a = 1 trafienie, brak
 wiersza F-16 = 0 trafień, „Portal eLicytacje KAS" w dr-05 = 1 trafienie).
 `dr-09` nietknięty w tej rozmowie → KROK C (kopia ze źródła pierwotnego).
@@ -41108,7 +41108,7 @@ sesji (2026-08-13/dzisiejsza) ukończony, ale luka wciąż rozległa.
 - KROK 1 (przed): dr-03 = 61 plików; prawo-polskie-v2 = stan pierwotny.
 - KROK 2: Reguła 1 zastosowana — brak ZIP z wcześniejszej tury tej
   rozmowy dla żadnego z dwóch skilli → kopia ze źródła pierwotnego
-  `../../`.
+  `/mnt/skills/user/`.
 - Edycja: +1 nowy moduł (dr-03), rejestracja w SKILL.md checklist
   ([✓] NOWY, dokładnie 1 wystąpienie, zweryfikowane grep) + licznik modułów
   zaktualizowany 59→60 (Reguła 5) + wiersz w dr-03/MAPA-AKTOW.md (co
@@ -41143,7 +41143,7 @@ HARDGATE-AUDYT Regułami 1-7.
 wykryto istniejące ZIP-y `dr-03-prawo-karne-wykroczenia-egzekucja.zip` i
 `prawo-polskie-v2.zip` z poprzedniej tury TEJ SAMEJ rozmowy → kopia robocza
 przywrócona z tych ZIP-ów (KROK B), NIE ze źródła pierwotnego
-`../../` → potwierdzone grep-em, że naprawa z poprzedniej sesji
+`/mnt/skills/user/` → potwierdzone grep-em, że naprawa z poprzedniej sesji
 (moduł mod-KPK-podstawy-odwolawcze-przeslanki-zarzuty-biegli) była nadal
 obecna PRZED rozpoczęciem edycji. Uniknięto cichej utraty poprzedniej pracy.
 
@@ -41233,7 +41233,7 @@ skille dostarczone jako kompletne pakiety ZIP.
 AUDYT-2026-08-15f.
 
 **Reguła 1:** ZIP z poprzedniej tury wykryty i użyty jako źródło kopii
-roboczej (nie ../../) — potwierdzono grep-em obecność obu
+roboczej (nie /mnt/skills/user/) — potwierdzono grep-em obecność obu
 poprzednich napraw (439/440 rozszerzenie) przed edycją.
 
 **⚠️ INCYDENT REGUŁY 5 — wykryty i naprawiony W TEJ SESJI:** podczas
@@ -41323,7 +41323,7 @@ rzeczywistego incydentu w czasie rzeczywistym, przed dostawą.
 się STARĄ wersją skilla z 2026-07-04, 12 plików — NIE użyto go jako źródła)
 i zapytał, czy w audyt-systemu-v4 istnieje opcja tworzenia scheduled task,
 rozszerzona o zlecanie zadań monitoringu. Podczas sprawdzania AKTUALNEJ
-(żywej) wersji w `../../` wykryto, że pliki `HARMONOGRAM-CRON.md`
+(żywej) wersji w `/mnt/skills/user/` wykryto, że pliki `HARMONOGRAM-CRON.md`
 i `SYNC-DZU-AUTOMATYCZNY.md` istnieją fizycznie na dysku, ale nie są
 wymienione w YAML frontmatter SKILL.md (`references:`) — mimo że
 odpowiadają wprost na pytanie użytkownika. Rozszerzone sprawdzenie ujawniło
@@ -41824,7 +41824,7 @@ priorytet, wyłącznie na żądanie konkretnej sprawy.
 - KROK 2 (Reguła 1 — PRZYPADEK SZCZEGÓLNY, odnotowany dla przejrzystości):
   wykryto, że ZIP `audyt-systemu-v4.zip` z `/mnt/user-data/outputs/`
   (z poprzedniej tury, sesja F-80) był STARSZY niż źródło pierwotne
-  `../../audyt-systemu-v4/` — ponieważ w międzyczasie (sesje
+  `/mnt/skills/user/audyt-systemu-v4/` — ponieważ w międzyczasie (sesje
   F-66 e-l) edytowano bezpośrednio źródło pierwotne bez każdorazowego
   ponownego dostarczania ZIP-a audyt-systemu-v4. Zweryfikowano to grep-em
   (obecność wpisów AUDYT-2026-08-15e do l) PRZED podjęciem decyzji o
@@ -42005,7 +42005,7 @@ wtedy ustalono); korekta odnotowana tutaj.
 
 - **REGUŁA 1 KROK A:** `ls /mnt/user-data/outputs/` → katalog PUSTY, brak ZIP-ów
   z wcześniejszej tury tej rozmowy → KROK C: kopie robocze ze źródła pierwotnego
-  `../../`. Potwierdzone `diff -rq` (exit 0) dla każdego z trzech
+  `/mnt/skills/user/`. Potwierdzone `diff -rq` (exit 0) dla każdego z trzech
   skilli bezpośrednio po kopiowaniu.
 - **KROK 1 (przed) / KROK 4 (po):** `audyt-systemu-v4` 47/47;
   `prawo-polskie-v2` 2/2; `dr-09-budownictwo-srodowisko-energia-transport`
@@ -42131,7 +42131,7 @@ w tym jednorazowe zasilenie map z istniejących 12 raportów.
   robocza odtworzona **Z TEGO ZIP-a**, nie ze źródła pierwotnego. Obecność
   napraw z poprzedniej tury zweryfikowana grep-em PRZED kontynuacją: `F-82`,
   `REACT-1`, `AUDYT-2026-08-15n`, `poz. 1309`, `12 raportów` — wszystkie
-  obecne. Kopiowanie z `../..` cofnęłoby naprawę Kodeksu morskiego.
+  obecne. Kopiowanie z `/mnt/skills/user` cofnęłoby naprawę Kodeksu morskiego.
 - **KROK 1 (przed):** 47 plików. **KROK 4 (po): 48** — różnica **+1,
   zamierzona**: `references/SCHEDULED-TASK-COWORK.md`.
 - **KROK 5 + 4b:** zip → rozpakowanie → `diff -rq` archiwum vs kopia robocza
@@ -43098,11 +43098,11 @@ REGUŁA 1 — ŹRÓDŁO KOPII ROBOCZEJ (odkryta po nadpisaniu naprawy F-58):
   KROK A: sprawdź `ls /mnt/user-data/outputs/` — czy istnieje ZIP dla
     tego skilla z WCZEŚNIEJSZEJ tury TEJ SAMEJ rozmowy?
   KROK B: JEŻELI TAK → przywróć kopię roboczą Z TEGO ZIP-a
-    (rm -rf + unzip), NIGDY z ../.. (źródło pierwotne,
+    (rm -rf + unzip), NIGDY z /mnt/skills/user (źródło pierwotne,
     statyczne, nieaktualizowane w trakcie rozmowy).
   KROK C: JEŻELI NIE (skill nigdy dotąd nietknięty w tej rozmowie) →
-    kopiuj bezpiecznie z ../...
-  ⚠️ Kopiowanie z ../.. dla skilla JUŻ edytowanego w tej
+    kopiuj bezpiecznie z /mnt/skills/user.
+  ⚠️ Kopiowanie z /mnt/skills/user dla skilla JUŻ edytowanego w tej
   rozmowie = CICHA UTRATA całej poprzedniej naprawy, bez błędu/
   ostrzeżenia systemowego. Zawsze weryfikuj grep-em kluczowego markera
   PRZED kontynuacją (np. "czy F-XX fix nadal obecny?").
@@ -43561,7 +43561,7 @@ treść kolumny „Opis" z pierwotnych wierszy).
 
 **Tryb:** TRYB DZU punktowy + FAZA 3E, na polecenie użytkownika „zamykaj teraz
 otwarte warny". HARDGATE-AUDYT: Reguła 1 zastosowana (kopia robocza z ZIP-a
-poprzedniej tury tej samej rozmowy, nie z `../..` — potwierdzone
+poprzedniej tury tej samej rozmowy, nie z `/mnt/skills/user` — potwierdzone
 `diff -rq` przed edycją), Reguła 5 (weryfikacja po każdym `str_replace` przez
 `assert count==1` w skrypcie), Reguły 4/6/7 na końcu.
 
@@ -43824,7 +43824,7 @@ rozstrzygnięcia.
 
 ### 4. F-89 — otwarta (stan zastany ujawniony przez T11)
 
-Pierwszy przebieg na `../..`: **72** akty z lokalnych map nieobecne
+Pierwszy przebieg na `/mnt/skills/user`: **72** akty z lokalnych map nieobecne
 w ROUTING-MAP, **80** nieobecne w mapie Dz.U., **53** z ROUTING-MAP nieobecne
 w mapie Dz.U. Priorytet średni-wysoki. ⚠️ To lista DO PRZEGLĄDU, nie lista
 błędów — część pozycji to numery wymienione „przy okazji" w opisie innego aktu
@@ -44086,7 +44086,7 @@ modułu (Źródło weryfikacji + Data weryfikacji). Kontrola integralności:
 "TECHNIKI...", reszta struktury nienaruszona.
 
 ⚠️ **Uwaga proceduralna:** edycja pliku źródłowego wykonana omyłkowo
-bezpośrednio w `../../` zamiast w kopii roboczej (Reguła 1
+bezpośrednio w `/mnt/skills/user/` zamiast w kopii roboczej (Reguła 1
 HARDGATE) — zapis się powiódł mimo ogólnej reguły read-only dla tego
 mountu. Naprawiono retroaktywnie: plik skopiowany do `/home/claude/work/`
 z już wykonaną zmianą, dalsza weryfikacja (Reguła 4/6) przeprowadzona
@@ -44999,7 +44999,7 @@ w bilansie poprzedniej tury: F-91 pkt 1 — szkody łowieckie.
 ### Reguła 1 (źródło kopii roboczej)
 
 `ls /mnt/user-data/outputs/` wykazało 4 archiwa z poprzedniej tury TEJ SAMEJ
-rozmowy → kopie robocze przywrócone **Z ZIP-ów**, nie z `../..`.
+rozmowy → kopie robocze przywrócone **Z ZIP-ów**, nie z `/mnt/skills/user`.
 Weryfikacja markerów przed kontynuacją: `KOREKTA ŹRÓDŁOWA, flaga F-91` w module
 kłusownictwa = 1, `F-91` w WARN-OTWARTE = 4, `mod-BronAmunU` w ROUTING-MAP = 1.
 Praca z poprzedniej tury nienaruszona.
@@ -45162,7 +45162,7 @@ priorytetowej).
 
 - **Reguła 1:** brak kopii roboczej z wcześniejszej tury tej rozmowy dla
   dr-09/audyt-systemu-v4/prawo-polskie-v2 → kopiowano bezpośrednio z
-  `../..` (KROK C).
+  `/mnt/skills/user` (KROK C).
 - **Reguła 2:** `dr-09/SKILL.md` — nowy wpis `[✓] NOWY`, licznik 25 → 26.
   `dr-09/MAPA-AKTOW.md` — nowy wiersz z metryką i listą 7 punktów
   niezweryfikowanych. `grep -c` = 1 i 1 — potwierdzone.
@@ -45468,7 +45468,7 @@ pracę".
 
 `ls /mnt/user-data/outputs/` wykazał 3 ZIP-y z poprzedniej tury TEJ SAMEJ
 rozmowy → kopie robocze przywrócone **Z ZIP-ów** (`rm -rf` + `unzip`), NIE
-z `../..`. Kontrola markera przed kontynuacją: obecność
+z `/mnt/skills/user`. Kontrola markera przed kontynuacją: obecność
 `mod-lowieckie-odpowiedzialnosc-dyscyplinarna-PZL` w `dr-09/SKILL.md`,
 `ROUTING-MAP.md` i wpisu `AUDYT-2026-08-16e` w dzienniku — po 1 wystąpieniu
 każdy. Naprawa z tury 16e nienaruszona.
@@ -46096,7 +46096,7 @@ w tej samej turze.
 **Tryb:** sesja naprawcza wg tablicy sterującej `WARN-OTWARTE.md` — pozycja
 pierwsza listy A (F-91, „OSTATNI POZOSTAŁY: Rozdz. 11"). HARDGATE-AUDYT
 przeczytany przed edycją; Reguła 1 KROK A: `ls /mnt/user-data/outputs/`
-PUSTY → KROK C, kopie robocze z `../..` (pristine).
+PUSTY → KROK C, kopie robocze z `/mnt/skills/user` (pristine).
 
 ### 1. Rozstrzygnięcie zakresu numeracji (punkt oznaczony jako ⚠️ NIEPOTWIERDZONY)
 
@@ -48217,7 +48217,7 @@ sesja audytowa z properną procedurą otwarcia flagi.
 
 ### Krok 1 — sprawdzenie obecności w systemie
 
-`grep -rIn "szarlatan" ../../` — **0 wyników** w całym systemie
+`grep -rIn "szarlatan" /mnt/skills/user/` — **0 wyników** w całym systemie
 (wszystkie DR-skille, `audyt-systemu-v4`, `WARN-OTWARTE.md`,
 `AUDIT-JOURNAL.md`). Żaden moduł, żadna flaga, żadna obserwacja (OBS/O)
 nie wspomina tego tematu. Potwierdzone: **brak jakiegokolwiek monitoringu**.
@@ -48693,7 +48693,7 @@ zamknięte we wcześniejszych sesjach (16d, 19e, 19o).
 
 **Wykonano:**
 1. **Reguła 1** — brak kopii roboczej `dr-13` z wcześniejszej tury tej
-   rozmowy → kopia czysta z `../..`.
+   rozmowy → kopia czysta z `/mnt/skills/user`.
 2. **Weryfikacja źródłowa (ZASADA 13):** RZĄD 1 — isap.sejm.gov.pl, PDF
    bezpośredni t.j. Dz.U.2024.485 (`D20240485Lj.pdf`, Kancelaria Sejmu)
    dostępny przez snippet web_search (web_fetch nadal ROBOTS_DISALLOWED,
@@ -48734,7 +48734,7 @@ zamknięte we wcześniejszych sesjach (16d, 19e, 19o).
   (707→860 linii), zgodnie z zamiarem.
 - KROK 5: zip → exit 0.
 - KROK 4b: `diff -rq` zip vs drzewo robocze → exit 0 (identyczne).
-  `diff -rq` zip vs `../..` pristine → różnica WYŁĄCZNIE w
+  `diff -rq` zip vs `/mnt/skills/user` pristine → różnica WYŁĄCZNIE w
   `mod-BronAmunU-pozwolenia-cofniecie-strzelnice.md`, żaden inny plik
   nietknięty.
 - `present_files` wykonane.
@@ -48762,7 +48762,7 @@ zaktualizowany; licznik flag F- otwartych: 32 → **31**; bilans zmiany
 sterującej po zamknięciu F-92 w sesji 19v), zgodnie z HARDGATE-AUDYT.
 Reguła 1 zastosowana: `dr-13` i `audyt-systemu-v4` przywrócone z ZIP
 poprzedniej tury (`/mnt/user-data/outputs/`); `dr-06` NIE miał ZIP-a
-w tej rozmowie → skopiowany bezpiecznie z `../..` (KROK C).
+w tej rozmowie → skopiowany bezpiecznie z `/mnt/skills/user` (KROK C).
 
 **Wykonano:** web_search x4 (MDR ogólnie, "Art. 3" adwokaturze poz. 846,
 inforlex/lexlege pełny tekst, druk 2287). Próba web_fetch na 3 domenach
@@ -48955,7 +48955,7 @@ narzędziowej ISAP (RZĄD 2/3 wystarczające, dobrze udokumentowane
 źródła pochodne: lexlege, arslege, przepisy.gofin, sip.lex.pl).
 
 **Reguła 1:** `dr-02` i `prawo-polskie-v2` NIE miały ZIP-a w tej
-rozmowie — skopiowane bezpiecznie z `../..` (KROK C).
+rozmowie — skopiowane bezpiecznie z `/mnt/skills/user` (KROK C).
 
 **Wykonano:** web_search x2 (struktura art. 23-64; art. 35-50
 szczegóły nadzorca układu/sądowy). Zidentyfikowano pełną strukturę
@@ -50159,7 +50159,7 @@ grupa szybka/średnia/złożona, ~35 dodatkowych tematów). To DRUGI
 podział TEGO SAMEGO pliku w historii systemu.
 
 **Struktura źródłowa:** sekcje 1-2 (CORE/INTAKE), 3 (stawki VAT, baza
-weryfikacyjna 4-poziomowa), 4 (kluczowe mechanizmy — 9 podtematów:
+weryfikacyjna 4-poziomowa), 4 (kluczowe mechanizmy — 9 podtematów: 
 odliczenie, split payment, zwrot różnicy podatku, kasy fiskalne, biała
 lista, WNT/import usług, OSS/IOSS, WIS, grupa VAT), 5-7 (grupy szybka/
 średnia/złożona — łącznie 16 podtematów numerowanych 5.1-7.5).
@@ -50679,11 +50679,11 @@ F-78 — `przesluchanie-swiadkow-v2-min90`, `analizator-dowodow-v3`, `audyt-syst
 Sesja mieści się w ZASADZIE 11 (audyt skilli proceduralnych, nie mapy Dz.U.).
 
 **REGUŁA 1 (źródło kopii roboczej):** `ls /mnt/user-data/outputs/` = PUSTY → KROK C,
-kopia z `../..`. Uwaga metodologiczna: kontener został zresetowany między
+kopia z `/mnt/skills/user`. Uwaga metodologiczna: kontener został zresetowany między
 sesją F-78 a tą, mimo że obie należą do jednej rozmowy — ZIP-y poprzedniej tury
 zniknęły z `outputs/`. **Reguła 1 KROK A może więc dać wynik „brak ZIP-a" także wtedy,
 gdy praca w tej rozmowie już była; ratunkiem jest to, że tamta sesja zapisała zmiany
-do `../..` (line count zgodny: 1699 / 1174 / 1025), więc pristine NIE było
+do `/mnt/skills/user` (line count zgodny: 1699 / 1174 / 1025), więc pristine NIE było
 przestarzałe.** Gdyby tamta sesja zapisała wyłącznie do ZIP-a, jej praca byłaby w tym
 momencie nie do odzyskania — to argument za dotychczasową praktyką zapisu do drzewa
 źródłowego, nie tylko do archiwum.
@@ -50819,7 +50819,7 @@ być zachowane". Wykonano trzy flagi otwarte poprzedniego dnia sesji. Skille edy
 `analizator-dowodow-v3` (37 → 38), `audyt-systemu-v4` (48, bez zmiany liczby).
 
 **REGUŁA 1:** `ls /mnt/user-data/outputs/` = `audyt-systemu-v4.zip` z tury poprzedniej
-→ **KROK B** dla tego skilla (rozpakowanie ZIP-a, NIE kopia z `../..`, która
+→ **KROK B** dla tego skilla (rozpakowanie ZIP-a, NIE kopia z `/mnt/skills/user`, która
 nie zawierała napraw 6.9). Weryfikacja markera (`grep -c F-101` = 3) potwierdziła, że
 praca poprzedniej tury została odzyskana. Pozostałe trzy skille: KROK C (brak ZIP-a).
 ⭐ To pierwszy udokumentowany przypadek, w którym rozgałęzienie Reguły 1 zadziałało
@@ -51057,7 +51057,7 @@ osobnej sesji i decyzji użytkownika.
 
 ### 4. WYNIK PIERWSZEGO PRZEBIEGU (F-102)
 
-`../..`: **26 rozbieżności w 24 skillach — 5 ⛔ czynnych, 21 ⚠️ utajonych.**
+`/mnt/skills/user`: **26 rozbieżności w 24 skillach — 5 ⛔ czynnych, 21 ⚠️ utajonych.**
 
 Najpoważniejsze: `pisma-procesowe-v3` — `version: 5.17` przy changelogu kończącym
 się na 5.10, czyli **siedem wersji bez opisu**, największa luka historii w systemie
@@ -51112,7 +51112,7 @@ pozostają aktualne — bez zmian od dostawy.
 sesją na podstawie pierwszego przebiegu testu T12. Skille edytowane: **19**.
 
 **REGUŁA 1:** kopie robocze z poprzednich tur żyły w `/home/claude/full_skills/`; skille
-dochodzące (17 nowych) skopiowane z `../..` — KROK C.
+dochodzące (17 nowych) skopiowane z `/mnt/skills/user` — KROK C.
 
 ### 1. NAJPIERW TEST OKAZAŁ SIĘ NIEDOKŁADNY — TRZY WŁASNE BŁĘDY T12
 
@@ -51191,7 +51191,7 @@ zaczęłoby dryfować przy następnym podbiciu.
 
 | Przebieg T12 | ⛔ czynne | ⚠️ utajone |
 |---|---|---|
-| `../..` (stan pierwotny) | **7** | 20 |
+| `/mnt/skills/user` (stan pierwotny) | **7** | 20 |
 | drzewo naprawione (19 skilli) | **0** | 0 |
 
 Dodatkowo: YAML wszystkich 19 skilli parsuje się poprawnie, a pole `version` jest
@@ -53347,7 +53347,7 @@ o synchronizacji map aktów prawnych pomiędzy modułami DR a prawo polskie".
 
 FAZA 0 wykonana w pełni (SKILL.md + WARN-OTWARTE.md + HARDGATE-AUDYT).
 REGUŁA 1 HARDGATE: `/mnt/user-data/outputs/` puste — pierwsza tura tej
-rozmowy, kopie robocze wzięte z `../..` (ścieżka KROK C).
+rozmowy, kopie robocze wzięte z `/mnt/skills/user` (ścieżka KROK C).
 
 ### 2. NAPRAWY WYKONANE
 
@@ -53473,7 +53473,7 @@ przy F-86 o module zbliżającym się do progu).
 W kontekście sesji pojawiła się informacja o rzekomo wykonanym już podziale
 z bilansem "656+299=955 linii". ⛔ **Kontrola dysku tego NIE potwierdziła:**
 `mod-PrUpad-upadlosc-restrukturyzacja.md` = 906 linii, brak jakiegokolwiek
-pliku części 2 zarówno w `../..`, jak i w kopii roboczej sesji.
+pliku części 2 zarówno w `/mnt/skills/user`, jak i w kopii roboczej sesji.
 Praca została wykonana od stanu faktycznego, nie od deklarowanego — zgodnie
 z zasadą, że twierdzenie o wykonanej naprawie wymaga potwierdzenia w plikach,
 nie w pamięci sesji (ta sama logika co REGUŁA 1 HARDGATE).
@@ -53562,7 +53562,7 @@ w poprzedniej turze — jedyne czynne naruszenie ZASADY 13 w systemie.
 
 **REGUŁA 1 HARDGATE:** ZIP `dr-02` z poprzedniej tury tej rozmowy rozpakowany
 i porównany z kopią roboczą — `diff -rq` exit 0, praca z tur 1-2 nienaruszona,
-kontynuacja na kopii roboczej (nie na `../..`).
+kontynuacja na kopii roboczej (nie na `/mnt/skills/user`).
 
 ### 1. WYKONANY PODZIAŁ
 
@@ -53785,7 +53785,7 @@ PREV, 2 znaczniki ⚠️ ALERT — pierwsze użycie tego znacznika od jego zdefi
 przez użytkownika: audyt-systemu-v4 → sprawdzić WARN-OTWARTE → wykonywać
 zlecone zadania i zamykać WARN → wydawać skille zgodnie z Regułą 7. Przed
 rozpoczęciem: HARDGATE-AUDYT przeczytany w całości (Reguły 1-6). Reguła 1:
-brak ZIP z poprzedniej tury tej rozmowy → kopia bezpieczna z `../..`.
+brak ZIP z poprzedniej tury tej rozmowy → kopia bezpieczna z `/mnt/skills/user`.
 
 ### 1. WERYFIKACJA — 8 pozycji, RZĄD 1 → RZĄD 2
 
@@ -53890,7 +53890,7 @@ Oba błędy naprawione w `mapa_dzu_2026-08-21.md`:
 
 Zgodnie z ZASADĄ 12, po zmianie statusu `OK → PREV` sprawdzono moduły DR cytujące
 oba akty (poza katalogiem roboczym audyt-systemu-v4, odczyt bezpośrednio z
-`../../`, BEZ edycji — poza zakresem tego skilla):
+`/mnt/skills/user/`, BEZ edycji — poza zakresem tego skilla):
 
 - `dr-07/modules/mod-ustawa-RIO-regionalne-izby.md` — **JUŻ AKTUALNY**, cytuje 2025.7
   z adnotacją FAZA 3E z 2026-08-15 („jedyna zmiana ujęta w nowym t.j. wynika z ustawy
@@ -53923,7 +53923,7 @@ Reguła 6 (dostawa) — w tej samej turze, patrz niżej.
 wykryciu, że `dr-10/modules/mod-ustawa-inspekcja-weterynaryjna.md` cytuje
 przestarzałą metrykę ustawy o produktach pochodzenia zwierzęcego (2023.872 zamiast
 2026.981). Reguła 1: brak ZIP dr-10 z poprzedniej tury → kopia bezpieczna ze
-źródła pierwotnego `../../dr-10-zdrowie-farmacja-zywnosc-rolnictwo`.
+źródła pierwotnego `/mnt/skills/user/dr-10-zdrowie-farmacja-zywnosc-rolnictwo`.
 
 ### 1. WERYFIKACJA RZĄD 1 (krok 1 z F-105)
 
@@ -55378,7 +55378,7 @@ i portale branżowe zbieżnie. Naprawione wszystkie 5 miejsc.
 
 ### 3. WERYFIKACJA SYNCHRONIZACJI REJESTRÓW
 
-`check_rejestracja_modulow.py` na `../..` — **16/16 dziedzin OK**,
+`check_rejestracja_modulow.py` na `/mnt/skills/user` — **16/16 dziedzin OK**,
 0 rozbieżności w czterech rejestrach. Dwa „widma" w dr-10 (`mod-AH`,
 `mod-ustawa-zawody-medyczne-i-prawnicze`) to znane wzmianki historyczne
 opisane w docstringu skryptu, nie luki.
@@ -55470,7 +55470,7 @@ wykrytych rozjazdów, FAZA 7A/7C.
 
 `ls /mnt/user-data/outputs/` wykazał CZTERY archiwa z poprzedniej tury
 TEJ SAMEJ rozmowy → kopie robocze przywrócone Z NICH (`unzip`), NIE z
-`../..`. Kontrola markerów po przywróceniu: wpis
+`/mnt/skills/user`. Kontrola markerów po przywróceniu: wpis
 `mod-OP-ulgi-w-splacie` obecny w SKILL.md i ROUTING-MAP, wpis
 `AUDYT-2026-08-22k` obecny w dzienniku, `F-106` obecna w rejestrze,
 `2026 poz. 820` obecne 2× w ROUTING-MAP. Nic z poprzedniej tury nie
@@ -55559,7 +55559,7 @@ kierunek ewentualnego błędu to MNIEJ alarmów, nie więcej. Test pozostaje
 narzędziem konserwatywnym.
 
 **Skuteczność zmierzona na tym samym przebiegu: 29 → 20 pozycji**
-(`../..`), a po naniesieniu napraw tej sesji — **19**.
+(`/mnt/skills/user`), a po naniesieniu napraw tej sesji — **19**.
 Kontrola negatywna: OBA realne rozjazdy (Prawo oświatowe, ZTP)
 pozostały wykrywalne przed naprawą — filtr nie ukrył żadnego
 prawdziwego błędu. Zarejestrowane w `REGRESSION-TEST-PLAN.md` jako
@@ -55621,7 +55621,7 @@ raportu ze stanem aktualnym artykuł po artykule przed przeniesieniem".
 Wybrano wariant drugi.
 
 **Metoda:** każda z 15 luk krytycznych raportu sprawdzona `grep`-em na całym
-`../..`, z odsianiem kolizji międzykodeksowych. Ta ostatnia
+`/mnt/skills/user`, z odsianiem kolizji międzykodeksowych. Ta ostatnia
 czynność okazała się nietrywialna: trafienia na „art. 162" to w komplecie
 art. 162 **KK**, a nie KPC (zastrzeżenie do protokołu), a „art. 617" to
 art. 617 **KRO**, nie KPC (zniesienie współwłasności). Bez rozróżnienia
@@ -55717,7 +55717,7 @@ flag F- **bez zmiany: 15**.
    opcjonalnie.** Naprawa z 08-08 dotknęła jednego pliku; sześć pozostałych
    czekało sześć tygodni, w tym plik kanoniczny. Kandydat na regułę
    twardą: po korekcie numeru przepisu wykonać `grep -rn` na starym
-   numerze w całym `../..` w TEJ SAMEJ sesji — dokładnie ten
+   numerze w całym `/mnt/skills/user` w TEJ SAMEJ sesji — dokładnie ten
    sam mechanizm, który zalecono dla numerów Dz.U. we wpisie 08-22l pkt 2.
    Dwa niezależne wnioski z dwóch sesji wskazujące na tę samą lukę
    proceduralną.
@@ -56626,7 +56626,7 @@ KROK 4b (weryfikacja bajtowa `diff -rq` archiwum vs dysk): PUSTY dla
 wszystkich trzech. Dostawa dopuszczona.
 
 ⛔ **ODSTĘPSTWO OD ZASADY 7 KROK 1/2 — odnotowane jawnie.** Edycje sesji
-AUDYT-2026-08-23 wykonano bezpośrednio na drzewie `../../`, a nie
+AUDYT-2026-08-23 wykonano bezpośrednio na drzewie `/mnt/skills/user/`, a nie
 na kopii roboczej w `/home/claude/full_skills/`. Skutek: linii bazowej
 z KROKU 1 nie zmierzono PRZED edycją — została **zrekonstruowana** jako
 `stan obecny − pliki dodane świadomie w sesji`. Rekonstrukcja jest
@@ -56715,7 +56715,7 @@ z ZASADĄ 10.
 **Otwarta F-112 (średni)** — ujawniona przy tej dostawie: ⛔ **ZASADA 7 jest
 wewnętrznie sprzeczna.** KROK 2/3 nakazuje edytować KOPIĘ drzewa
 w `/home/claude/full_skills/`, a KROK 4b wymaga, by `diff -rq` archiwum
-przeciw `../../<skill>` był PUSTY. Oba warunki są spełnialne
+przeciw `/mnt/skills/user/<skill>` był PUSTY. Oba warunki są spełnialne
 łącznie wyłącznie wtedy, gdy zmiany trafiają także na drzewo żywe — czego
 procedura nigdzie nie mówi. Sprzeczność wyszła dopiero przy dwóch
 kolejnych dostawach, bo wcześniejsze sesje najwyraźniej edytowały drzewo
@@ -56968,7 +56968,7 @@ SESJA 4 (na końcu, projektowana na początku): F-113
 
 F-112 pozostaje otwarta, więc zgodnie z jej treścią dostawa opisuje kolejność
 rzeczywistą: **KROK 1 pomiar (54 pliki) → edycja drzewa żywego
-`../../audyt-systemu-v4` → kopia do `/home/claude/full_skills/`
+`/mnt/skills/user/audyt-systemu-v4` → kopia do `/home/claude/full_skills/`
 → KROK 4 pomiar → KROK 5 zip → KROK 4b `diff -rq` (pusty)**. Ta sama kolejność
 co w sesjach 2026-08-23 i 2026-08-23c. Uzasadnienie: KROK 4b wymaga zgodności
 archiwum z drzewem żywym, co przy edycji wyłącznie na kopii jest niespełnialne.
@@ -57206,10 +57206,10 @@ Kontynuacja na polecenie użytkownika. F-112 opisywała problem jako "kopia
 służy edycji vs kopia służy pakowaniu" — po dosłownym odczytaniu treści
 KROK 4b w `audyt-systemu-v4/SKILL.md` (linia ~804 przed korektą) ustalono,
 że rzeczywisty błąd jest głębszy: polecenie bash w KROK 4b nakazywało
-`diff -rq /tmp/verify_<skill>/<skill> ../../<skill>` z wymogiem
+`diff -rq /tmp/verify_<skill>/<skill> /mnt/skills/user/<skill>` z wymogiem
 PUSTEGO wyniku. To jest **logicznie niespełnialne dla jakiejkolwiek
 faktycznej naprawy** — zip zawierający naprawę MUSI różnić się od
-nieedytowanego oryginału w `../../`, inaczej dostawa nie
+nieedytowanego oryginału w `/mnt/skills/user/`, inaczej dostawa nie
 zawierałaby żadnej zmiany. Komentarz w kodzie tuż nad poleceniem mówił
 "porównaj z aktualnym stanem na dysku" — czyli intencja była poprawna,
 ale ścieżka w faktycznym poleceniu nie zgadzała się z własnym komentarzem
@@ -57231,7 +57231,7 @@ o różnym, jawnie nazwanym celu:
 - (a) `diff -rq zip vs /home/claude/full_skills/<skill>` (drzewo robocze
   PO edycji) — musi być PUSTY; weryfikuje, że pakowanie nie uszkodziło
   ani nie pominęło treści.
-- (b) `diff -rq zip vs ../../<skill>` (oryginał sprzed edycji)
+- (b) `diff -rq zip vs /mnt/skills/user/<skill>` (oryginał sprzed edycji)
   — NIE musi być pusty; różnica pokazuje ZAKRES zmian i musi zostać
   jawnie wypisana w odpowiedzi jako potwierdzenie, że to DOKŁADNIE
   zamierzone zmiany. Dodatkowo, przy wieloturowej sesji: to samo (b)
@@ -57385,7 +57385,7 @@ edycją — sprawdzone i usunięte obie).
 
 **Pliki zmienione:** `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/kro-rodzinne/czesc-06-rodzice-dzieci-wladza-ozss.md`
 (treść merytoryczna, pierwsze dotknięcie tego skilla w tej sesji — Reguła 1
-KROK C, kopia z `../..`), `references/WARN-OTWARTE.md` (usunięcie
+KROK C, kopia z `/mnt/skills/user`), `references/WARN-OTWARTE.md` (usunięcie
 F-114 z obu lokalizacji, korekta liczników i nagłówka), `references/AUDIT-JOURNAL.md`
 (ten wpis).
 
@@ -57396,7 +57396,7 @@ F-114 z obu lokalizacji, korekta liczników i nagłówka), `references/AUDIT-JOU
 ### 17. Incydent i natychmiastowa naprawa
 
 Rozpoczynając pracę nad F-119 (`prawny-router-v3`), wykonano `cp -r
-../../prawny-router-v3/* /home/claude/full_skills/prawny-router-v3/`
+/mnt/skills/user/prawny-router-v3/* /home/claude/full_skills/prawny-router-v3/`
 bez uprzedniego sprawdzenia, czy katalog już istnieje w drzewie roboczym
 z wcześniejszej tury tej samej sesji — dokładnie naruszenie REGUŁY 1
 KROK A/B, którą ten sam plik już opisuje jako lekcję z incydentu F-58.
@@ -57409,7 +57409,7 @@ systemowego, dokładnie jak ostrzega opis reguły.
 turze, przed jakąkolwiek dalszą pracą nad F-119. Zweryfikowane `diff`
 przeciw oryginałowi: dokładnie jedna, zamierzona różnica pozostaje
 w całym skillu — żadna inna treść nie ucierpiała, bo `cp -r` z
-`../..` w tym przypadku odtworzyło stan IDENTYCZNY z oryginałem
+`/mnt/skills/user` w tym przypadku odtworzyło stan IDENTYCZNY z oryginałem
 dla wszystkich plików poza tym jednym, wcześniej edytowanym.
 
 **Przyczyna źródłowa:** przy dotychczasowych 8 skillach dotkniętych w tej
@@ -57448,7 +57448,7 @@ treści flagi ("Sprawdzić, czy SELF-CHECK.md może to egzekwować").
 ### 19. Incydent Reguły 1 wykryty i naprawiony w tej samej turze
 
 Patrz sekcja 17 tego samego wpisu dziennika — przed rozpoczęciem edycji
-F-119 przypadkowe `cp -r` z `../../prawny-router-v3`
+F-119 przypadkowe `cp -r` z `/mnt/skills/user/prawny-router-v3`
 nadpisało wcześniejszą poprawkę F-110 w `references/SELF-CHECK.md`.
 Wykryte natychmiast rutynową weryfikacją, naprawione przed kontynuacją
 pracy nad F-119. Zweryfikowane: dokładnie jedna zamierzona różnica
@@ -57585,7 +57585,7 @@ zmian — F-119 pozostaje zamknięta, F-113 bez dalszych zmian w tej części.
 ### 25. Wykonane
 
 **Reguła 1 zastosowana ostrożnie** po incydencie z poprzedniej części sesji
-(sekcja 17): przed KAŻDYM kopiowaniem z `../..` sprawdzono
+(sekcja 17): przed KAŻDYM kopiowaniem z `/mnt/skills/user` sprawdzono
 najpierw, czy plik już istnieje w drzewie roboczym. `shared/TEMPORAL-LAW-CHECK.md`
 i `analizator-przepisow-v2/SKILL.md` — oba pierwsze dotknięcie w tej sesji,
 kopiowanie bezpieczne, zweryfikowane przed wykonaniem.
@@ -57657,7 +57657,7 @@ z F-120) pozostała nienaruszona przez operację naprawczą.
 
 **Zapobieganie:** przy tworzeniu katalogu roboczego dla skilla NIGDY
 nie kopiować pojedynczych plików ręcznie — zawsze `cp -r
-../../<skill> /home/claude/full_skills/<skill>` w całości,
+/mnt/skills/user/<skill> /home/claude/full_skills/<skill>` w całości,
 nawet jeśli edycja dotyczy tylko jednego pliku wewnątrz. Ręczne
 kopiowanie pojedynczego pliku jest uzasadnione WYŁĄCZNIE gdy katalog
 skilla już istnieje w drzewie roboczym z wcześniejszej tury i chodzi
@@ -57737,7 +57737,7 @@ module DR z mapą aktów prawnych w prawo-polskie").
 **FAZA 0 wykonana:** `SKILL.md` audytu, `WARN-OTWARTE.md` (TABLICA STERUJĄCA +
 blok HARDGATE-AUDYT), pomiary bazowe T12/T11/T3/`check_rejestracja_modulow`.
 REGUŁA 1 KROK A: `/mnt/user-data/outputs/` puste — brak ZIP-a z wcześniejszej
-tury tej rozmowy, więc KROK C (kopia z `../..`), potwierdzony
+tury tej rozmowy, więc KROK C (kopia z `/mnt/skills/user`), potwierdzony
 `diff -rq` kopia vs oryginał = pusty dla wszystkich 24 skilli.
 
 ---
@@ -57826,7 +57826,7 @@ zamiast zamykać flagę wobec niepełnej listy.
 
 ⛔ **Zakaz z wiersza flagi dochowany.** Przeniesienie było operacją na
 istniejącym tekście, nie redakcją: dla każdego skilla porównałem programowo,
-czy dokładny blok wycięty z ORYGINAŁU (`../..`) występuje jako
+czy dokładny blok wycięty z ORYGINAŁU (`/mnt/skills/user`) występuje jako
 podciąg w nowym `references/CHANGELOG.md` — 4/4 ✅. Nic nie przeredagowano i
 nic nie odtworzono z pamięci.
 
@@ -57933,7 +57933,7 @@ Przed dostawą przepuściłem frontmatter **każdego** SKILL.md przez
 
 **(a) `analizator-przepisow-v2` miał NIEPARSOWALNY frontmatter — błąd ZASTANY,
 nie wprowadzony w tej sesji.** Sprawdzone kontrolnie na oryginale z
-`../..`: ten sam błąd. Pole `description:` było niecytowanym
+`/mnt/skills/user`: ten sam błąd. Pole `description:` było niecytowanym
 skalarem zawierającym `v2: automatyczne orzecznictwo …` — dwukropek ze spacją
 w środku wartości, przez co YAML widział zagnieżdżone mapowanie i przerywał
 parsowanie. Skutek: **każde narzędzie czytające ten frontmatter programowo
@@ -57984,7 +57984,7 @@ traktowany jak każdy inny.
 
 **Tryb:** WARN-CLOSE, kontynuacja sesji 2026-08-24.
 **REGUŁA 1 KROK A/B:** `/mnt/user-data/outputs/` zawierało 24 ZIP-y z tury
-poprzedniej → kopia robocza przywrócona **Z ZIP-ÓW**, nie z `../..`.
+poprzedniej → kopia robocza przywrócona **Z ZIP-ÓW**, nie z `/mnt/skills/user`.
 Markery kontrolne po przywróceniu: F-128 obecna w rejestrze (6 trafień),
 wpis AUDYT-2026-08-24 obecny, 16 skilli DR z bramką ANTY-FASADA — naprawy
 poprzedniej tury nietknięte.
@@ -58491,7 +58491,7 @@ komentarzem, bo to typowe miejsce na cichy błąd przy kolejnym dopisywaniu test
 
 | Katalog | Stan | Wynik T14 |
 |---|---|---|
-| `../..` | sprzed poprawki | **⛔ 1** — dokładnie `audyt-systemu-v4`, „BRAK POLA `description:`" |
+| `/mnt/skills/user` | sprzed poprawki | **⛔ 1** — dokładnie `audyt-systemu-v4`, „BRAK POLA `description:`" |
 | kopia robocza | po poprawce | **✅ czysto**, 27/27 skilli |
 
 Test negatywny jest tu istotniejszy od pozytywnego: gdyby T14 na stanie sprzed
@@ -58680,7 +58680,7 @@ samych przepisów prawnych i tego samego reżimu HARD GATE. PRIMARY skill
 ### 2. Porównanie starej i nowej wersji routera (diff)
 
 `diff` między `WERSJA ROZWOJOWA/prawny-router-v3/SKILL.md` (651 linii) a
-bieżącym `../../prawny-router-v3/SKILL.md` (666 linii) — 202
+bieżącym `/mnt/skills/user/prawny-router-v3/SKILL.md` (666 linii) — 202
 linie różnicy, z czego trzon merytoryczny (HARD GATE, KROKI 1-7, SELF-CHECK,
 tabela PRIMARY/SECONDARY) jest **identyczny**. Różnice sprowadzają się do
 dwóch kategorii:
@@ -58688,7 +58688,7 @@ dwóch kategorii:
 1. **Dodanie sekcji `## ADAPTER RUNTIME — PORTABILITY`** (16 nowych linii,
    nieobecna w starej wersji) — 8-punktowa instrukcja tłumaczenia odwołań
    semantycznych (`view shared/<plik>`) na operacje rzeczywiste hosta.
-2. **Zamiana WSZYSTKICH ścieżek bezwzględnych** `../../<skill>/...`
+2. **Zamiana WSZYSTKICH ścieżek bezwzględnych** `/mnt/skills/user/<skill>/...`
    (stara wersja, ~30 wystąpień) na ścieżki względne/semantyczne
    `<skill>/...` (nowa wersja) — zgodnie z regułą 1-3 nowej sekcji adaptera.
 
@@ -60161,7 +60161,7 @@ może oznaczać realną utratę, a nie samo zaniechanie.
 znalezione błędy, wydać naprawione skille zgodnie z Regułą 7.
 
 **Środowisko i metoda.** Pełna kopia robocza całego korpusu
-(`../..` → WORK_COPY, 33 skille, 1208 plików). Wszystkie edycje
+(`/mnt/skills/user` → WORK_COPY, 33 skille, 1208 plików). Wszystkie edycje
 wyłącznie w WORK_COPY; źródło nietknięte. Stan wejściowy zapisany
 `find … | sort > before.files` dla każdego wydawanego skilla, zgodnie
 z PRE-DELIVERY-COMPLETENESS-CHECK.
@@ -60466,7 +60466,7 @@ i interpretacyjnych. Wywołane poleceniem użytkownika.
 
 ### 1. Przebieg regresyjny (stan wejściowy)
 
-`run_regression_suite.py --repo-root ../..`: WYNIK KOŃCOWY
+`run_regression_suite.py --repo-root /mnt/skills/user`: WYNIK KOŃCOWY
 **PASS STRUKTURALNY**. T1, T2, T3, T6/T7, T8, T9, T12, T13, T17, T18, T19,
 T19b, T22, MOCK — PASS. T4, T5 — RĘCZNE, niewykonane. **T11 — WARN**
 (16 pozycji, pokrywa się z zakresem otwartej F-141). **T14 — FAIL**
@@ -62554,7 +62554,7 @@ drzewo, z gotowym poleceniem scalenia) kontra „skilli nie ma nigdzie w pobliż
 zanim wyniki zaczną wprowadzać w błąd.
 
 Zweryfikowane na realnym przypadku z 2026-09-09 — preflight uruchomiony na
-`/mnt/skills/plugins` poprawnie wskazał `prawo-polskie-v2` w `../../`.
+`/mnt/skills/plugins` poprawnie wskazał `prawo-polskie-v2` w `/mnt/skills/user/`.
 
 ⛔ Preflight niczego nie naprawia i nie zastępuje testu. Zamienia mylący FAIL na
 diagnozę.
@@ -68138,7 +68138,7 @@ pluginów z marketplace `lex-machina-legal-skills` w claude.ai.
   `przesluchanie-swiadkow-v2-min90:…` 3.26) **obok** wcześniejszej instalacji
   `/mnt/skills/plugins/<skill>/` (32 skille, m.in. `shared` 3.81, audyt 6.126). Adres `shared/…`
   czytany dosłownie trafia w kopię 3.81 — router z pluginu działa na starej bibliotece.
-- 142 ścieżki `../../…` w 47 plikach nie wskazują żadnej z tych kopii.
+- 142 ścieżki `/mnt/skills/user/…` w 47 plikach nie wskazują żadnej z tych kopii.
 - Claude Code (2.1.283, instalacja z GitHuba): plugin w
   `~/.claude/plugins/cache/lex-machina-legal-skills/<skill>/<hash>/` — `shared` nie jest
   rodzeństwem routera.
@@ -68809,42 +68809,1793 @@ dnia: `mcp-isap-eli`, `mcp-saos`, `mcp-krs`, `mcp-wl-vat`).
 
 **Otwarte:** F-167 (ocena O-1), F-208, F-209, F-8 (hosting HTTPS), F-94 (decyzja
 o losie `tools/mcp-servers/`), F-158(b) (EUREKA), F-197, F-203(b). Wolny numer: **F-210**.
+---
+
+## AUDYT-2026-09-27j — przyczyna niewidocznych wydań; pomiar TREŚCI serwerów MCP; F-197 w patchu
+
+**Wyzwalacz:** polecenie użytkownika — zbadać obecność skilli, dokończyć elementy z sesji
+27h/27i, naprawić niedziałające MCP; „na githubie są poprawione shared i audyt systemu”.
+
+### 1. Dlaczego poprawione shared i audyt nie docierały do instalacji
+
+Zainstalowane w sesji claude.ai: shared **3.86**, audyt **6.135**; w repo (`b9e10f8`):
+3.89 i 6.139. Pozostałe 30 skilli zgodne. Przyczyna: `.claude-plugin/plugin.json` obu
+skilli pozostał na **3.86 / 6.135** — co do cyfry wersje zainstalowane. Host porównuje wersję
+z manifestu, więc sesje 27g, 27h, 27i wydawały zmiany niewidoczne dla użytkownika. Pole
+`changelog:` w shared też stało na 3.86 (T12). T38 (KRYTYCZNY) wykrywał oba przypadki, ale
+suita nie była uruchamiana na `main` (F-197).
+
+Linia bazowa suity na `b9e10f8`: **FAIL** — T12 (changelog shared), T22 (4 pliki F-167 z 27f
+bez rejestracji we frontmatterze audytu), T38 (plugin.json). Po 27j: **PASS STRUKTURALNY**.
+
+### 2. Serwery MCP — pomiar treści zamiast statusu HTTP
+
+Nowy `shared/tools/mcp-servers/test_na_zywo.mjs`: 11 asercji na POLACH odpowiedzi, przez
+protokół MCP, na żywym API. **Oryginał 3.89: 3/11. Po naprawie: 11/11.** Każdy FAIL
+oryginału odpowiada opisanemu błędowi — harness nie jest testem „przechodzącym zawsze”.
+
+| Przykład | Błąd w 3.89 (pomiar 27j) | Naprawa 1.1.0 |
+|---|---|---|
+| `saos-example` | sygnatura `null` dla KAŻDEGO trafienia (`item.caseNumber` zamiast `courtCases[].caseNumber`); brak parametru `caseNumber` (V-SYG-0 niedostępna przez MCP); enum bez KIO/TK; NSA/WSA → NOT_FOUND | poprawne pola; parametr `sygnatura`; KIO, TK; `ADMINISTRATIVE` → `zakres: OUT_OF_SCOPE` 🟨; 3 próby × 45 s |
+| `nbp-example` | NOT_FOUND w każdy dzień bez publikacji, także bez daty (`/today` → 404 w niedzielę) | zakres dat, ostatnia tabela ≤ data, `przesuniecie_dni` jawnie |
+| `eurlex-example` | 406 z niezakodowanego `+` w `format=` (NIE z nagłówka Accept — diagnoza 27i błędna, zmierzone 200); pod spodem literał bez typu → puste wyniki (RODO → NOT_FOUND); wstrzyknięcie SPARQL przez CELEX | POST, `^^xsd:string`, walidacja CELEX, status obowiązywania, data końca, tytuł PL |
+| `sudop-example` | crash na parsowaniu JSON (API asynchroniczne; nota 27i bez zmiany kodu) | zlecenie + `sudop_odbierz_wynik`; PENDING z `kolejka_id` |
+
+Ustalenia pomiarowe: SAOS `courtType=ADMINISTRATIVE` → **0** dla każdego zapytania (przy
+74 571 trafieniach „podatek” bez filtra) — NSA/WSA w SAOS nie ma, nie „okno 2021–2023”.
+EUR-Lex kontrola: 32016R0679 obowiązuje; 31995L0046 uchylona, koniec 2018-05-24; fikcyjny
+CELEX → 0. SUDOP: kolejka `d50b411c-…` bez wyniku po >30 min (F-210).
+
+Mechanizm, przez który błędy przechodziły: (a) 7 × `test_protokol_mcp.mjs` uznawało
+`status: ERROR` za „SELF-TEST OK”; (b) testy jednostkowe SAOS/NBP/EUR-Lex na WYMYŚLONYCH
+fixture'ach o tym samym błędnym kształcie co kod — NBP miał „weekend → NOT_FOUND” jako
+asercję pozytywną. Zastąpione prawdziwymi odpowiedziami API; test SAOS pada na kodzie 1.0.0
+(test mutacyjny). Źródło błędu SAOS: `orzeczenia-sadowe-v2` § 1-T.1 pkt 2 (poprawione, 2.21).
+
+### 3. Korekta shared 3.89
+
+`KONEKTORY-REKOMENDOWANE.md`: tabela „stan wszystkich kanałów” wskazywała 7 „konektorów
+produkcyjnych” (`mcp-isap-eli` … `mcp-nbp`), których **nie ma w repo ani w
+`marketplace.json`** → zastąpiona pomiarem treści; F-211. Kolumna „pewność kształtu
+odpowiedzi” (SAOS „Wysoka”, NBP „Najwyższa” — oba zepsute) → wynik pomiaru.
+`DOSTEP-MASZYNOWY-API.md` § SAOS: NSA/WSA = 0; kształt pól trafienia; `pageSize=1` → 200.
+
+### 4. F-197 — naprawa w patchu, projekt wyzwalaczy
+
+Trzy skille rdzeniowe mają ZIP-y przebudowywane przez bota; commit bota (GITHUB_TOKEN) nie
+uruchamia workflow. Prosty `push: main` dawałby fałszywą czerwień T34 przed repackiem, a stan
+po repacku nie byłby nigdy sprawdzony. Zastosowano: `push: main` z `paths-ignore` rdzenia +
+`workflow_run` po „Repack core development ZIPs” (checkout najnowszego `main`) +
+`workflow_dispatch`; kroki: suita T1–T38, testy offline 7 serwerów MCP. Drugi repack
+(`repack-development-zips.yml`) działa tylko na gałęzi `codex/…` — ZIP-y 29 pozostałych
+skilli dołącza autor commita.
+
+Weryfikacja lokalna: suita **zielona** na gałęzi 27j (exit 0); z podłożonym
+`pisma-proste-v2/pisma-proste-v2/` **czerwona** (exit 1). Repack wyjęty z YAML-a uruchomiony
+na `b9e10f8` odtwarza zacommitowane ZIP-y bajt w bajt → ZIP-y w patchu = ZIP-y bota.
+Zostało: przebieg Actions na `main` po merge.
+
+### 5. `.pyc` w repozytorium
+
+Dwa `.pyc` w `audyt-systemu-v4/scripts/__pycache__/` były śledzone i objęte CHECKSUMS wbrew
+specyfikacji T21 (REGRESSION-TEST-PLAN w. 949). Każde uruchomienie suity je nadpisywało i
+psuło T21 — czwarte wystąpienie w tym dzienniku (w. ~59951, 67543, 67652, 67888). Usunięte z
+drzewa rozwojowego (wersja stabilna nietknięta) + `.gitignore`. Bez nowej flagi.
+
+### 6. Wydania
+
+`shared` 3.89 → **3.90**; `orzeczenia-sadowe-v2` 2.20 → **2.21**; `audyt-systemu-v4`
+6.139 → **6.140** — każde z `plugin.json` = SKILL.md (T38), nowymi CHECKSUMS (T21) i ZIP-em
+w `WERSJA ROZWOJOWA/` (T34).
+
+**Nie wykonane w tej sesji:** F-208, F-209 (merytoryka: art. 483 KSH, tajemnica obrończa —
+wymaga ELI w turze), F-167 (ocena O-1). Root `.mcp.json` wskazuje obcy
+`@matematicsolutions/mcp-isap` — sprzeczne z doktryną „własne, nie fork” (AUDYT-2026-09-26);
+pozostawione do decyzji użytkownika.
+
+**Otwarte:** F-210, F-211, F-197 (tylko potwierdzenie na `main`), F-208, F-209, F-167, F-8,
+F-94, F-158(b), F-203(b). Wolny numer: **F-212**.
+---
+
+## AUDYT-2026-09-27k — EUREKA; konkurencja uruchomiona na tych samych przypadkach; F-212
+
+**Wyzwalacz:** polecenie użytkownika — dodać EUREKA i pozostałe serwery z `matematicsolutions`;
+czy trzeba je instalować, skoro są w shared; czy budować własne; porównać; wskazać braki.
+
+### 1. Czy serwery z `shared` trzeba instalować — tak
+
+`shared` jest skillem: tekstem czytanym przez model. Serwer MCP w `tools/mcp-servers/*.zip`
+nie uruchamia się sam — potrzebny jest host, który go wystartuje (Claude Code / Desktop:
+`.mcp.json` albo plugin z `.mcp.json`; claude.ai: zdalny konektor HTTPS). Sprawdzone
+empirycznie: w sesji claude.ai z zainstalowanym shared nie ma żadnego narzędzia z tych serwerów.
+
+### 2. EUREKA — F-158(b) zamknięta pomiarem
+
+POST `/api/public/v1/wyszukiwarka/informacje/` z ciałem JSON → 200 (sesje F-158(b) używały GET).
+Ukośnik przed `?` NIE jest już wymagany (oba 200) — komentarz w kodzie konkurencji nieaktualny.
+Pułapki: filtr `SYG` prefiksowy; `STATUS_INFORMACJI` 29 = 22 328 dokumentów nieaktualnych/
+zmienionych. `eureka-example` 1.0.0: post-check tożsamości, status, pobranie z
+`dokument.fields[]`. Testy: jednostkowe 7/7 (prawdziwe fixture'y), protokół OK, na żywo 15/15.
+
+### 3. Konkurencja uruchomiona (npm `@matematicsolutions/*`, MIT)
+
+| Przypadek | `matematicsolutions` | przykłady shared |
+|---|---|---|
+| EUREKA, sygnatura ucięta `…678.2026` | „Znaleziono: 1” (inna sygnatura) | NOT_FOUND + odrzucone |
+| EUREKA, status 29 | brak jakiejkolwiek informacji | FOUND + ⛔ |
+| EUR-Lex 31995L0046 | data, typ; bez statusu i tytułu PL | uchylona, 2018-05-24, ⛔ |
+| ISAP KC `DU/1964/93` | „Stan: IN_FORCE” przy istniejącym t.j. | brak narzędzia pojedynczego aktu |
+| SAOS cytator II PK 291/09 | 18 orzeczeń cytujących | **brak narzędzia** |
+| KRS reprezentacja PKP S.A. | sposób reprezentacji | **brak narzędzia** |
+| CBOSA I OSK 590/26 | 503 | 503 (to samo środowisko) |
+
+⛔ `mcp-nsa`: `rejectUnauthorized: false` dla orzeczenia.nsa.gov.pl — weryfikacja TLS
+wyłączona. curl weryfikuje certyfikat poprawnie (`ssl_verify_result 0`); Node nie dociąga
+certyfikatu pośredniego. To wyjaśnia F-183a; właściwa naprawa: `NODE_EXTRA_CA_CERTS`.
+
+### 4. Decyzja: budowa własna, nie instalacja obcych
+
+Zgodnie z doktryną AUDYT-2026-09-26 i ustaleniem wyżej: obce serwery mylą się w dokładnie tych
+miejscach, które system uznaje za błędy merytoryczne (prefiks sygnatury, brak statusu, IN_FORCE
+przy t.j., wyłączony TLS). Luki zakresowe po naszej stronie → F-212 (wykonalna sesją).
+
+`shared` 3.90 → **3.91**; `audyt-systemu-v4` 6.140 → **6.141**.
+
+**Otwarte:** F-212, F-210, F-211, F-197 (potwierdzenie na `main`), F-208, F-209, F-167, F-8,
+F-94, F-158(c), F-183a, F-203(b). Wolny numer: **F-213**.
+---
+
+## AUDYT-2026-09-27l — ⛔ naruszenie ZASADY 7 (27j, 27k); instalator serwerów MCP
+
+**Wyzwalacz:** polecenie użytkownika — „daj skile zgodnie z regułą 7 audyt systemu; jak
+zainstalować z shared te serwery mcp?”
+
+### 1. ⛔ ZASADA 7 (OUTPUT-COMPLETENESS) naruszona w dwóch sesjach — równoważne CRIT
+
+- **27j:** dostarczono `AUDYT-2026-09-27j.patch` i `AUDYT-2026-09-27j-pliki.zip` (24 zmienione
+  pliki trzech skilli + workflow + `.gitignore` w jednym archiwum).
+- **27k:** to samo jako `AUDYT-2026-09-27jk.patch` i `AUDYT-2026-09-27jk-pliki.zip`.
+
+Naruszone trzy elementy: (a) zakaz pakietu zbiorczego — jeden ZIP dla kilku skilli; (b) wymóg
+kompletności — archiwum zawierało wyłącznie pliki zmienione, nie pełne skille; (c) patch bez
+**explicite** potwierdzenia dewelopera (wyjątek ZASADY 7 wymaga zgody w sesji — nie padła).
+Ryzyko wskazane w samej zasadzie: wgranie niepełnego katalogu nadpisuje strukturę. Przyczyna:
+reguły nie wczytano przed wydaniem — FAZA 0 (references) i ZASADY KRYTYCZNE nie zostały
+przeczytane w całości, tylko fragmenty potrzebne do zadania.
+
+**Naprawa (27l):** trzy osobne, pełne ZIP-y — `shared.zip`, `orzeczenia-sadowe-v2.zip`,
+`audyt-systemu-v4.zip` — każdy z procedurą PRE-DELIVERY-COMPLETENESS-CHECK: liczba plików
+przed/po, lista zamierzonych różnic względem `b9e10f8`, rozpakowanie do świeżej kopii i
+`diff -rq` pusty. ZIP-y identyczne bajtowo z budowanymi przez workflow repack (deterministyczny
+build). Pliki spoza skilli (workflow F-197, `.gitignore`) dostarczone osobno jako pliki
+repozytorium, nie jako część skilla.
+
+### 2. Instalacja serwerów MCP z shared
+
+Pytanie użytkownika: „jak zainstalować z shared te serwery”. Serwery leżą wyłącznie w ZIP-ie
+(limit 200 plików) → plugin `shared` ich nie uruchamia. Nowy
+`shared/tools/mcp-servers/instaluj_serwery_mcp.py` (shared 3.92). Zmierzone 27l na czystym
+katalogu: 7/7 serwerów (`ceidg` pominięty bez klucza — zamierzone), test protokołu każdego;
+symulacja hosta: każdy serwer uruchomiony WYŁĄCZNIE z `command/args/env` z wygenerowanej
+konfiguracji — `lex-krs`, `lex-nbp` (przesunięcie 1 dzień), `lex-eureka` zwróciły dane z żywego
+API; scalenie z istniejącym `claude_desktop_config.json` zachowało dotychczasowy wpis.
+
+`shared` 3.91 → **3.92**; `audyt-systemu-v4` 6.141 → **6.142**.
+
+**Otwarte:** bez zmian względem 27k. Wolny numer: **F-213**.
+---
+
+## AUDYT-2026-09-27m — serwery MCP przeniesione do audytu; warunek startu naprawiony
+
+**Wyzwalacz:** „serwery muszą być rozpakowane, więc lepiej dać je do audytu systemu i
+instalować z tamtego miejsca”.
+
+### 1. Mechanizm (dokumentacja Claude Code, plugins-reference, odczyt 27m)
+
+`.mcp.json` w katalogu głównym pluginu; w `command`/`args`/`env` serwerów stdio podstawiane są
+WYŁĄCZNIE `CLAUDE_PLUGIN_ROOT` i `CLAUDE_PLUGIN_DATA`. Dokumentacja nie przewiduje instalacji
+zależności pluginu — ⛔ twierdzenie z 27h („host doinstaluje sam przez npm ci”) bez pokrycia.
+Stąd `dist/lex-mcp.mjs`: esbuild, jedna kopia SDK/zod (629 KB; 8 osobnych pakietów = 9 MB).
+Noty licencyjne 8 wbudowanych pakietów (MIT ×6, BSD-3-Clause, ISC) w `dist/NOTICE-THIRD-PARTY.txt`
+— bez nich rozpowszechnianie naruszałoby licencje (precedens F-199).
+
+### 2. ⛔ Błąd startu we wszystkich 8 serwerach (obecny od początku)
+
+`import.meta.url === \`file://${process.argv[1]}\`` fałszywe na Windows (ukośniki, litera dysku)
+i dla KAŻDEJ ścieżki ze spacją (URL koduje `%20`) — nazwa repozytorium zawiera spację. Serwer się
+wczytywał, ale nie otwierał transportu; host nie widział narzędzi. Test: stary kod w
+`/tmp/ścieżka ze spacją/` → „Connection closed”; nowy → narzędzia. Wcześniejsze testy (27j–27l)
+tego nie wykryły, bo biegły w ścieżkach bez spacji na Linuksie — instalator 3.92 nie działałby
+u użytkownika na Windows. Poprawka: `fileURLToPath(import.meta.url) === realpathSync(argv[1])`.
+
+### 3. Weryfikacja
+
+`zbuduj_pakiet.py`: build deterministyczny (dwa przebiegi identyczne); `--sprawdz` wykrywa zmianę
+kodu źródłowego (test mutacyjny na zmianie literału; komentarz słusznie ignorowany — minifikacja).
+Pakiet w katalogu ze spacją, bez `node_modules`: 8/8 serwerów, treść ✅ (SAOS, NBP, EUR-Lex,
+EUREKA). Symulacja pluginu: kopia do katalogu ze spacją, podstawienie `${CLAUDE_PLUGIN_ROOT}`,
+start z `.mcp.json` → 7/7. Instalator (`--scal-desktop`, ścieżka „Program Files x”): 7/7,
+istniejący wpis Desktop zachowany. Uwaga środowiskowa: serwer za proxy przechwytującym TLS
+potrzebuje `NODE_EXTRA_CA_CERTS` — `.mcp.json` pluginu nie może go przekazać → instalator.
+
+⚠️ Niezweryfikowane: czy claude.ai (marketplace) akceptuje plugin z `.mcp.json` bez błędu
+instalacji (27e: claude.ai instalował tylko 4 z 32 pluginów). Sprawdzić po synchronizacji.
+
+### 4. Zmiany
+
+`shared` 3.92 → **3.93** (−`tools/mcp-servers/`, 194 → 192 pliki; 20 odwołań w 6 plikach
+przekierowanych; zapisy historyczne pozostawione; usunięty nieaktualny hash archiwum w SKILL.md
+pkt 7, niezmieniany przez 3.90–3.92). `audyt-systemu-v4` 6.142 → **6.143** (116 → 184 pliki).
+F-197 (workflow): testy MCP z `audyt-systemu-v4/mcp-servers/` + `zbuduj_pakiet.py --sprawdz` +
+handshake pakietu. F-94 zawężona.
+
+### 5. (cd. 27m) CBOSA, rozszerzenie Claude Desktop
+
+**Wyzwalacz:** „przygotuj paczkę do instalacji na claude desktop w postaci zipa, a przy okazji
+sprawdź ten mcp cbosa z chatgpt — tam działa”.
+
+**cbosa-mcp (ChatGPT, Python, 220 linii):** TLS poprawny (httpx, weryfikacja włączona). Wady
+zmierzone: parser nie wyciąga Sygnatury/Daty/Sądu nawet z WŁASNEJ próbki (etykiety w `<b>`,
+kod szuka `th/dt/td`); próbki wymyślone (126 i 391 B; prawdziwa strona CBOSA to dziesiątki kB) —
+testy przechodzą, bo nie sprawdzają pól; brak exact-match sygnatury; paginacja błędna (`page=0`
+nie stronicuje, `page>0` dubluje stronę 1); brak statusów. „Tam działa” = działa połączenie.
+Odrzucony jako baza.
+
+**CBOSA z sandboxa:** 503 z bramy egress, nie z NSA („upstream connect error… remote connection
+failure”; łańcuch TLS kończy się na „Anthropic Egress Gateway”). ⛔ Korekta 27k: „503 obu
+stronom” było prawdą, ale nie mówiło nic o konektorach — żadnego nie da się stąd zmierzyć.
+
+**`cbosa-example` 1.0.0:** port 1:1 `orzeczenia-sadowe-v2/tools/cbosa_parser.py` (24/24 testów
+Pythona PASS; opis mówi 22 — nieaktualny). Równoważność: 15 dokumentów + 8 scenariuszy, wynik
+Pythona jako wzorzec (generowany, nie pisany) → JS 25/25; test mutacyjny (usunięcie
+normalizacji kropek, wyłączenie kontroli zamknięcia HTML) — oba wykryte. Statusy wg preferencji
+użytkownika: snapshot 🟨, bez awansu; 0 trafień → NOT_FOUND + `zakres: OUT_OF_SCOPE`;
+fail-closed → ERROR + OUT_OF_SCOPE + powód. HTTP: sesja z cookies, przekierowania ręcznie z
+przypiętym hostem, kontrola Content-Length, dekodowanie wg charset — niezmierzone (F-213).
+
+**Rozszerzenie Claude Desktop (MCPB 0.3):** tryb `wszystkie` (jeden serwer, 13 narzędzi; 14 z
+kluczem CEIDG; bez duplikatów nazw). `mcpb validate` PASS; `lex-machina.mcpb` 174 KB (manifest,
+pakiet, NOTICE, LICENSE GPL-3.0). Node.js wbudowany w Claude Desktop (README MCPB) — zero
+instalacji. Symulacja Desktop (katalog ze spacją, `${__dirname}`, `user_config`, env wyłącznie z
+manifestu): puste pola → „fetch failed” w sandboxie (proxy TLS); z polem `certyfikat_ca` → NBP
+FOUND (przesunięcie 1), EUREKA status „uchylony”, CBOSA ERROR/OUT_OF_SCOPE (503). Pole certyfikatu
+potrzebne tylko w sieciach z proxy przechwytującym HTTPS.
+
+Błędy własne w tej turze: README `mcp-servers/` utworzony poza katalogiem roboczym i skasowany
+synchronizacją (odtworzony); `.mcpb` zbudowany z katalogu roboczego bez LICENSE (przebudowany
+z repo). `.gitignore`: `mcp-config.json`, `dist/*.mcpb`.
+
+**T33 (`check_wydanie.py` w. 58) — błąd testu naprawiony.** `lstrip("./")` usuwał wszystkie
+początkowe kropki: `.claude-plugin/plugin.json` → `claude-plugin/plugin.json`, `.mcp.json` →
+`mcp.json`. Od 3.86 (27e, `plugin.json` w każdym skillu) T33 zwracał FAIL dla KAŻDEJ poprawnej
+paczki — test kompletności wydań był bezużyteczny. Poprawka `removeprefix("./")`; weryfikacja:
+poprawne paczki PASS, paczka z podmienionym plikiem FAIL.
+
+**Otwarte:** F-213 (nowa). Wolny numer: **F-214**.
 
 ---
 
-## AUDYT-2026-09-28 — T38 zgodny z portem Codex i naprawa wersji manifestów
+## AUDYT-2026-09-27n — pozycja 14 menu: instalacja serwerów MCP w Claude Desktop
 
-**Wyzwalacz:** polecenie użytkownika, aby poprawić fałszywy blocker T38 wykryty
-podczas kontroli działania Lex Machina for Codex.
+**Wyzwalacz:** „dodaj do audytu nową pozycję przy uruchomieniu widgetu wizualnego aby
+zainstalować MCP i rób to posiadanym skryptem po wybraniu tej opcji, zaznacz, że działa to na
+claude desktop”.
 
-### Ustalenie i naprawa
+**Problem projektowy rozstrzygnięty przed implementacją:** `--scal-desktop` zapisuje plik
+konfiguracji Claude Desktop, więc ma sens tylko na komputerze z Desktopem (Claude Code, terminal
+lokalny). Czat Claude Desktop, claude.ai i Cowork wykonują kod w piaskownicy — tam ten sam
+skrypt „zainstalowałby” serwery w konfiguracji piaskownicy (fałszywy raport). Rozwiązanie:
+`--diagnoza` (kod 0 = Desktop na tej maszynie, 3 = brak) wybiera ścieżkę; w piaskownicy nowy tryb
+`--mcpb` buduje rozszerzenie do instalacji w Desktopie.
 
-✅ **[VER: lokalny pomiar, 2026-09-28]** T38 porównywał manifesty pluginów Claude
-bezpośrednio z uproszczonym frontmatterem runtime portu Codex, w którym pola
-`version` i `dependencies` są celowo przeniesione do
-`references/CODEX-SOURCE-FRONTMATTER.yaml`. Źródło: skrypt
-`scripts/check_plugin_manifest.py` oraz frontmattery 32 aktywnych skilli.
-Reprodukcja przed naprawą: `python scripts/check_plugin_manifest.py --repo-root skills`
-zwracał błędy dla wszystkich skilli portu.
+**Widget (`widgets/WIDGET-MENU.md`):** pozycja 14 `mcp-instalacja`, grupa „Konektory MCP”, pole
+`badge` renderowane jako plakietka „🖥️ działa w Claude Desktop”; poza presetem „Pełny audyt” (akcja
+zmieniająca konfigurację — tylko świadomy wybór, jak poz. 11 i 13). Weryfikacja: JSX kompiluje się
+(esbuild); render SSR (React 18) zawiera plakietkę i grupę; po wyborze `sendPrompt` wysyła
+„Instalacja serwerów MCP”.
 
-T38 rozpoznaje teraz `metadata.port: lex-machina-codex` i w tym trybie używa
-zachowanego frontmatteru źródłowego. Brak lub niepoprawny YAML tego pliku jest
-błędem fail-closed. Self-test rozszerzono z 5 do 8 przypadków, w tym poprawny port,
-brak frontmatteru źródłowego i złą wersję manifestu.
+**Skrypt:** `--diagnoza` — w sandboxie kod 3 i „ŚCIEŻKA: --mcpb”; z katalogiem Claude Desktop kod 0.
+`--mcpb`: ZIP w czystym Pythonie (stałe znaczniki czasu) — z katalogu tylko do odczytu działa; dwa
+przebiegi identyczne bajtowo; oficjalne `mcpb` 2.1.2: unpack + validate PASS; symulacja Desktop
+(z certyfikatem CA): 13 narzędzi, NBP FOUND, EUREKA „uchylony”, CBOSA ERROR/OUT_OF_SCOPE (503 bramy).
 
-✅ **[VER: lokalny pomiar, 2026-09-28]** Po usunięciu fałszywych alarmów test
-ujawnił dwa rzeczywiste rozjazdy: `audyt-systemu-v4/.claude-plugin/plugin.json`
-miał `6.135` przy źródłowym `6.139`, a `shared/.claude-plugin/plugin.json` miał
-`3.86` przy źródłowym `3.89`. Oba manifesty poprawiono.
-Reprodukcja: to samo polecenie T38 po adaptacji, przed korektą manifestów,
-zwracało dokładnie dwa błędy wersji.
+**SKILL.md:** FAZA 0E (procedura: diagnoza → scal-desktop albo mcpb; zakaz raportu „zainstalowano”
+z piaskownicy; bez wykonania kodu — polecenie dla użytkownika; kontrola po instalacji, F-213).
 
-### Walidacja
+`audyt-systemu-v4` 6.143 → **6.144** (191 → 192 pliki: +`mcp-servers/LICENSE`). Shared bez zmian.
 
-- self-test T38: **8/8 PASS**;
-- T38 na 32 skillach: **PASS**;
-- `scripts/validate_port.py`: **PASS**, 32/32, zero błędów;
-- pełny `run_regression_suite.py --repo-root skills`: **PASS STRUKTURALNY**;
-  T4 i T5 pozostają ręczne zgodnie z kontraktem suity;
-- Dz.U.: brak zmian — mapa bez zmian (ostatnia: `mapa_dzu_2026-09-22.md`);
-- nowe flagi WARN: brak.
+⛔ Błąd własny wyłapany przez suitę przed wydaniem: podbita wersja w SKILL.md (6.144) bez `plugin.json` (6.143) — ta sama klasa błędu, która w 27g–27i ukryła trzy wydania przed hostem (27j). T38 FAIL → poprawione → PASS.
+
+**Otwarte:** bez zmian. Wolny numer: **F-214**.
+
+---
+
+## AUDYT-2026-09-27o — czy po instalacji serwery MCP będą prawidłowo wywoływane przez skille
+
+**Wyzwalacz:** „sprawdź czy po instalacji te serwery będą prawidłowo wywoływane przez system i skile”.
+
+**Metoda:** inwentaryzacja wszystkich odwołań do MCP i nazw narzędzi w 32 skillach, zestawienie z
+faktycznym zestawem 14 narzędzi, z regułami wykrywania (`MCP-INTEGRACJA.md`), z regułami decyzji
+(`SCHEMAT-ODPOWIEDZI-MCP.md`, `SYGNATURY.md`, `PRAWO-HARDGATE*.md`) i z odpowiedziami serwerów na żywo.
+
+**Ustalenia (odpowiedź: przed 27o — NIE w pełni):**
+1. HARDGATE (wykonywany w każdej sprawie) wymieniał wyłącznie narzędzia obce: `get_act`,
+   `verify_article`, `mcp-nsa`, `cbosa_search`; `pisma-procesowe-v3` W3 — `verify_signature`. Żadnego z nich
+   nie udostępniają serwery systemu. „Jeśli dostępny `mcp-nsa` → MCP-FIRST” nie trafi w
+   `mcp__plugin_audyt-systemu-v4_lex-cbosa__cbosa_sprawdz_sygnature` (nazewnictwo pluginów Claude Code —
+   plugins-reference). Wykrywanie w `MCP-INTEGRACJA.md` (kształt `mcp__…__…` + zdolność) było poprawne.
+2. Rozjazd kontraktów: SCHEMAT (4 statusy, bez OUT_OF_SCOPE) vs SYGNATURY (z OUT_OF_SCOPE; NOT_FOUND w
+   bazie pokrywającej = „prawdopodobnie zmyślona”). CBOSA przy 0 trafieniach zwracała `NOT_FOUND` +
+   `zakres: OUT_OF_SCOPE` → skill czytający `status` mógł uznać prawdziwe orzeczenie NSA za zmyślone.
+3. `isap_lookup` (shared → audyt, nigdy nie poprawiony po 27h): status ELI przepuszczany poza schemat
+   (KC pierwotny „akt posiada tekst jednolity”); kandydaci bez tytułu/statusu; brak odczytu po ELI —
+   ŹRÓDŁO-0 HARDGATE nie miało narzędzia MCP. Zmierzone 9 wartości statusu ELI (2009 pozycji);
+   pułapka: t.j. z „wygaśnięcie aktu” = zastąpiony nowszym t.j., nie akt uchylony.
+
+**Naprawy:** shared 3.94 (SCHEMAT: 5. status; MCP-INTEGRACJA: mapa 14 narzędzi + nazewnictwo hosta;
+HARDGATE/HARDGATE-ORZECZENIA: narzędzia Lex Machina pierwsze, obce alternatywą); `pisma-procesowe-v3`
+5.32 (W3); serwery: `isap_lookup` (mapowanie 9 statusów, `eli`, aktualny t.j. przez `/references` →
+„Inf. o tekście jednolitym” → pierwszy „obowiązujący”: KC → DU 2026 poz. 795, tytuł potwierdzony),
+SAOS/CBOSA — `OUT_OF_SCOPE` w `status`, pole `zakres` wycofane.
+
+**Weryfikacja:** testy offline 9/9 (isap — nowe fixture'y z ELI, w tym KC, t.j. aktualny i wygasły);
+`test_na_zywo.mjs` z walidatorem schematu każdej odpowiedzi (status ∈ 5, `status_obowiazywania` ∈ 4,
+FOUND z identyfikatorem, OUT_OF_SCOPE z powodem, brak `zakres`): 16/17 — jedyny FAIL to CBOSA (503 bramy,
+F-213); żadnego naruszenia schematu.
+
+**Nie zweryfikowane (granica tej sesji):** realny wybór narzędzia przez model w sprawie prowadzonej
+skillem — wymaga hosta z zainstalowanymi serwerami. Kontrola po instalacji: FAZA 0E pkt 3 + pytanie
+kontrolne „zweryfikuj sygnaturę III OSK 1959/22 i status Kodeksu cywilnego Dz.U. 1964 nr 16 poz. 93” —
+oczekiwane wywołania `cbosa_sprawdz_sygnature` i `isap_lookup` z `eli`.
+
+`shared` 3.93 → **3.94**; `audyt-systemu-v4` 6.144 → **6.145**; `pisma-procesowe-v3` 5.31 → **5.32**.
+
+**Otwarte:** bez nowych flag (luki narzędzi — F-212). Wolny numer: **F-214**.
+
+---
+
+## AUDYT-2026-09-27p — porządki w audyt-systemu-v4; trzy drobne poprawki
+
+**Wyzwalacz:** „czy w audyt są jakieś pliki śmieciowe, które można bezboleśnie usunąć?” → „tak usuń”.
+
+**Metoda:** dla 96 plików references/scripts/modules/agents — odwołania po nazwie w całym repozytorium
+(32 skille + `.github`), z pominięciem historii (dziennik, changelogi, sumy); status flag w WARN-OTWARTE.
+
+**Usunięte (6, 116 KB; zero aktywnych odwołań):** `mapa_dzu_2026-06-14.md` (archiwalna, niecytowana nawet
+przez bieżącą mapę — w odróżnieniu od 07-02/07-04), `PRZETERMINOWANE-TJ-2026-09-10.md` (F-181 zamknięta),
+`F-135-cross-check-…` (F-135 zamknięta), `PRZEGLAD-MAP-ELI-2026-09-01i.md` (F-155 zamknięta),
+`F-187-dostep-maszynowy-pomiar-…` (sam oznaczony „pomiar historyczny”), `AUDYT-PRZERWANYCH-ETAPOW-…`
+(funkcję pełni WARN-OTWARTE). Treść w historii Git. 196 → 190 plików.
+
+**Pozostawione mimo pozorów:** `agents/openai.yaml` (metadane Codex, 31/32 skilli), `F-113-PREFLIGHT`
+(F-113 otwarta), `COWORK-HARMONOGRAM-NATYWNY.md` (status „aktywny” — brakowało linku, dodany w FAZIE 0C),
+mapy 07-02…09-10 (cytowane przez bieżącą mapę, inne skille lub `test_f108_consistency.py`).
+
+**Poprawki:** `prawo-polskie-v2` ROUTING-MAP → bieżąca mapa 09-22 (było 07-15); `analizator-dowodow-v3` —
+`agents/openai.yaml` + `assets/icon.svg`.
+
+**Otwarte:** bez zmian. Wolny numer: **F-214**.
+
+### (cd. 27p) Konektory MCP wobec matematicsolutions — pełna organizacja
+
+**Stan systemu:** 9 serwerów, 14 narzędzi (`audyt-systemu-v4/mcp-servers/`): isap, saos, cbosa, eureka,
+eurlex, krs, nbp, sudop, ceidg.
+
+**Konkurencja (60 repozytoriów, strona organizacji; API GitHub przekroczony limit):** 34 serwery
+legislacji obcych jurysdykcji; 10 serwerów związanych z prawem PL: mcp-isap, mcp-saos, mcp-krs, mcp-nsa,
+mcp-eureka, mcp-eu-sparql (zmierzone 27k), kio-orzeczenia-mcp (oficjalna baza UZP, POC 0.1.0, 6 narzędzi,
+scraping — UZP przebudował wyszukiwarkę w lipcu 2026), prawo-pl-mcp (agregator: 5 narzędzi, uruchamia
+konektory przez `npx`/`uvx`; źródła: saos, nsa, isap, krs, eureka, kio, uodo, eu-sparql, eu-compliance,
+legalize), repertorium (korpus komercyjny, osobna licencja — nie konektor otwarty), mcp-eu-compliance
+(offline 14 rozporządzeń UE). Poza MCP: skille (lpm-pl, legal-verify-pl, contract-review-pl,
+pomoc-prawna-pl, praxis, readiness) i `matematic-anonimizacja-pl` (pseudonimizacja dokumentów, CLI).
+
+**Pokrycie odpowiednikami:** ISAP ✓, SAOS ✓, KRS ✓, NSA ✓ (cbosa — niezmierzone na żywo, F-213),
+EUREKA ✓, EUR-Lex ✓ (bez TSUE), KIO ~ (przez SAOS — aktualność niezmierzona), UODO ✗ (F-211),
+eu-compliance — nie wymagany (Cellar na żywo), legalize — nie PL. Tylko u nas: NBP, SUDOP, CEIDG.
+
+**Pomiar 27p:** SAOS w „przerwie technicznej” — HTTP 200 + strona HTML (serwer SAOS nie sprawdzał typu
+odpowiedzi; poprawione — czytelny komunikat ERROR). orzeczenia.uzp.gov.pl → 200; orzeczenia.uodo.gov.pl → 302.
+
+---
+
+## AUDYT-2026-09-27q — inżynieria wsteczna: to, co konkurencja miała lepsze
+
+**Wyzwalacz:** „popraw moje narzędzia implementując poprzez inżynierię wsteczną to co oni mają lepsze”.
+Metoda: odczyt mechaniki z paczek npm `@matematicsolutions/*` (MIT) — endpointy, pola, logika; kod własny,
+bez kopiowania. Każda funkcja zmierzona na żywym API przed implementacją; fixture'y z prawdziwych odpowiedzi.
+
+**KRS (`krs_reprezentacja` + poprawki `krs_lookup`):** dział 2 odpisu (`reprezentacja.nazwaOrganu`,
+`sposobReprezentacji`, `sklad[].czyZawieszona`, `prokurenci`, `organNadzoru`). Ustalenia: konkurencja czyta
+`reprezentacja.nazwa` (brak w API) — organ nigdy niewidoczny; `rodzajProkury` ORLEN zawiera pełne nazwisko i
+NIEZAMASKOWANY PESEL innej osoby — u nas maska; mój `krs_lookup` znał tylko rejestr P → fundacje/stowarzyszenia
+= NOT_FOUND (WOŚP 0000030897: P 404, S 200) — naprawione; status „wykreslony” poza schematem → „uchylony”.
+
+**ISAP (`isap_tekst`):** `text.html` obwieszczenia t.j. PUSTY (0 B) — brzmienie obowiązujące tylko w PDF;
+konkurencja: dla t.j. link do PDF, tekst z `text.html` aktu bazowego (KC z 1964 r.). U nas: pdfjs-dist 4.10.38
+(Apache-2.0, noty w NOTICE), automatyczne przejście do aktualnego t.j., cały artykuł, pkt 2 obwieszczenia
+(„t.j. nie obejmuje”), stan prawny, akty zmieniające ogłoszone po t.j. Zmierzone: art. 118 KC przez DU/1964/93 →
+DU 2026 poz. 795, „stan prawny na 19 maja 2026”, brzmienie po reformie przedawnienia; art. 385[1]. ⛔ Hipoteza
+odrzucona pomiarem: status „obowiązujący” aktu zmieniającego ≠ zmiana nieujęta w t.j. (65 takich dla KC, w tym
+z 1982 r.); sygnałem jest data ogłoszenia po obwieszczeniu. Pułapka: w preambule indeks górny spłaszczony
+(„1251” = 125¹), w treści ustawy zapis `385[1]` — cięcie artykułów wyłącznie z załącznika. Pakiet: 648 KB →
+2,4 MB (pdfjs + worker); działa bez node_modules, w ścieżce ze spacją, w trybie `wszystkie`.
+
+**TSUE (`eurlex_tsue`):** ECLI jako literał bez typu → 0 wyników, z `^^xsd:string` → trafienie (ta sama
+pułapka co CELEX; konkurencja omija ją FILTER-em). Nowość wobec konkurencji: SYGNATURA sprawy („C-131/12”) →
+CELEX deterministycznie (380 ms): wyrok + opinia RG. Fraza w tytule PL: „93/13” → wyroki 2026 (1,3 s).
+Sprawdzone: C-131/12 (Google Spain), C-260/18 (Dziubak), C-9999/12 → NOT_FOUND.
+
+**SAOS (`saos_cytator`):** mechanika jak `saos_cite_check` (wyszukanie późniejszych orzeczeń + skan fraz w oknie
+wokół sygnatury), wzorce i implementacja własne; ścisłe dopasowanie sygnatury w treści (291/099, 2910/09
+odrzucone), wykluczenie orzeczenia cytowanego. ⚠️ SAOS w „przerwie technicznej” — logika testowana na kształcie
+prawdziwych fixture'ów, treść okien testowa (konstrukcja jawnie oznaczona); skuteczność wzorców — F-212 pkt 1.
+
+**Weryfikacja:** testy offline 9/9 serwerów; protokół: 18 narzędzi; `test_na_zywo.mjs` (22 przypadki, filtr
+`LEX_POMIN`): 16/16 mierzalnych, 0 naruszeń schematu; pominięte: SAOS ×5 (przerwa), CBOSA (brama, F-213).
+Manifest MCPB 1.1.0 (18 narzędzi) — `mcpb validate` PASS.
+
+`shared` 3.94 → **3.95**; `audyt-systemu-v4` 6.146 → **6.147**. F-212 zawężona (pkt 1, 5, 6).
+
+**Otwarte:** F-212 (1, 5, 6), F-213, F-211, F-210, F-197. Wolny numer: **F-214**.
+
+---
+
+## AUDYT-2026-09-27r — konektor UODO od zera (F-211 pkt UODO, F-212 pkt 6)
+
+**Wyzwalacz:** „co z tym konektorem uodo, wyjaśnij dokładniej i daj ewentualnie plik”.
+
+**Stan wyjściowy:** konektor `mcp-uodo` z sesji 27i — dostarczony użytkownikowi jako ZIP, nigdy nie trafił do
+repozytorium; w tej sesji niedostępny. Konektor konkurencji (`uodo-orzeczenia-mcp`, wymieniony w rejestrze
+`prawo-pl-mcp`: 5 narzędzi) — GitHub 404, brak w PyPI → inżynieria wsteczna samego portalu.
+
+**Dostęp (ustalony z kodu portalu):** React Router 7; dane loaderów pod `<trasa>.data` w formacie turbo-stream
+(własny dekoder). `/search.data` — parametry z mapy w kodzie portalu (content→q, refName→rn, status→s,
+keywords→k, decree→dcr, dtas/dtae/dtps/dtpe); strona: `page`. `/document/{URN}/content.data` → urn,
+refname, status, dates, body. `/webapi/suggest` — podpowiedzi haseł.
+
+**Pułapki zmierzone (każda dałaby błędny wynik):**
+1. nazwy pól formularza (`refName`, `status`) w adresie są IGNOROWANE — 584 decyzje, także dla fikcyjnej sygnatury;
+2. `rn` dopasowuje prefiksowo (DKN.5112.1 → 7 decyzji) — post-check tożsamości;
+3. `p=2` ignorowany (zwraca stronę 1), działa `page=2`;
+4. ⛔ PRAWOMOCNOŚĆ: status przy dacie „announcement” jest historyczny (zawsze „nonfinal”); z filtra
+   „prawomocne” wszystkie 3 sprawdzone decyzje miały przy ogłoszeniu „nonfinal”, a w metryce „final”
+   z datą `validation` (uprawomocnienie). Odczyt z daty ogłoszenia oznaczyłby każdą decyzję jako nieprawomocną;
+5. terminologia: portal — prawomocna / częściowo prawomocna / nieprawomocna / uchylona. 27i pisał „ostateczna”
+   — błędnie (decyzja UODO jest ostateczna od wydania; prawomocność dotyczy kontroli sądowoadministracyjnej).
+
+**`uodo-example` 1.0.0:** `uodo_sprawdz_sygnature`, `uodo_szukaj` (filtr prawomocności, daty, strona),
+`uodo_pobierz` (URN albo sygnatura; treść porcjami). Mapowanie: prawomocna → `obowiazuje`, uchylona →
+`uchylony`, pozostałe → `nieznany` + ostrzeżenie. Testy offline na prawdziwych danych portalu (5 grup);
+na żywo: DKN.5112.33.2022 prawomocna (uprawomocnienie 2026-03-23), „monitoring wizyjny” strona 2/2,
+treść DKN.5112.1.2023 (115 tys. zn., nieprawomocna); `test_na_zywo.mjs` 18/18 mierzalnych.
+Rozszerzenie MCPB 1.2.0: 21 narzędzi.
+
+**F-211** zawężona: z 7 konektorów 27h/27i brak odpowiednika wyłącznie dla białej listy VAT. **F-212 pkt 6** zamknięty.
+`shared` 3.95 → **3.96**; `audyt-systemu-v4` 6.147 → **6.148**.
+
+**Otwarte:** F-211 (biała lista VAT), F-212 (1, 5), F-213, F-210, F-197. Wolny numer: **F-214**.
+
+---
+
+## AUDYT-2026-09-27s — scalenie katalogu serwerów; biała lista VAT (F-211 zamknięta)
+
+**Wyzwalacz:** „zrób to” — scalić powtórzenia w `mcp-servers/` (audyt 199/200 plików), potem konektor białej listy VAT.
+
+**Scalenie (przed zmianą zmierzone):** 10 serwerów miało zablokowane IDENTYCZNE wersje (SDK 1.29.0, zod 4.4.3;
+ISAP + pdfjs 4.10.38); 10 testów protokołu różniło się wyłącznie listą narzędzi. Teraz: jeden `package.json` +
+`package-lock.json` w katalogu głównym (Node rozwiązuje w górę drzewa), jeden `test_protokol.mjs` z mapą narzędzi.
+Weryfikacja bez lokalnych `node_modules`: testy jednostkowe 10/10, protokół 10/10; test mutacyjny (zmieniona nazwa
+narzędzia) wykryty; pakiet `dist/lex-mcp.mjs` bajtowo identyczny po zmianie układu zależności. 88 → 61 plików.
+
+**Biała lista VAT (`wl-example`):** zmierzone — `date` obowiązkowy (WL-190); NIP spoza wykazu → HTTP 200,
+`subject: null`, ALE z requestId (dowód sprawdzenia negatywnego); `check` → accountAssigned TAK/NIE + requestId;
+rachunek z błędną sumą → WL-111, zła długość → WL-109; GUS i Orange mają rachunki wirtualne (porównanie z listą
+nie wystarcza); brak nagłówków limitów. Narzędzia: `wl_sprawdz_nip`, `wl_sprawdz_rachunek`; lokalna walidacja
+NIP (mod 11) i NRB (mod 97) — zgodna z werdyktami API, oszczędza zapytania. Testy: 5 grup na prawdziwych
+odpowiedziach; na żywo 3/3 (Czynny; rachunek formalnie poprawny, obcy → NOT_FOUND z requestId; zły NIP → ERROR
+lokalnie). `test_na_zywo.mjs`: 21/21 mierzalnych. Rozszerzenie MCPB 1.3.0: 23 narzędzia.
+
+**F-211 ZAMKNIĘTA:** wszystkie 7 konektorów z 27h/27i ma odpowiedniki w repozytorium (isap, saos, krs, eurlex,
+nbp, uodo, wl). CI: jeden `npm ci`, pętla testów jednostkowych, `test_protokol.mjs`; handshake 11 serwerów.
+
+`shared` 3.96 → **3.97**; `audyt-systemu-v4` 6.148 → **6.149**.
+
+**Otwarte:** F-212 (1, 5), F-213, F-210, F-197, F-208, F-209, F-167. Wolny numer: **F-214**.
+
+---
+
+## AUDYT-2026-09-27t — SAOS po powrocie: zasięg, cytator, pomiar
+
+**Wyzwalacz:** „Saos działa, zajmij się nim”.
+
+**Zaległe przypadki SAOS (5):** PASS. Następnie pomiar, który zmienił obraz źródła.
+
+**1. Zasięg czasowy SAOS (totalResults rok po roku, 2012–2026):** sądy powszechne — bieżąco (2026: 5559);
+Sąd Najwyższy — ostatni rok 2016 (0 od 2017); TK — 2015; KIO — 2018 częściowo (855), 0 od 2019. Skutki:
+sygnatura SN/TK/KIO spoza zasięgu dawała NOT_FOUND (wg SYGNATURY.md — „prawdopodobnie zmyślona”) → teraz
+OUT_OF_SCOPE ze wskazaniem źródła (rozpoznanie sądu po repertorium i roku z sygnatury); założenie z 27i
+„KIO pokryte przez SAOS” fałszywe po 2018 (F-212 pkt 5 → konektor UZP).
+
+**2. Cytator — trzy błędy znalezione pomiarem (test na żywo z 27q przechodził, bo sprawdzał tylko „są cytowania”):**
+(a) wyszukiwarka zwraca w `textContent` FRAGMENT ~400 zn. (pełny dokument 7–14 tys.) — skanowano fragmenty;
+(b) `all=<sygnatura>` bez cudzysłowu = osobne słowa (17–51 tys. trafień, cytujące w 0/6 par); w cudzysłowie
+41–92 trafienia, cytujące w 6/6; (c) ⛔ `\w` w JS obejmuje tylko ASCII — „odstąpi\w*” nie dopasowywało
+„odstąpił”, „podziela\w*” — „podzielając” (wszystkie polskie końcówki fleksyjne po cichu nie działały;
+test logiki użył formy bez polskich znaków). Poprawione: fraza w cudzysłowie, sortowanie od najnowszych,
+pełne treści (60 najnowszych + każdy z sygnałem we fragmencie), czyszczenie HTML, `\p{L}`.
+
+**3. Walidacja — mój błąd metodyczny:** automatyczna ekstrakcja par „A nie podziela poglądu z B” pomyliła
+KIERUNEK („…, III CKN 1283/00 Sąd Najwyższy odstąpił od tego stanowiska” — III CKN 1283/00 jest aktorem).
+Wprowadzone: kierunek wg najbliższego wystąpienia sygnatury (aktor → „samo odstąpiło”, nie sygnał przeciw);
+wymóg TEGO SAMEGO ZDANIA (fałszywe trafienie II PK 145/11 o II PK 129/09: „nie podziela stanowiska tego Sądu
+[rejonowego]” w innym zdaniu). Granica zdania odporna na skróty i „r. III CKN…”.
+
+**Próba ręczna (9 sygnatur, ~480 cytowań przeskanowanych):** 6 trafień z sygnałem — wszystkie prawdziwe
+(III CRN 126/80, od którego SN odstąpił w III CKN 1283/00); 6 poprawnie oznaczonych jako „aktor”; 0 fałszywych.
+Kryterium F-212 (próba 10) niespełnione wyłącznie liczebnie — sygnały są rzadkie; flaga zawężona.
+
+**Testy:** 7 przypadków SAOS na żywo PASS (nowe: sygnał, kierunek, OUT_OF_SCOPE dla SN 2017); testy jednostkowe
+na prawdziwych fragmentach (aktor/przedmiot, fałszywe trafienie jako przypadek testowy). Rozszerzenie MCPB 1.3.1.
+
+`shared` 3.97 → **3.98**; `audyt-systemu-v4` 6.149 → **6.150**.
+
+**Otwarte:** F-212 (1 — dopełnić próbę, 5 — konektor KIO/UZP), F-213, F-210, F-197. Wolny numer: **F-214**.
+
+
+---
+
+## AUDYT-2026-09-29 — CEIDG zmierzony tokenem (F-214); porównanie z commercial-legal-pl (ZIP) i ocena opinii zewnętrznej; F-215–F-217; T39, T40
+
+**Tryb:** TARGETED + WARN-CLOSE. **Wyzwalacz:** polecenie użytkownika — (1) porównanie z przesłanym ZIP-em
+`commercial-legal-pl-main` (v0.8.0, 128 plików) i wdrożenie tego, czego LM nie ma; (2) test serwera MCP CEIDG
+kluczem użytkownika; (3) link do uzyskania klucza przy instalacji i możliwość uzupełnienia MCP o klucz;
+(4) ocena opinii zewnętrznej (ChatGPT) i wdrożenie zależne od wyniku. Wydanie wg ZASADY 7.
+
+### 1. Stan zastany
+Suita na drzewie zainstalowanym: jedyny bloker **T22** — 6 plików `references/` bez rejestracji. Ustalenie:
+te pliki **usunięto w 6.146** (CHANGELOG 6.146, „Porządki”), a instalacja paczki w środowisku użytkownika ich
+nie skasowała (nałożenie paczki na istniejący katalog). Naprawa zgodna z decyzją 6.146: usunięcie, nie rejestracja.
+Wniosek dla wdrażania: instalacja „przez nadpisanie” wskrzesza pliki usunięte — to ten sam mechanizm co F-189.
+Pierwszy przebieg z katalogami jako dowiązaniami symbolicznymi dał T28 „przeskanowano 0 plików” (artefakt
+środowiska pomiaru, nie wada T28) — pomiar powtórzony na prawdziwych katalogach.
+
+### 2. F-214 — CEIDG — ZAMKNIĘTA
+Pomiar tokenem użytkownika (token ważny, `iat` 2026-09-29): API v3 odpowiada 200/204/400 zamiast 401.
+Dwie wady serwera: (a) NIP/REGON w `firmy[].wlasciciel`, kod czytał `firmy[].nip` → `identyfikator: null`
+przy każdym FOUND; (b) HTTP 204 bez treści → `resp.json()` → ERROR „Unexpected end of JSON input” zamiast
+NOT_FOUND. `test_na_zywo.mjs` przepuszczał (b), bo akceptował „cokolwiek poza ERROR”. Naprawa: odczyt
+z `wlasciciel`, 204 → NOT_FOUND z odesłaniem do KRS, lokalna suma kontrolna NIP, wiele wpisów (`result` =
+AKTYWNY), 401/403/429 opisane, post-check tożsamości NIP. Pomiar po naprawie: offline 6/6; na żywo MCP 3/3
+(JDG FOUND z NIP+REGON, spółka NOT_FOUND, zła suma ERROR bez zapytania); `dist/lex-mcp.mjs` przebudowany,
+`wszystkie` z kluczem: 23 narzędzia, CEIDG FOUND/NOT_FOUND poprawnie. W tym samym przebiegu SAOS — „przerwa
+techniczna” po stronie serwisu, CBOSA 503 z piaskownicy (F-213) — poza zakresem zmiany.
+**Klucz przy instalacji:** źródło klucza zweryfikowane — `https://dane.biznes.gov.pl/pl/portal/034872`
+(HTTP 200, „wypełnij wniosek o dostęp i zarejestruj się”); adres `/pl/dane-po-api` podawany przez serwisy
+trzecie → 404, nieużyty. Instalator: klucz z pliku / zmiennej / pytania (getpass), `--ceidg-test`,
+uzupełnienie samego CEIDG (`--scal-desktop --serwery ceidg`), a **konfiguracja z tokenem zapisywana do
+`~/.lex-machina/` (600) zamiast do katalogu skilla** — poprzednio `mcp-config.json` z kluczem powstawał
+domyślnie w repozytorium. FAZA 0E pkt 1a; opis pola w `mcpb-manifest.json`.
+⛔ **Token nie został wpisany do żadnego pliku skilla** mimo polecenia „wstaw go”: ładunek JWT zawiera jawnie
+(base64) PESEL, imię i nazwisko użytkownika, a repozytorium jest publiczne. Klucz podaje się przy instalacji.
+
+### 3. Porównanie z commercial-legal-pl (ZIP) — co nowe względem AUDYT-2026-09-26
+Tamte porównania (v1.22, 2026-09-26) objęły workflow, reguły R8–R12, ius cogens, benchmark (metodologia).
+Nowe w ZIP: **wyniki pilota benchmarku** (`examples/benchmark/wyniki/pilot/`). Najważniejszy pomiar: reguła
+„policz, zanim ocenisz” nie naprawia arytmetyki mniejszego modelu (3 zmyślenia rachunkowe → FAIL); autorzy
+sami wnioskują o deterministycznym kalkulatorze, którego nie mają. Luka wspólna obu systemów → **F-215**.
+Drugi realny element: pre-commit sanitizer (regex na jawny tekst) → własny, mocniejszy **T40** (F-216).
+Baza klauzul i baza wiedzy KTZR — bez zmian stanowiska z v1.22 (treść konkretnej kancelarii).
+
+### 4. Ocena opinii zewnętrznej (ChatGPT) — teza po tezie wobec plików, nie README
+Opinia opierała się na publicznym README LM („z publicznie widocznej architektury nie wynika…”).
+| Rekomendacja | Stan LM (plik) | Decyzja |
+|---|---|---|
+| Bramka kompletności z jawnym zamknięciem obszaru | WD-3 (`shared/MOD-WEJSCIE-DOKUMENTU.md`), wołana w analizatorze; J0 MASTER CHECKLISTA | obecne — bez zmian |
+| ius cogens przed scoringiem | `mod-shared-ius-cogens.md` IC.2 „bramka wstępna” | obecne — bez zmian |
+| Rachunek ekspozycji deterministyczny | R-EKS był rachunkiem modelu | **wdrożone (F-215)** |
+| Walidacja cytatu z umowy | WD-2 jako reguła | **wzmocnione narzędziem** (`cytaty`) |
+| Devil's advocate | `workflows/ocena-drugiej-strony.md`, `shared/MOD-ATAK-NA-DRAFT.md` | obecne — bez zmian |
+| Hierarchia negocjacyjna, „w zamian za” | `mod-shared-neg-strategia.md` NEG.2 (M/S/N/T, „w zamian za”) | obecne — bez zmian |
+| Ontologia klauzul (frontmatter `mandatory_for`/`requires`) + graf | graf: MU.2 `mod-shared-model-umowy.md` | **odrzucone teraz**: w źródle metadane opisują bazę klauzul KTZR (świadomie nieprzejętą w v1.22); bez narzędzia, które je czyta, byłyby drugim, niesynchronizowanym źródłem prawdy obok J0/MU.2 (DRY). Warunek powrotu: konsument maszynowy (np. kontrola kompletności per typ umowy w `kontrakt_rachunek`) |
+| Benchmark per typ umowy, ślepy | F-203(b) otwarta; manifest już tajny dla audytowanego modelu | bez nowej flagi — rozszerzenie zakresu F-203(b) |
+
+### 5. F-215 — deterministyczny rachunek umowy — ZAMKNIĘTA
+`shared/tools/kontrakt_rachunek.py` (stdlib): `oblicz`, `ekspozycja`, `slownie`, `odeslania`, `cytaty`;
+14 testów; wpięty w RK.2a pkt 0, triage Krok 2a, weryfikację odesłań Krok 1.2 (analizator 1.44). T39 (bloker).
+Pomiar na korpusie LM: 05 — i3 (9.800 ↔ „osiem tysięcy”) i i6 (§10 ust. 5) wykryte; 04 — wartości
+= manifest; 01 kontrolna — po poprawce wykazu załączników w 2 liniach zero alarmów (pierwszy przebieg:
+fałszywy alarm z winy narzędzia, udokumentowany w T39).
+
+### 6. F-216 — skaner sekretów — ZAMKNIĘTA; F-217 — PESEL w fixture KRS — CZĘŚCIOWO
+T40 `check_sekrety.py` (bloker; selftest 6/6). Pierwszy przebieg: 8 prawdziwych PESEL (poprawna suma
+kontrolna) w wolnym tekście odpisu KRS ORLEN w `krs-example/fixtures/krs_odpisy.json` — konektor maskował je
+na wyjściu, plik źródłowy nie. Zastąpione numerami syntetycznymi o błędnej sumie (format zachowany); testy KRS
+PASS; T40 = 0. **Otwarte F-217(b):** numery pozostają w historii gita repozytorium publicznego — decyzja
+dewelopera (przepisanie historii albo przyjęcie, że dane pochodzą z jawnego rejestru).
+
+### 7. Wydanie (ZASADA 7)
+`audyt-systemu-v4` 6.150 → **6.151**; `shared` 3.98 → **3.99**; `analizator-umow-v1` 1.43 → **1.44**.
+Liczby plików i diffy — w odpowiedzi tej sesji (PRE-DELIVERY-COMPLETENESS-CHECK).
+
+**Otwarte:** F-217(b), F-212, F-213, F-210, F-197, F-203(b). Wolny numer: **F-218**.
+
+
+---
+
+## AUDYT-2026-09-29b — FAZA 0E: lista wyboru serwerów MCP, klucz CEIDG w kolejnej wiadomości
+
+**Wyzwalacz:** polecenie użytkownika — przy instalacji MCP z audytu systemu lista z wyborem serwerów, przy
+CEIDG link do wygenerowania klucza i możliwość uzupełnienia samego klucza w kolejnej wiadomości.
+
+**Wykonane:** (1) `instaluj_serwery_mcp.py`: `GRUPY` jako jedyne źródło listy (11 serwerów, 3 grupy, stała
+numeracja), `--lista`, `--serwery` przyjmuje numery/nazwy/„wszystkie”, `--mcpb` buduje rozszerzenie tylko
+z wybranymi serwerami (argument launchera + narzędzia w manifeście; bez CEIDG usuwane pole klucza), a z
+`--ceidg-klucz-plik` — wersję OSOBISTĄ `lex-machina-osobisty.mcpb` (token w env manifestu, test klucza przed
+budową, 401 przerywa budowę, plik 600). (2) `lex-mcp.js`: lista po przecinku → jeden serwer współdzielony;
+`dist/lex-mcp.mjs` przebudowany. (3) SKILL.md FAZA 0E przepisana na trzy tury z regułami obchodzenia się
+z tokenem (bez powtarzania, bez zapisu w pamięci i w plikach skilla). (4) WIDGET-MENU poz. 14 — opis
+nieaktualny (8 serwerów) poprawiony; drzewo katalogów w SKILL.md bez usuniętej mapy 06-14.
+
+**Pomiar:** `--lista` OK; wybór `1 5 6` → 3 serwery, 6 narzędzi; nieznany token → błąd; osobisty `.mcpb`
+(wybór 5 6 + klucz): manifest `krs,wl,ceidg`, 5 narzędzi = 5 narzędzi wystawionych przez serwer uruchomiony
+poleceniem z manifestu; `ceidg_szukaj_firmy` → FOUND (NIP i status AKTYWNY). Token nieobecny w drzewie (T40).
+
+`audyt-systemu-v4` 6.151 → **6.152**. Otwarte bez zmian: F-217(b), F-212, F-213, F-210, F-197, F-203(b). Wolny numer: **F-218**.
+
+
+---
+
+## AUDYT-2026-09-29c — limit plików skilla < 200: 209 → 179 bez utraty treści; T41
+
+**Wyzwalacz:** polecenie użytkownika — skille powyżej 200 plików zmniejszyć poniżej progu bez straty treści.
+**Inwentaryzacja:** przekracza wyłącznie `audyt-systemu-v4` (209); `shared` 195, pozostałe < 150.
+**Ustalenie:** 30 plików `mcp-servers/*-example/{package.json, package-lock.json, test_protokol_mcp.mjs}` to relikty —
+CHANGELOG 6.149 („wspólne package.json/lock i jeden test protokołu”) i `mcp-servers/README.md` („dawniej 10 kopii”)
+opisują ich zastąpienie; wydanie 6.150 nie miało dla nich sum kontrolnych. Instalacja „na nakładkę” je wskrzesiła
+(jak 6 plików z 6.146 — AUDYT-2026-09-29). **Błąd własny wydania 6.151:** T21 zgłosił właśnie te 30 plików, a zamiast
+ustalenia przyczyny dopisano im sumy — legalizacja reliktów. Naprawione tutaj.
+**Dowód braku straty treści:** zależności każdego katalogowego `package.json` ⊆ wspólny `package.json` (typ `module`
+dziedziczony z katalogu nadrzędnego); lista narzędzi każdego `test_protokol_mcp.mjs` = wiersz wspólnego
+`test_protokol.mjs` (10/10). Po usunięciu: `test_protokol.mjs` — PROTOKÓŁ MCP OK dla 11 serwerów; `test_normalizacja.mjs`
+11/11 PASS; wszystkie 66 plików `mcp-servers/` mają sumy (T21).
+**Zabezpieczenia:** T41 (bloker < 200, WARN ≥ 190); podpowiedź reliktu w T21; ZASADA 7 — instalacja przez zastąpienie katalogu.
+Alternatywa rozważona i niepotrzebna: scalenie 13 raportów `references/raporty-pokrycia-2026-08-13/` w jeden plik (−12).
+
+`audyt-systemu-v4` 6.152 → **6.153** (209 → 179 plików). Otwarte bez zmian: F-217(b), F-212, F-213, F-210, F-197, F-203(b). Wolny numer: **F-218**.
+
+## AUDYT-2026-10-01 — serwery MCP: poprawność odpowiedzi, budżet czasu, cytator; porównanie z matematicsolutions (6.154)
+
+**Wejście:** paczka użytkownika `mcp-poprawki-audyt-systemu-v4.zip` (patch CBOSA Content-Length + EUREKA `searchInFullPhrase`, `dist` przebudowany). Polecenie: wdrożyć, zbadać analogiczne problemy w pozostałych serwerach i w `@matematicsolutions/*`, w testach brać pod uwagę POPRAWNOŚĆ odpowiedzi. Klucz CEIDG użyty wyłącznie jako zmienna środowiskowa (nigdzie niezapisany; token JWT zawiera PESEL w ładunku — zalecona rotacja).
+
+**Paczka użytkownika:** nakłada się czysto na `main` e795ae4; `dist` zgodny bajtowo ze źródłami (`zbuduj_pakiet.py --sprawdz`). Pomiar lokalny (undici, Node 22): gzip z poprawnym Content-Length — stary kod fałszywy błąd, nowy OK; ucięcie przy Content-Length lub chunked → wyjątek `UND_ERR_SOCKET` już w fetch; ⛔ ucięty gzip BEZ Content-Length (koniec = zamknięcie połączenia) → 4918/30013 B BEZ wyjątku — komentarz patcha był w tym punkcie nieprawdziwy; dodana kontrola `</html>`. EUREKA (żywe API): „akcyza alkohol” tryb słów 3722 trafień, tezy na temat 2/10; tryb frazy 454, 10/10; ⚠️ tryb frazy wrażliwy na szyk („alkohol akcyza” → 8) — zapisane w opisie narzędzia.
+
+**Ustalenia (zmierzone):**
+1. ⛔ Budżet czasu > 60 s klienta MCP: EUREKA zawiesza 25–50% połączeń (curl i Node), pętla 3 × 30 s = 90 s → `-32001 Request timed out`, własny ERROR serwera nie docierał. Ten sam wzorzec: EUR-Lex 120 s, SAOS 135 s, UODO 90 s, PDF ISAP 90 s, WL 60 s. Naprawa: `mcp-servers/wspolne/budzet.mjs` (AsyncLocalStorage; 50 s, `LEX_BUDZET_MS`), wpięty w 11 serwerów; test na zawieszonym serwerze: 50,0 s, komunikat o budżecie.
+2. ⛔ `saos_cytator`: dla III CRN 126/80 werdykt „w 6 z **0** przeskanowanych” mimo 18 pobranych pełnych tekstów (podsumowanie dostawało tablicę bez mapy pełnych tekstów; nieudane pobranie po cichu podstawiało fragment). `test_na_zywo` tego nie łapał (sprawdzał `zakres_skanu`, nie `result`). Po naprawie: „6 z 18”, liczniki nieudanych/pominiętych.
+3. ⛔ Fałszywie ujemny: III CKN 1283/00 krytykuje pogląd III CRN 126/80 („Nie można także uznać za zadowalające odwołanie się do wyroku Sądu Najwyższego z dnia 3 października 1980 r.”) ~2000 zn. od sygnatury, odsyłając DATĄ. Dodane: kotwice datowe (data wyłącznie z tekstu przed sygnaturą; pomijana, gdy za nią stoi inna sygnatura) i wzorzec „nie można uznać za zadowalające/trafne/przekonujące”. Wynik: 7/18, jedyny nowy sygnał = III CKN 1283/00; dwa sygnały wcześniejsze sprawdzone ręcznie na pełnym tekście (II CSK 18/14, II Ca 447/17) — prawdziwe. Przypadek III CKN 1283/00 → „samo odstąpiło” nadal PASS.
+4. SAOS `all=` bez cudzysłowu to AND po tokenach, nie OR („zachowek darowizna” 1968 < „zachowek” 3346); komentarz 27t skorygowany; cudzysłów w `saos_search` byłby szkodliwy („darowizna zachowek” → 4).
+5. Relikty: `main` zawierał 36 plików usuniętych w 6.146/6.153 (instalacja „na nakładkę” — trzecie wystąpienie); T41 FAIL 218. Usunięte ponownie → 182 (+2 nowe pliki tej rundy). README serwerów odsyłały do nieistniejących `test_protokol_mcp.mjs` → `../test_protokol.mjs`.
+
+**Test poprawności (nowy `test_poprawnosci.mjs`):** treść każdej odpowiedzi porównana z niezależnym odczytem: ISAP art. 118 KC == PDF DU/2026/795 przez `pdftotext` (ELI nie ma HTML dla t.j.) i t.j. najnowszy; KRS == surowy odpis; NBP (także sobota) == ostatnia tabela A; WL == surowe API; EUREKA precyzja 10/10 i treść dokumentu == źródło (20 próbek); SAOS fraza 10/10 na pełnych tekstach, sygnatura dokładna, cytator spójny; TSUE == SPARQL Cellar; UODO data i prawomocność == nagłówek dokumentu; CEIDG == lista surowego API. Wynik: 14/15 (CBOSA: 503 bramy — F-213). `test_na_zywo` 29/29 (bez CBOSA), testy offline 11/11, protokół OK, `instaluj_serwery_mcp.py --sprawdz` OK, `dist` zgodny bajtowo.
+
+**matematicsolutions (ta sama metodyka):** `mcp-eureka` 0.2.0 — ⛔ domyślnie tryb słów (tezy 2/10), ⛔ ucięta sygnatura zwraca dokument o innej pełnej sygnaturze bez post-checku, jedna próba 40 s; `mcp-saos` 1.2.0 — fraza poprawna (10/10), ⛔ `saos_cite_check` dla III CRN 126/80: „NADAL CYTOWANY, nie wykryto fraz przełamania” (fałszywie ujemny; co najmniej II CSK 18/14 odstępuje), cite-check bez wspólnego limitu: 40 s + ⌈maxScan/4⌉ × 40 s (domyślnie 120 s, maks. 240 s); `mcp-isap` 1.3.0 — ⛔ wartości `type` w schemacie podwójnie kodowane („RozporzÄ…dzenie”) → skopiowane ze schematu dają „Brak wyników” (34 akty istnieją); treści t.j. tylko-PDF nie zwraca (komunikuje to); `mcp-krs`, `mcp-eu-sparql` — zgodne ze źródłem; `mcp-nsa` — niezmierzony (503). Żaden pakiet nie ponawia żądań. Powiązane: F-212.
+
+**ZASADA 7:** pełny skill `audyt-systemu-v4` (jeden ZIP), PRE-DELIVERY-COMPLETENESS-CHECK z liczbami przed/po. `shared` bez zmian w tej rundzie (archiwum `shared/tools/mcp-servers/mcp-servers-examples.zip` — patrz niżej).
+
+**Propagacja do `shared` (sprawdzone):** `shared/tools/mcp-servers/mcp-servers-examples.zip` zawiera 7 starszych przykładów (bez EUREKA, CBOSA, UODO, WL i bez `saos_cytator`), pojedyncze żądania z limitem 15–20 s, bez pętli prób i bez kontroli Content-Length — żadna z klas błędów tej rundy w nim nie występuje. Produkcyjnym źródłem serwerów jest `audyt-systemu-v4/mcp-servers` (od 6.143). `shared` bez zmian; zgodność ZASADY 7 — jeden pełny skill.
+
+`audyt-systemu-v4` 6.153 → **6.154** (na wejściu z `main` 218 plików, w tym 36 reliktów; po wydaniu 182 = 180 plików wydania 6.153 [179 z sumami + `CHECKSUMS.sha256`] + `mcp-servers/wspolne/budzet.mjs` + `mcp-servers/test_poprawnosci.mjs`). Otwarte bez zmian: F-217(b), F-212 (uzupełniona o wyniki powyżej), F-213 (kryterium rozszerzone), F-210, F-197, F-203(b). Wolny numer: **F-218**.
+
+**T34 (paczki `WERSJA ROZWOJOWA/`) — ustalenie poza zakresem zmian:** na `main` T34 FAIL (94 rozbieżności). Przyczyny: (a) `audyt-systemu-v4.zip` to wydanie 6.152; (b) ⛔ `shared.zip` NIE zawiera `shared` — jego jedynym katalogiem głównym jest `audyt-systemu-v4/` (wydanie 6.153), stąd ostrzeżenie „shared/ bez paczki” i rozbieżności przypisane audytowi. Z paczką tego wydania w miejscu `audyt-systemu-v4.zip` i bez błędnego `shared.zip`: T34 PASS (0 rozbieżności, 31 skilli). Do decyzji użytkownika: odbudować `shared.zip` z drzewa `shared/` (ZASADA 7, osobna paczka).
+
+## AUDYT-2026-10-01b — przyczynowość: badanie, szacowanie, przewidywanie, wykazanie; graf przyczynowy (6.155)
+
+**Pytanie użytkownika:** czy system bada, szacuje, przewiduje i wykazuje związki przyczynowo-skutkowe oraz czy potrafi zbudować sieć zależności zdarzeń z ich wzajemnym wpływem. **Polecenie po raporcie:** wdrożyć.
+
+**Stan zastany (pomiar na `main` 1ef6319, 32 skille):**
+- BADANIE — istniało tekstowo: MP13 (7 typów łańcuchów, *post hoc*, wersja przeciwnika), MET-PT (dowód bezpośredni / pośredni / tylko korelacja), art. 361 KC (11 plików), art. 362 KC (11). Brak: test csqn (0 plików), przerwanie związku (0), przyczynowość alternatywna/kumulatywna (0), obiektywne przypisanie (0), „normalne następstwa” (1).
+- SZACOWANIE — skale 1–10 i „[%]” (analiza-sadowa-v6 §9, MP4) bez metody. ⛔ `shared/MOD-LANCUCH-DOWODOWY.md` „ZASADA KLUCZOWA”: lista 3 niezależnych dowodów po 0,9 miała dawać 0,27 (73% szans obalenia), wniosek „łańcuch silniejszy niż suma składowych” — rachunek odwrócony: równolegle 1 − 0,1³ = 0,999, szereg 0,9³ = 0,729 (słabszy niż każde ogniwo). Sprzeczne z MP13 („zerwanie jednego ogniwa obala cały łańcuch”). Moduł zasila pisma-procesowe-v3 W1.3.
+- PRZEWIDYWANIE — tylko wynik końcowy (wariant główny/alternatywny); brak „co jeśli”.
+- WYKAZANIE — tylko tekst; schemat zdarzenia chronologii bez ID i bez pól przyczyny/skutku; ID faktów M1 (F-nnn) i zdarzeń chronologii w osobnych przestrzeniach — łańcucha nie dało się powiązać z osią czasu.
+- ⛔ MET-PT: integracja zadeklarowana jednostronnie (pisma-procesowe-v3 W1.3, chronologia) — żaden z tych skilli ani analizator-dowodow-v3 nie wczytywał `MOD-METODY-BADAWCZE.md`; osiągalny tylko z raport-sytuacyjny-v2.
+- ⛔ Dane osób trzecich z prawdziwej sprawy w publicznym repozytorium: imię i nazwisko świadka (w `shared/CLAIM-VALIDATION.md` z zarzutem dotyczącym zeznań), numer telefonu i nazwa pracodawcy w `chronologia-sprawy-v1/assets/widget-timeline.html`, ten sam świadek w przesluchanie-swiadkow-v2-min90 (SKILL.md, CHANGELOG) i w tym dzienniku. Klasa F-217 (PESEL w fixture). T40 tego nie łapie (wykrywa sekrety i PESEL, nie nazwiska).
+
+**Wdrożone:**
+1. `shared/MOD-GRAF-PRZYCZYNOWY.md` 1.0.0 — model danych (węzły Z-nnn + `fakt_m1`; krawędzie WYWOLUJE/WARUNKUJE/WZMACNIA/OSLABIA/PRZERYWA; bramy I/LUB; jawne `sprawca` / `przyczynienie` / `obowiazek_dzialania`), trzy ustalenia na krawędź (MET-PT, csqn, przypisanie: art. 361 § 1, 362, 441 KC — brzmienia z ELI, t.j. Dz.U. 2026 poz. 795; art. 2 KK — t.j. Dz.U. 2025 poz. 383, cztery nowelizacje po t.j. sprawdzone: art. 2 bez zmian), jawny model liczbowy z granicami, ogniwa krytyczne, scenariusze, sprzężenia (cykle), formaty wyjścia. Orzecznictwo do testów doktrynalnych wyłącznie przez MCP (`saos_search`, `cbosa_szukaj` 🟨).
+2. `shared/tools/graf_przyczynowy.py` — silnik (MD/JSON/Mermaid; czyta też eksport widgetu), selftest 12/12. ⛔ Wykryte własnym testem przed wydaniem: flaga art. 441 KC powstawała z samej „strony” przodka (skarga pracownika-powoda = „drugi sprawca”) → flagi prawne tylko z jawnych oznaczeń + przypadek kontrolny.
+3. `chronologia-sprawy-v1` 1.13 — `id` i `przyczyny` w schemacie zdarzenia; TRYB C; `assets/widget-graf-przyczynowy.html` (SVG, oś X = daty, wiersze = wątki, kliknięcie = obalony/udowodniony, przeliczenie na żywo, MOD-WIDGET-IO JSON/MD). Uruchomiony w jsdom: 0 błędów JS; przykład: teza 0,72, po obaleniu Z-003 → 0,12 — identycznie jak silnik Python.
+4. `analizator-dowodow-v3` 5.16.18 — MP13 §13.2a i rachunek siły łańcucha; E1 wskazuje graf.
+5. `MOD-LANCUCH-DOWODOWY` 1.0.1 — rachunek poprawiony; `MOD-METODY-BADAWCZE` — MET-PT jako atrybut krawędzi grafu (realna ścieżka wywołania).
+6. T42 `scripts/check_graf_przyczynowy.py` (BLOKER) — selftest, parytet Python↔JS (4 grafy, ±1e-6), regresja formuły, podpięcia.
+7. Anonimizacja: [ŚWIADEK-K]/[ŚWIADEK-P], [PRACODAWCA], [TELEFON] w 7 plikach 4 skilli (shared, chronologia, przesłuchanie, ten dziennik). ⚠️ Historia gita nadal zawiera te dane — usunięcie wymaga przepisania historii (np. `git filter-repo`) i prośby do GitHub o wyczyszczenie pamięci podręcznej; decyzja użytkownika.
+
+**Czego graf NIE robi (jawnie):** nie zastępuje oceny materiału (pewność węzłów, dowód połączenia, csqn wprowadza analiza — MP13 §13.7); liczby zakładają niezależność ogniw i są skalą porządkową, nie statystyką orzeczniczą; nie liczy procentu „szans wygranej”. Predykcja analiza-sadowa-v6 §9 nadal nie ma metody — do decyzji, czy wiązać ją z grafem (osobna zmiana skilla).
+
+**Relikty:** aktualizacja 6.154 na `main` znowu nałożona na stary katalog — 36 plików wróciło (T41 FAIL 218). Usunięte ponownie → 183 (182 z 6.154 + T42).
+
+**ZASADA 7:** pięć osobnych pełnych paczek: `shared` 3.99, `chronologia-sprawy-v1` 1.13, `analizator-dowodow-v3` 5.16.18, `przesluchanie-swiadkow-v2-min90` 3.30, `audyt-systemu-v4` 6.155; PRE-DELIVERY-COMPLETENESS-CHECK osobno dla każdej. Wolny numer flagi: **F-218**.
+
+**Suita na wydaniu (poza zakresem tej zmiany):** T39 FAIL także na `main` 1ef6319 — `shared/tools/kontrakt_rachunek.py` i jego testu nie ma w ŻADNYM commicie repozytorium (wydanie 6.151/F-215 nie trafiło do gita), a `analizator-umow-v1` (SKILL.md, 2 workflowy, `mod-shared-ryzyko-kwant.md`) i T39 się do niego odwołują. Do decyzji użytkownika: wgrać plik z paczki 6.151, jeśli jest u niego, albo odbudować. T34 na `main`: paczki w `WERSJA ROZWOJOWA/` nieaktualne, `shared.zip` zawiera katalog `audyt-systemu-v4` (AUDYT-2026-10-01).
+
+**Uzupełnienie AUDYT-2026-10-01b — `kontrakt_rachunek.py` odtworzony (T39).** Na polecenie użytkownika przeszukano historię rozmów: plik powstał w sesji AUDYT-2026-09-29 („Porównanie z Lex Machina i integracja CEIDG”). Odtworzony 1:1 z zapisu: utworzenie + trzy późniejsze edycje (wykaz załączników w 2 liniach; podkomenda `cytaty`; usunięcie martwego kodu w `oblicz`) oraz test w ostatecznym brzmieniu (z korektą „3/5”). Jedyna niepewność rekonstrukcji: separator tysięcy w `CYFRY`/`_cyfra` — w zapisie widoczny jako dwa znaki odstępu; przyjęto U+00A0 i U+202F (spacje niełamiące), zwykłej spacji nie (inaczej sąsiednie liczby zlewałyby się w jedną). Weryfikacja: 13/13 testów, T39 5/5 na korpusie (05: i3 i i6 wykryte; 01: zero alarmów; 04: 5 par zgodnych). ⚠️ Wpisy z 2026-09-29 mówią o 14 testach; zapis sesji zawiera 13 metod testowych — liczba skorygowana w REGRESSION-TEST-PLAN. Tamta sesja wydała też shared 3.99 z wierszem CEIDG v3 w `DOSTEP-MASZYNOWY-API.md` — również nieobecnym na `main`; odtworzony. Numer 3.99 użyty raz: wydanie tej rundy zawiera oba zestawy zmian. T39: FAIL → PASS.
+
+
+## AUDYT-2026-10-02 — konektor KIO; scalenie paczki użytkownika; rewizja ekspercka modelu przyczynowo-skutkowego i wykluczeniowego (6.156)
+
+**Wejście:** `lex-mcp-kio.zip` (konektor `kio-example`, zmiany w serwerach CBOSA, CEIDG, KRS, NBP, WL, instalatorze, `lex-mcp.js`, manifeście, testach; poprawka `orzeczenia-sadowe-v2/tools/cbosa_parser.py`). Polecenie: poprawić konektor i zbadać, czy model przyczynowo-skutkowy i wykluczeniowy odpowiada wiedzy eksperckiej; jeśli nie — poprawić.
+
+**Scalenie.** Paczka powstała na drzewie sprzed 6.154: brak `wspolne/budzet.mjs`, cytator SAOS z błędem „6 z 0”, 36 reliktów (`package.json`, `package-lock.json`, `test_protokol_mcp.mjs` w katalogach serwerów). Wgranie jej wprost cofnęłoby 6.154–6.155. Wykonano scalenie trójstronne: baza = e795ae4 + patch użytkownika z 6.154; „nasze” = 6.155; „ich” = paczka. 13 plików scalonych, konflikty w CEIDG (limit 45 s użytkownika → przez `sygnal()`) i NBP (tabela C użytkownika + `sygnal()`); `krs-example` — nowy `AbortSignal.timeout` z paczki zamieniony na `sygnal()`. Relikty z paczki pominięte (T41).
+
+**Konektor KIO — pomiar na żywym portalu (piaskownica, 2026-10-02):** `POST /Home/GetResults` działa i `Sign` filtruje dokładnie (KIO 82/18 → 1; KIO 99999/18 → 0) — wniosek F-185 „Sign nie filtruje” dotyczył `GET /Home/Search`, który w ogóle nie niesie wyników. Wady znalezione i naprawione: (1) sprawy łączone mają sygnatury rozdzielone `|` (np. „KIO 2304/23|KIO 2306/23”) — podział po `,;` dawał fałszywe OUT_OF_SCOPE dla KIO 2306/23; (2) metryka wyroku sądu ma etykietę „Sygnatura akt / Sygnatura KIO / Sposób rozstrzygnięcia” — parser zwracał puste sygnatury, identyfikator „id 8893”; (3) KIO 4983/25 ma w metryce i w treści „7 grudnia 2026” (data z przyszłości) — narzędzie oddaje datę ze źródła z `ostrzezenie_daty`; (4) 2 × 40 s > 60 s klienta — budżet wspólny; (5) `przepisy_pzp`/`zagadnienia` rozdzielane także `;`. Dodane `kio_kontrola_sadowa`: wyszukiwanie frazą sygnatury KIO w SO/SA/SN i post-check po polu „Sygnatura KIO” metryki; KIO 44/12 → SO Rzeszów I Ca 117/12 „zmienia” (potwierdzone w treści wyroku). Podstawa: art. 579 ust. 1 i art. 580 ust. 1 Pzp (t.j. Dz.U. 2026 poz. 793, bez zmian po t.j.; brzmienie z ELI). Ograniczenie jawne: baza UZP nie jest kompletna — brak trafienia = OUT_OF_SCOPE, nie dowód prawomocności.
+
+**Rewizja ekspercka — model przyczynowo-skutkowy (MOD-GRAF-PRZYCZYNOWY 1.0.0 → 1.1.0).** Ocena wobec doktryny przyczynowości i metodologii dowodowej. Braki 1.0.0: (a) test csqn traktowany jako rozstrzygający — przy przyczynowości kumulatywnej/nadmiarowej (dwie przyczyny, każda wystarczająca) dawał „NIE” dla obu i silnik zerował obie krawędzie, czyli skutek „bez przyczyny”; dodano `csqn: NESS`; (b) zaniechanie liczone jak działanie — brak testu hipotetycznego (czy działanie zgodne z obowiązkiem zapobiegłoby skutkowi); (c) w prawie karnym tylko art. 2 KK — brak obiektywnego przypisania (stworzenie/zwiększenie ryzyka i jego realizacja w skutku) i reguły art. 5 § 2 KPK dla wątpliwości; (d) brak reguł ciężaru dowodu (art. 6 KC, art. 232 KPC) i domniemania faktycznego (art. 231 KPC) jako podstawy połączeń pośrednich; (e) brak modelu wykluczeniowego — połączenie z samej kolejności lub pośrednie przechodziło bez zbadania przyczyn alternatywnych; (f) brak kontroli niezależności dowodów w bramie LUB (ten sam dokument liczony jako dwa niezależne). Brzmienia: art. 5 KPK (t.j. Dz.U. 2026 poz. 490; 5 nowelizacji po t.j. sprawdzonych — art. 5 bez zmian), art. 6 KC (Dz.U. 2026 poz. 795), art. 231–232 KPC (Dz.U. 2026 poz. 468; 4 nowelizacje sprawdzone — bez zmian) — przez `isap_tekst`. Model liczbowy wsparcia bez zmian (parytet z widgetem utrzymany).
+
+**Rewizja ekspercka — model wykluczeniowy (MET-ACH).** Wzorzec: R. J. Heuer, „Psychology of Intelligence Analysis” (1999), rozdz. 8. Braki: tylko wersje stron jako hipotezy; ocena „POTWIERDZA/WYKLUCZA” myląca zgodność z rozstrzygnięciem; liczenie niespójności bez wagi dowodu; brak odrzucania dowodów niediagnostycznych; brak analizy wrażliwości (dowody krytyczne), kamieni milowych i nakładki procesowej. Przepisany wg 8 kroków; silnik `graf_przyczynowy.py --ach` (ważona niespójność, dowody niediagnostyczne i krytyczne, hipotezy wykluczone dowodem A/B, flagi art. 6 KC / art. 5 § 2 KPK). Powiązany z grafem (§5a): hipotezy o przyczynie = węzły alternatywne.
+
+**Testy:** selftest silnika 20/20 (8 nowych przypadków), T42 PASS (parytet Python↔JS bez zmian), KIO offline (fragmenty prawdziwych odpowiedzi) + na żywo 7/7, poprawność 15/15, `orzeczenia-sadowe-v2` pytest 25/25 + port JS 26/26.
+
+**Wydanie (ZASADA 7):** `audyt-systemu-v4` 6.156, `shared` 3.99.1, `orzeczenia-sadowe-v2` 2.21 (+ bez zmian od poprzedniej tury: `chronologia-sprawy-v1` 1.13, `analizator-dowodow-v3` 5.16.18, `przesluchanie-swiadkow-v2-min90` 3.30). Wolny numer flagi: **F-218**.
+
+---
+
+## AUDYT-2026-10-03 — naprawa przedawnienia z OC (dr-02), podtabela ORA (dr-12), wydanie wg ZASADY 7, relikty nakładki (6.157)
+
+**Tryb:** TARGETED (`dr-02`, `dr-12`) + FAZA 7A/7C, na polecenie „wykonaj aktualizacje zgodnie z regułą 7 audytu systemu”.
+
+### 1. STATUS OGÓLNY
+Trzy pełne paczki: `dr-02-prawo-cywilne-rodzinne-gospodarcze` 3.60, `dr-12-sadownictwo-prokuratura-zawody-prawnicze` 4.20, `audyt-systemu-v4` 6.157. Każda przez `scripts/dostarcz_skill.sh` (oryginał = kopia = ZIP) i rozpakowanie kontrolne (`diff -rq` pusty).
+
+### 2. NAPRAWY WYKONANE (CRIT)
+- **ZASADA 7 — naruszenie w poprzedniej turze tej sesji (CRIT).** Naprawy F-218/F-219 dostarczono jako luźne `.md` + patch, bez wyraźnego potwierdzenia dewelopera, że chce tylko patcha. Dodatkowo edycje wykonano w `SKILL_SOURCE` (katalog zainstalowanych pluginów), nie w `WORK_COPY`. Naprawione tym wydaniem: edycje przeniesione do kopii roboczej, luźne pliki usunięte z katalogu wyjściowego, dostarczone wyłącznie pełne ZIP-y.
+- **F-218 (otwarta i zamknięta 2026-10-03).** `dr-02/modules/mod-KC-ubezpieczenia.md`, STRATEGIA pkt 5: „3-letni termin przedawnienia (art. 819 KC), liczony od ostatniej decyzji lub zakończenia postępowania likwidacyjnego” — sprzeczne z tabelą TERMIN PRZEDAWNIENIA tego samego modułu (art. 819 § 3 → art. 442¹ dla OC) i z art. 819 § 4 (bieg od otrzymania na piśmie oświadczenia ubezpieczyciela). Nowe brzmienie rozdziela umowę własną (§ 1) i OC (§ 3 → 442¹ / 118). ✅ [VER: api.sejm.gov.pl ELI DU/2026/795, 2026-10-03]; zero nowelizacji KC po t.j. (`/eli/acts/DU/1964/93/references`, 2026-10-03). Wykrycie: audyt cudzego tekstu (router kat. [11]) — moduł był powołany w poście jako źródło analizy.
+- **F-219 (otwarta i zamknięta 2026-10-03).** `dr-12/modules/mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow.md`, podtabela ORA: brak Łodzi (izba nr 11 z 24 na liście NRA — `adwokatura.pl/izby-adwokackie/`, RZĄD 1) i licznik „9 z 24” przy 8 wymienionych izbach. Łódź sprawdzona bezpośrednio (`lodz.adwokatura.pl`: strona główna, mapa WordPress — 106 stron + wpisy, „Samorząd”): ❌, jedyny materiał to komunikat rzecznika z 9.12.2016 o wszczęciu (RD 84/16). Kielce: przesłanka polecenia („nowa ORA”) **nieprawdziwa** — poz. 7 listy NRA, w podtabeli od tury IX; wykonana rewalidacja (`ora.kielce.pl`: menu, mapa, „Władze ORA”, „Uchwały”, pełna paginacja „Komunikaty” 13 str., „Aktualności” 15 str., „Informacje”, „Z życia Izby”, wzorce „SD nr/rok”, „wydalenie”, „orzeczenie”) — ❌ potwierdzone; wiersz wydzielony z 👁 OBSERWACJĄ. Stan podtabeli: 16/24 sprawdzonych bezpośrednio, 15/16 negatywnie, 1/16 (Poznań) wybiórczo.
+- **F-222 (otwarta i zamknięta 2026-10-03).** Kopia `audyt-systemu-v4` zainstalowana w claude.ai: 223 pliki → **T41 FAIL**, `dostarcz_skill.sh` odmówiłby spakowania. Przyczyna: 36 reliktów wskrzeszonych instalacją „na nakładkę” — 6 plików `references/` usuniętych w 6.146 (mapa_dzu_2026-06-14, PRZETERMINOWANE-TJ-2026-09-10, F-135-cross-check…, F-187-dostep-maszynowy…, PRZEGLAD-MAP-ELI-2026-09-01i, AUDYT-PRZERWANYCH-ETAPOW-2026-08-28) i 30 plików `mcp-servers/*/{package.json,package-lock.json,test_protokol_mcp.mjs}` usuniętych w 6.153. Każdy sprawdzony w CHANGELOG (wymóg T21), zero aktywnych odwołań poza samymi reliktami. Usunięte: 223 → 187. To trzecie udokumentowane wskrzeszenie po 6.146 i 6.149 — instalacja nadal wykonywana nakładką, nie zastąpieniem katalogu.
+
+### 3. OSTRZEŻENIA (WARN)
+- **F-220 (nowa, otwarta)** — `shared/DISCLAIMER.md`: szablony bez „ze zm.” przy Prawie o adwokaturze (t.j. 2024/1564; po t.j.: 2025/1172, 2026/370, 2026/846) i ustawie o radcach prawnych (t.j. 2024/499; po t.j. także 2026/731) — ELI `/references`, 2026-10-03. Poza zakresem tej tury (wymaga wydania `shared`).
+- **F-221 (nowa, otwarta)** — T21 na kopii zainstalowanej: `SKILL.md` niezgodny z sumą w 32/32 skillach, reszta plików zgodna. Korekta poprzedniej tury tej sesji: rozjazd przedstawiono tam jako „wcześniej istniejący w dr-02 i dr-12” — w rzeczywistości jest systemowy. W trzech paczkach tego wydania sumy `SKILL.md` przeliczone dla treści dostarczanej.
+- `shared`: 197 plików (T41 WARN, zapas 2) — bez działania w tej turze.
+
+### 4. WERYFIKACJA Dz.U.
+Dz.U.: brak nowych t.j. w zakresie tej sesji (KC t.j. 2026/795, u.u.o. t.j. 2026/783 — zero nowelizacji po t.j.) — mapa bez zmian (ostatnia: `mapa_dzu_2026-09-22.md`).
+
+### 4C. TREŚĆ MERYTORYCZNA MODUŁÓW
+F-218 jak w § 2. Pozostała treść `mod-KC-ubezpieczenia` (tabela przedawnienia, actio directa) odczytana w ELI w tej sesji bez rozbieżności.
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+`dr-02` 94 pliki (bez zmian liczby), `dr-12` 22 (bez zmian), `audyt-systemu-v4` 187 (−36 reliktów). Suita `run_regression_suite.py` na kopii roboczej (32 skille): wszystkie testy PASS poza **T22** (⛔, stan zastany — ten sam zestaw 9 skilli przed i po wydaniu; 121 → 115 rozjazdów wyłącznie przez usunięcie reliktów F-222; dr-02 i dr-12 bez rozjazdów) oraz T4/T5 (ręczne). T21 dla trzech skilli wydania: komplet i zgodność. T41 PASS (`shared` 197 — WARN). T22 przypisany do F-221 (hipoteza normalizacji frontmatteru przez hosta).
+
+### 6. WNIOSKI I ZALECENIA
+1. Instalować paczki przez **zastąpienie** katalogów skilli, nie nałożenie (ZASADA 7, limit i relikty).
+2. F-221 rozstrzygnąć przed kolejnym wydaniem zbiorczym — inaczej T21 na kopii zainstalowanej jest trwale czerwony i traci wartość sygnałową.
+3. Bramka kompletności list per-izba (dr-12): zestawiać z aktualną listą NRA/KRRP przy każdym wniosku „N z 24/19”.
+
+Wolny numer flagi: **F-223**.
+
+---
+
+## AUDYT-2026-10-03b — T22: przyczyna ustalona; frontmatter odtworzony z main; F-221 zamknięta (6.158)
+
+**Tryb:** TARGETED (`audyt-systemu-v4`, `dr-02`, `dr-12`) + FAZA 7A/7C, na polecenie „zajmij się T22”. **Źródło prawdy tej sesji:** klon `main` repozytorium `michaleiatrak-star/Lex-Machina` (HEAD `9330d39`, commit użytkownika z paczkami 6.157/3.60/4.20), nie kopia zainstalowana.
+
+### 1. STATUS OGÓLNY
+T22 na drzewie wydania: **0 rozjazdów (PASS)**. Na `main` przed sesją: 113. Paczki: `audyt-systemu-v4` 6.158, `dr-02` 3.61, `dr-12` 4.21.
+
+### 2. NAPRAWY WYKONANE (CRIT)
+- **F-223 (otwarta i zamknięta 2026-10-03b) — regresja wprowadzona przez wydanie 6.157 tej samej sesji.** Wydania 6.157/3.60/4.20 zbudowano z kopii zainstalowanej w claude.ai (`/mnt/skills/plugins/...`). Host przepisuje frontmatter `SKILL.md` serializatorem YAML: komentarze usunięte, wcięcia list zdjęte, skalary blokowe → ciągi z literalnym `\n`. Skutki na `main` po commicie `9330d39`: frontmatter audytu 290 → 109 linii (cała dokumentacja w komentarzach YAML utracona), dr-02 i dr-12 — utrata komentarza z 2026-09-27e i wcięcia `dependencies.requires`. T22 na `main`: przed `9330d39` **6** rozjazdów (wyłącznie relikty), po — **113** (107 z list bez wcięcia — parser T22 wymaga `^\s+-`, więc widział puste rejestry — plus te same 6 reliktów).
+  **Błędna diagnoza poprzedniego wpisu (AUDYT-2026-10-03 §3, §5) — korekta:** T22 FAIL na kopii zainstalowanej opisano tam jako „stan zastany”, a F-221 jako hipotezę. Stan „zastany” był artefaktem hosta, a wydanie 6.157 przeniosło ten artefakt do repozytorium. Test zgłosił problem poprawnie; zawiodła interpretacja.
+  **Naprawa:** `SKILL.md` trzech skilli odtworzony z `main` sprzed `9330d39` (`git show 9330d39~1:…`) + wyłącznie zamierzone zmiany (`version:`, stopka audytu, wpis tury XII dr-12). Korpus `SKILL.md` audytu porównany: poza stopką identyczny.
+- **F-221 ZAMKNIĘTA.** Porównanie bajtowe 32 skilli kopii zainstalowanej z `main` (`9330d39~1`): poza `SKILL.md` (32/32 różne) wszystkie pliki zgodne; dwa wyjątki (CHECKSUMS dr-02, dr-12) to moje edycje w kopii zainstalowanej z wcześniejszej tury. Przyczyna potwierdzona wprost na routerze (diff frontmatteru: wcięcia, komentarze). Wniosek: T21 i T22 dla `SKILL.md` są miarodajne wyłącznie na repozytorium.
+- **Relikty (F-222 c.d.).** 36 reliktów nadal jest w `main` mimo 6.157 — commit `9330d39` nałożył paczkę na drzewo, a nałożenie nie usuwa plików (225 plików audytu na `main`; T41 i T21 na `main` FAIL). W drzewie wydania usunięte (187). W repozytorium wymagają jawnego `git rm`.
+
+### 3. OSTRZEŻENIA (WARN)
+F-220 bez zmian (otwarta). Wolny numer: **F-224**.
+
+### 4. WERYFIKACJA Dz.U.
+Bez zmian — sesja wyłącznie strukturalna. Mapa: `mapa_dzu_2026-09-22.md`.
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+`audyt-systemu-v4` 187 plików, `dr-02` 94, `dr-12` 22. Zmiany narzędzi: T22 — kontrola D (lista bez wcięcia → jeden błąd z przyczyną, zamiast setek „BRAK WPISU”) i `--selftest`; `dostarcz_skill.sh` — bramka T22 przed pakowaniem; ZASADA 7 — `SKILL_SOURCE` = repozytorium.
+
+### 6. WNIOSKI I ZALECENIA
+1. Instalacja w repozytorium: zastąpić katalogi trzech skilli zawartością paczek **i** usunąć relikty (`git rm`), nie rozpakowywać na istniejące drzewo.
+2. Przed każdym wydaniem z sesji claude.ai: `SKILL.md` brać z `main` (raw), nie z `/mnt/skills/plugins`.
+3. Przy FAIL testu, którego przyczyny nie ustalono, nie wolno oznaczać go jako „stan zastany” bez porównania z repozytorium.
+
+---
+
+## AUDYT-2026-10-03c — F-220 zamknięta (DISCLAIMER 2.2); F-221 dopełniona — tryb kopii zainstalowanej w T21/T22 (6.159, shared 3.99.2)
+
+**Tryb:** TARGETED (`shared`, `audyt-systemu-v4`) + FAZA 7A/7C, polecenie „dalej F-220 i F-221”. Drzewo bazowe: `main` (`9330d39`) + wydanie 6.158/3.61/4.21 z AUDYT-2026-10-03b (jeszcze niewgrane do `main`).
+
+### 1. STATUS OGÓLNY
+Paczki: `shared` 3.99.2, `audyt-systemu-v4` 6.159 (zawiera 6.158). `dr-02` 3.61 i `dr-12` 4.21 z AUDYT-2026-10-03b — bez zmian, nadal aktualne.
+
+### 2. NAPRAWY WYKONANE
+- **F-220 ZAMKNIĘTA.** `shared/DISCLAIMER.md` 2.1 → 2.2: w trzech miejscach (ZASADA GŁÓWNA, LAIK, PRAWNIK) „Dz.U. z 2024 r. poz. 1564 (t.j.)” / „poz. 499 (t.j.)” → „t.j. Dz.U. z 2024 r. poz. 1564, ze zm.” / „… poz. 499, ze zm.” (format PRAWO-HARDGATE). Podstawa: ELI `/references` 2026-10-03c — Pr. adw. po t.j.: 2025/1172, 2026/370, 2026/846; u.r.p.: te same + 2026/731. Jednostki zawężone do art. 4 ust. 1 Pr. adw. i art. 6 ust. 1 u.r.p. (definicje pomocy prawnej); odczyt t.j. 2024/1564 i 2024/499 oraz treści nowelizacji: 2025/1172 dodaje wyłącznie art. 4 ust. 1c i art. 6 ust. 4 (poświadczenia elektroniczne), 2026/846 zmienia art. 6 ust. 4 Pr. adw. (tajemnica), 2026/370 i 2026/731 nie dotykają tych jednostek → ust. 1 obu artykułów w brzmieniu z t.j. ✅ [VER: api.sejm.gov.pl ELI DU/2024/1564, DU/2024/499, DU/2025/1172, DU/2026/846, DU/2026/370, DU/2026/731 text.pdf, 2026-10-03]. W pliku dopisana metryka z datą odczytu i procedura po nowym t.j. Zakres sprawdzony: 16 skilli DR odsyła do wariantu („art. 4 Prawa o adwokaturze / art. 6 u.r.p.”) bez pozycji Dz.U. — bez zmian. Odnotowane bez flagi: `prawo-polskie-v2/ROUTING-MAP.md` w. 705 („Dz.U. 2024 poz. 1564 t.j.”) bez „ze zm.”, choć w. 779 tego samego pliku ma „ze zm.” — tabela routingu, nie szablon wyjścia.
+- **F-221 — dopełnienie (zamknięcie w 6.158 było przedwczesne).** Kryterium zamknięcia w WARN-OTWARTE wymagało, by T21 pomijał `SKILL.md` w trybie kopii zainstalowanej albo weryfikował korpus bez frontmatteru; 6.158 zmieniło tylko T22. Pomiar: 32/32 `SKILL.md` kopii zainstalowanej ≠ `main` (`9330d39~1`) bajtowo, 32/32 frontmatterów równoważnych semantycznie (PyYAML `safe_load`), 32/32 korpusów identycznych. Wdrożone:
+  - T21 — tryb kopii (autodetekcja `plugin:skill` / `--kopia-zainstalowana`; `--repozytorium` wymusza ścisły). Bez `--repo-ref`: ℹ️ „SKILL.md NIEZWERYFIKOWANY” (nie liczy się). Z `--repo-ref`: korpus bajtowo + frontmatter semantycznie, rozbieżność ⛔. `--selftest` 3/3.
+  - T22 — w trybie kopii forma hosta → ℹ️ z adnotacją „wynik nie zastępuje T22 na repozytorium”.
+  - Test na żywych danych (`/mnt/skills/plugins`, ref = `main~1`): 32 × ✅ „różnica wyłącznie formy”; realne rozjazdy widoczne — 36 reliktów audytu oraz ⛔ „korpus ≠ repozytorium” dla `dr-12/SKILL.md`, edytowanego w kopii zainstalowanej w AUDYT-2026-10-03 (poprawne wykrycie). T22 na kopii zainstalowanej: 0 rozjazdów + ℹ️; na repozytorium (tryb ścisły): 0.
+
+### 3. OSTRZEŻENIA (WARN)
+Brak nowych. Wolny numer: **F-224**.
+
+### 4. WERYFIKACJA Dz.U.
+Mapa bez zmian (`mapa_dzu_2026-09-22.md`); akty disclaimera — jak w § 2.
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+`shared` 197 plików (bez zmian liczby; T41 WARN), `audyt-systemu-v4` 187.
+
+### 6. WNIOSKI I ZALECENIA
+1. Wgrać do `main` najpierw relikty (`git rm`, AUDYT-2026-10-03b § 6), potem paczki 6.159, 3.99.2, 3.61, 4.21 przez zastąpienie katalogów.
+2. Zamykając flagę, sprawdzać jej zapisane kryterium zamknięcia punkt po punkcie — F-221 zamknięto w 6.158 na podstawie ustalenia przyczyny, bez części wykonawczej kryterium.
+
+---
+
+## AUDYT-2026-10-04 — TRYB DZU + TREŚĆ: nowelizacja Dz.U. 2026 poz. 1161 (samorządy architektów/inżynierów + Prawo budowlane); rozp. WT budynków po 19.09.2026; relikty F-222 usunięte z repozytorium (6.160)
+
+**Tryb:** DZU (FAZA 3-PULL/3A/3D) + FAZA 3E (MOD-TRESC-MERYTORYCZNA, MOD-PROPAGACJA-NOWELIZACJI) + FAZA 7A/7B/7C, na polecenie: zbadać mapy aktów w modułach DR i `prawo-polskie-v2` pod kątem nowelizacji DU/2026/1161 (wpis z 2026-10-02 podany dwukrotnie — jedna nowelizacja), wprowadzić korekty, wydać skille wg ZASADY 7, wypchnąć wersję rozpakowaną i ZIP-y, zaktualizować sumy kontrolne. **Źródło prawdy:** klon `main` (`94b5e37`), nie kopia zainstalowana (F-223).
+
+### 1. STATUS OGÓLNY
+Wydania: `dr-09` 3.39, `prawo-polskie-v2` 6.33, `shared` 3.99.3, `audyt-systemu-v4` 6.160. Pozostałe skille — bez zmian (dr-12 sprawdzony: wyłącznie routing do DR-09, bez treści dotkniętej nowelizacją).
+
+### 2. NAPRAWY WYKONANE
+**2A. Ustalenia RZĄD 1** (ELI, odczyt 2026-10-04):
+- DU/2026/1161 — ustawa z 31.07.2026, ogł. 1.09.2026, `entryIntoForce` 2026-10-02; art. 5: 30 dni od ogłoszenia, art. 2 pkt 4 (rozdz. 10a PrBud) — od dnia następnego po ogłoszeniu (2.09.2026). `/references`: zmienia DU/2001/42 i DU/1994/414 (data 2026-10-02). ✅ [VER: api.sejm.gov.pl/eli/acts/DU/2026/1161 + text.pdf, 2026-10-04]. REPRODUKCJA: `curl api.sejm.gov.pl/eli/acts/DU/2026/1161/text.pdf | pdftotext`.
+- Ustawa o samorządach: jedyny akt zmieniający po t.j. 2025/1783 = 2026/1161 (`/references` DU/2001/42). Prawo budowlane po t.j. 2026/524: 605, 646, 1161 (+ odroczone przepisy 2025/1847 i 2025/1673) (`/references` DU/1994/414).
+- Treść zmian odczytana z `text.pdf` i porównana z t.j. 2025/1783 (art. 42, 43, 54) i 2026/524 (art. 7, 96 ust. 6, 99): art. 13a (zwolnienie od pracy bez wynagrodzenia), art. 19 ust. 2 (terminy 30 dni) i nowe ust. 2a–2b (czynność przewodniczącego po prawomocnym orzeczeniu SD), art. 42 (skreślenie przy utracie WSZYSTKICH uprawnień; składki — rok / >6 mies.), art. 43 (zawieszony członek; odesłanie do art. 12 ust. 1 pkt 1–5 PrBud zamiast wadliwego art. 14), art. 55 ust. 1; PrBud art. 12 ust. 7b, art. 96 ust. 6 (OKK wyznacza termin, OSD stwierdza utratę uprawnień w specjalności i zakresie), art. 99 ust. 1a, rozdz. 10a art. 102a–102c; art. 3–4 — sprawy w toku i wykonanie orzeczeń sprzed 2.10.2026 wg przepisów dotychczasowych.
+- **Warunki techniczne budynków:** DU/2002/690 — `status: uznany za uchylony`, `inForce: NOT_IN_FORCE`. Podstawa utraty mocy: art. 66 ustawy o zapewnianiu dostępności (DU/2019/1696; brzmienie 36 → 60 mies. — DU/2022/975 → 84 mies. — DU/2024/1081; tekst w t.j. DU/2024/1411) — przepisy wykonawcze z art. 7 ust. 2 i 3 PrBud zachowywały moc najdłużej 84 mies. od 20.09.2019, tj. do 19.09.2026; spójne z art. 102a („obowiązującymi do dnia 19 września 2026 r.”). ✅ [VER: ELI DU/2019/1696, DU/2022/975, DU/2024/1081, DU/2024/1411 text.pdf, 2026-10-04]. Nowe rozp. WT budynków: 🟨 brak w ELI (wyszukiwanie tytułów 2025/2026: „warunków technicznych”, „budynki i ich usytuowanie”, „budynk”, słowo kluczowe „budowlane prawo”) — zbieżnie Rząd 3: muratordom.pl (28.09.2026: „rozporządzenie nie zostało jeszcze podpisane… i opublikowane”), list otwarty PIIB/IARP (inzynierbudownictwa.pl, 14.09.2026). → **F-224**.
+
+**2B. CRIT-TREŚĆ naprawione (FAZA 3E):**
+- `dr-09/mod-ustawa-architekci-inzynierowie-budownictwa-zawod`: brak zmian 2026/1161 (art. 42/43 opisywane pośrednio w pkt 7 jako reżimy rozdzielne — od 2.10.2026 sprzężone) → sekcja NOWELIZACJA 2026/1161 + intake/warunki/QG; **błąd daty**: „obwieszczenie z 15.12.2025” → obwieszczenie 24.11.2025, ogł. 15.12.2025 (ELI `announcementDate`).
+- `dr-09/mod-PrBud-uzupelnienie-pokrycia-2026` 1.1: art. 12 ust. 7b, art. 96 ust. 6, art. 99 ust. 1a, nowy § 9a (art. 102a–102c).
+- `dr-09/mod-PrBud-prawo-budowlane`: wiersz WT „Weryfikuj aktualną wersję w isap” przy akcie, który przestał obowiązywać → stan faktyczny + reżim przejściowy; **błąd**: „poprzedni t.j. to Dz.U. 2026 poz. 524 (obwieszczenie 06.03.2025)” — 2026/524 jest t.j. aktualnym, poprzedni 2025/418 (ELI „Inf. o tekście jednolitym”).
+- **Propagacja (MOD-PROPAGACJA-NOWELIZACJI):** rozp. WT z 2002 r. cytowane jako obowiązujące także w `mod-PrBud-patodeweloperka-…` (cz. B), indeksie i częściach 1, 3, 5, 6 `ochrona-zabytkow/`, `mod-PrWodne-…` — alerty dodane. W cz. 5 zapis „nowelizacja WT wchodzi w życie WE WRZEŚNIU 2026” (stan 30.07.2026) — nie ziścił się; skorygowany, próg 25 m² dla lokali użytkowych oznaczony jako projekt.
+- `dr-09/MAPA-AKTOW`, `prawo-polskie-v2/ROUTING-MAP` (4 wiersze + źródło centralne; usunięta nieaktualna adnotacja „⚡ pozostaje art. 1 pkt 1 i 3 → wchodzi 20.09.2026”), `shared/ISAP-METRYKI-AKTOW` (2 wiersze; tabela zbiorcza `AKTUALNY-ISAP` → `PO-TJ-ZMIANY`).
+
+**2C. Strukturalne:** relikty F-222 (36 plików, opisane w AUDYT-2026-10-03b § 6 jako wymagające `git rm`) usunięte z repozytorium — każdy bez wpisu w CHECKSUMS, opisany w CHANGELOG 6.157 jako usunięty w 6.146/6.153, zero aktywnych odwołań (grep poza dziennikiem/changelogiem: tylko wzmianki historyczne w `mcp-servers/README.md` i `test_protokol.mjs`); 2 pliki `scripts/__pycache__/*.pyc` (śledzone w git, nieobecne w ZIP — `verify_development_archives.py` zgłaszał je jako `extra`). `audyt-systemu-v4`: 223 → 188 plików.
+
+### 3. OSTRZEŻENIA (WARN)
+- **F-224 (nowa, reaktywna)** — nowe rozp. WT budynków nieogłoszone; pełny opis z polami STATUS/ŹRÓDŁO/REPRODUKCJA w `WARN-OTWARTE.md`.
+- Odnotowane bez flagi: T11 w pierwszym przebiegu zgłosił `Dz.U. 2019 poz. 1696` w MAPA-AKTOW dr-09 bez wiersza w ROUTING-MAP/mapie — cytowania przestawione na t.j. `Dz.U. 2024 poz. 1411` (obecny w obu rejestrach; art. 66 w t.j. odczytany); T11 PASS.
+- Wolny numer: **F-225**.
+
+### 4. WERYFIKACJA Dz.U.
+Nowa generacja `mapa_dzu_2026-10-04.md` (z 09-22): +2026/1161 (NW), +2002/690 (UCH/PREV), adnotacje 2026/524 i 2025/1783. MONITORING: bez nowych pozycji (2026/1161 w mocy; nieogłoszone rozp. nie wchodzi do MONITORING — F-224).
+
+### 4C. TREŚĆ MERYTORYCZNA MODUŁÓW
+Jak w § 2B. Wszystkie twierdzenia o treści zmian — RZĄD 1 (ELI `text.pdf`); stan „brak nowego rozp. WT” — 🟨 wynik negatywny RZĘDU 1 + 2 źródła Rządu 3 zbieżne (ZASADA 14 pkt 3 — nie ✅).
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+`dr-09` 51 plików (bez zmiany liczby), `prawo-polskie-v2` 8, `shared` 197, `audyt-systemu-v4` 188. Sumy `CHECKSUMS.sha256` przeliczone w 4 skillach; ZIP-y `WERSJA ROZWOJOWA/` przebudowane `scripts/repack_development_archives.py` i zweryfikowane `verify_development_archives.py` (32 paczki, 0 błędów; przebudowane wyłącznie 4 ZIP-y skilli zmienionych — pozostałe 28 bez zmian bajtowych). `run_regression_suite.py` na drzewie wydania: ✅ PASS STRUKTURALNY (wszystkie testy PASS; T4/T5 ręczne); T21: 32 skille, 0 rozjazdów; `dostarcz_skill.sh` dla 4 skilli: T22 PASS, liczba plików oryginał = kopia = ZIP (51/8/197/188).
+
+### 6. WNIOSKI I ZALECENIA
+1. Po ogłoszeniu nowego rozp. WT — FAZA 3E na parametrach WT (F-224); do tego czasu każde powołanie WT wymaga ustalenia, czy inwestor złożył oświadczenie z art. 102a.
+2. Mapy w modułach podawały datę ogłoszenia jako datę obwieszczenia (2025/1783) — przy kolejnych t.j. odczytywać `announcementDate` z ELI, nie `promulgation`.
+
+---
+
+## AUDYT-2026-10-04b — TRYB STRUKTURA: sieroty i relikty w całym systemie; T43 `check_sieroty.py` (6.161)
+
+**Tryb:** STRUKTURA (FAZA 2E — zależności) + FAZA 7A/7B/7C + wydanie wg ZASADY 7, na polecenie: „zbadaj shared i powiązania skilli z poszczególnymi plikami, czy są osierocone; napraw i powiąż; zaudytuj ponownie; wydaj skille wg reguły 7”. **Źródło prawdy:** klon `main` (`f66715f`), nie kopia zainstalowana (F-223). Wersje 32 skilli na `main` = kopia w claude.ai.
+
+### 1. STATUS OGÓLNY
+Wydania: `shared` 3.99.4, `audyt-systemu-v4` 6.161, `analizator-dowodow-v3` 5.16.19, `analizator-umow-v1` 1.45, `pisma-procesowe-v3` 5.33, `pisma-proste-v2` 2.25, `prawny-router-v3` 3.59, `dr-06-podatki-finanse-publiczne-aml` 3.94, `dr-16-pisma-strategia-dowody-orzecznictwo` 3.11. Podbicia: `shared` 3.99.3 → **3.99.4**; `audyt-systemu-v4` 6.160 → **6.161**; `analizator-dowodow-v3` 5.16.18 → **5.16.19**; `analizator-umow-v1` 1.44 → **1.45**; `pisma-procesowe-v3` 5.32 → **5.33**; `pisma-proste-v2` 2.24 → **2.25**; `prawny-router-v3` 3.58 → **3.59**; `dr-06-podatki-finanse-publiczne-aml` 3.93 → **3.94**; `dr-16-pisma-strategia-dowody-orzecznictwo` 3.10 → **3.11**. Pozostałe 23 skille — bez zmian.
+
+### 2. NAPRAWY WYKONANE
+
+**2A. F-225 (otwarta i zamknięta) — relikty wskrzeszone nakładką.** ✅ [VER: `git show --stat`, `git log --diff-filter`, klon `main`, 2026-10-04b].
+- `shared`: 7 plików usuniętych w 3.19/2.6 (`ec3f530`, 2026-09-01) wróciło w `6dbe7a0` (2026-09-08) i `f0a5e67`/`b4ef0d7` (2026-09-27) i dostało sumy w CHECKSUMS — **legalizacja reliktów**: `STATUS.md`, `MOD-WALIDACJA.md`, `AKTY-PRAWNE-MASTER.md`, `checklists/final-pleading-audit-v8.md`, `checklists/contradiction-intelligence-checklist-v10.md`, `portale-branzowe-rzad-2b/czesc-05-changelog.md`, `MOD-DOKUMENT-ANOMALIE_v1.0.0.md`. REPRODUKCJA: `git show --stat ec3f530 6dbe7a0 -- "Wersja rozwojowa rozpakowana/shared/STATUS.md"`.
+- `audyt-systemu-v4`: AUDYT-2026-10-04 § 2C deklarował usunięcie 36 reliktów F-222 (223 → 188), a HEAD `f66715f` miał 226 plików, 38 bez sum — **zapis dziennika nie odpowiadał stanowi repozytorium**. Usunięte: 30 `mcp-servers/*-example/{package.json,package-lock.json,test_protokol_mcp.mjs}`, 2 `.pyc`, 6 `references/` z 6.146 (T22 FAIL wskazywał je wprost) oraz `raport-pokrycia-KPK.md` (usunięty 2026-08-15nn, F-81 — miał sumę) i `raport-pokrycia-KRO.md` (F-73). REPRODUKCJA: `comm -23 <(find . -type f ! -name CHECKSUMS.sha256 | sort) <(awk '{print $2}' CHECKSUMS.sha256 | sort)`.
+- Stuby zadeklarowane w `shared/DEDUPLICATION-POLICY.md` jako „FAKTYCZNIE usunięte 2026-07-12”, a obecne: `pisma-procesowe-v3/modules/MOD-WALIDACJA.md`, `prawny-router-v3/references/{MOD-WALIDACJA,HYBRID-VALIDATION,ISAP-AUDIT-PROTOCOL}.md`, `analizator-dowodow-v3/modules/MOD-NAZEWNICTWO-STRON.md` (bajtowo = `shared/NAZEWNICTWO-STRON.md`, `cmp`). Usunięte.
+- `analizator-dowodow-v3/modules/MD7-bloki-strategiczne.md` — pozostałość gałęzi 5.17.0 (`2e6ef23`, 2026-08-21); `13904c8` wrócił do linii 5.16.1 z blokami inline. Bieżący SKILL.md 5.16.18 zawiera te 5 bloków (264 linie, 262 zgodne; różnica: „ISAP” → „ELI RZĄD 1” — SKILL.md nowszy). Duplikat nieaktualny — usunięty, nie podpięty (podpięcie wprowadziłoby dryf). Ewentualne ponowne wydzielenie bloków z SKILL.md = osobna decyzja (ZASADA 13, SKILL.md orchestratorów „do rozstrzygnięcia”).
+- `prawny-router-v3/references/modules/ROUTING-TO-DOMAIN-SKILLS.md` (7 linii, bez treści) — usunięty.
+
+**2B. Sieroty z żywą treścią — powiązane.**
+- ⛔ `prawny-router-v3/references/HARD-GATES-ORZECZNICTWO.md` — standard istnienia orzeczenia (3.54: ✅ ISTNIEJE + TREŚĆ / 🟧 ISTNIEJE, TREŚĆ NIEODCZYTANA / ⚠️ NIEPOTWIERDZONE; zakaz łączenia sygnatury i daty z różnych rekordów) żył **wyłącznie** w tym pliku, bez ścieżki wywołania — reguła nie działała od 3.54. REPRODUKCJA: `grep -rln "TREŚĆ NIEODCZYTANA" --include=*.md .` → 1 plik. Podpięty w Regule 15.
+- Router Reguła 17: `ROUTING-OPPONENT-ANALYSIS-V9.md`, `ROUTING-CONTRADICTION-INTELLIGENCE-V10.md`; listy silników z pełnymi ścieżkami; `final-pleading-audit-v8` (usunięty w shared 3.19) → `shared/AUDYT-KONCOWY.md`; `core-burden-of-proof-v9` — silnik nie istnieje (oznaczony). Rejestr MOSTY DZIEDZINOWE I ARCHIWUM (`references/pokrycie-dziedzinowe.md`, odesłanie z SKILL.md — limit korpusu T17): 8 mostów; **zerwane cele** w `przesluchanie-swiadkow.md` (`dr-16/modules/mod-KPC-przesluchanie-swiadkow.md`) i `stalking-nekanie.md` (`mod-KK-stalking-szczegolowy.md`) — oba scalone do shared 2026-07-12 — poprawione.
+- `pisma-procesowe-v3`: `pleading-engine-v8` (SKILL.md W1.2 + MODULY-MAPA), szablony eksperckie (MOD-SZABLONY SZ1/SZ3), MOD-ROUTE (MODULY-MAPA, informacyjnie), `shared/MOD-AUDIT-BUNDLE.md` po ST-FINAL.
+- `analizator-dowodow-v3` KROK 3 pkt 4: `contradictory-evidence-engine-v10` + 3 szablony `templates/`.
+- `shared`: `ORKA-BAS-001-125.json` (z `ORKA-BAS-LEKSYKON.md`), `MOD-AUDIT-BUNDLE.md` (wiersz tabeli + wywołanie) — obie sieroty świadome z 3.19 rozstrzygnięte.
+- `pisma-proste-v2`: `SPL-interpretacja-GIP.md`, `SPM-interpretacja-podatkowa.md` — osierocone przez **kolizję kodów** (SPL/SPM przypisane później innym plikom) → wiersze SPL-GIP, SPM-KIS. M9-format: zerwane `references/HYBRID-VALIDATION.md` → `shared/`.
+- `dr-06`: obie BAZY-AKTÓW (wskazywały wyłącznie siebie nawzajem) — podpięte; odwołania do usuniętego AKTY-PRAWNE-MASTER przeredagowane. `dr-16`: `view MAPA-POKRYCIA.md`. `analizator-umow-v1`: `szukaj_klauzul_uokik.py`.
+
+**2C. Narzędzie.** `scripts/check_sieroty.py` = **T43** (BLOKER). Pierwszy skaner (po nazwie pliku) był ślepy na nazwy nieunikalne i zaniżył wynik z 65 do 43; T43 wymaga ścieżki rozstrzygającej, liczy rejestrację folderu i kody modułów. Rejestry deduplikacyjne (DEDUPLICATION-POLICY, CHECKLIST-DEDUP) nie liczą się jako odwołanie — wymieniają pliki usunięte.
+
+### 3. OSTRZEŻENIA (WARN)
+- **F-94 zamknięta:** duplikat checklisty contradiction-intelligence usunięty (relikt); `KONEKTORY-REKOMENDOWANE.md` osiągalny przez `shared/MCP-INTEGRACJA.md` (required_modules routera).
+- **F-226 (nowa):** archiwum `legacy-material-router/` — usunąć czy zachować.
+- **F-227 (nowa):** 9 DR bez `view MAPA-POKRYCIA.md` w SKILL.md.
+- Odnotowane bez flagi: `00-indeks-raportow-pokrycia.md` nadal wymienia raporty nieistniejące (KK, KP, KPW, KRO) — indeks to baseline historyczny (§ 7 WARN-OTWARTE), bez zmiany.
+- Wolny numer: **F-228**.
+
+### 4. WERYFIKACJA Dz.U.
+Nie dotyczy — tryb strukturalny, bez zmian treści prawa. Żaden przepis nie był cytowany w nowych treściach (odesłania wyłącznie do istniejących plików).
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+`shared` 197 → 190, `audyt-systemu-v4` 226 → 187, `analizator-dowodow-v3` 43 → 41, `pisma-procesowe-v3` 46 → 45, `prawny-router-v3` 44 → 40; `analizator-umow-v1`, `pisma-proste-v2`, `dr-06`, `dr-16` — bez zmiany liczby. T43: 65 → 0 (+1 allowlista: `chronologia-sprawy-v1/references/BLUEPRINT-SCHEMA.md` — archiwalny, nazwa nieunikalna). Wynik suity i dostarczenia — § 6.
+
+### 6. WNIOSKI I ZALECENIA
+1. **Wgrać do `main` przez zastąpienie katalogów 9 skilli i `git rm` usuniętych plików.** Trzecie wskrzeszenie tej samej klasy (6dbe7a0, f0a5e67/b4ef0d7, f66715f) — nakładka nie usuwa plików, a dopisanie sum je legalizuje.
+2. Zapis „usunięto” w dzienniku wolno złożyć dopiero po sprawdzeniu HEAD `main` (`find`), nie stanu kopii roboczej.
+3. Każdy test liczący trafienia po samej nazwie pliku jest ślepy na nazwy nieunikalne — wzorzec do przeglądu w T1/T3.
+
+---
+
+## AUDYT-2026-10-04c — F-226 i F-227 zamknięte; osiągalność plików `shared` ze skilli zewnętrznych (6.162)
+
+**Tryb:** STRUKTURA + FAZA 7A/7B/7C + wydanie wg ZASADY 7, na polecenie: „napraw F-226 i F-227; sprawdź, czy wszystkie pliki z shared są powiązane z zewnętrznymi skillami”. Źródło: kopia robocza z wydania 2026-10-04b (`main` `f66715f` + zmiany AUDYT-2026-10-04b).
+
+### 1. STATUS OGÓLNY
+Podbicia: `prawny-router-v3` 3.59 → **3.60**; `shared` 3.99.4 → **3.99.5**; `audyt-systemu-v4` 6.161 → **6.162**; `dr-01-ustroj-konstytucyjny-i-zrodla-prawa` 3.13 → **3.14**; `dr-08-samorzad-terytorialny-prawo-lokalne` 3.14 → **3.15**; `dr-09-budownictwo-srodowisko-energia-transport` 3.39 → **3.40**; `dr-10-zdrowie-farmacja-zywnosc-rolnictwo` 3.48 → **3.49**; `dr-11-cyfrowe-cyber-ai-dane-ip` 3.20 → **3.21**; `dr-12-sadownictwo-prokuratura-zawody-prawnicze` 4.21 → **4.22**; `dr-13-sluzby-bezpieczenstwo-informacje-niejawne` 3.13 → **3.14**; `dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka` 3.9 → **3.10**; `dr-15-compliance-iso-governance-audyt` 3.16 → **3.17**.
+
+### 2. NAPRAWY WYKONANE
+**2A. F-226 — archiwum `legacy-material-router/` usunięte (8 plików, 1 722 linie).** Decyzja oparta na pomiarze, nie na założeniu: dla każdego pliku archiwum porównano (a) linie znormalizowane z modułem wskazanym przez most, (b) kotwice prawne (`art. N § M`, `Dz.U. RRRR poz. N`) z CAŁYM skillem docelowym. Wynik: zgodność linii 87% (cyber), 94% (przemoc), 98% (przesłuchanie), 100% (stalking — bajtowo = `shared/STALKING-NEKANIE.md`), 97% (tryby); kwalifikator 4% linii, bo archiwum to v1.0 (589 l.), a DR-03 ma v3.0 (indeks + 8 części) — 55/56 kotwic obecne w DR-03; mobbing 11% linii, 6/6 kotwic obecne w DR-04; wykroczenia 40% linii, 23/25 kotwic. **Kotwice bez odpowiednika w całym DR: 4** → F-228. Treści NIE przeniesiono: archiwum było wyłączone z T28 (wartości i cytaty), więc przeniesienie wprowadziłoby do modułów DR niezweryfikowane brzmienia. ✅ [VER: skrypt porównawczy na kopii roboczej, 2026-10-04c]. REPRODUKCJA: dla pliku X — `grep -oE "art\. ?[0-9]+[a-z]*( ?§ ?[0-9]+)?" X | sort -u` wobec tej samej komendy na `dr-03-…/**/*.md`.
+**2A-bis. T30 po F-226.** Usunięcie archiwum zabrało z routera jedyne wystąpienie `Dz.U. 2026 poz. 490` (KPK), które wiersz L63390 dziennika przypisuje `prawny-router-v3` — T30 zgłosił FAIL („jest 2026/490 (obecne: False)”). Treść żyje w DR-03 (`mod-KPK-current-state-COV.md`, `mod-KPK-srodki-zapobiegawcze-…`). Naprawa: `check_utrata_tresci.py` — jawna mapa `PRZENIESIENIA` (skill, numer) → skill-następca, z komentarzem decyzji; wiersz sprawdzany w następcy. Nie wpisano metryki KPK do routera (most nie zawiera prawa). T30 PASS, selftest PASS.
+**2B. F-227** — sekcja „Mapa pokrycia treściowego” z `view <dr>/MAPA-POKRYCIA.md` w DR-01, 08–15 (wzór DR-02). Pętla z WARN-OTWARTE zwraca teraz pusty wynik.
+**2C. Osiągalność `shared` (żądanie użytkownika).** Graf odwołań (ścieżkowy, jak T43) od SKILL.md 30 skilli produkcyjnych; wyłączone krawędzie z audytu i z rejestrów (`shared/SKILL.md`, `DEPENDENCY-GRAPH.md`, `PORTABILITY-MANIFEST.md`, `tools/README.md`), bo rejestr wymienia plik, ale go nie wczytuje. Przed naprawą: 137 bezpośrednio, 33 pośrednio, **19 nieosiągalnych**. Istotne ustalenie: ⛔ `MOD-GENERATOR-AKTU.md` nosi status „KANONICZNY — obowiązkowa ścieżka tworzenia KAŻDEGO nowego modułu”, a nie wskazywał go żaden skill, także audyt (wyłącznie rejestry i PLAN-TESTU-BRAMEK-F113) — procedura obowiązkowa bez wywołania. Powiązania: MODULE-STANDARD-POLISH-LAW → MOD-GENERATOR-AKTU; audyt ZASADA 13 (a) i MOD-TRESC-MERYTORYCZNA Krok 5 pkt 6; MOD-AUDIT-BUNDLE → AUDIT-TRAIL-SPEC, `export_gate.py` (+ extract, walidator); MCP-INTEGRACJA → `tools/przyklad-adapter-normalizujacy.md`. Po naprawie: 137 / 42 / **10** nieosiągalnych, z czego 5 to metadane hosta (`plugin.json`, `openai.yaml`, `icon.svg`, `CHECKSUMS.sha256`, `PORTABILITY-MANIFEST.md`), 1 rejestr audytowy (`DEPENDENCY-GRAPH.md`, czytany przez audyt), 4 fikstury `tools/przyklady/` (wskazane z `tools/README.md` jako dane self-testu walidatora). Żaden plik z treścią prawa ani bramką nie jest nieosiągalny.
+
+### 3. OSTRZEŻENIA (WARN)
+- **F-226, F-227 — zamknięte.** **F-228 (nowa):** art. 287 § 4 KK, art. 43a § 1 KK, art. 92a § 1 KW, art. 8a Prawa o miarach — obecne wyłącznie w usuniętym archiwum; potrzeba uzupełnienia DR-03 ⚠️ [NIEWERYFIKOWANE — HIPOTEZA] (brak kotwicy ≠ brak treści). Wolny numer: **F-229**.
+- Odnotowane bez flagi: `DEPENDENCY-GRAPH.md` nadal bez wierszy dla modułów po 2026-07 (zastrzeżenie w nagłówku pliku, od 2026-08-23).
+
+### 4. WERYFIKACJA Dz.U.
+Nie dotyczy — żadna treść prawa nie została dodana ani zmieniona.
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+`prawny-router-v3` 40 → 32; pozostałe skille bez zmiany liczby plików. T43, suita i dostarczenie — wynik w odpowiedzi sesji (dostarcz_skill.sh: oryginał = kopia = ZIP dla 12 skilli).
+
+### 6. WNIOSKI I ZALECENIA
+1. Status „KANONICZNY / obowiązkowy” w nagłówku pliku nie dowodzi wywołania — T43 mierzy istnienie odwołania, a pomiar osiągalności (graf od skilli produkcyjnych) wykrył procedurę obowiązkową bez wywołania. Kandydat na test T44 (osiągalność `shared` z wyłączeniem rejestrów) — odnotowane, nie wdrożone.
+2. Instalacja: zastąpienie katalogów 12 skilli + `git rm -r prawny-router-v3/references/legacy-material-router`.
+
+---
+
+## AUDYT-2026-10-04d — F-228: odczyt ELI czterech jednostek + propagacja w DR-03; nowy T44 (6.163)
+
+**Tryb:** TREŚĆ (FAZA 3E, MOD-TRESC-MERYTORYCZNA + MOD-PROPAGACJA-NOWELIZACJI) + STRUKTURA + FAZA 7A/7B/7C + wydanie wg ZASADY 7, na polecenie „zrób to” (F-228 i propozycja T44 z AUDYT-2026-10-04c).
+
+### 1. STATUS OGÓLNY
+Podbicia: `dr-03-prawo-karne-wykroczenia-egzekucja` 3.47 → **3.48**; `audyt-systemu-v4` 6.162 → **6.163**. Pozostałe skille bez zmian.
+
+### 2. NAPRAWY WYKONANE
+**2A. Odczyty RZĘDU 1** (ELI `api.sejm.gov.pl`, `text.pdf` → `pdftotext`, 2026-10-04):
+- KK: t.j. DU/2025/383; nowelizacje po t.j. (z MAPA-AKTOW DR-03): 2025/1818, 2025/1872, 2026/902, 2026/988 — art. 287 i art. 43a przeszukane w każdej. Art. 287: § 1–3, **§ 4 nie istnieje**; § 3 — szkoda osoby najbliższej → ściganie na wniosek. Bez zmian po t.j. Art. 43a: § 1 — może orzec, górna granica 60 000 zł; § 2 — orzeka, co najmniej 5 000 zł (katalog); § 3 — co najmniej 10 000 zł; § 4 — bójka/pobicie: orzeka co najmniej 5 000 zł, a przy obowiązku/nawiązce z art. 46 § 1–2 — może. 2025/1872 art. 2 pkt 2 nadaje nowe brzmienie § 2 i § 3 (dodane: art. 177 § 2a, 178c § 1, 178d w § 2; art. 244 warunkowo w § 3); wejście w życie art. 9 — 30 dni od ogłoszenia (29.12.2025), ELI `entryIntoForce` 2026-01-29. ✅ [VER: DU/2025/383, DU/2025/1872 text.pdf, 2026-10-04]. REPRODUKCJA: `curl -s https://api.sejm.gov.pl/eli/acts/DU/2025/383/text.pdf | pdftotext -layout - - | grep -A12 "Art. 43a\."`.
+- KW: t.j. DU/2025/734; akty zmieniające wg ELI `/references` DU/1971/114: 2025/1676, 1814, 1818, 1872. Art. 92a: § 1 grzywna; § 2 — ponad 30 km/h, grzywna nie niższa niż 800 zł; bez zmian po t.j. Art. 24 § 1: 20–5 000 zł; § 1a: do 30 000 zł dla katalogu (art. 92a § 2, nie § 1); 2025/1814 art. 1 pkt 1 dodał art. 82 § 1–3, 4 i 5; 2025/1872 art. 1 pkt 1 dodał art. 86c. Art. 86c (2025/1872 art. 1 pkt 4): § 1 nie niższa niż 1 500 zł, § 2 nie niższa niż 2 500 zł. Art. 52aa (pkt 3): organizator — ograniczenie wolności albo grzywna nie niższa niż 2 000 zł; uczestnik — grzywna. Art. 38 § 2 (pkt 2) — recydywa. ✅ [VER: DU/2025/734, 1676, 1814, 1818, 1872 text.pdf, 2026-10-04].
+- Prawo o miarach: t.j. DU/2022/2063 (obowiązujący); ELI `/references` DU/2001/636 — ostatni akt zmieniający 2022/1117 (przed t.j.). Art. 8a ust. 1 — użytkowanie przyrządu podlegającego prawnej kontroli metrologicznej tylko z ważną decyzją zatwierdzenia typu lub ważną legalizacją. ✅ [VER: DU/2022/2063 text.pdf, 2026-10-04].
+
+**2B. Ustalenie: archiwum routera zawierało błędy, a nie unikalną treść.** Wszystkie 4 „tematy bez odpowiednika” z F-228 to błędne jednostki w archiwum (287 § 4, 43a § 1 jako minimum, taryfikator przypisany do art. 92a). Decyzja z F-226 (nie przenosić treści archiwum) potwierdzona.
+
+**2C. CRIT-TREŚĆ w DR-03 (wykryte przy propagacji, MOD-PROPAGACJA-NOWELIZACJI):**
+1. `mod-KW-KPW-framework-szczegolowy` — wiersz „21–30 km/h” przypisany do art. 92a § 2 i „Kara sądowa max 30 000 zł” dla § 1 → § 1, 5 000 zł.
+2. `mod-grzywny-mandaty-szczegolowe` — „Sąd max 5 000 zł” przy art. 86 § 1, 87 § 1, 94 § 1, 96 § 3 → 30 000 zł; wpis „art. 86c — NIE ZNALEZIONO POTWIERDZENIA (2026-06-13)” → art. 86c obowiązuje od 29.01.2026.
+3. Art. 52aa KW w `mod-KW-KPW-framework-szczegolowy` i `mod-PRD-nowe-przestepstwa-drogowe-BRD` (2 miejsca): „grzywna do 2 000 zł (organizator i uczestnicy)” → minimum 2 000 zł dla organizatora, grzywna dla uczestnika.
+Ponadto: `kwalifikator/part-02` (art. 43a § 4 — reguła obligatoryjna), `part-04` (katalog § 2–3 po 2025/1872), `mod-KW-art1-48` (86c dodał 2025/1872, nie 2025/1676), `mod-KK-art267-269c` (ślad VER art. 287 § 3), `mod-PRD-prawo-jazdy-punkty-karne` (kotwica art. 8a ust. 1 Prawa o miarach). Kolumna stawek mandatów (rozporządzenie) — oznaczona jako NIEWERYFIKOWANA, nie zmieniana.
+
+**2D. T44 `scripts/check_osiagalnosc_shared.py` (BLOKER).** Graf odwołań od SKILL.md 30 skilli produkcyjnych, bez krawędzi z audytu i rejestrów; allowlista 10 pozycji z uzasadnieniem; nieużywany wpis allowlisty → ⚠️. Wynik: 137 bezpośrednio / 42 pośrednio / 10 na allowliście → PASS. Test negatywny: odpięcie `MOD-GENERATOR-AKTU` w `MODULE-STANDARD-POLISH-LAW.md` → FAIL z nazwą pliku; przywrócone (`cmp` zgodny).
+
+### 3. OSTRZEŻENIA (WARN)
+- **F-228 — zamknięta.** Wolny numer: **F-229**.
+- Odnotowane bez flagi: tabela taryfikatora mandatów w DR-03 opiera się na rozporządzeniu, którego w tej sesji nie odczytano (w `mod-KW-KPW-framework-szczegolowy` wskazane „Dz.U. 2026 poz. 724” — niezweryfikowane); stawki oznaczone w module jako NIEWERYFIKOWANE.
+
+### 4. WERYFIKACJA Dz.U.
+Bez nowych pozycji w mapie Dz.U.: wszystkie odczytane akty (2025/383, 2025/734, 2025/1676, 1814, 1818, 1872, 2026/902, 988, 2022/2063) — status zgodny z ELI. MONITORING bez zmian.
+
+### 4C. TREŚĆ MERYTORYCZNA MODUŁÓW
+Jak w § 2C — 3 CRIT-TREŚĆ naprawione, 6 korekt uzupełniających; każda z adnotacją ✅ [VER: ELI …, 2026-10-04].
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+`dr-03` 87 plików (bez zmiany liczby), `audyt-systemu-v4` 188 (+T44). Wynik suity i dostarczenia — w odpowiedzi sesji.
+
+### 6. WNIOSKI I ZALECENIA
+1. Treść przenoszona z archiwum lub z wcześniejszych generacji wymaga odczytu RZĘDU 1 — tu 4/4 „unikalne tematy” okazały się błędami archiwum.
+2. Tabele kwot w DR-03 mieszały granice ustawowe (KW) z taryfikatorem (rozporządzenie) w jednej kolumnie — przyczyna błędów 1–2 z § 2C. Zalecenie: przy kolejnej sesji odczytać rozporządzenie taryfikatorowe w ELI i rozdzielić kolumny w obu tabelach.
+
+---
+
+## AUDYT-2026-10-04e — F-229: mapy aktów czytelne maszynowo; taryfikator mandatów z ELI; T45 (6.164)
+
+**Tryb:** STRUKTURA + DZU (FAZA 3A dla map DR-03/DR-09) + TREŚĆ (DR-03 taryfikator) + FAZA 7A/7B/7C + wydanie wg ZASADY 7. Polecenie: (1) dokończyć punkt „do decyzji” z AUDYT-2026-10-04d — odczyt rozporządzenia taryfikatorowego; (2) zgłoszenie z aplikacji korzystającej ze skilli: „W DR-09 26 z 37 modułów nie ma w MAPA-AKTOW.md, w DR-03 dwa (Fundusz Pomocy Pokrzywdzonym, opłaty w sprawach karnych)”, propozycja osobnej flagi.
+
+### 1. STATUS OGÓLNY
+Podbicia: `dr-03-prawo-karne-wykroczenia-egzekucja` 3.48 → **3.49**; `dr-09-budownictwo-srodowisko-energia-transport` 3.40 → **3.41**; `prawo-polskie-v2` 6.33 → **6.34**; `audyt-systemu-v4` 6.163 → **6.164**.
+
+### 2. NAPRAWY WYKONANE
+**2A. F-229 (otwarta i zamknięta) — przyczyna zgłoszenia była strukturalna, nie merytoryczna.** Wszystkie 28 modułów miały wiersze w mapach (grep), ale parser GFM ich nie widział:
+- DR-09: cytat `> ⛔ Dwie różne ustawy o przekształceniu…` w środku tabeli; 28 wierszy za nim bez nagłówka i separatora = tekst, nie tabela (26 modułów — dokładnie liczba ze zgłoszenia). Cytat przeniesiony pod tabelę.
+- DR-03: wiersze Fundusz i opłaty — 4 komórki w tabeli 3-kolumnowej (sekcja KKW); GFM odrzuca nadmiar, więc kolumna „Moduł” zawierała podstawę prawną. Wiersze przeniesione do 4-kolumnowej tabeli „KKS, narkomania i inne akty karne”.
+- Przy okazji: `prawo-polskie-v2/ROUTING-MAP.md` — 129 wierszy w 20 segmentach bez nagłówka (pusta linia lub `---` po tabeli macierzystej), 1 wiersz bez wiodącego `|`, 5 z nadmiarowymi i 1 z brakującą komórką. Scalone; zbiór odwołań `mod-…` przed/po identyczny.
+- 8 odesłań międzydziedzinowych (DR-03 → DR-12 komornicy, DR-04 → DR-05 KPA itd.) — zgodnie ze zgłoszeniem celowe; T45 raportuje je informacyjnie.
+REPRODUKCJA: `python3 scripts/check_mapy_aktow.py --repo-root <klon main f66715f>` → 191 błędów; na drzewie wydania → 0.
+
+**2B. Numery Dz.U. w mapach z odczytu ELI (RZĄD 1, 2026-10-04).** DR-03: KKW art. 43 (t.j. 2025/911; po t.j. 2025/1423 — art. 43 bez zmian), rozp. MS w sprawie Funduszu (t.j. 2025/1298; brak zmian po t.j.), ustawa o państwowej kompensacie (t.j. 2016/325; brak zmian po t.j.), opłaty w sprawach karnych (t.j. 2023/123 — obejmuje 2022/2600; brak zmian po t.j.). DR-09: wszystkie 25 numerów mapy sprawdzone (status + najnowszy t.j. z `/references` aktu bazowego); wiersze „jw.” i „właściwe ustawy sektorowe” dostały jawne numery (7 ustaw transportowych: 2025/1490, 2025/889, 2024/311, 2025/1234, 2025/1431, 2023/1309, 2026/1243). ⛔ **Ustalenie:** elektromobilność — t.j. 2024/1289 ma status „wygaśnięcie aktu”; obowiązuje **t.j. Dz.U. 2026 poz. 1243** (obwieszczenie 1.09.2026, ogłoszone 23.09.2026). Poprawione w mapie DR-09, ROUTING-MAP i module transportu. ✅ [VER: api.sejm.gov.pl/eli/acts/DU/2026/1243, 2026-10-04].
+
+**2C. Taryfikator mandatów (DR-03) — punkt „do decyzji” z AUDYT-2026-10-04d.** Rozp. PRM z 24.11.2003 (DU/2003/2023; t.j. DU/2013/1624; akty zmieniające wg `/references`: 2015/506, 2017/1436, 2021/556, 2021/2484 — nowa tabela B od 1.01.2022, 2023/1256 — ostatnia). Odczytane wiersze tabeli B: lp. 72–81 (art. 92a), 297/299 (art. 86 § 1/§ 1a), 230 (art. 94 § 1a), 232–233 (art. 87 § 1a/§ 2), 239–241 (art. 96 § 3). Brak wierszy dla art. 86c, 87 § 1, 94 § 1. **CRIT-TREŚĆ:** stawki przybliżone lub błędne w obu tabelach (m.in. do 10 km/h: 50–100 / 100 zł → 50 zł; art. 86 § 1 „500–1 500” → kwota bazowa + 1 000 zł; mandaty dla 87 § 1 i 94 § 1 bez podstawy w taryfikatorze). **Nawrót błędu z 2026-06-13:** Dz.U. 2026 poz. 724 (rozp. MSWiA — ewidencja kierujących, punkty karne; ✅ ELI tytuł i status) ponownie podawany jako taryfikator mandatów w 4 miejscach — poprawione. Kolumny mandat / grzywna sądowa rozdzielone. ✅ [VER: DU/2021/2484, DU/2023/1256 text.pdf, 2026-10-04].
+
+**2D. T45 `scripts/check_mapy_aktow.py` (BLOKER)** — struktura tabel (A), pokrycie modułów DR w kolumnie „Moduł” (B), rozwiązywalność `mod-…` (C). T43 tego nie wykrywał: moduły są wymienione w SKILL.md i w tekście mapy.
+
+### 3. OSTRZEŻENIA (WARN)
+- F-229 — otwarta i zamknięta w tej sesji (bez wiersza w WARN-OTWARTE). Wolny numer: **F-230**.
+- Odnotowane bez flagi: listy „aktów zmieniających po t.j.” liczone z `/references` (data wejścia w życie > data obwieszczenia) są przybliżeniem KROKU 2C — nie wpisano ich do map jako faktu; mapy zachowują „ze zm.”.
+- `mapa_dzu` (audyt) bez nowej generacji: t.j. 2026/1243 jest zmianą metryki, nie nowym aktem — do ujęcia przy najbliższym TRYBIE DZU.
+
+### 4. WERYFIKACJA Dz.U.
+Jak w § 2B–2C. Jedna zmiana metryki: elektromobilność 2024/1289 → 2026/1243.
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+`dr-03` 87, `dr-09` 51, `prawo-polskie-v2` 8 (bez zmiany liczby), `audyt-systemu-v4` 189 (+T45).
+
+### 6. WNIOSKI I ZALECENIA
+1. Mapy aktów mają dwóch czytelników — model i parser. Wtrącenia (`>`, `---`, pusta linia) w środku tabeli są dla modelu nieszkodliwe, dla parsera zamykają tabelę. T45 pilnuje tego od tej wersji.
+2. Błąd 2026/724 = „taryfikator mandatów” wrócił mimo naprawy z 2026-06-13 (inne pliki tej samej rodziny). Przy korekcie metryki aktu przeszukiwać cały skill (MOD-PROPAGACJA-NOWELIZACJI), nie tylko plik zgłoszony.
+
+---
+
+## AUDYT-2026-10-04f — stawki mandatów w DR-03 wobec rozporządzenia taryfikatorowego; T11 zsynchronizowany (6.165)
+
+**Tryb:** TREŚĆ (FAZA 3E, MOD-PROPAGACJA-NOWELIZACJI) + DZU (synchronizacja rejestrów) + FAZA 7 + wydanie wg ZASADY 7. Polecenie: „zbadaj stawki mandatów w dr-03 zgodnie z tym rozporządzeniem” (rozp. PRM z 24.11.2003, ustalone w AUDYT-2026-10-04e).
+
+### 1. STATUS OGÓLNY
+Podbicia: `dr-03-prawo-karne-wykroczenia-egzekucja` 3.49 → **3.50**; `dr-09-budownictwo-srodowisko-energia-transport` 3.41 → **3.42**; `prawo-polskie-v2` 6.34 → **6.35**; `audyt-systemu-v4` 6.164 → **6.165**. (Wersje 3.49 / 3.41 / 6.34 / 6.164 z AUDYT-2026-10-04e nie zostały osobno wydane — wydanie tej sesji obejmuje obie.)
+
+### 2. NAPRAWY WYKONANE
+**2A. Źródła RZĘDU 1 (ELI, `text.pdf`, 2026-10-04).** Taryfikator: t.j. DU/2013/1624 + DU/2015/506, 2017/1436, 2021/556 (tabela A), **DU/2021/2484 (cała tabela B od 1.01.2022)**, DU/2023/1256 (lp. 101a, 154a). Przypis „*” tabeli B: kwota po ukośniku = mandat w trybie art. 38 § 2 KW (od 17.09.2022). Granice mandatu: KPW t.j. DU/2025/860 art. 96 + zmiany po t.j.: 2025/1814 (§ 1ad — dodany art. 82 KW), 2025/1818 (§ 1ag), 2025/1872 (§ 1e), 2026/473 (§ 1a — PIP 5 000 zł; § 1b–1bc — 10 000 zł; od 8.07.2026). KW t.j. DU/2025/734: art. 94, 96, 97; 2025/1872 art. 1 pkt 6 — art. 96 § 1 KW: ograniczenie wolności albo grzywna nie niższa niż 1 000 zł (od 29.01.2026). REPRODUKCJA: `curl -s https://api.sejm.gov.pl/eli/acts/DU/2021/2484/text.pdf | pdftotext -layout - - | grep -n "art. 92a"`.
+
+**2B. Inwentarz.** 115 wzmianek o mandatach z kwotami w DR-03 (grep `mandat` + kwota); wartości przypisane taryfikatorowi lub granicom mandatu — w 3 modułach. Pozostałe kwoty w modułach KW to ustawowe zagrożenia (grzywna sądowa), nie stawki mandatów — poza zakresem.
+
+**2C. CRIT-TREŚĆ (3) i korekty:**
+1. `mod-grzywny-mandaty-szczegolowe` + `mod-KW-KPW-framework-szczegolowy`: „mandat max 2 500 zł / recydywa max 5 000 zł” — błędne; obowiązuje § 1ad KPW: rozdz. XI KW i art. 82 KW do 5 000 zł, zbieg 6 000 zł; recydywa = kwota po ukośniku (art. 38 § 2 KW). We frameworku dodatkowo „sąd art. 24 § 1 do 30 000 zł” — § 1 to 20–5 000 zł, 30 000 zł wynika z § 1a.
+2. `mod-grzywny-mandaty-szczegolowe`: „art. 96 § 3 KW (dopuszczenie do prowadzenia pojazdu wbrew przepisom): do 8 000 zł” — kwota zgodna z § 1d KPW, opis błędny: § 3 = niewskazanie kierującego.
+3. `mod-przerobki-modyfikacje-pojazdow` (hulajnogi): „nieustąpienie pierwszeństwa pieszemu / przewożenie drugiej osoby — 300 zł” — na drodze dla rowerów i pieszych 100 zł (lp. 128), na chodniku 300 zł (lp. 137); dla przewożenia drugiej osoby brak wiersza. Szyby: tabela B nie ma wiersza; „20–500 zł” (źródła wtórne) usunięte jako wartość główna; art. 97 KW — do 3 000 zł.
+Ponadto: katalog § 1a–1e KPW w module grzywien, tachograf (2 000 zł = granica § 1a pkt 2), motocykl A2 (art. 94 § 1 KW, min. 1 500 zł), DR-09 — mandat ITD 2 000 zł vs rozdz. XI 5 000 zł.
+
+**2D. ⚠️ Rozbieżność w samym prawie (do obserwacji):** od 29.01.2026 art. 96 § 1 KW przewiduje grzywnę nie niższą niż 1 000 zł, a tabela B nadal podaje dla czynów z art. 96 § 1 pkt 2, 4, 5 stawki 300 zł (lp. 236), 50 zł (lp. 238), 50–200 zł (lp. 237); ELI nie wykazuje zmiany rozporządzenia po 2023/1256. Skutek dla praktyki — ⚠️ [NIEWERYFIKOWANE — HIPOTEZA], opisany w module jako rozbieżność, bez rozstrzygnięcia.
+
+**2E. T11 zsynchronizowany.** ROUTING-MAP: transport drogowy 2024/1539 → **t.j. 2025/1490** (2024/1539 nieaktualny; potwierdzenie także w metryce 2026/473), wiersze taryfikatora i kompensaty; `mapa_dzu_2026-10-04.md` — 5 wierszy. T11: 12 → 0.
+
+### 3. OSTRZEŻENIA (WARN)
+- Bez nowych flag. Rozbieżność 2D — w module (nie flaga: dotyczy treści prawa, nie systemu). Wolny numer: **F-230**.
+- Tabela A taryfikatora (wykroczenia pozadrogowe) — DR-03 nie podaje stawek mandatów z tej tabeli; nieprzeglądana.
+
+### 4. WERYFIKACJA Dz.U.
+Jak w § 2A i § 2E; jedna zmiana metryki (transport drogowy 2025/1490).
+
+### 4C. TREŚĆ MERYTORYCZNA MODUŁÓW
+§ 2C — 3 CRIT-TREŚĆ, korekty z adnotacją ✅ [VER: ELI …, 2026-10-04].
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+Liczby plików bez zmian (dr-03 87, dr-09 51, prawo-polskie-v2 8, audyt 189).
+
+### 6. WNIOSKI I ZALECENIA
+1. Stawki mandatów w modułach pochodziły ze źródeł wtórnych (portale, „7+ zgodnych źródeł”) — zgodność wielu źródeł wtórnych nie zastąpiła odczytu rozporządzenia: 3 z 3 przeglądanych modułów miały błędne granice.
+2. Przy każdej nowelizacji KW zmieniającej dolną granicę grzywny sprawdzać tabelę B taryfikatora (wzorzec 2D).
+
+## AUDYT-2026-10-04g — rozbieżności MAPA-AKTOW wykryte mechanicznie przez aplikację (6.166)
+
+### 1. ŹRÓDŁO
+Aplikacja (resolver map aktów, wskazanie mechaniczne: numer Dz.U., artykuł kodeksu, nazwa aktu) z kontrolą spójności wiersz ↔ moduł.
+
+### 2. ROZBIEŻNOŚCI I NAPRAWY
+1. DR-03 `MAPA-AKTOW.md`: „KK art. 270–310 — fałszerstwa dokumentów” — nagłówek modułu deklaruje „art. 270-277d, 310 KK”; zakres mapy obejmował art. 278–309 (m.in. kradzież). Wiersz zawężony; ROUTING-MAP zsynchronizowana. Moduł przestępstw przeciwko mieniu (art. 278–295 KK) w DR-03 nie istnieje — pytanie o te artykuły trafia do indeksu `mod-KK-current-state-COV` (luka pokrycia, nie błąd mapy).
+2. DR-09 `MAPA-AKTOW.md`: wiersz elektromobilności (Dz.U. 2026 poz. 1243) wskazywał `mod-ustawa-charakterystyka-energetyczna` — moduł nie wymienia ustawy. Właściwy: `mod-ustawa-transport-drogowy-kolejowy-lotniczy-morski` § 7.
+
+### 3. OSTRZEŻENIA (WARN)
+- Luka pokrycia: brak modułu DR-03 dla art. 278–295 KK (przestępstwa przeciwko mieniu). Wolny numer: **F-230**.
+
+### 4. WERYFIKACJA Dz.U.
+Bez nowych numerów; Dz.U. 2026 poz. 1243 — ✅ [VER] RZĄD 1 2026-10-04 (już w module transportu).
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+Liczby plików bez zmian. Podbicia: DR-03 3.50 → **3.51**, DR-09 3.42 → **3.43**, prawo-polskie-v2 6.35 → **6.36**, audyt 6.165 → **6.166**.
+
+
+## AUDYT-2026-10-06k — T11: Dz.U. 2026 poz. 982 dopisana do snapshotu indeksu Dz.U. (6.200)
+
+### 1. ŹRÓDŁO
+T11 (check_sync_aktow) po aktualizacji map DR/prawo-polskie: Dz.U. 2026 poz. 982 obecna w MAPA-AKTOW (dr-08, dr-09) i ROUTING-MAP, brak w `references/mapa_dzu_2026-10-04.md`.
+
+### 2. ZMIANA
+Dopisano wiersz 2026 poz. 982 (ustawa z 29.05.2026 o zmianie ustawy o drogach publicznych oraz niektórych innych ustaw; ogł. 22.07.2026, w życie 21.09.2026; zmienia drogi publiczne 1985/60, PRD 1997/602, transport drogowy 2001/1371, u.k.p. 2011/151) — z ELI, akt pierwotny, brzmienie art. u źródła.
+
+### 3. WERYFIKACJA
+T11: brak rozbieżności w trzech rejestrach (MAPA-AKTOW ↔ ROUTING-MAP ↔ mapa Dz.U.). ELI DU/2026/982.
+
+
+## AUDYT-2026-10-06j — sn: weryfikacja captcha przez użytkownika w aplikacji; sp: fraza przez formularz portalu, SAOS z sygnaturą; tk: repertorium spoza listy; cbosa: ponowienie po zerwaniu (6.199)
+
+### 1. ŹRÓDŁO
+Zgłoszenia użytkownika 2026-10-06 (porównanie z wersjami 1.3.3/1.3.4 zmienionymi przez inne modele): sp_szukaj — brak podglądu, SAOS „Wynik 1…5” z rodzajem po angielsku; tk „OK 291/09” odrzucane bez zapytania; sn DO 1/18 — strona weryfikacji Imperva (captcha); cbosa — `UND_ERR_SOCKET` z orzeczenia.nsa.gov.pl.
+
+### 2. ZMIANA
+- sn: sesja z weryfikacji wykonanej przez użytkownika — `SN_SESSION_FILE` (zapis aplikacji po rozwiązaniu captcha w oknie sn.pl) i `SN_COOKIE` (ręcznie, także pole `sn_cookie` w .mcpb); nagłówki XHR jak przeglądarka. Przy blokadzie `powod: SN_WERYFIKACJA_WYMAGANA` + `weryfikacja` (bez wartości ciasteczek). Captcha Imperva to widżet (hCaptcha/reCAPTCHA), nie kod do przepisania — rozwiązuje ją człowiek; konektor jej nie obchodzi. SAOS zastępczo bez zmian (RZĄD 3).
+- sp: fraza przez formularz portalu (`wspolne/formularz.mjs`, wspólny z etpcz); pozycja SAOS z sygnaturą, rodzajem po polsku i `url_saos`.
+- tk: sygnatura w postaci TK spoza listy repertoriów idzie do IPO/OTK ZU; brak trafienia → `REPERTORIUM_SPOZA_LISTY_TK`.
+- cbosa: ponowienie całego żądania po zerwanym połączeniu (1,5 s, 3 s, w budżecie), także przy zerwaniu w trakcie odczytu treści.
+- Pomiar na żywo (full access, 2026-10-06): wbudowany fetch Node (>= 22.21) używa `HTTPS_PROXY` tylko z `NODE_USE_ENV_PROXY=1` — bez niej wszystkie konektory za proxy firmowym dostawały 403; aplikacja ustawia tę flagę w środowisku serwerów MCP.
+- Odpowiedź, która nie jest JSON (strona weryfikacji Imperva/Cloudflare, HTML przerwy technicznej): wspólny `fetch` opakowuje `json()` i zwraca przyczynę (host, kod HTTP, „ochrona przed botami”) zamiast „Unexpected token '<'”; Biała lista nie ponawia wtedy i podaje link do wyszukiwarki.
+- sp: parser listy wyników rozpoznaje `docId` po końcówce (`_RRRR-MM-DD_NNN`) niezależnie od kontekstu (fraza albo sygnatura), a nazwę sądu bierze z granic wiersza wyniku (pomiar na żywo: „zadośćuczynienie” = 52357 trafień, 10 kart z sądami).
+
+### 3. WERYFIKACJA
+`test_sady.mjs` (sesja i opis weryfikacji, formularz frazy, pozycja SAOS, sygnatura TK), `cbosa-example/test_normalizacja.mjs` (ponowienie), `test_protokol.mjs`, `wspolne/test_siec.mjs`. Na żywo (full access): sp_szukaj „zadośćuczynienie” → 52357 trafień, formularz portalu, karty z sądami; ETPCz 43447/19 FOUND. sn.pl, CBOSA, poznan.so, api.sejm.gov.pl z kontenera nadal blokowane albo zrywane (Imperva/polityka sieci) — pełny pomiar na maszynie użytkownika i w CI; okno weryfikacji sn.pl wymaga Windows/macOS.
+
+
+## AUDYT-2026-10-06i — etpcz: pole numeru skargi z pomiaru na żywo (G40B) (6.198)
+
+### 1. ŹRÓDŁO
+G40B (CI, 93c6c01): `etpcz_szukaj` 43447/19 → OUT_OF_SCOPE. Diagnostyka formularza: `POST /searchetpc.advancedsearchform`, pola `complaintNumber` (numer skargi), `complainant` (skarżący), `phrase`, selecty `type`/`sentenceYear`/`complaintCountry`, ukryte `t:ac`, `t:formdata`.
+
+### 2. ZMIANA
+⛔ Błąd konektora: wzorzec pola numeru (`numer|skarg|…`) nie rozpoznawał `complaintNumber` — zapytanie szło do innego pola. Poprawione (`complaint.?number|number|…`, z wyłączeniem `complainant`); selecty wysyłane z wartością zaznaczoną albo pierwszą.
+
+### 3. WERYFIKACJA
+Test na prawdziwym formularzu z logu G40B (`test_sady.mjs`): pole numeru `complaintNumber`, fraza `phrase`, akcja i pola ukryte. Ponowny pomiar na żywo: G40B na kolejnym commicie.
+
+
+## AUDYT-2026-10-06h — konektor etpcz (ETPCz, baza MS); sądy powszechne: link, podgląd i nazwa sądu w wynikach, wyszukiwanie tylko po sygnaturze albo frazie (6.197)
+
+### 1. ŹRÓDŁO
+Użytkownik: w wynikach sądów powszechnych brak podglądu i linku do źródła (II K 1350/18 → dwie pozycje bez linku); Portal Orzeczeń szuka tylko po sygnaturze albo frazie; ETPCz: `etpcz.ms.gov.pl`.
+
+### 2. ZMIANA
+- Panel wyników (aplikacja): link i podgląd z `url_orzeczenia` (SP, TK) i `url_karty` (SN); data, rodzaj/forma i sąd w metadanych; „Pokaż treść” przez `sp_pobierz`, `sn_pobierz`, `tk_pobierz`, `etpcz_pobierz`; etykiety narzędzi SP/SN/TK/ETPCz.
+- `sp`: nazwa sądu z listy wyników portalu (gdy podana) przy każdej pozycji; `sp_szukaj` bez dat i limitu (portal ich nie obsługuje); federacja: sygnatura SR/SO/SA → `sp_sprawdz_sygnature`.
+- Nowy konektor `etpcz`: `etpcz_szukaj` (numer skargi z kontrolą po id dokumentu albo fraza; formularz wyszukiwarki odczytywany ze strony), `etpcz_pobierz` (treść `/etpccontent/$N/{id}`, kontrola numeru skargi). Rejestracja: paczka, manifest, instalator, aplikacja (federacja, polityka R2A, podgląd), G40B i test 10d.
+- Limit plików skilla (T41, < 200): testy offline sn/sp/tk/etpcz scalone w `mcp-servers/test_sady.mjs` (każda sekcja we własnym bloku, asercje bez zmian) — 198 plików.
+- HIERARCHIA-ZRODEL, DOSTEP-MASZYNOWY-API (shared 3.99.16).
+
+### 3. WERYFIKACJA
+Testy offline etpcz (numer skargi ↔ id, rok 20RR, formularz, wyniki) i przebieg na atrapie (formularz → POST → FOUND → treść → MISMATCH dla innej skargi); sp na atrapie (nazwa sądu w wyniku). Pomiar na żywo: G40B w CI (z diagnostyką formularza przy porażce) — piaskownica bez dostępu do etpcz.ms.gov.pl.
+
+
+## AUDYT-2026-10-06g — sn: strona weryfikacji przeglądarki (HTTP 200 HTML) zamiast „Unexpected token '<'”; SAOS zastępczo (6.196)
+
+### 1. ŹRÓDŁO
+Użytkownik: `sn_sprawdz_sygnature` → ERROR „Unexpected token '<', "<html styl"... is not valid JSON”. sn.pl odpowiedział stroną HTML (ochrona przed botami) z kodem 200; ponowienie z ciasteczkami działało tylko po 403.
+
+### 2. ZMIANA
+- Konektor `sn`: odpowiedź snproxy rozpoznawana (`rozpoznajOdpowiedz`): strona HTML/403 = blokada → wyszukiwarka po ciasteczka i ponowienie; nadal HTML → jawny komunikat (ochrona przed botami / przerwa techniczna). `sn_sprawdz_sygnature` przy blokadzie: SAOS zastępczo (RZĄD 3, SN do 2016) z oznaczeniem i linkiem do wyszukiwarki SN; brak trafienia → ERROR z instrukcją ręcznej weryfikacji karty.
+- Aplikacja (`case-law-verifier`): to samo w `fetchSn` (strona HTML 200 = blokada; po ponowieniu nadal → 403, nie błąd parsowania).
+
+### 3. WERYFIKACJA
+Testy offline sn (6 przypadków odpowiedzi) i przebieg narzędzia na atrapie: ponowienie → FOUND z sn.pl; blokada → SAOS zastępczo; blokada bez trafienia → ERROR z opisem; HTTP 500 bez ponowienia. Testy aplikacji: strona HTML 200 → ponowienie → FOUND; trwała blokada → SN_SEARCH_HTTP_403. Czy ciasteczka sesji wystarczą wobec weryfikacji JS sn.pl u użytkownika — niezmierzone (sn.pl niedostępny z piaskownicy i runnerów).
+
+
+## AUDYT-2026-10-06f — błędy sieci konektorów MCP: przyczyna zamiast „fetch failed”, ponowienia, certyfikaty systemu (6.195)
+
+### 1. ŹRÓDŁO
+Użytkownik: `cbosa_szukaj` → ERROR „fetch failed” (bez przyczyny).
+
+### 2. ZMIANA
+- `wspolne/budzet.mjs` (wszystkie serwery): komunikat z kodem i hostem (DNS, TLS, odrzucone, zerwane, limit czasu); ponowienie do 2 razy — błąd przed wysłaniem zawsze, zerwanie po wysłaniu tylko GET/HEAD albo żądanie `lexPowtarzalne` (POST wyszukiwarki CBOSA); w budżecie wywołania.
+- Certyfikaty z magazynu systemu obok wbudowanych (`tls.setDefaultCACertificates`, jak `--use-system-ca`): antywirus/zapora przechwytujące HTTPS na Windows nie kończą się „fetch failed”.
+- Test `wspolne/test_siec.mjs` (lokalny serwer zrywający połączenia).
+
+### 3. WERYFIKACJA
+Test sieci OK (GET po 2 zerwaniach, POST bez ponowienia, POST oznaczony ponowiony, ECONNREFUSED, opisy TLS/DNS); `fetch` respektuje dołożony urząd (pomiar: DEPTH_ZERO_SELF_SIGNED_CERT → ok). Przyczyna u użytkownika nieznana do odczytu nowego komunikatu (piaskownica: CBOSA za blokadą 403).
+
+
+## AUDYT-2026-10-06e — konektor tk wyłącznie ze źródeł urzędowych (IPO, OTK ZU), bez SAOS (6.194)
+
+### 1. ŹRÓDŁO
+Użytkownik: `tk_sprawdz_sygnature` dla P 21/19 zwrócił OUT_OF_SCOPE ze ścieżki SAOS. Zasada: w SAOS szuka tylko SAOS; orzeczenia TK są w `otkzu.trybunal.gov.pl` i `ipo.trybunal.gov.pl` (wyszukiwarka IPO bywa niesprawna).
+
+### 2. ZMIANA
+- `tk_sprawdz_sygnature`: (1) karta sprawy IPO GET `view/sprawa.xhtml?pokaz=dokumenty&sygnatura=K+28%2F05` z kontrolą sygnatury i listą dokumentów (`dokument=`); (2) wyszukiwarka OTK ZU (`/Wyszukiwanie`, pole Sygnatura) → pozycje `/{rok}/{A|B}/{poz}`; (3) formularz JSF IPO. Ścieżka SAOS usunięta. Brak trafienia → OUT_OF_SCOPE z linkami urzędowymi; awaria wszystkich → ERROR.
+- Aplikacja: sygnatura TK w `saos_search` przekierowana do `tk_sprawdz_sygnature` (SAOS nie pokrywa TK).
+- HIERARCHIA-ZRODEL, DOSTEP-MASZYNOWY-API (shared 3.99.15), manifest, test 10c, G40B.
+
+### 3. WERYFIKACJA
+Testy offline tk (karta IPO, dokumenty, formularz i wyniki OTK ZU): OK; test wykrył błąd (zakładka „pokaz=dokumenty” liczona jako dokument) — poprawiony. Wzorce adresów IPO/OTK ZU z publicznych odnośników; niezmierzone na żywo (hosty TK zablokowane w piaskownicy).
+
+
+## AUDYT-2026-10-06d — konektor sn: wszystkie pola wyszukiwarki SN; sp_szukaj w Portalu Orzeczeń, SAOS zastępczo (6.193)
+
+### 1. ŹRÓDŁO
+Użytkownik: wyszukiwanie SN tylko po sygnaturze (fraza kończyła się błędem źródła — trafiała do sn_sprawdz_sygnature); `sp_szukaj` zwracał „Unexpected token '<'” (SAOS oddał stronę HTML). Zasada użytkownika: SAOS zastępczy, korzystamy ze źródeł urzędowych. Kod widżetu sn.pl dostarczony przez użytkownika.
+
+### 2. ZMIANA
+- `sn_szukaj`: pola formularza sn.pl (q+tresc, sygnatura, forma_orzeczenia, data_wydania_od/do, „w dniu”, izba, skład, sędziowie), kontrola trafień wobec sygnatury, formy i dat; karty orzeczeń. W aplikacji `search_case_law source=SN` z tymi polami; federacja: sygnatura → `sn_sprawdz_sygnature`, reszta → `sn_szukaj`.
+- `sp_szukaj`: najpierw Portal Orzeczeń (fraza w polu 1 kontekstu Tapestry, kontrola odczytem treści), SAOS wyłącznie zastępczo; HTML zamiast JSON opisany wprost.
+- DOSTEP-MASZYNOWY-API (shared 3.99.14): parametry snproxy.
+
+### 3. WERYFIKACJA
+Testy offline sn/sp i testy aplikacji: OK. Pozycja frazy w kontekście Tapestry niezmierzona na żywo (piaskownica i runnery bez dostępu) — kontrolowana odczytem treści trafień; przy niezgodności SAOS zastępczo z adnotacją.
+
+## AUDYT-2026-10-06c — TRYB STRUKTURA: konektory MCP sp (sądy powszechne) i tk (Trybunał Konstytucyjny) (6.192)
+
+### 1. ŹRÓDŁO
+Zlecenie: konektory dla sądów powszechnych i TK; przy stałych linkach źródłem jest samo orzeczenie, bez możliwości budowy konektora — wyszukiwanie proste.
+
+### 2. USTALENIA (pomiary z DOSTEP-MASZYNOWY-API, piaskownica bez dostępu do portali)
+- Portal Orzeczeń SP: GET po sygnaturze bez sesji (kontekst Tapestry), stałe linki `/content/$N/{id}` i `/details/$N/{id}`; sygnatura nieunikalna krajowo — portal sądu rozstrzyga; pod łańcuchem UA Chrome 502 → UA neutralny.
+- IPO TK: JSF/PrimeFaces z ViewState, tylko POST; `Sprawa?sygnatura=` nie jest kluczem. Formularz `Szukaj?cid=1` da się jednak wysłać bez przeglądarki (sesja + ViewState → POST) — korekta oceny F-184 po uwadze użytkownika; nazwy pól odczytywane z HTML.
+
+### 3. ZMIANA
+- `sp-example`: `sp_sprawdz_sygnature` (agregat albo portal sądu `sad=miasto.so`; FOUND/AMBIGUOUS po kodzie sądu z id dokumentu; link do orzeczenia), `sp_pobierz` (treść po stałym linku/id), `sp_szukaj` (fraza: SAOS → link urzędowy `source.judgmentUrl`); awaria portalu → SAOS zastępczo (RZĄD 3).
+- `tk-example`: `tk_sprawdz_sygnature` (najpierw formularz IPO; zapasowo SAOS do 2015 z linkiem urzędowym; poza oknem OUT_OF_SCOPE z zapytaniem `site:ipo.trybunal.gov.pl`), `tk_pobierz` (dokument IPO/OTK ZU z kontrolą sygnatury, MISMATCH gdy brak).
+- Rejestracja: lex-mcp.js, instalator, manifest MCPB, test_poprawnosci (przypadek SP na żywo), dist/lex-mcp.mjs; HIERARCHIA-ZRODEL (shared 3.99.13).
+
+### 4. WERYFIKACJA
+Testy offline `sp-example/test_normalizacja.mjs`, `tk-example/test_normalizacja.mjs` (w tym formularz JSF IPO): OK. Portale niedostępne z piaskownicy — przypadki SP i TK na żywo w `test_poprawnosci.mjs` (10b, 10c).
+
+## AUDYT-2026-10-06b — konektor sn: żądania jak widżet wyszukiwarki, ponowienie po 403 (6.191)
+
+### 1. ŹRÓDŁO
+Sonda CI G22 (2026-10-06 08:21 i 08:32): sn.pl odpowiada `HTTP 403 text/html` na `snproxy searchOrzeczenia` z GitHub Actions; 07:47 ten sam kod przechodził.
+
+### 2. ZMIANA
+`sn-mcp-server.js` (i weryfikator w aplikacji): nagłówki jak widżet (Referer wyszukiwarki, `X-Requested-With`, Accept JSON, Accept-Language); po 403 jednorazowe otwarcie wyszukiwarki po ciasteczka sesji i ponowienie. Błąd 403 opisany jako ochrona przed botami sn.pl. dist/lex-mcp.mjs przebudowany.
+
+## AUDYT-2026-10-06 — TRYB STRUKTURA: orzeczenia SN — karta sprawy, właściwa baza wg sygnatury, SAOS RZĄD 3, konektor MCP sn (6.190)
+
+### 1. ŹRÓDŁO
+Zlecenie użytkownika z rozmową (wyszukanie II CSKP 89/26): model szukał sygnatury SN w CBOSA, sprawdzał stary katalog `/sites/orzecznictwo/Orzeczenia3/*.pdf` (nieczynny) i uznał brak publikacji; link `blob:https://www.sn.pl/…` od użytkownika odrzucił bez drogi dalej.
+
+### 2. USTALENIA
+- Korpus wskazywał nieczynne wejścia SN (`sn.pl/orzecznictwo/SitePages/…`) w 9 plikach; brak serwera MCP dla SN — działająca mechanika (snproxy → karta `?orzeczenie=ID`) była tylko w aplikacji.
+- SAOS figurował jako RZĄD 2A (z notą o „dwóch skalach”); użytkownik: SAOS to agregator akademicki, ranga najniższa.
+
+### 3. ZMIANA
+- HIERARCHIA-ZRODEL: wyjątek SN — źródłem jest karta sprawy; SAOS = RZĄD 3, zastępczo tylko przy awarii bazy urzędowej albo braku trwałego linku; baza wg repertorium sygnatury (II CSKP → nigdy CBOSA).
+- DOSTEP-MASZYNOWY-API, SYGNATURY (zastępuje notę F-185), KONEKTORY-REKOMENDOWANE, ORZECZENIA-OUTPUT-SCHEMA, orzeczenia-sadowe 2.24, HARD-GATES-ORZECZNICTWO (router 3.67), PORTALE-ORZECZNICZE-API: ujednolicone.
+- Nieczynne linki SN zastąpione wyszukiwarką `https://www.sn.pl/pl/wyszukiwarka-orzeczen` (analizator-przepisow 2.12, pisma-procesowe 5.37, przesluchanie 3.32, dr-10 3.51, sonda check_domeny_allowlist, przykłady narzędzi).
+- mcp-servers: nowy konektor `sn` (`sn_sprawdz_sygnature`, `sn_pobierz`) — karta jako źródło, sygnatura innego sądu → wskazanie właściwej bazy, blob:/stary PDF rozpoznane; testy offline `sn-example/test_normalizacja.mjs`, przypadek na żywo w `test_poprawnosci.mjs`; dist/lex-mcp.mjs przebudowany.
+
+### 4. WERYFIKACJA
+Testy offline konektora: OK. Sieć sn.pl z piaskownicy zablokowana — przypadek na żywo dopiero w CI.
+
+## AUDYT-2026-10-05p — TRYB STRUKTURA: dwie dziedziny DR w jednej sprawie (6.189)
+
+### 1. ŹRÓDŁO
+Zlecenie: sprawdzić wywoływanie dwóch DR, gdy sprawa tego wymaga, i właściwych skilli z routera. Próba 10 spraw dwudziedzinowych (praca+karne, wypadek drogowy, spadek+podatek, RODO w pracy, VAT+KKS, rozwód z alimentami i in.) na logice doboru z AUDYT-2026-10-05m.
+
+### 2. USTALENIA
+- „Pracodawca … podrobił mój podpis”: DR-03 bez trafienia (fraza „podrobienie podpisu” ma rdzeń „podrobien”, który nie łapie „podrobił”); sprawa karna nierozpoznana, bez kwalifikatora.
+- „Pijany kierowca … co grozi mu karnie”: sprawa karna nierozpoznana (detektor bez „karnie”, „pijany kierowca”, „pobity”, „ukradł”) — bez kwalifikatora (preferencja: Karne: +kwalifikator).
+- Moduł aktu: rozwód/alimenty → moduły KPC/adopcji zamiast mod-KRO-rodzinne; wypadek → brak modułu OC i przestępstw drogowych (wiersze map bez słów zakresu).
+
+### 3. ZMIANA
+- prawo-polskie-v2 6.44: frazy DR-03 i DR-04 (wyżej).
+- dr-02 3.64, dr-03 3.56: słowa zakresu w wierszach MAPA-AKTOW (bez numerów aktów).
+- Aplikacja: detektor sprawy karnej — „karnie”, kradzież/ukradł, pobicie/pobity, oszustwo, podrobienie, sfałszowanie, fałszerstwo, pijany/nietrzeźwy kierowca, groźba karalna (przymiotnik „karny” celowo pominięty: „adwokat z urzędu w sprawie karnej” zostaje w DR-12).
+- Testy: tests/domain-routing-multi.test.ts; routing-500 i zestaw świeży bez regresji (857/857).
+
+## AUDYT-2026-10-05o — TRYB STRUKTURA: widgety, wątki 1–5 wiadomości, etapy spraw w czacie (F-232–F-236, 6.188)
+
+### 1. ŹRÓDŁO
+Zlecenie użytkownika: sprawdzić wyświetlanie wszystkich widgetów i wywołania mechaniczne (bez pomijania istotnych elementów), 1000 testów na symulacji rozmów do 5 wiadomości użytkownika w wątku; zgłoszenia: CONTRACT_STATE_REQUIRED przy wysłaniu pliku (ChatGPT, Gemini, tryb mechaniczny), brak edycji tekstu w ręcznym OCR, kotwice przepisów w tekście czatu, to samo sprawdzenie dla analizy dowodów, pism procesowych i analizy sądowej (załączniki, wzory i reguły kancelarii).
+
+### 2. USTALENIA
+- F-232 (BŁĄD): widgety `analizator-dowodow-v3/assets/dashboard.html` i `chronologia-sprawy-v1/assets/widget-graf-przyczynowy.html` wstawiały dane do HTML bez escapowania (wykonanie skryptu z danych sprawy); dashboard, graf i oś czasu padały na brakujących polach (null), zakładka roszczeń w dashboardzie startowała pusta; oś czasu nie pokazywała `dedukacja`, `strona_dok`, autora sprzeczności; raport klienta nie pokazywał `delta.bez_zmian`.
+- F-233 (BŁĄD): kwalifikator karnomaterialny i wskazówka dziedziny (DR) liczone tylko z ostatniej wiadomości użytkownika — w dalszej turze („a jaki termin?”) sprawa karna traciła PROFIL PEŁNY i `mod-KK-kwalifikator-karnomaterialny`, a sprawa bez nazwy dziedziny w nowej wiadomości traciła wskazówkę DR (symulacja: 320 tur na 590).
+- F-234 (BŁĄD): workflow umowy i pisma procesowego wymagały stanu sprawy, którego UI nie zakładało (CONTRACT_STATE_REQUIRED, PROCESS_PLEADING_STATE_REQUIRED); plik .docx pozwu/apelacji generowany wprost blokowała bramka G39H (PROCESS_STATE_CONTEXT_MISSING) także po przejściu pipeline'u.
+- F-235 (BŁĄD): zakończona analiza dowodów zwracała 500 (ORDERED_WORKFLOW_ALREADY_COMPLETE bez mapowania); zakończone analiza sądowa, umowa i pismo FINAL nie miały w UI drogi do nowego etapu.
+- F-236 (LUKA): domyślny wzór kancelarii dołączany tylko przy czasowniku redakcji w bieżącej wiadomości (etap pipeline'u „kontynuuj” bez wzoru); know-how kancelarii przy pisaniu pisma tylko po ręcznym zaznaczeniu.
+
+### 3. ZMIANA
+- Widgety: escapowanie danych, wartości domyślne pól, obsługa zdarzeń bez `onclick` z danych, brakujące pola widoczne. Wersje: analizator-dowodow-v3, chronologia-sprawy-v1, raport-klienta-v1.
+- Runtime: sprawa karna i dziedzina z całego wątku użytkownika dla tury dalszej (`threadUserText`); `sendPrompt` widgetu tylko po geście użytkownika.
+- Pismo procesowe: plik renderowany wyłącznie z pipeline'u sprawy (wiązanie render-only, inaczej 409 PROCESS_PLEADING_PIPELINE_REQUIRED i przejście do pipeline'u w czacie); UI wstrzymuje wiadomość, uruchamia pipeline (z potwierdzaniem etapów albo automatycznie) i wysyła ją ponownie; to samo dla trybu umowy; „Rozpocznij nowy etap” dla zakończonych workflow; ORDERED_WORKFLOW_* jako 409 z nazwą workflow.
+- Pisma: wzór domyślny także na etapach pipeline'u (przedmiot z wątku); know-how kancelarii dołączane przy redakcji dokumentu, gdy przestrzeń kancelarii istnieje. Załączniki sprawy bez zmian — trafiają do kontekstu każdego trybu.
+- Czat: przepis zweryfikowany (VER) w tekście jest linkiem do strony artykułu w źródle; znaczniki VER za nagłówkiem tabeli nie tworzą pustej kolumny. Ręczny OCR: „Edytuj tekst” strony (ponowne wykrycie danych osobowych).
+
+### 4. WERYFIKACJA
+Symulacja 1000 wątków (2999 tur, 1–5 wiadomości) przez SafeSessionExecutor: R-1…R-5, kwalifikator i PROFIL PEŁNY w sprawie karnej, wskazówka DR, skill wykonawczy wg routera, show_widget, sekcje KOLEJNA-TURA — 0 uchybień. Widgety w Chromium: 50 wariantów danych, 0 błędów JS, 0 wykonań XSS. Runtime 2040/2040 (Node 24), lex-web 172/172.
+
+## AUDYT-2026-10-05n — TRYB STRUKTURA: paczki skilli bez plików pluginu (F-230, 6.187)
+
+### 1. ŹRÓDŁO
+Zgłoszenie użytkownika: wgranie `audyt-systemu-v4` do claude.ai odrzucone — „Umiejętność nie może zawierać manifestu wtyczki (audyt-systemu-v4/.claude-plugin/plugin.json). Usuń go lub prześlij tę zawartość jako wtyczkę.” Polecenie: naprawić i wydać wszystkie 32 skille zgodnie z ZASADĄ 7.
+
+### 2. USTALENIA
+- F-230 (BŁĄD, od AUDYT-2026-09-27e): manifest pluginu dodany dla instalacji z marketplace (`.claude-plugin/plugin.json` w 32/32 skillach, `.mcp.json` w audyt-systemu-v4) trafiał też do paczek ZIP skilli. Te same paczki służą do wgrywania skilli w claude.ai, który odrzuca skill z manifestem pluginu. Dotyczy wszystkich 32 paczek, nie tylko audytu.
+- Dwa kanały mają sprzeczne wymagania: marketplace (katalog repozytorium) potrzebuje manifestu (T38), wgrywany skill nie może go mieć.
+- `CHECKSUMS.sha256` wymieniał pliki pluginu, choć T21 pomija pliki ukryte — paczka bez manifestu miałaby martwy wpis.
+- F-231 (BŁĄD WŁASNY, AUDYT-2026-10-05l/m): sumy `shared` i `audyt-systemu-v4` przeliczone po uruchomieniu suite'u objęły lokalne artefakty `__pycache__/*.pyc` (1 + 4), których nie ma w repozytorium (`.gitignore`); te same pliki trafiły do paczek ZIP. Na `main` workflow „Repack core development ZIPs” padł po scaleniu PR #24 (martwe wpisy sum). Lokalny suite tego nie wykrył, bo artefakty istniały na dysku.
+
+### 3. ZMIANA
+- Paczka skilla = wszystkie pliki skilla bez plików kanału pluginów w korzeniu (`.claude-plugin/`, `.mcp.json`); w repozytorium zostają dla marketplace.
+- `scripts/repack_development_archives.py`, `scripts/verify_development_archives.py`, workflow `repack-core-development-zips.yml`, T34 (`check_archiwa_repo.py`), `dostarcz_skill.sh`: wykluczenie i liczenie plików bez nich; T34 i weryfikator zgłaszają plik pluginu w paczce.
+- `CHECKSUMS.sha256` 32/32: usunięte wpisy `./.claude-plugin/plugin.json` (32) i `./.mcp.json` (1); pozostałe sumy bez zmian. Wersje 31 skilli bez podbicia (treść bez zmian; zmiana wyłącznie w manifeście sum).
+- ZASADA 7: akapit o plikach kanału pluginów.
+- F-231: wpisy `__pycache__` usunięte z sum `shared` i `audyt-systemu-v4`; `repack_development_archives.py` pomija `__pycache__`, weryfikator paczek zgłasza artefakt w ZIP-ie. Sumy przeliczać wyłącznie na drzewie bez artefaktów.
+
+### 4. WYDANIE (ZASADA 7)
+32 osobne paczki z `dostarcz_skill.sh`: dla każdej liczba plików oryginał (bez plików pluginu) = kopia = ZIP, rozpakowanie do świeżej kopii i `diff -r` z drzewem = pusty, brak `.claude-plugin` i `.mcp.json` w żadnej paczce.
+
+## AUDYT-2026-10-05m — TRYB STRUKTURA: dobór DR na 500 pytaniach i na zestawie świeżym (6.186)
+
+### 1. ŹRÓDŁO
+Zlecenie: test doboru DR na 500 przykładach — sprawy, w których aplikacja musi sama dobrać DR (413, każdy z DR-01–DR-16), zlecenia skilla wykonawczego wymagające też DR (67) i pytania bez DR (20). Po strojeniu: 113 nowych pytań napisanych po zmianach (zestaw świeży, miara uogólnienia).
+
+### 2. USTALENIA
+- Wynik przed zmianą: 383/500 (76,6%); pytania nieprawne z DR: 8/20.
+- BŁĄD (aplikacja): frazy routingu traciły słowa z listy pomijanych — „prawo właściwe” było puste, „sąd pracy” = każda „praca”.
+- BŁĄD (aplikacja): zapasowe dopasowanie po mapach aktów wskazywało dziedzinę z jednego słowa albo z dwóch wariantów jednego słowa („pozwolenie” → Prawo farmaceutyczne); liczby lat trafiały w numery aktów UE („mundial w 2022” → DR-10).
+- BŁĄD (aplikacja): ogólne słowa ważyły tyle co specyficzne („odszkodowanie” = „mobbing”); sprawa karna zawsze przed dziedziną własną („mandat posła po skazaniu” → DR-03).
+- BŁĄD (korpus, AUDYT-2026-10-05l): zbyt ogólne „Hasła spraw” w mod-RODO-DSAR („administrator nie odpowiada”) — fałszywe trafienia; poprawione.
+- BŁĄD (macierz): „skarga do WSA na decyzję Prezesa UODO” → schemat SPK pisma prostego; „odwołanie do KIO” bez skilla wykonawczego.
+- Luki słownictwa routingu błyskawicznego w DR-01, 05, 07, 08, 09, 10, 12, 13, 14, 15, 16.
+
+### 3. ZMIANA
+- Aplikacja: słowa fraz bez listy pomijanych; dwa różne słowa pytania w zapasowym dopasowaniu; bez lat; słowo z map aktów czterech i więcej dziedzin waży pół; sprawa karna na drugim miejscu, gdy inna dziedzina ma frazę dwuwyrazową; pytanie o ocenę („oceń szanse skargi do WSA”) nie trafia do pisma.
+- prawo-polskie-v2 6.43, prawny-router-v3 3.66, shared 3.99.11 (ACTIVATION-MATRIX), DR-11 3.23.
+- Test: tests/routing-500.test.ts (fixtures routing-domains-500.json i routing-domains-holdout.json); przypadki „znany_blad” jawnie oznaczone, każdy inny musi przejść.
+
+### 4. WYNIK
+- Zestaw 500: 486/500 (97,2%); pytania nieprawne 20/20 bez DR. Zestaw strojony — wynik dopasowania, nie uogólnienia.
+- Zestaw świeży 113 (bez strojenia słownictwa; jedna poprawka mechaniki znaleziona na nim): 80/113 trafnych (71%), 19 bez podpowiedzi DR (dziedzinę wybiera model), 14 ze złą dziedziną (12%), pytania nieprawne 12/12 bez DR.
+- Wniosek: routing słownikowy ma granicę ok. 70% na nowych sformułowaniach; podpowiedź DR pozostaje wskazówką, decyzję podejmuje model.
+
+## AUDYT-2026-10-05l — TRYB STRUKTURA: przekazywanie spraw do dziedziny (DR), modułu aktu i skilla wykonawczego (6.185)
+
+### 1. ŹRÓDŁO
+Zlecenie: zbadać routing do właściwego modułu DR i skilla wykonawczego, osobno sprawy RODO (DR-11), dla każdego DR i każdego skilla wykonawczego. Audyt dynamiczny: 144 pytania w języku klienta (każdy z 16 DR, z oczekiwanym modułem) i 56 pytań dla 12 skilli wykonawczych; wynik przed zmianą: 40/142 DR i 6/54 skilli wykonawczych źle.
+
+### 2. USTALENIA
+- BŁĄD (routing błyskawiczny prawo-polskie-v2): brak słów, którymi klienci opisują sprawy (RODO: monitoring wizyjny, IOD, rejestr czynności, powierzenie, wizerunek, spam, cookies; karne: pobicie, kradzież, jazda po alkoholu; praca: mobbing, L4, nadgodziny; rodzinne: alimenty, rozwód, zachowek). Bez trafienia aplikacja zgadywała dziedzinę z map aktów („imprezie” → imprezy masowe, „firmie” → VAT).
+- BŁĄD (aplikacja): dopasowanie słów bez fleksji („danych osobowych” nie pasowało do „dane osobowe”; „powierzenia” pasowało do „powiat”); numery norm („ISO 27001”) wycinane; zapasowa druga dziedzina z jednego wspólnego słowa.
+- BŁĄD (aplikacja, Karne: +kwalifikator): sprawa karna opisana potocznie (pobicie, kradzież, jazda po alkoholu, mandat, stalking, śledztwo) nie była rozpoznawana jako karna — bez kwalifikatora i profilu PEŁNY.
+- BŁĄD (moduły DR): kolumna „Akt / zakres” map aktów nazywa akty, nie sprawy; moduł właściwy dla sprawy nie był wskazywany (np. „nie usuwa moich danych” → nie DSAR).
+- BŁĄD (router KROK 2): „odwołanie od wypowiedzenia / od decyzji ZUS” bez skilla wykonawczego; „policz termin na apelację” → pisma-procesowe; „na umowie zlecenie” → analizator-umow; „SMS-y” w opowieści o stalkingu → analizator-dowodow; „moje dane osobowe” traktowane jak „moje pismo” (sprawdzenie własnego pisma).
+
+### 3. ZMIANA
+- prawo-polskie-v2 6.42: routing błyskawiczny rozszerzony dla DR-01–DR-16.
+- prawny-router-v3 3.65: frazy [3] i [6]; reguły „na umowie …” → [10] i maile/SMS/nagrania tylko przy pytaniu o dowód.
+- Linia „**Hasła spraw:**” w nagłówkach modułów (aplikacja dobiera po niej moduł; resolver mechaniczny MAPA-AKTOW jej nie czyta, więc nie wymusza wczytania): DR-01 3.16, DR-02 3.63, DR-03 3.55, DR-05 3.32, DR-06 3.96, DR-07 3.14, DR-08 3.16, DR-11 3.22. Treść prawna bez zmian.
+- Aplikacja: rdzenie bez końcówek fleksyjnych, waga fraz wielowyrazowych, numery norm, sprawa karna → DR-03 na pierwszym miejscu, potoczne sygnały spraw karnych; stały test regresji (tests/routing-corpus.test.ts, 202 przypadki).
+- Wynik po zmianie: 144/144 DR, 56/56 skilli wykonawczych.
+
+## AUDYT-2026-10-05k — TRYB STRUKTURA: ścieżki przekazywania spraw i wydawanie modułów (6.184)
+
+### 1. ŹRÓDŁO
+Zlecenie: zbadać ścieżki przekazywania spraw i czy skille i moduły są prawidłowo wydawane. Audyt statyczny (routing [1]–[11], macierz aktywacji, kombinacje, kontrakty i mapy modułów 12 skilli wykonawczych) i dynamiczny (15 przebiegów aplikacji, w tym przekazania „Następny etap pipeline'u”).
+
+### 2. USTALENIA
+- Routing, macierz i kombinacje: wszystkie wskazane skille istnieją; przekazania wczytują właściwy skill wykonawczy z modułami; brak nieudanych odczytów.
+- BŁĄD (aplikacja): mapa modułów rozpoznawała ścieżki innych skilli tylko z wersją w nazwie (…-v3/), więc moduł skilla dziedzinowego (dr-02-…/modules/mod-ustawa-kredyt-konsumencki-SKD.md), który pisma-proste (schemat SPM) i pisma-procesowe (pozew SKD) każą wczytać NAJPIERW, nie był wydawany.
+- BŁĄD (routing): „oceń szanse”, „szanse wygrania”, „przeanalizuj akta” nie prowadziły do analiza-sadowa-v6 (odpowiedź bez skilla wykonawczego).
+
+### 3. ZMIANA
+- Aplikacja: mapa modułów rozpoznaje ścieżki dr-NN-…/modules|references/; test regresji.
+- pisma-procesowe-v3 5.36: warunek „gdy sankcja kredytu darmowego” przy odwołaniu do modułu SKD (bez niego moduł wczytywałby się przy każdym pozwie o zapłatę).
+- shared 3.99.10 (ACTIVATION-MATRIX) i router 3.64 (KROK 2 [2]): nowe frazy kategorii [2].
+
+## AUDYT-2026-10-05j — TRYB STRUKTURA: etapy późniejszych tur w przesłuchaniu świadków i analizie sądowej (6.183)
+
+### 1. ŹRÓDŁO
+Etap mechanizacji E5. Oba skille pracują wieloturowo z obowiązkową pauzą: przesłuchanie — CHECKPOINT-W2 przed W3; analiza sądowa — każde przejście i raport końcowy to osobna wiadomość. Sekcje etapów po pauzie trafiały do modelu już w pierwszej turze.
+
+### 2. ZMIANA
+- przesluchanie-swiadkow-v2-min90 3.31: `lex:wczytaj-gdy: KOLEJNA-TURA` przed SELF-CHECK-PRZED-W3 oraz ETAP W3, W4, W5, W6. Pierwsza tura: 84 908 → 64 758 znaków (−24%).
+- analiza-sadowa-v6 6.15: ten sam znacznik przed Przejściem III, Przejściem IV, FORMAT RAPORTU KOŃCOWEGO i SEKWENCJA END-TO-END. Pierwsza tura: 38 322 → 24 499 znaków (−36%).
+- Od drugiej tury wątku sekcje wracają w całości (mechanizm jak w pisma-procesowe-v3). Treść reguł bez zmian.
+
+## AUDYT-2026-10-05i — TRYB STRUKTURA: rejestr kroków, profil i kanon źródeł wykonywane przez aplikację (6.182)
+
+### 1. ŹRÓDŁO
+Etapy mechanizacji E2/E3. Pomiar promptu dla pytania „różnice 233, 234 i 238 KK” (profil PEŁNY): 259 923 znaków; HIERARCHIA-ZRODEL 32,7 tys., MOD-STEP-TRACKER 11,2 tys., PROFIL-LEKKI 9,6 tys. Rejestr kroków, profil ścieżki, ślad KROK 3A i odczyt ELI z kolejnością E-1…E-5 wykonuje aplikacja.
+
+### 2. ZMIANA
+- shared 3.99.9: HIERARCHIA-ZRODEL — KANON KOLEJNOŚCI i REALIA DOSTĘPNOŚCI RZĘDU 1 (WERYFIKACJA-ELI; nagłówek REALIA scalony w jedną linię); MOD-STEP-TRACKER — FAZA 0 i FAZA 1 (REJESTR-KROKOW). FAZA 2–3 (raport pominięć, raport przed .docx) zostają u modelu.
+- prawny-router-v3 3.63: PROFIL-LEKKI — „PO CO ISTNIEJE” (HISTORIA), „DEKLARACJA PROFILU”, „KIEDY PROFIL LEKKI JEST ZAKAZANY” (PROFIL).
+- Aplikacja: czwarty zakaz profilu LEKKIEGO (błąd odczytu zasobu rdzenia) — zasób niewczytany jest nazwany modelowi przed odpowiedzią i w odpowiedzi (⛔ TRYB ZDEGRADOWANY — nie wczytano: …).
+- Wynik pomiaru: 245 841 znaków (−14 082, −5,4%).
+- Nie oznaczono: wyzwalaczy CN/WYJ/REM (sekcje zawierają reguły kolejności bramek i zawężenia ≥6 jednostek), ZNACZNIK OBOWIĄZKOWY (📚 dla RZĘDU 2B/3 stawia model).
+
+## AUDYT-2026-10-05h — TRYB STRUKTURA: widgety zasilane danymi w pozostałych skillach (6.181)
+
+### 1. ŹRÓDŁO
+Etap mechanizacji 7b (dokończenie). Model przepisywał cały kod widgetu, żeby wpisać dane: dashboard dowodów 99 KB, raport sytuacyjny, raport klienta i TRYB B analizy sądowej od zera.
+
+### 2. ZMIANA
+- analizator-dowodow-v3 5.16.21: `dashboard.html` — dane w jednym obiekcie `LEX_DATA` (literał po `lex:dane`), usunięte przykładowe dane sprawy (99 → 69 KB), schemat pól w komentarzu. Błąd: zakładki Osoby, Nazewnictwo, Kwestie sporne, Lapsusy nie były renderowane przy starcie — naprawione. Kreator przez `show_widget(path)`.
+- raport-sytuacyjny-v2 2.12: nowy `widget-raport-sytuacyjny.html` (7 zakładek, oba formaty ryzyk i sprzeczności).
+- raport-klienta-v1 1.7: nowy `widget-raport-klienta.html` (IND/BIZ × 4 tryby, druk do PDF); schemat uzupełniony o pola opisane w SKILL.md, których brakowało (`co_dalej`, `potwierdzenie`, `najblizsze_zdarzenie`).
+- analiza-sadowa-v6 6.14: TRYB B — `widget-analiza.html` (10 zakładek, renderowanie ogólne); W6 — szablon raportu sytuacyjnego.
+- audyt-systemu-v4: menu przez `show_widget(path=widgets/WIDGET-MENU.md)` zamiast przepisywania JSX.
+- Wszystkie szablony sprawdzone w Chromium (pusty i pełny zestaw danych, zakładki, escapowanie danych).
+- Aplikacja: wstawianie nagłówka ramki dopasowywało `<header>` jako `<head>` — poprawione (dopasowanie pełnej nazwy znacznika).
+
+## AUDYT-2026-10-05g — TRYB STRUKTURA: widgety analizatora przepisów z szablonów, MOD-WIDGET-IO poza turą (6.180)
+
+### 1. ŹRÓDŁO
+Etap mechanizacji 7b. Tura analizy przepisu wczytywała `shared/MOD-WIDGET-IO.md` (ok. 10 tys. znaków) przez kontrakt skilla (wzmianka w bloku sekwencji, krok 13), a model pisał od zera dwa widgety (wybór przepisu, wyniki z 7 zakładkami).
+
+### 2. ZMIANA (analizator-przepisow-v2 2.11)
+- `assets/widget-wybor-przepisu.html` — formularz Kroku 0.3 bez danych sprawy (polecenie przez sendPrompt, bez sendPrompt — tekst do skopiowania).
+- `assets/widget-wyniki.html` — Moduł 8 zasilany danymi (literał po komentarzu `lex:dane`): 7 zakładek, tryb krokowy, filtry tierów, alert linii niejednolitej, świeża nowelizacja ≤6 mies., linki tylko http(s). Oba sprawdzone w Chromium w ramce `sandbox=allow-scripts`.
+- SKILL.md: Krok 0.3 i nowe podsekcje „Moduł 8 — wykonanie widgetu” (szablon ze schematem DANE; wariant z kodem i MOD-WIDGET-IO oznaczony WIDGET-DANE). Krok 13 sekwencji odsyła do podsekcji.
+- Aplikacja liczy kontrakt skilla wykonawczego z tekstu po kompakcji — zasób wymieniony tylko w sekcji wykonywanej przez aplikację nie jest wczytywany.
+
+## AUDYT-2026-10-05f — TRYB STRUKTURA: etap ZAMOWIENIA-PUBLICZNE, orzeczenia-sadowe-v2 2.23 (6.179)
+
+### 1. ŹRÓDŁO
+Etap mechanizacji 5 (skille wykonawcze etapami). Faza 1-K (5,1 tys. znaków) wchodziła do każdej tury orzecznictwa, choć sama ogranicza się do spraw zamówień publicznych.
+
+### 2. ZMIANA
+- Nowy etap `ZAMOWIENIA-PUBLICZNE` znacznika `lex:wczytaj-gdy`: aplikacja rozpoznaje sprawę z treści wątku (zamówienia publiczne, KIO, Krajowa Izba Odwoławcza, Pzp, przetarg, SWZ, rażąco niska cena, odrzucenie oferty, wykluczenie wykonawcy, zamawiający). Fałszywie dodatnie rozpoznanie tylko dołącza sekcję; przy braku rozpoznania model dostaje nagłówek z informacją, że może przeczytać sekcję z pliku.
+- orzeczenia-sadowe-v2 2.23: znacznik nad Fazą 1-K.
+
+### 3. NIEOZNACZONE ŚWIADOMIE
+`analizator-umow-v1` „GENEROWANIE DOKUMENTÓW”: tabela zawiera też narzędzie diagnostyczne zwykłej analizy (spójność odesłań) — sekcja nie jest wyłącznie etapem generowania.
+
+## AUDYT-2026-10-05e — TRYB STRUKTURA: widget orzeczeń zasilany danymi, komponent WIDGET-DANE (6.178)
+
+### 1. ŹRÓDŁO
+Etap mechanizacji 7. `orzeczenia-sadowe-v2` kazał wkleić kod z `references/widget.md` (ok. 20 tys. znaków z polami `<!-- DANE -->`) dwukrotnie na wyszukiwanie, z ręcznie wbudowanym paskiem MOD-WIDGET-IO — ok. 12 tys. tokenów wyjściowych na sprawę.
+
+### 2. ZMIANA (orzeczenia-sadowe-v2 2.22)
+- `assets/widget-orzeczenia.html`: ten sam CSS, zakładki i przełącznik LAIK/PRAWNIK; treść z obiektu DANE (literał po komentarzu `lex:dane`), renderowana przez `textContent`; URL tylko http(s), inaczej alert BRAK URL; Kat. 6A pierwsza; zasada prawna z domyślnym opisem. Sprawdzone w Chromium w ramce `sandbox=allow-scripts` (bez błędów konsoli).
+- SKILL.md „Widget interaktywny”: podsekcja ze schematem DANE i podsekcja „Kod widgetu i pasek IO (host bez pola data)” ze znacznikiem `lex:wykonuje-aplikacja: WIDGET-DANE`.
+- Komponent WIDGET-DANE (aplikacja): aktywny dla modeli z narzędziem show_widget (wszystkie poza lokalnymi).
+- `references/widget.md` bez zmian (inne hosty).
+
+## AUDYT-2026-10-05d — TRYB STRUKTURA: szablony widgetów zasilane danymi (lex:dane), chronologia-sprawy-v1 1.16 (6.177)
+
+### 1. ŹRÓDŁO
+Etap mechanizacji 7 (widgety). Szablony nakazywały modelowi przepisać cały plik (9–17 tys. znaków) z podmienioną stałą danych, a przy widgetach bez szablonu — napisać kod i pasek IO od zera; to tokeny wyjściowe, najdroższe i najwolniejsze.
+
+### 2. KONWENCJA
+Komentarz `lex:dane` bezpośrednio przed literałem obiektu/tablicy danych w szablonie widgetu. Aplikacja Lex Machina: `show_widget(path, data)` — wstawia dane w miejsce literału, dokłada pasek eksportu JSON/MD/CSV i importu JSON, chyba że szablon ma własne funkcje MOD-WIDGET-IO. Wzmianka o znaczniku w prozie nie jest slotem (wymagany literał tuż po nim). Na innych hostach szablon działa jak dotąd.
+
+### 3. ZMIANA (chronologia-sprawy-v1 1.16)
+`widget-timeline.html` (SAMPLE_DATA) i `widget-graf-przyczynowy.html` (GRAF, poza blokiem ENGINE — T42 bez zmian): znacznik i nota w nagłówku.
+
+### 4. NASTĘPNE
+Widget orzeczeń (`orzeczenia-sadowe-v2/references/widget.md`, wywoływany dwukrotnie, ok. 20 tys. znaków za każdym razem) wymaga przebudowy na szablon zasilany danymi; MOD-WIDGET-IO oznaczony dopiero, gdy wszystkie widgety analityczne będą zasilane danymi.
+
+## AUDYT-2026-10-05c — TRYB STRUKTURA: znacznik etapu lex:wczytaj-gdy, pisma-procesowe-v3 W2/W3 od drugiej tury (6.176)
+
+### 1. ŹRÓDŁO
+Etap mechanizacji: wczytywanie skilla wykonawczego etapami. Pomiar aplikacji: pierwsza tura pisma procesowego wysyła 43 tys. znaków `pisma-procesowe-v3/SKILL.md`, w tym W2, PRE-W2 i W3 (ok. 13 tys.), których skill w pierwszej odpowiedzi zakazuje (MODEL TRZECH WIADOMOŚCI: „STOP po W1 — czekaj na odpowiedź użytkownika”).
+
+### 2. KONWENCJA
+`<!-- lex:wczytaj-gdy: ETAP -->` w linii bezpośrednio nad nagłówkiem sekcji. Aplikacja wysyła sekcję dopiero po osiągnięciu etapu; wcześniej model dostaje nagłówek z adnotacją. Etap nieznany aplikacji = sekcja w całości. Etapy: `KOLEJNA-TURA` — wątek zawiera odpowiedź asystenta albo jej streszczenie. Poza aplikacją znacznik jest niewidocznym komentarzem HTML.
+
+### 3. ZMIANA (pisma-procesowe-v3 5.35)
+Znaczniki nad: PRE-W2-VERIFICATION-GATE, WIADOMOŚĆ 2 — PROJEKT PISMA, WIADOMOŚĆ 3 — WERYFIKACJA ZE ŹRÓDEŁ + WALIDACJA. Treść bez zmian. `references/AUTOMAT-STANOW.md` bez znaczników: protokół checkpointów obowiązuje przez całą rozmowę.
+
+## AUDYT-2026-10-05b — TRYB STRUKTURA: znaczniki DISCLAIMER w shared/DISCLAIMER.md (6.175)
+
+### 1. ŹRÓDŁO
+Etap mechanizacji: pomiar aplikacji — stały rdzeń każdej tury prawnej ok. 143 tys. znaków; `shared/DISCLAIMER.md` 8,3 tys. znaków w każdej turze, choć aplikacja sama dokłada kanoniczny wariant (KROK 7: wycina zastrzeżenie modelu, dokłada LAIK/PRAWNIK/PISMO z pliku).
+
+### 2. ZMIANA (shared 3.99.8)
+- Znacznik `<!-- lex:wykonuje-aplikacja: DISCLAIMER -->` nad: ZASADA GŁÓWNA, KIEDY STOSOWAĆ, TREŚĆ DISCLAIMERA, POZYCJA DISCLAIMERA, INTEGRACJA ZE SKILLAMI, SELF-CHECK ROUTERA — SEKCJA DISCLAIMERA. Treść bez zmian.
+- Komponent warunkowy: aplikacja pomija te sekcje tylko przy odpowiedzi tekstowej modelu nielokalnego (bez dokumentu AST, trybu mechanicznego pisma i skilli `raport-*`) — wtedy, gdy sama dokłada zastrzeżenie. W pozostałych turach sekcje idą w całości.
+- Aplikacja czyta warianty z pliku na dysku, nie z tekstu przekazanego modelowi.
+
+### 3. NIEOZNACZONE ŚWIADOMIE
+`PROFIL-LEKKI.md` „KIEDY PROFIL LEKKI JEST ZAKAZANY”: aplikacja wymusza profil PEŁNY tylko dla sprawy karnej i generowania pisma; kategoria [11] (weryfikacja cudzego materiału) i błąd odczytu rdzenia nie są wykonywane mechanicznie — sekcja wiąże model.
+
+## AUDYT-2026-10-05 — TRYB STRUKTURA: frontmatter SKILL.md audytu bez komentarzy YAML (6.174)
+
+### 1. ŹRÓDŁO
+Pytanie użytkownika o poprawność SKILL.md audytu, w tym YAML.
+
+### 2. USTALENIA
+- YAML poprawny: parsuje się, `name` = katalog, `description` 167 znaków, wszystkie ścieżki `modules`/`widgets`/`references`/`scripts` istnieją; T22, T26 PASS.
+- Błąd: frontmatter miał 32 937 znaków w 304 liniach, z czego ok. 27 750 to komentarze (historia rejestracji plików, opisy flag F-xxx). To historia w pliku roboczym — wbrew decyzji z AUDYT-2026-10-04n; w pozostałych skillach frontmatter ma do 6,7 tys. znaków, komentarze do 0,8 tys.
+
+### 3. ZMIANA
+- Komentarze usunięte; wartości pól bez zmian (`yaml.safe_load` przed = po). Zostaje jeden komentarz: obowiązkowy cudzysłów przy `version`.
+- Treść komentarzy i łańcuch „poprzednio” ze stopki przeniesione dosłownie do `references/HISTORIA-ZMIAN-PLIKOW.md`.
+- Skrypty nie zależą od komentarzy (`check_frontmatter_rejestracja.py` i `test_pokrycie_orkiestratora.py` je pomijają).
+
+## AUDYT-2026-10-04n — TRYB STRUKTURA: historia zmian poza plikami roboczymi skilli (6.173)
+
+### 1. ŹRÓDŁO
+Decyzja użytkownika: historia zmian SKILL.md i modułów w osobnym pliku każdego skilla; model nie czyta jej podczas pracy.
+
+### 2. POMIAR PRZED ZMIANĄ
+158 tys. znaków historii w 108 plikach roboczych 21 skilli (shared 54 tys., DR-09 18 tys., DR-06 16 tys.); w tej historii 32 odwołania do numerów Dz.U./pozycji, w tym celowo opisane nieaktualne teksty jednolite.
+
+### 3. ZMIANA
+- Sekcje `## CHANGELOG`, `## HISTORIA ZMIAN`, `## HISTORIA WERSJI`, `## Historia wersji`, `## HISTORIA NAZWY`, `## METRYCZKA PLIKU` (także z numerem, np. `## 8. Historia zmian`), wiersze `Poprzednia:` pola `changelog:` w YAML i wiersze `> **Wersja poprzednia:**` → `references/HISTORIA-ZMIAN-PLIKOW.md` danego skilla, z nagłówkiem wskazującym plik źródłowy. Treść robocza (reguły, tabele, mapy) bez zmian.
+- `references/CHANGELOG.md` bez zmian struktury (T12 liczy z niego najwyższy numer wersji skilla — numery modułów zafałszowałyby wynik).
+- Skrypty: nowy plik traktowany jak CHANGELOG w T43 (`check_sieroty.py`), `check_osiagalnosc_shared.py`, `build_ramie_kontrolne.py`, `check_status_podstaw.py`, `check_wartosci_prawne.py`. T30 (`check_utrata_tresci.py`) bez wyłączenia — numer obecny wyłącznie w historii nadal jest liczony jako obecny w skillu.
+- Wersje: 21 skilli +1 (lista w CHANGELOG każdego skilla).
+
+### 4. BŁĄD WYKRYTY PRZEZ T35 I NAPRAWIONY
+W `chronologia-sprawy-v1/SKILL.md` sekcja „Historia wersji” kończyła się blokiem kodu, a za nim — bez nagłówka — stała treść robocza (bramka HARD GATE „zakaz cytowania prawa z pamięci” z `view shared/PRAWO-HARDGATE.md` i bramka [WEJŚCIE-DOKUMENTU]). Reguła „sekcja do następnego nagłówka” przeniosła ją razem z historią; T35 wykrył brak wywołania MOD-WEJSCIE-DOKUMENTU. Treść przywrócona przed „## ARCHITEKTURA SKILLA”. Kontrola wszystkich 108 bloków: odwołania do plików, które zniknęłyby z pliku roboczego, oraz tekst za ostatnim blokiem kodu — poza chronologią wyłącznie wzmianki historyczne.
+
+## AUDYT-2026-10-04m — TRYB STRUKTURA: znaczniki sekcji wykonywanych przez aplikację (6.172)
+
+### 1. ŹRÓDŁO
+Decyzja użytkownika: przenoszenie procedur ze SKILL.md do aplikacji (etap 1 planu mechanizacji). Pomiar aplikacji: zwykła tura wysyła modelowi 200–300 tys. znaków instrukcji.
+
+### 2. KONWENCJA
+`<!-- lex:wykonuje-aplikacja: KOMPONENT -->` w linii bezpośrednio nad nagłówkiem sekcji. Aplikacja zastępuje sekcję jednolinijkowym odesłaniem tylko dla komponentów, które wykonuje (ANONIMIZACJA, ROUTING, PROFIL, RESOLVER, REJESTR-KROKOW, MAPA-AKTOW, WERYFIKACJA-ELI, G8, DISCLAIMER, CHECKPOINTY-PISM) albo HISTORIA (metadane). Poza aplikacją (claude.ai, Claude Code) znacznik jest niewidocznym komentarzem HTML — skill działa bez zmian.
+
+### 3. OZNACZONE SEKCJE (treść bez zmian)
+- `prawny-router-v3/references/KROK0A-anonimizer.md` — cały plik — ANONIMIZACJA (pseudonimizacja lokalna działa zawsze).
+- `shared/HIERARCHIA-ZRODEL.md` — metryczka wersji ujęta w sekcję „METRYCZKA PLIKU” — HISTORIA.
+- `shared/MOD-STEP-TRACKER.md` „HISTORIA ZMIAN”, `shared/MOD-WYJATEK-GATE.md` „HISTORIA NAZWY”, `chronologia-sprawy-v1/SKILL.md` „Historia wersji”, `pisma-proste-v2/SKILL.md` „CHANGELOG” — HISTORIA.
+- `shared/DISCLAIMER.md` „MECHANIZM AWARYJNY” — PROFIL (aplikacja zawsze wczytuje plik).
+- `shared/UNIVERSAL-RUNTIME-ADAPTER.md` §1A RESOLVER-SKILLI i `prawny-router-v3/SKILL.md` „PATH-SELFTEST — RESOLVER” — RESOLVER (wyszukiwanie kopii skilli na hostach; w aplikacji jedna kopia korpusu, wynik w śladzie KROK 3A).
+
+### 4. NIEOZNACZONE ŚWIADOMIE
+HIERARCHIA-ZRODEL „REALIA DOSTĘPNOŚCI RZĘDU 1” (zamknięta hierarchia czterech statusów wiąże model), „PROCEDURA” H-1…H-4 (dołączanie znaczników), ZRODLA-AKTOW-FALLBACK E-1…E-5 (kontrola temporalna wg daty czynu), router KROK 2 (gdy aplikacja nie wybierze skilla, routuje model), DISCLAIMER „TREŚĆ” (model lokalny i dokument strukturalny nie dostają zastrzeżenia od aplikacji).
+
+## AUDYT-2026-10-04l — TRYB STRUKTURA: wiersz ROUTING-MAP umowy PL–UA o zabezpieczeniu społecznym we właściwej sekcji (6.171)
+
+### 1. ŹRÓDŁO
+CI aplikacji (F-138, `check_rejestracja_modulow.py`): `dr-04 … brak w ROUTING-MAP: mod-umowa-PL-UA-zabezpieczenie-spoleczne`.
+
+### 2. PRZYCZYNA
+Wiersz dodany w AUDYT-2026-10-04i stał w sekcji `## DR-14` (obok wiersza MRG PL–UA), a T2 szuka modułów DR-04 w sekcji `## DR-04`.
+
+### 3. ZMIANA (prawo-polskie-v2 6.40)
+- Wiersz przeniesiony bez zmian treści na koniec tabeli sekcji DR-04 (adnotacja o przeniesieniu w kolumnie statusu).
+- Wiersz MRG PL–UA (DR-14): „brak modułu w systemie” przy umowie o zabezpieczeniu społecznym → odesłanie do modułu DR-04 (stan nieaktualny od AUDYT-2026-10-04i).
+- Numery Dz.U. bez zmian; status [VER] pochodzi z odczytu ELI w AUDYT-2026-10-04i (w tej sesji ELI niedostępne — HTTP 403).
+
+### 4. WYNIK
+T2: 0 rozbieżności w 16 dziedzinach.
+
+## AUDYT-2026-10-04k — ZGŁOSZENIE #83: polskie litery w Dz.U./M.P. 2000–2009 naprawione w obu ścieżkach, konwerter dla użytkownika, test T46 (6.170)
+
+### 1. ŹRÓDŁO ZLECENIA
+Użytkownik przekazał zgłoszenie #83 (autor: PolskiAgentW, repozytorium `eli2md` / `dziennik-ustaw-2000-2011-md`; w treści zaznaczone, że przygotowane z użyciem AI): `isap_tekst` czyta z PDF polskie litery zapisane w kodach Mac Central European, opisane w PDF jako Mac Roman — „Za∏àcznik” zamiast „Załącznik”, „noÊników” zamiast „nośników”, przez co `szukaj` nie znajduje fraz. Dodatkowo polecenie: dołożyć konwerter dla użytkownika, żeby w podglądzie czcionka była prawidłowa.
+
+### 2. CO JEST W ZAKRESIE SKILLI (w odróżnieniu od F-230)
+Oba pliki wskazane w zgłoszeniu leżą w drzewie skilli, więc poprawka była wykonalna tutaj:
+- `audyt-systemu-v4/mcp-servers/isap-eli-example/isap-eli-mcp-server.js` — `tekstPdf` / `czyscTekstPdf` (pdfjs);
+- `audyt-systemu-v4/scripts/check_wyjatek_gate_eli.py` — `pdf_to_text` (`pdftotext -layout`);
+- `audyt-systemu-v4/mcp-servers/dist/lex-mcp.mjs` — zbudowany pakiet, przebudowany w tej sesji.
+
+### 3. WERYFIKACJA MAPY — NIE PRZEPISANA, WYPROWADZONA
+STATUS: ✅ POTWIERDZONE NIEZALEŻNIE. ŹRÓDŁO: kodeki Pythona — dla każdej polskiej litery `litera.encode("mac_latin2").decode("mac_roman")`. REPRODUKCJA: to samo wyrażenie dla ciągu `ĄąĆćĘęŁłŃńÓóŚśŹźŻż`.
+
+Mapa wyprowadzona ma 18 pozycji, z czego `Ó` i `ó` mapują się na siebie — zostaje 16 par, identycznych co do znaku z tabelą ze zgłoszenia. ⇒ Tabela ze zgłoszenia jest poprawna, a jej 16 pozycji (zamiast 18) jest konsekwencją, nie brakiem. Mapa w kodzie jest budowana z tego samego ciągu i pilnuje jej test T46.
+
+### 4. BRAMKA: WYKRYCIE USTERKI, NIE ROCZNIK
+Zgłoszenie proponowało warunek `rok >= 2000 && rok <= 2009`, bo mapa zmienia też prawdziwe „à”, „ç”, „è”, „ê” (teksty francuskie w umowach międzynarodowych). ⛔ Przyjęto rozwiązanie mocniejsze: bramką jest **wykrycie usterki na stronie**, nie rocznik.
+```
+zepsute = (liczba znaków [¢ ´ ¸ ∏ ¡ ƒ Â Ê ˚ ˝] >= 2) ORAZ (liczba [ąćęłńśźżĄĆĘŁŃŚŹŻ] == 0)
+```
+Markery to znaki, które w polskim tekście urzędowym nie występują poza tą usterką; z listy wyłączono à, ç, è, ê, Ñ, å jako realne litery obcych alfabetów. Drugi warunek wynika z natury usterki: psuje ona WSZYSTKIE polskie znaki diakrytyczne naraz, więc ich licznik musi wynosić zero. ⇒ akt francuskojęzyczny spoza tej usterki nie zostanie przeliczony, a akt z usterką spoza lat 2000–2009 (gdyby taki był) zostanie naprawiony.
+ZMIERZONE: 0 fałszywych trafień na 16 aktach z lat 2015–2023; 53 trafienia na 53 aktach z lat 2000–2009.
+
+### 5. POMIAR (ZASADA 14 — liczby, nie wrażenia)
+Próba: akty Dz.U. z lat 2000–2009 mające JEDNOCZEŚNIE oficjalny HTML (wzorzec) i PDF; losowanie z ziarnem 83, po 6 na rocznik, odrzucone akty o HTML < 150 słów → **n = 53**. Kontrola regresji: 15 aktów z lat 2015–2023 wybranych tak samo. Miara: udział słów wzorca obecnych w tekście z PDF — „we właściwej kolejności” (najdłuższy wspólny podciąg) i „bez względu na kolejność” (wielozbiór).
+
+**Ścieżka JS (pdfjs, `czyscTekstPdf`), n = 53:**
+| wariant | kolejność | wielozbiór |
+|---|---|---|
+| stan przed poprawką | 0,736 | 0,781 |
+| sama naprawa liter | 0,894 | 0,942 |
+| samo usunięcie żywej paginy | 0,736 | 0,779 |
+| obie poprawki | 0,893 | 0,940 |
+Aktów pogorszonych przez poprawkę: **0**.
+
+**Ścieżka Python (`pdftotext`), n = 53:**
+| wariant | kolejność | wielozbiór |
+|---|---|---|
+| stan przed poprawką (`-layout`) | 0,486 | 0,755 |
+| + naprawa liter | 0,566 | 0,901 |
+| + naprawa liter, pagina i czytanie BEZ `-layout` | **0,813** | **0,940** |
+
+Akty 2015–2023 (n = 15): 0,882 / 0,935 przed → 0,880 / 0,933 po. Różnica −0,002 to artefakt miary (patrz §6), nie utrata treści: litery i tryb czytania na tych aktach nie zmieniają się w ogóle, bo wykrycie nie trafia.
+
+### 6. BŁĄD METODY W ZGŁOSZENIU — NAZWANY
+Miara ze zgłoszenia liczy, ile słów WZORCA znalazło się w tekście z PDF. Jest to miara **kompletności**, nie czystości: nadmiarowy tekst w PDF (żywa pagina, sąsiednia pozycja) nie obniża jej w ogóle. ⇒ Druga z proponowanych poprawek (usunięcie nagłówka stron) **z definicji nie może** podnieść tej liczby, a usunięcie czegokolwiek może ją tylko obniżyć. Zmierzone: wariant „sama pagina” daje 0,736 / 0,779 wobec 0,736 / 0,781 — spadek o 0,002, bo nagłówek dostarczał słów („ustaw”, „poz”), którymi miara zaliczała wystąpienia ze wzorca. Nie jest to argument przeciw usuwaniu paginy: wiersz „Dziennik Ustaw Nr 105 — 7006 — Poz. 990 i 991” wstrzyknięty w środek zdania psuje `wytnijArtykul` i zwraca śmieci w `szukaj`, a kod już usuwał nagłówek w formacie bieżącym — rozszerzenie na format 2000–2009 jest dokończeniem istniejącej intencji, nie nową funkcją. Uzasadnienie jest więc KONSTRUKCYJNE, nie pomiarowe, i tak jest w kodzie opisane.
+
+### 7. BŁĘDY WŁASNE TEJ SESJI (ZASADA 14)
+1. **Pierwsza wersja wzorca paginy zjadała treść.** Klasa `[\d,\s i–-]` zawiera `\s`, które obejmuje koniec wiersza, więc dopasowanie przechodziło do następnego wiersza i kasowało numer pozycji stojący tam jako nagłówek treści (zmierzone na DU/2000/649: „Poz. 649\n649” → znikało oba). Naprawione przez `[^\S\n]` (biała spacja bez końca wiersza); przypadek ma własną asercję w T46.
+2. **Wzorzec nie trafiał paginy łamanej.** Bez `-layout` nagłówek rozpada się na trzy wiersze rozdzielone pustymi, a na dalszych stronach bywa bez części „Poz. …”. Wykryte dopiero przy uruchomieniu na prawdziwym akcie — poprawione (dopuszczone do dwóch złamań wiersza, część „Poz.” opcjonalna).
+3. W konwerterze została po redakcji konstrukcja `r"…" if False else r"…"` — usunięta przed wydaniem.
+Punkty 1 i 2 wyszły z uruchomienia kodu na realnym akcie, nie z lektury — zapis dla przyszłych sesji: wzorca na tekst z PDF nie wolno przyjmować bez odpalenia na pliku.
+
+### 8. CO POWSTAŁO
+- **`scripts/napraw_tekst_dzu.py` — konwerter dla użytkownika** (polecenie z tej sesji). Przyjmuje ELI (`DU/2003/991`), lokalny PDF, plik tekstowy albo potok; zwraca `txt`, `md` albo samodzielny `html` z deklaracją UTF-8 i czcionką szeryfową do czytania na ekranie. `--szukaj FRAZA` pokazuje liczbę trafień przed i po naprawie. W nagłówku wyniku stoi granica użycia: wiążący jest PDF ogłoszony, do pisma obowiązuje ELI (RZĄD 1). Sprawdzone na DU/2003/991: „nośników” 0× przed, 14× po.
+- **`scripts/test_mac_ce_litery.py` (T46)**, zarejestrowany w `run_regression_suite.py` i w BLOCKERACH: mapa w kodzie musi równać się mapie z kodeków; wykrycie ma trafiać w tekst zepsuty i NIE trafiać w poprawny polski ani we francuski; pagina w obu postaciach usuwana, numer pozycji nietknięty; mapa i markery w Pythonie i w JS muszą być zgodne. Działa offline.
+- Przebudowany `mcp-servers/dist/lex-mcp.mjs` (2 453 211 B) — poprawka jest w wydanym pakiecie, nie tylko w źródle.
+
+### 9. CO ZOSTAJE NIEROZWIĄZANE → F-234
+PDF pojedynczej pozycji obejmuje CAŁE strony zeszytu, na których ją wydrukowano, więc tekst zawiera fragmenty sąsiednich pozycji (DU/2003/991 zaczyna się załącznikiem do poz. 990). Żadna z poprawek tego nie dotyka i zgłoszenie też nie podaje gotowego rozwiązania. Zarejestrowane jako **F-234**.
+
+### 9A. DRUGIE PODEJŚCIE — „czy wynik może być lepszy?” (pytanie użytkownika, ten sam dzień)
+Pierwszy pomiar potraktowałem jako koniec pracy. Na pytanie, czy da się lepiej, przeprowadziłem diagnozę BRAKUJĄCYCH słów i znalazłem trzy rzeczy — jedną do naprawy, dwie do odrzucenia:
+
+**(1) NAPRAWIONE — próg wykrycia był za ostry dla stron ubogich w polski tekst.** Diagnoza na 19 aktach: po naprawie zostały 2 nieprzeliczone znaki, oba na DU/2000/1097 str. 10 — „Za∏àcznik nr 3” nad wykazem substancji psychotropowych. Strona miała JEDEN marker i zero polskich liter, więc nie przechodziła progu `>= 2`. Font jest jednak własnością zeszytu, nie strony, więc dołożona **propagacja w obrębie dokumentu**: gdy choć jedna strona jest rozpoznana, pozostałe dziedziczą rozpoznanie pod warunkiem, że mają co najmniej jeden marker i zero polskich znaków diakrytycznych. Strona bez markerów (wyłącznie obcojęzyczna) zostaje nietknięta — osobna asercja w T46. ZMIERZONE: nieprzeliczonych znaków **2 → 0**; miara pokrycia bez zmian (0,813 / 0,940), bo te strony to wykazy nazw chemicznych, prawie bez słów wzorca. ⇒ poprawka POPRAWNOŚCI, nie wyniku liczbowego — i tak została opisana.
+
+**(2) ODRZUCONE — tryb `-raw`.** Daje lepszą kolejność (0,850 wobec 0,813), ale gorszą kompletność (0,900 wobec 0,940). Rozstrzygnięte miarą bliższą zastosowaniu niż LCS: czy 5-wyrazowa fraza ze wzorca znajduje się w tekście z PDF (proxy dla `szukaj`, 1325 fraz z 53 aktów):
+| tryb | trafialność frazy |
+|---|---|
+| `-layout` (stan sprzed poprawki) | 0,462 |
+| **domyślny (bez `-layout`)** | **0,785** |
+| `-raw` | 0,654 |
+⇒ zostaje tryb domyślny. Usterka zgłoszona w #83 to „szukaj nie znajduje fraz”, więc o wyborze decyduje ta miara, nie LCS.
+
+**(3) ODRZUCONE — sklejanie wyrazów przeniesionych z dywizem.** Zmierzone: trafialność frazy 0,785 przed i po. Bez wpływu, bo czytanie bez `-layout` już je łączy. Pozostaje tylko w konwerterze, gdzie służy czytelności.
+
+**Skąd bierze się reszta luki (0,813, nie 1,0) — i dlaczego NIE jest to wada ekstrakcji.** Wykaz najczęściej brakujących słów wzorca: `wymienionej` ×170, `przypisie` ×167, `ustalonym` ×104, `dodany` ×50, `czyli` ×42, `weszła` ×35. To słownictwo APARATU REDAKCYJNEGO ISAP („w brzmieniu ustalonym przez art. … ustawy wymienionej w przypisie 1, która weszła w życie z dniem …”), którego w PDF nie ma w ogóle. W drugą stronę: tylko **0,708** słów z PDF występuje w HTML — to z kolei treść sąsiednich pozycji wydrukowanych na tych samych stronach (F-234). ⇒ Obie miary mają sufit poniżej 1,0 z przyczyn strukturalnych, a największą pozostałą dźwignią nie jest ekstrakcja, tylko **wycięcie aktu z zeszytu (F-234)**.
+
+**Kontrola ryzyka dla tekstów obcojęzycznych.** Sprawdzone osobno: w próbie są trzy akty z „«…»”, ale to polski cudzysłów ówczesnego składu („«oraz Fundusz LeÊny»”), a wszystkie à/ç na tych stronach to mojibake. Fałszywego przeliczenia tekstu francuskiego nie stwierdzono.
+
+### 9B. DWA DALSZE POMYSŁY SPRAWDZONE NA ŻĄDANIE UŻYTKOWNIKA
+
+**(a) „A gdyby zastosować wzorzec liter?” — SPRAWDZONE I ODRZUCONE.** Zbudowany profil częstości liter polszczyzny z 515 666 znaków oficjalnego HTML (najczęstsze: a 8,7%, o 8,0%, i 7,4%, e 7,0%; znaki diakrytyczne 5,1% liter). Kryterium: mapuj, jeżeli po mapowaniu tekst jest BLIŻEJ tego profilu (odległość całkowitego wahania).
+- Na danych rzeczywistych nie wnosi nic: **0 rozbieżności** z regułą markerową na 292 stronach z lat 2000–2009 i 285 stronach z lat 2015–2023.
+- Jest SŁABSZE w dwóch miejscach: na 15 stronach ubogich w litery (poniżej 60) nie wydaje decyzji w ogóle, a w teście kontrolowanym **fałszywie mapuje tekst francuski** — i w wersji liczącej tylko alfabet polski, i w wersji z masą znaków mojibake (odległość maleje, bo à→ą i ç→ć przesuwają rozkład w stronę polszczyzny). Reguła markerowa francuskiego nie rusza.
+⇒ Profil statystyczny zostaje odrzucony. Przyczyna jest zrozumiała: wykrycie ma rozstrzygać o OBECNOŚCI konkretnej usterki kodowania, a nie o tym, „jak bardzo tekst przypomina polski”; znaki ¢ ´ ¸ ∏ ¡ ƒ Â Ê ˚ ˝ są jej bezpośrednim świadectwem, a rozkład liter — poszlaką.
+
+**(b) Konstrukcja tabeli z kodeków w czasie działania — PRZYJĘTE (propozycja użytkownika).** Zamiast dwóch ciągów wpisanych w kod tabela powstaje przy starcie:
+```python
+TABELA_MAC_CE = str.maketrans({bytes([b]).decode("mac_roman"): bytes([b]).decode("mac_latin2")
+                               for b in range(128, 256) if bytes([b]).decode("mac_latin2") in "ąćęłńśźżĄĆĘŁŃŚŹŻ"})
+```
+Sprawdzone: daje **dokładnie te same 16 pozycji** co tabela dotychczasowa, a w zakresie bajtów 128–255 żaden znak Mac Roman nie ma niejednoznacznego odpowiednika w Mac CE. Zysk jest w utrzymaniu: błędu literowego w ręcznie wpisanym ciągu nie da się wychwycić wzrokiem, a tu nie ma czego wpisywać. Ó/ó wypadają z filtra same.
+⛔ KOREKTA WŁASNA: zapowiedziałem przy tym użytkownikowi, że `str.translate` będzie szybszy — **nieprawda**. Zmierzone na 273 940 znakach z 8 680 podmianami: `translate` 21,2 ms, `re.sub` z klasą znaków 3,5 ms, czyli ~6× na korzyść `re.sub` (translate sprawdza każdy znak w słowniku, wyrażenie skanuje w C i woła funkcję tylko na trafieniach). Pierwszy pomiar zrobiłem na tekście JUŻ naprawionym, gdzie `re.sub` nie miał czego podmieniać — wynik był bezwartościowy i został powtórzony. Wdrożone rozwiązanie: tabela z kodeków (propozycja użytkownika) + zastosowanie przez `re.sub`, przy czym klasa znaków jest BUDOWANA Z TABELI, więc źródło prawdy pozostaje jedno. W JS tabela zostaje wpisana (brak tych kodeków w środowisku), a jej zgodność z kodekami pilnuje T46.
+
+### 10. CO ZWERYFIKOWANO, A CZEGO NIE
+Zweryfikowane: mapa liter (kodeki), zachowanie wykrycia na dwóch korpusach, skuteczność obu ścieżek wobec oficjalnego HTML, działanie poprawionych funkcji uruchomionych z PLIKÓW REPOZYTORIUM (nie z kopii roboczych), obecność poprawki w zbudowanym pakiecie.
+NIEZWERYFIKOWANE: liczby z nagłówka zgłoszenia (16 759 aktów Dz.U. bez HTML, 9 593 akty M.P.) — nie liczyłem ich; treść repozytorium `dziennik-ustaw-2000-2011-md` — nie pobierałem go i nie jest źródłem dla systemu (konwersja nieoficjalna); zachowanie usterki w Monitorze Polskim — poprawka obejmuje M.P. w kodzie, ale pomiar zrobiłem wyłącznie na Dz.U., bo tylko tam są akty z oficjalnym HTML do porównania.
+
+### 11. WNIOSKI I ZALECENIA
+1. Zgłoszenie zewnętrzne z gotową łatką trzeba przyjmować jak każde inne źródło: tabela okazała się poprawna, ale sprawdzenie jej kodekami kosztowało jedno polecenie, a bramka po roczniku — gdyby ją przyjąć — psułaby teksty francuskie w umowach międzynarodowych.
+2. Miarę dostarczoną wraz ze zgłoszeniem należy przeczytać, zanim się jej użyje do oceny poprawki: ta mierzyła kompletność i z definicji nie widziała drugiej z proponowanych zmian.
+3. Dwie implementacje tej samej reguły (Python i JS) rozjeżdżają się po cichu — dlatego T46 porównuje je ze sobą, a nie tylko każdą z osobna z wzorcem.
+
+## AUDYT-2026-10-04j — TRYB TREŚĆ: F-233 zamknięta w obu częściach; limit MRG PL–Rosja potwierdzony, ścieżka odwoławcza w DR-14 naprawiona (6.169)
+
+### 1. ŹRÓDŁO ZLECENIA
+Użytkownik: „zrób 233" — polecenie wykonania obu części flagi F-233 otwartej w AUDYT-2026-10-04i.
+
+### 2. WYKONANE
+
+#### 2A. F-233 część (1) — porozumienie administracyjne Dz.U. 2013 poz. 1375 odczytane (DR-04 3.44)
+STATUS: ✅ ZAMKNIĘTE. ŹRÓDŁO: ELI DU/2013/1375 — metadane (status „obowiązujący", w mocy od 2014-01-01, pole `Odesłania` → DU/2013/1373) oraz `text.pdf` (skan bez warstwy tekstowej; polska wersja art. 1–8 na stronach 2–8, odczyt wizualny). REPRODUKCJA: `curl -sS https://api.sejm.gov.pl/eli/acts/DU/2013/1375` i `.../text.pdf`; `pdftoppm -r 100 -f 2 -l 8 -png`.
+
+Do `dr-04/modules/mod-umowa-PL-UA-zabezpieczenie-spoleczne.md` dodana sekcja **6A**:
+- **instytucje łącznikowe** (art. 2): po stronie RP — ZUS Centrala (ubezpieczenia społeczne poza rolnikami), KRUS Centrala (rolnicy), Ministerstwo Pracy i Polityki Społecznej (zasiłki dla bezrobotnych); po stronie ukraińskiej sześć instytucji (Ministerstwo Polityki Społecznej — dział II Umowy; trzy dyrekcje wykonawcze funduszy; Fundusz Emerytalny; Wydział Orzecznictwa Medyczno-Społecznego MOZ);
+- **instytucje właściwe** (art. 3): w RP — ZUS, KRUS oraz **wojewódzkie urzędy pracy** (asymetria wobec instytucji łącznikowej, którą jest ministerstwo);
+- **art. 4 — zaświadczenie o ustawodawstwie właściwym** (funkcjonalny odpowiednik A1): wydawane na wniosek pracodawcy albo samozatrudnionego, ze wskazaniem okresu ważności, i stanowiące dowód wyłączenia spod ustawodawstwa drugiej Strony; kopia trafia do pracownika, pracodawcy i instytucji drugiej Strony; **ust. 4** — wniosek o zgodę z art. 7 ust. 1 Umowy (przedłużenie delegowania ponad 24 miesiące) składa się przed końcem okresu początkowego, a wniosek spóźniony podlega badaniu przyczyn opóźnienia i — przy uzasadnieniu — jest przesyłany dalej; ust. 5 — do art. 8 Umowy wyznaczono ZUS Centralę i Ministerstwo Polityki Społecznej Ukrainy;
+- **obieg wniosków** (art. 5–6) i wymiana danych statystycznych (art. 7); wejście w życie (art. 8).
+
+⛔ Zastrzeżenie, które ZOSTAJE na trwałe (nie jest flagą, lecz właściwością aktu): **wzorów formularzy nie ma w Dz.U.** — art. 2 ust. 2 i art. 5 ust. 1 Porozumienia odsyłają do formularzy uzgadnianych przez instytucje łącznikowe poza tekstem aktu. Dodatkowo art. 2 ust. 3 pozwala wyznaczyć inne instytucje łącznikowe za samym zawiadomieniem drugiej Strony, więc wykaz z 2012 r. może być nieaktualny — oznaczone w module.
+
+#### 2B. F-233 część (2) — limit pobytu MRG PL–Rosja POTWIERDZONY (DR-14 3.12)
+STATUS: ✅ ZAMKNIĘTE, bez korekty liczby. ŹRÓDŁO: ELI DU/2012/814 — metadane (status „obowiązujący", w mocy od 2012-07-27) oraz `text.pdf` (skan; polska wersja art. 1–5 na stronach 2–5, odczyt wizualny). REPRODUKCJA: `curl` + `pdftoppm -r 100 -f 2 -l 9 -png`.
+
+Art. 4 ust. 1 Umowy: pobyt w strefie przygranicznej **każdorazowo do 30 dni** licząc od dnia wjazdu, **łącznie nie więcej niż 90 dni w okresie każdych 6 miesięcy** liczonych od dnia pierwszego wjazdu. ⇒ liczba, którą moduł podawał bez weryfikacji, jest **prawidłowa**; flaga zamyka się potwierdzeniem, nie naprawą. Odnotowane, bo wynik negatywny bywa pomijany: brak błędu też jest wynikiem audytu i wymaga zapisu ze ŹRÓDŁEM.
+
+Przy odczycie dopisano do modułu treść, której wcześniej nie było: wymóg stałego zamieszkania w strefie ≥ 3 lata z wyjątkiem podmiotowym dla współmałżonków i dzieci na utrzymaniu (art. 2 ust. 1 lit. e i ust. 2), przesłanki i przeszkody wydania zezwolenia (art. 3), okresy ważności zezwoleń — pierwsze 2 lata, kolejne 5 lat, nie dłużej niż ważność dokumentu podróży (art. 4 ust. 2–3), zakaz pracy (ust. 5), reguła „o zakresie swobody decyduje podstawa WJAZDU, nie posiadanie obu dokumentów" przy zbiegu zezwolenia i wizy (ust. 6–7) oraz siła wyższa (ust. 8).
+
+#### 2C. Znalezione przy okazji: błąd w ścieżce odwoławczej (DR-14)
+STATUS: ✅ NAPRAWIONE. ŹRÓDŁO: ELI DU/2025/1079 (ustawa o cudzoziemcach, t.j. z 25.07.2025) `text.pdf`, art. 42–43; ⛔ KROK 2C: nowelizacje po t.j. — DU/2025/1794 i DU/2026/203 — **nie zmieniają art. 40–48** (kontrola: wyodrębnienie bloku „W ustawie z dnia 12 grudnia 2013 r. o cudzoziemcach" z tekstu każdej ustawy zmieniającej i wypis zmienianych artykułów; w DU/2025/1794 zmieniane są m.in. art. 1–28, 58–64a, 99–168a, 196–314a, 397–464, w DU/2026/203 art. 23–451 — w obu zbiorach brak 40–48). REPRODUKCJA: pobranie obu tekstów i ten sam wypis.
+
+Moduł MRG podawał jedną ścieżkę („odmowa/cofnięcie → wniosek o ponowne rozpatrzenie przez konsula, 14 dni"), a wśród sankcji wymieniał unieważnienie zezwolenia bez wskazania, że ma ono **inny tryb**. Stan ustawowy: art. 42 ust. 1–4 — odmowy udzielenia i cofnięcia dokonuje konsul właściwy ze względu na miejsce stałego zamieszkania, środkiem jest wniosek o ponowne rozpatrzenie sprawy przez konsula w terminie 14 dni od doręczenia; art. 43 ust. 1–3 — **unieważnienie** zezwolenia następuje decyzją komendanta wojewódzkiego lub powiatowego (miejskiego) Policji albo komendanta oddziału lub placówki Straży Granicznej, a przysługuje od niej **odwołanie do wojewody** właściwego ze względu na siedzibę organu; art. 47 — zatrzymanie zezwolenia przez komendanta placówki SG. Moduł rozdziela teraz obie ścieżki.
+
+Powołanie, które w module stało bez weryfikacji („art. 42 ust. 3-4 ustawy o cudzoziemcach"), okazało się **trafne** — potwierdzone co do treści i terminu.
+
+### 3. BŁĘDY WŁASNE TEJ SESJI
+Nie stwierdzono. Wszystkie twierdzenia dopisane w tej sesji pochodzą z odczytu tekstów w RZĘDZIE 1; żadna liczba ani termin nie zostały wpisane z pamięci.
+
+### 4. STAN REJESTRU PO SESJI
+- ZAMKNIĘTA: **F-233** (obie części).
+- NOWYCH FLAG: brak — odczyt nie ujawnił luki wymagającej śledzenia. Zastrzeżenie o formularzach poza Dz.U. zostaje w module jako właściwość aktu, nie jako flaga.
+- BEZ ZMIAN: **F-230** (poprawka indeksu RAG — wymaga dostępu do gałęzi roboczej).
+- Tablica sterująca: Wykonalne 4, Reaktywne 2, Zależne 21, Odnotowane 1 → razem **28**. Kolejny wolny numer: **F-234**.
+
+### 5. CO ZWERYFIKOWANO, A CZEGO NIE (ZASADA 14 — granice)
+Zweryfikowane w RZĘDZIE 1: art. 1–8 Porozumienia administracyjnego (DU/2013/1375); art. 1–5 umowy MRG PL–Rosja (DU/2012/814); art. 42–43 ustawy o cudzoziemcach (DU/2025/1079) wraz z zamkniętą kontrolą nowelizacji po t.j.
+NIEZWERYFIKOWANE i tak oznaczone w modułach: numery i wzory formularzy stosowanych przez ZUS, KRUS i instytucje ukraińskie (poza Dz.U.); aktualność wykazu instytucji łącznikowych z 2012 r. (art. 2 ust. 3 Porozumienia dopuszcza zmianę samym zawiadomieniem); **faktyczny** stan stosowania umów MRG, w tym utrzymywanie zawieszenia umowy z Rosją po 2022 r. — odczyt tekstu umowy niczego tu nie rozstrzyga i moduł to mówi wprost.
+
+### 6. WNIOSKI I ZALECENIA
+1. Flaga zamknięta **potwierdzeniem** (część 2) jest tak samo wartościowa jak zamknięta naprawą — i równie łatwo ją przeoczyć przy przeglądzie rejestru. Zalecenie: w opisie zamknięcia zawsze oznaczać, czy wynik był pozytywny czy negatywny.
+2. Odczyt aktu zleconego flagą dwa razy z rzędu (04i, 04j) ujawnił błąd treści **poza** zakresem flagi (ścieżka odwoławcza). Zalecenie: przy otwieraniu modułu w ramach flagi przechodzić wszystkie powołania w sekcji, której flaga dotyczy, a nie tylko kwestionowaną pozycję.
+3. Przy ustawach zmieniających wiele aktów naraz wypis „art. N" z całego tekstu daje fałszywe trafienia. Zalecenie metodyczne: najpierw wyodrębnić blok „W ustawie z dnia … o …", dopiero w nim szukać zakresu artykułów — wzorzec użyty w §2C.
+
+## AUDYT-2026-10-04i — TRYB TREŚĆ: luka pokrycia rozdz. XXXV KK zamknięta (decyzja użytkownika), F-231 i F-232 zamknięte, 5 błędów treści nazwanych (6.168)
+
+### 1. ŹRÓDŁO ZLECENIA
+Użytkownik, po raporcie z AUDYT-2026-10-04h: „zajmij się tym" wobec trzech pozycji (F-231, F-232, obserwacja o luce DR-03) oraz wprost: „te art 278-295 powinny być w DR-03, dotyczy to min oszustwa". W trakcie sesji użytkownik zmienił model i polecił ponowną weryfikację pod kątem art. 286 — wykonana, wyniki w §2A i §5.
+
+### 2. WYKONANE
+
+#### 2A. Rozdział XXXV KK (art. 278–295) — nowy moduł DR-03 (3.52)
+STATUS: ✅ ZAMKNIĘTE. ŹRÓDŁO: ELI DU/2025/383 `text.pdf` (t.j. KK), RZĄD 1, odczyt 2026-10-04i; `references` t.j. oraz pole „Akty zmieniające" aktu pierwotnego ELI DU/1997/553; pełne teksty czterech nowelizacji po t.j. REPRODUKCJA: `curl -sS https://api.sejm.gov.pl/eli/acts/DU/2025/383` i `.../text.pdf`; `pdftotext -layout`; wypis artykułów zmienianych: `grep -o -E "art\. ?[0-9]+[a-z]*"` na tekstach DU/2025/1818, DU/2025/1872, DU/2026/902, DU/2026/988.
+
+Utworzony `dr-03/modules/mod-KK-art278-295-przestepstwa-przeciwko-mieniu.md`: tabela całego rozdziału (typ, zagrożenie, tryb ścigania — art. 278 § 1–5, 279–283, 284–285, 286–287, 288–290, 291–293, 294, 295), definicje art. 115 § 4–11 (w tym § 9a — kradzież szczególnie zuchwała), drzewo A (zabór/przywłaszczenie/rozbój/kradzież rozbójnicza), drzewo B (oszustwo i rozgraniczenia), katalog odesłań art. 294 § 1–4 w ujęciu tabelarycznym, art. 295, przedawnienie wyliczone z art. 101 § 1 i art. 7 § 2, granica z KW, checklista, powiązania. Rejestracja: MAPA-AKTOW DR-03, lista modułów w SKILL.md, indeks `mod-KK-current-state-COV`, odesłania z `kwalifikator-karnomaterialny/part-01` i `part-03`, ROUTING-MAP `prawo-polskie-v2` (nowy wiersz + przekierowanie wiersza „KK art. 286 — oszustwo", który wskazywał ANEKS w `mod-KK-KPK-framework-karne.md`).
+
+⛔ KROK 2C (nowelizacje po tekście jednolitym) — **żadna nie zmienia art. 278–295 KK**, w tym art. 286:
+| Nowelizacja | Zmieniane artykuły KK | 278–295 |
+|---|---|---|
+| 2025/1818 | 217a, 222, 223, 231b | NIE |
+| 2025/1872 | 39, 42, 43a, 44b, 69, 115 (dodany § 26), 156, 157, 164, 165, 165a, 173, 174, 177, 178, 178a, 178b, 178c, 178d, 200a, 202, 255a, 258, 263, 355 | NIE |
+| 2026/902 | odnośnik nr 1, 269b | NIE |
+| 2026/988 | dodany 255b | NIE |
+
+Dwie pułapki odnotowane w module: (a) „art. 295" w ustawie 2025/1872 to art. 295 **KPK** (zmieniany jej art. 3), nie KK; (b) 2025/1872 zmienia art. 115 KK, z którego moduł bierze definicje, ale wyłącznie przez dodanie § 26 — progi 200 000 zł i 1 000 000 zł pozostają aktualne.
+
+#### 2B. F-231 — umowa PL–UA o zabezpieczeniu społecznym: moduł utworzony (DR-04 3.43)
+STATUS: ✅ ZAMKNIĘTA. ŹRÓDŁO: ELI DU/2013/1373 (Umowa; `text.pdf` — skan bez warstwy tekstowej, wersja polska art. 1–30 odczytana wizualnie ze stron 2–17), DU/2013/1374 (oświadczenie rządowe), DU/2013/1375 (porozumienie administracyjne), DU/2012/1378 (ustawa ratyfikacyjna) — metadane RZĄD 1. REPRODUKCJA: `curl` na te cztery identyfikatory; `pdftoppm -r 100 -f 2 -l 17` na `text.pdf` umowy i odczyt stron.
+
+Utworzony `dr-04/modules/mod-umowa-PL-UA-zabezpieczenie-spoleczne.md`: zakres przedmiotowy (art. 2) i podmiotowy (art. 3), równe traktowanie (art. 4), transfer świadczeń z wyłączeniami (art. 5), ustawodawstwo właściwe (art. 6–8: delegowanie 24 miesiące + 36 miesięcy za zgodą drugiej Strony, samozatrudnienie 24 miesiące bez przedłużenia, transport, statki, urzędnicy, personel dyplomatyczny), bezrobocie (art. 9), choroba i macierzyństwo (art. 10–11), emerytury i renty (art. 12–16: sumowanie, próg 12 miesięcy, państwo trzecie, zrównanie faktów, obliczenie proporcjonalne), wypadki przy pracy i pogłębienie choroby zawodowej (art. 17–18), zasiłek pogrzebowy (art. 19), procedura (art. 20–27, w tym art. 24 — termin zachowany przy złożeniu u organu drugiej Strony, art. 23 ust. 2 — zakaz żądania uwierzytelnienia, art. 25 ust. 2 — zakaz odrzucenia z powodu języka), przepisy przejściowe (art. 28, z gwarancją niepogorszenia), wypowiedzenie i wejście w życie (art. 29–30). Rejestracja: MAPA-AKTOW DR-04, lista modułów w SKILL.md, ROUTING-MAP (nowy wiersz z ostrzeżeniem „nie mylić z 2009/858"), mapa centralna (wiersz 2013/1373 zaktualizowany; dopisane wiersze 2013/1375, 2013/1374, 2012/1378).
+
+#### 2C. F-232 — Drugi protokół MRG PL–UA: odczytany, wykryty BŁĄD TREŚCI (DR-14 3.11)
+STATUS: ✅ ZAMKNIĘTA, z WARN-TREŚĆ naprawionym. ŹRÓDŁO: ELI DU/2016/664 `text.pdf` (skan bez warstwy tekstowej — strony 1–3 odczytane wizualnie, art. 1–8 protokołu) oraz ELI DU/2009/858 `text.pdf` (skan; art. 4 pierwotnej umowy potwierdzony OCR-em strony 3). REPRODUKCJA: `pdftoppm -r 90 -f 1 -l 9` na obu plikach; odczyt.
+
+Hipoteza z F-232 („czy protokół zmienia przepisy opisane w module") **potwierdziła się**: moduł `dr-14/mod-maly-ruch-graniczny.md` podawał jako obowiązujący limit pobytu „do 60 dni jednorazowo / max 90 dni w ciągu 6 miesięcy" — to brzmienie art. 4 **sprzed** protokołu. Art. 1 protokołu nadał art. 4 Umowy brzmienie: nieprzerwany pobyt w strefie przygranicznej **do 90 dni każdorazowo od dnia przekroczenia granicy**. Ponadto protokół: art. 2 — nowe brzmienie art. 9 (opłata 20 euro za pierwszy wniosek; zwolnienia: osoby niepełnosprawne, emeryci i renciści, dzieci do lat 18; brak opłaty za drugi i kolejny wniosek); art. 3 — nowy art. 9a (usługodawca zewnętrzny, opłata ≤ 1/4 opłaty z art. 9 ust. 1, rozpatrywanie wniosków wyłącznie przez organy z Załącznika nr 3); art. 4 — uchylenie art. 13 Umowy; art. 5 — rozszerzenie Załącznika nr 1 (obwód wołyński: Hevyn, Orani, Rusniv; obwód lwowski: Tysovets); art. 6 — nowe brzmienie Załącznika nr 4 (sankcje); art. 7–8 — wejście w życie i integralność z Umową; przy rozbieżności interpretacyjnej rozstrzyga tekst angielski.
+
+Przy okazji poprawiony drugi błąd modułu: sankcje opisywano jednym ciągiem z „wydaleniem" po stronie polskiej — w Załączniku nr 4 wydalenie figuruje po stronie **ukraińskiej**; po stronie RP są: decyzja o zobowiązaniu do powrotu, wpis do wykazu cudzoziemców o niepożądanym pobycie, unieważnienie zezwolenia, grzywna. Limit dla umowy PL–Rosja oznaczony jako niezweryfikowany (→ F-233).
+
+#### 2D. Błędy treści znalezione przy okazji i nazwane wprost
+| # | Miejsce | Błąd | Naprawa |
+|---|---|---|---|
+| 1 | `dr-03/mod-KK-art291-pranie-pieniedzy` nagłówek | „rozdział XXXV (art. 291–297) i rozdział XXXVI (art. 296–305)" — błędne granice obu rozdziałów | ELI: XXXV = art. 278–295; XXXVI = art. 296–309 (ostatni artykuł rozdziału to art. 309; art. 310 otwiera XXXVII) |
+| 2 | tamże, blok paserstwa | art. 291 „do 5 lat (lub **do 8 lat** przy znacznej wartości)" — w art. 291 nie ma takiej sankcji | art. 291 § 1: 3 mies.–5 lat; znaczna wartość podnosi zagrożenie przez art. 294 § 1 (1–10 lat) i tylko dla § 1 |
+| 3 | tamże | art. 292 opisany bez § 2 (rzecz znacznej wartości: 3 mies.–5 lat) | uzupełnione; dodano, że art. 292 **nie** jest objęty art. 294 |
+| 4 | tamże | „Nie można być ukarany za paserstwo w stosunku do własnego przestępstwa" podane w bloku przepisów | oznaczone jako zasada doktrynalna (współukarany czyn następczy), niezweryfikowana — nie norma |
+| 5 | `dr-03/mod-swiadek-koronny-duzy-maly` §13 | odesłanie do „czynnego żalu z art. 299 **§ 6** KK" | ELI: czynny żal to art. 299 **§ 8**; § 6 dotyczy znacznej korzyści majątkowej |
+
+### 3. BŁĘDY WŁASNE TEJ SESJI (ZASADA 14 — nazwane, nie ukryte)
+1. **Odwrócona reguła intertemporalna.** W pierwszej redakcji modułu art. 278–295 napisałem „stosuje się brzmienie z czasu czynu, chyba że nowe jest względniejsze". Art. 4 § 1 KK (ELI) stanowi odwrotnie: stosuje się ustawę **nową**, a poprzednią tylko gdy jest względniejsza dla sprawcy. Poprawione, z cytatem.
+2. **Błędny katalog art. 306b.** Napisałem, że eskalacja wartościowa art. 297 KK idzie przez art. 306b. ELI: katalog art. 306b § 1–2 to art. 296 § 1 lub 2, art. 296a § 1 lub 4, art. 299 § 1, 2, 5 lub 6, art. 303 § 1 — **art. 297 w nim nie występuje**; dla art. 297 jest wyłącznie art. 309 (grzywna do 3000 stawek obok PW). Poprawione i opisane w module jako korekta własna.
+3. **Zakres rozdziału XXXVI** podany najpierw jako „art. 296–306" (poprawnie: 296–309) — w dwóch plikach.
+4. **Nieodrobiona weryfikacja** — zostawiłem w module „KW art. 127 — ⚠️ potwierdź w ELI"; po ponownym przejściu potwierdzone i wpisane brzmienie (art. 127 § 1–2 KW, ELI DU/2025/734).
+5. Drobne: odesłanie do art. 53 § 3 KK zamiast § 2; opis art. 190a § 2 jako „kradzież tożsamości" (ustawa mówi o podszyciu się i wykorzystaniu wizerunku/danych); niepełne wskazania paragrafów przy wniosku (art. 288 bez „§ 4").
+
+Punkty 1–3 i 5 wykryła **ponowna kontrola zlecona przez użytkownika po zmianie modelu** — pierwsza redakcja przeszła przez moją własną kontrolę bez ich wychwycenia. To obserwacja o aparacie, nie o treści: kontrola „czytam własny tekst zaraz po napisaniu" wykryła 0 z 4 błędów rzeczowych.
+
+### 4. LUKA POKRYCIA Z 04g — ROZSTRZYGNIĘCIE REJESTRU (ZASADA 10)
+AUDYT-2026-10-04g odnotował „lukę pokrycia: brak modułu DR-03 dla art. 278–295 KK" bez wiersza w `WARN-OTWARTE.md`, z adnotacją „do decyzji, czy zarejestrować". Decyzja: **nie otwierano flagi**, ponieważ luka została zamknięta w tej samej sesji, w której padła decyzja użytkownika — otwarcie i zamknięcie flagi w jednym wpisie zaśmiecałoby rejestr bez wartości informacyjnej. Zamknięcie jest udokumentowane tutaj (§2A) oraz w CHANGELOG DR-03 3.52. Gdyby zlecenie nie przyszło, flaga byłaby konieczna — brak modułu dla najczęstszych przestępstw przeciwko mieniu to luka wysokiego ciężaru dla kancelarii karnej.
+
+### 4C. STAN REJESTRU PO SESJI
+- ZAMKNIĘTE: F-231, F-232.
+- OTWARTA NOWA: **F-233** (nieodczytane porozumienie administracyjne Dz.U. 2013 poz. 1375; niezweryfikowany limit pobytu w umowie MRG PL–Rosja Dz.U. 2012 poz. 814).
+- BEZ ZMIAN: F-230 (poprawka indeksu RAG — poza zakresem skilli, wymaga dostępu do gałęzi roboczej).
+- Tablica sterująca: Wykonalne 5, Reaktywne 2, Zależne 21, Odnotowane 1 → razem 29. Kolejny wolny numer: **F-234**.
+
+### 5. CO ZWERYFIKOWANO, A CZEGO NIE (ZASADA 14 — granice)
+Zweryfikowane w RZĘDZIE 1: brzmienie art. 278–295, 4 § 1, 7, 11, 12, 101–104, 115, 291–295, 299, 306b, 309 KK; art. 121 § 2 i art. 127 KW; zamknięty zbiór nowelizacji KK po t.j. (dwa niezależne zapisy ELI); metadane i treść umowy PL–UA o zabezpieczeniu społecznym oraz Drugiego protokołu MRG.
+NIEZWERYFIKOWANE i tak oznaczone w modułach: orzecznictwo i doktryna (wykładnia znamion, zamiar pierwotny przy art. 286, zbieg, „współukarany czyn następczy"); treść porozumienia administracyjnego 2013/1375; praktyka stosowania umowy PL–UA po 24.02.2022; status faktyczny umów MRG; przyporządkowanie typów do punktów art. 101 § 1 jest **obliczeniem własnym**, nie cytatem.
+
+### 6. WNIOSKI I ZALECENIA
+1. Wpis „luka pokrycia" bez flagi w rejestrze (04g) przetrwał jedną sesję tylko dlatego, że użytkownik sam o nią zapytał. Zalecenie: FAZA 3E kończy się decyzją tak/nie o flagach — brak decyzji jest wynikiem nieakceptowalnym.
+2. Moduł opisujący wycinek rozdziału (tu: art. 291–293 w module „paserstwo/pranie") maskuje brak modułu dla całego rozdziału — kontrola spójności map wykryła to dopiero po zawężeniu wiersza w 04g. Zalecenie: kontrola „czy nagłówek modułu obejmuje cały rozdział kodeksu, do którego wiersz mapy się odwołuje".
+3. Akty ogłoszone jako skany (umowy międzynarodowe sprzed ok. 2017 r.) nie poddają się `pdftotext`; wymagają rasteryzacji i odczytu. Zalecenie: dla typu RAT w mapie centralnej zakładać odczyt wizualny jako normę, nie wyjątek — i nie przyjmować, że akt zmieniający „pewnie nie rusza" opisanego przepisu.
+
+## AUDYT-2026-10-04h — TRYB DZU (ROUTING-MAP): trzy wiersze z notatki do wydania 0.1.14 zweryfikowane w ELI; indeks RAG poza zakresem skilli; źródło wydania = repozytorium (6.167)
+
+### 1. STATUS OGÓLNY
+Zakres zlecenia (notatka „czego nie ma w 0.1.14”): (a) poprawka indeksu RAG, (b) trzy brakujące wiersze ROUTING-MAP: umowa PL–UA, WT — reżim przejściowy, refundacja w PrFarm. Notatka podawała blokadę ELI (403); w tej sesji ELI odpowiadało (api.sejm.gov.pl/eli i eli.gov.pl — kod 200; isap.sejm.gov.pl — 302 na stronę ładowania, tylko link dla człowieka). Wynik: (b) wykonane w całości, (a) niewykonalne w skillach (F-230).
+
+**Źródło wydania (ZASADA 7, F-221/F-223).** `SKILL_SOURCE` = repozytorium `michaleiatrak-star/lex-machina`, `main` (HEAD `6f193cf`, 2026-10-04 19:05), drzewo „Wersja rozwojowa rozpakowana” (audyt 6.166). Kopia zainstalowana odrzucona jako źródło: bazowy T22 = FAIL, 12 rozjazdów w 9 skillach (frontmatter przepisany serializatorem hosta). Porównanie repo ↔ kopia zainstalowana: różne wyłącznie 32 pliki `SKILL.md`, wszystkie pozostałe pliki bajtowo zgodne.
+
+### 2. NAPRAWY
+**2A. ROUTING-MAP (prawo-polskie-v2 6.36 → 6.37) — trzy wiersze, wszystkie ✅ [VER] RZĄD 1 ELI, odczyt 2026-10-04:**
+1. Nowy wiersz „Warunki techniczne budynków — reżim przejściowy” (lustro wiersza DR-09 MAPA-AKTOW i mapy centralnej): rozp. MI z 12.04.2002, Dz.U. 2002 poz. 690 — ELI „uznany za uchylony”, `NOT_IN_FORCE`; art. 66 ustawy 2019/1696 (t.j. 2024/1411, odczyt `text.pdf`): przepisy wykonawcze zachowują moc nie dłużej niż 84 miesiące od wejścia w życie ustawy; stosowanie przejściowe — art. 102a–102c PrBud (Dz.U. 2026 poz. 1161, odczyt `text.pdf`): 18 miesięcy od 20.09.2026, przepisy „obowiązujące do dnia 19 września 2026 r.”.
+2. Nowy wiersz MRG Polska–Ukraina: Dz.U. 2009 nr 103 poz. 858 — ELI „obowiązujący”, wejście 2009-07-01, akt zmieniający DU/2016/664 (Drugi protokół).
+3. Wiersz refundacji PrFarm: „⚠️ zweryfikuj t.j. …” → Prawo farmaceutyczne Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026; ELI: nowelizacje po t.j. — 791, 1079, 1004) oraz ustawa refundacyjna Dz.U. 2026 poz. 253 t.j. (obwieszczenie 20.02.2026; po t.j. — 791). Najnowszy t.j. PrFarm: pierwszy wynik wyszukiwania tytułów ELI (limit 15 pozycji) to poz. 612; kolejne są starsze.
+
+**2B. ⛔ Błąd w notatce źródłowej (nazwany wprost).** Notatka łączyła etykietę „umowa o zabezpieczeniu społecznym PL–UA” z numerem Dz.U. 2009 poz. 858. Numer należy do umowy o **małym ruchu granicznym** (ELI DU/2009/858: „Umowa … o zasadach małego ruchu granicznego, podpisana w Kijowie dnia 28 marca 2008 roku, oraz Protokół…”); mapa centralna i DR-14 opisywały go poprawnie. Umowa o zabezpieczeniu społecznym to Dz.U. 2013 poz. 1373 (porozumienie administracyjne poz. 1375, oświadczenie rządowe o mocy obowiązującej poz. 1374, ratyfikacja Dz.U. 2012 poz. 1378). Przypadek wzorcowy ZASADY 8 (zgodność nazwy i numeru). Zarejestrowano wiersz MRG pod właściwą nazwą; umowa o zabezpieczeniu społecznym — brak modułu, F-231, numer dopisany do mapy centralnej.
+
+**2C. ⛔ Błąd własny audytora (nazwany wprost).** W trakcie sesji zgłosiłem wstępne podejrzenie rozbieżności o jeden dzień w mapach (metadane ELI aktu 2002/690: data uchylenia 2026-09-21; mapy: „od 20.09.2026”) na podstawie samych metadanych. Po odczycie tekstu art. 102a–102c PrBud (Dz.U. 2026 poz. 1161: przepisy „obowiązujące do dnia 19 września 2026 r.”) podejrzenie okazało się nietrafne: mapy zgodne z tekstem ustawy, odstaje pole daty w metadanych ELI. Bez flagi; obserwacja zapisana w wierszu WT w ROUTING-MAP. Wzorzec: pole metadanych ELI nie zastępuje odczytu przepisu, który ustala datę.
+
+**2D. Mapa Dz.U. (`mapa_dzu_2026-10-04.md`, FAZA 7B):** dopisane 2 wiersze — `2016/664` i `2013/1373` (cytowane w ROUTING-MAP, nieobecne w mapie centralnej). Numery `2009/858`, `2002/690`, `2026/612`, `2026/253` były w mapie; metryki sprawdzone, bez zmiany statusu.
+
+### 3. OSTRZEŻENIA (WARN)
+- **F-230** (zależna od środowiska/dewelopera) — poprawka indeksu RAG: brak kodu do odczytu. STATUS ⚠️ [NIEWERYFIKOWANE — HIPOTEZA] co do istnienia/treści poprawki; ŹRÓDŁO: `git ls-remote --heads` repo → 101 gałęzi, najwyższa `release/0.1.11`; `grep -rIl -w -i rag` → jeden plik z opisem (nie kod); REPRODUKCJA — te polecenia.
+- **F-231** (niski) — umowa PL–UA o zabezpieczeniu społecznym bez modułu.
+- **F-232** (niski) — `mod-maly-ruch-graniczny` nie wspomina o Drugim protokole 2016/664; treść protokołu nieodczytana.
+- Obserwacja bez flagi: wpis AUDYT-2026-10-04g odnotował „lukę pokrycia: brak modułu DR-03 dla art. 278–295 KK” jako WARN bez wiersza w `WARN-OTWARTE.md` (ZASADA 10) — do decyzji, czy zarejestrować.
+
+### 4. WERYFIKACJA Dz.U. (RZĄD 1 — `api.sejm.gov.pl/eli/acts/DU/…`, 2026-10-04)
+2009/858 — obowiązujący, wejście 2009-07-01; 2016/664 — obowiązujący; 2013/1373, 1375, 1374, 2012/1378 — obowiązujące/jednorazowe (ELI); 2002/690 — „uznany za uchylony”; 2019/1696 → t.j. 2024/1411 (art. 66, `text.pdf`); 2026/1161 (art. 102a–102c, `text.pdf`); 2026/612 — obowiązujący, nowelizacje po t.j.: 791, 1079, 1004; 2026/253 — obowiązujący, po t.j.: 791. Wszystkie potwierdzenia: RZĄD 1; źródeł niższych rzędów nie użyto.
+
+### 4C. TREŚĆ MERYTORYCZNA MODUŁÓW
+FAZA 3E nie uruchamiana: w sesji nie wykryto zmiany statusu aktu (nowy TJ / WSZEDŁ / WARN 3C). Kontrola zgodności modułów z nowymi wierszami: `mod-PrFarm-refundacja-nadzor-sankcje` (poz. 612, 253 — zgodne), `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a (poz. 690, art. 102a–102c, 19.09.2026 — zgodne), `mod-maly-ruch-graniczny` (poz. 858 — zgodne; brak wzmianki o 2016/664 → F-232).
+
+### 5. STRUKTURA SYSTEMU — SNAPSHOT
+Liczby plików bez zmian (prawo-polskie-v2 8, audyt 189). Podbicia: prawo-polskie-v2 6.36 → **6.37**, audyt 6.166 → **6.167**.
+
+### 6. WNIOSKI I ZALECENIA
+1. Etykieta z notatki nie jest dowodem numeru — ZASADA 8 zadziałała: rozbieżność nazwy i numeru wyszła dopiero po odczycie metryki ELI.
+2. Poprawka RAG wymaga dostępu do gałęzi roboczej aplikacji (poza publicznym repo skilli); po udostępnieniu — zamknąć F-230 testem na obu formatach odwołań.
+3. Wydanie budowane z repozytorium, nie z kopii zainstalowanej (T22 na kopii zainstalowanej = FAIL z założenia).

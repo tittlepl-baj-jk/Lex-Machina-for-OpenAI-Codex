@@ -536,3 +536,4 @@ NIE traktuj "continue" jako wyjątku od ZAKAZ-1B (PRE-W2-GATE obowiązkowy).
 > Procedura: view shared/PRAWO-HARDGATE.md
 
 ---
+

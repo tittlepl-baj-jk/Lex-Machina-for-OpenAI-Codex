@@ -1,32 +1,31 @@
-# Adapter Lex Machina dla Codex
+# Integracja Lex Machina z Codex
+<!-- Autor: [CODEX] | Utworzony: 2026-10-26 -->
 
-Ten plik ma pierwszeństwo przed instrukcjami platformowymi odziedziczonymi
-z wersji Claude/Cowork. Nie zmienia metodologii prawnej ani bramek jakości.
+Uzupełnienie techniczne oficjalnego UNIVERSAL-RUNTIME-ADAPTER.md. Metodologia,
+routing i bramki merytoryczne pozostają takie jak w przypiętej wersji autora.
 
-## Mapowanie operacji
+## Rozwiązywanie zasobów
 
-- `view <ścieżka>`: odczytaj wskazany plik dostępnym narzędziem plikowym Codex.
-- `web_search`: użyj wyszukiwania internetowego; dla aktualnego prawa obowiązują
-  wyłącznie źródła dopuszczone przez router i pełna weryfikacja przed twierdzeniem.
-- `web_fetch`: otwórz i odczytaj konkretną stronę źródłową.
-- `show_widget`: użyj wizualizacji lub bezpiecznego artefaktu HTML; gdy ta
-  możliwość nie jest dostępna, zwróć równoważny raport tekstowy i ujawnij fallback.
-- `create_file`: użyj właściwego narzędzia Codex do dokumentów lub plików.
-- `present_files`: zwróć użytkownikowi klikalne odnośniki do utworzonych plików.
-- Polecenia `bash`/`python` wykonuj wyłącznie w granicach sandboxa i uprawnień.
+Katalogiem skilli jest katalog nadrzędny tego `shared`. Dla logicznego
+`<skill>/PLIK` odczytaj `<katalog skilli>/<skill>/PLIK`. Historyczne ścieżki
+`/mnt/skills/user/` i `/mnt/skills/plugins/` są adresami logicznymi; nie wykonuj
+odziedziczonych poleceń bash szukających tych katalogów na Windows.
+W Codex preferuj ścieżkę skilla z katalogu dostępnych skilli. Używaj jednej
+kopii każdego skilla w sesji. Wersję odczytuj z oryginalnego YAML w SKILL.md.
+Nie odczytuj starego CODEX-SOURCE-FRONTMATTER.yaml: ta edycja zachowuje źródłowe
+metadane bez przepisywania i nie wymaga hotfixu T38.
 
-## API i dane wrażliwe
+## Operacje i artefakty
 
-- Bezpośrednie wywołania Anthropic API są wyłączone w tym porcie.
-- Anonimizer może wykonywać wyłącznie lokalną, deterministyczną anonimizację.
-- Tryb AI anonimizera wymaga osobnej decyzji użytkownika o dostawcy API,
-  kluczu, retencji danych i zgodzie na wysłanie określonych danych.
-- Kreator AI widgetu analizatora dowodów jest wyłączony; użyj istniejącego
-  statycznego dashboardu albo raportu narracyjnego.
-- Nigdy nie wysyłaj akt, danych osobowych ani tajemnicy zawodowej do usługi
-  zewnętrznej bez jawnej zgody użytkownika dotyczącej konkretnej operacji.
+`view` oznacza świeży odczyt pliku; web_search/web_fetch odpowiadają narzędziom
+internetowym hosta. show_widget wykorzystuje dostępny widok lub raport tekstowy.
+create_file i present_files korzystają z dostępnych narzędzi i klikalnych ścieżek.
+Historyczny skill `/mnt/skills/public/docx/SKILL.md` zastępuje dostępny w Codex
+skill dokumentów. Brak narzędzia nie zwalnia z walidacji merytorycznej.
 
-## Ścieżki
+## Kreator HTML
 
-W porcie ścieżki są względne względem pliku zawierającego instrukcję. Nie używaj
-historycznych bezwzględnych ścieżek środowiska Claude.
+Bezpośrednie wywołanie zewnętrznego API AI przez widget jest wyłączone w tej
+edycji. Wypełnienie ręczne i analiza przez bieżącą sesję Codex pozostają dostępne.
+Nie dodawaj klucza API ani transmisji akt do widgetu. Reguły prywatności autora
+oraz jawna decyzja użytkownika dla konkretnej transmisji pozostają obowiązujące.

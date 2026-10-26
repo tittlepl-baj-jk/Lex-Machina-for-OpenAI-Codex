@@ -55,7 +55,7 @@ Deweloper: 30 dni na usunięcie UZNANYCH wad od podpisania protokołu
 Nabywca: wyznacza dodatkowy termin ALBO
          odmawia odbioru (wada istotna) ALBO
          żąda obniżenia ceny
-
+         
 ⚠️ Terminy i procedury — weryfikuj aktualne przepisy ustawy w ELI (RZĄD 1).
 ```
 

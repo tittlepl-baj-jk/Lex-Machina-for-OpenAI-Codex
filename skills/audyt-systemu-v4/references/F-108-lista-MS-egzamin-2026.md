@@ -1,7 +1,7 @@
 # F-108 — benchmark 52 aktów MS 2026 — stan bieżący
 
-**Stan operacyjny:** 2026-08-28
-**Źródło wykazu:** oficjalne ogłoszenie Ministerstwa Sprawiedliwości z 2.04.2026.
+**Stan operacyjny:** 2026-08-28  
+**Źródło wykazu:** oficjalne ogłoszenie Ministerstwa Sprawiedliwości z 2.04.2026.  
 **Funkcja:** bieżący benchmark głębokości pokrycia. Bez historii kategorii obecności.
 
 ## Statusy

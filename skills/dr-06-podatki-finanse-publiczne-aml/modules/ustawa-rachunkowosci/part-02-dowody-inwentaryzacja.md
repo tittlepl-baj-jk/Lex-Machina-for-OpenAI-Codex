@@ -205,3 +205,4 @@ lexlege.pl, przepisy.gofin.pl), oraz vademecumksiegowego.pl [×2],
 inwentaryzujemy.pl [czerwiec 2026], controlling-24.pl, publikacja
 specjalistyczna dla jednostek sektora finansów publicznych.
 ```
+
