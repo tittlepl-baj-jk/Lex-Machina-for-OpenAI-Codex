@@ -7,6 +7,24 @@ Utrzymywana, nieoficjalna edycja integracyjna projektu **Lex Machina Michała Wi
 Opiekun integracji: **Jacek Kurzawa (Jack BAI EMM System)**, GitHub `tittlepl-baj-jk`.
 Ta edycja nie jest oficjalnym produktem autora, OpenAI ani Anthropic.
 
+## Aktualizacja aplikacji Lex Machina - listopad 2026
+
+Autor rozwija także osobną aplikację desktopową. Według informacji autora
+wydania z przełomu października i listopada przynoszą szybszy OCR, możliwość
+wykorzystania karty graficznej, transkrypcję mowy i odczyt zaszyfrowanych
+plików. Autor podał wynik z własnego komputera: 137 s/stronę przed zmianą
+i 3,1 s/stronę po zmianie; wynik zależy od sprzętu i dokumentu.
+
+W historii zmian do wersji 0.1.69 opisano także m.in. stały proces OCR,
+transkrypcję z rozmówcami i edytorem protokołu oraz kategorie plików w sprawie.
+Są to funkcje aplikacji autora, a nie zmiany pakietu skilli Codex w tym repozytorium.
+Wydanie autora: https://github.com/michaleiatrak-star/Lex-machina-aplikacja/releases/tag/v0.1.69
+
+Instalator aplikacji pobiera brakujące składniki przez internet. Opis wydania
+zastrzega, że instalacja aktualizacji aplikacji z jej wnętrza jest obecnie
+wyłączona do czasu skonfigurowania produkcyjnego podpisu Authenticode. Nasz
+pakiet skilli Codex ma osobną procedurę aktualizacji opisaną poniżej.
+
 ## Dlaczego ta edycja pozostaje utrzymywana
 
 Oficjalne skille już działają z Codex: test wykrywania przez `codex-cli
