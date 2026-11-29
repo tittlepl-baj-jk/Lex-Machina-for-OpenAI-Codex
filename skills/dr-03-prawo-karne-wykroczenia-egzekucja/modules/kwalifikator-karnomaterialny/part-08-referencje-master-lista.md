@@ -1,5 +1,8 @@
 # Kwalifikator karnomaterialny — część 8: niuanse, test końcowy, master lista, integracja
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 > Część modułu `mod-KK-kwalifikator-karnomaterialny.md` (podział 2026-08-20,
 > naprawa F-78 — plik źródłowy przekroczył 2000 linii). Pełny indeks i
 > zasady użycia: zobacz plik nadrzędny w katalogu `modules/`. To NIE jest
@@ -47,7 +50,7 @@
 **Prawidłowa kwalifikacja:** art. 190a §1 KK (stalking — powtarzalne nękanie)
 **Klucz:** Powtarzalność + skutek = stalking, nie groźba.
 **Skutek błędu:** Groźba — wnioskowy (§2), stalking §1,§2 — również wnioskowy (§4), ale zagrożenie karą wyższe (do 8 lat vs do 3 lat). Typ kwalifikowany §3 (targnięcie się na życie) → z urzędu.
-⚠️ Źródło: Dz.U. 2025 poz. 383 t.j.
+⚠️ Źródło: Dz.U. 2026 poz. 1342 t.j.
 
 ---
 
@@ -115,8 +118,8 @@ Jeśli którykolwiek punkt = NIE → wróć do odpowiedniego drzewa.
   saos.org.pl      — wyszukiwarka otwartych orzeczeń
 
 AKTY PRAWNE (weryfikuj aktualność przed użyciem):
-  KK: Dz.U. 2025 poz. 383 t.j. (wersja od 29.01.2026)
-  KW: Dz.U. 2025 poz. 734
+  KK: Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342) (wersja od 29.01.2026)
+  KW: Dz.U. 2026 poz. 1372 t.j.
   Ustawa PN: Dz.U. 2023 poz. 1939
 ```
 
@@ -263,7 +266,7 @@ Analiza konkretnego przepisu (znamiona, wykładnia):
   → analizator-przepisow-v2 (Moduł 5 — zbieg norm, Moduł 6 — tryb karny)
 
 Stalking / nękanie:
-  → moduł [J] SKILL.md + shared/STALKING-NEKANIE.md
+  → moduł [J] SKILL.md + prawo-polskie-v2/krajowe/shared/STALKING-NEKANIE.md
 
 Przesłuchanie sprawcy lub świadka:
   → przesluchanie-swiadkow-v2-min90 + moduł [K] SKILL.md
@@ -272,7 +275,7 @@ Przesłuchanie sprawcy lub świadka:
 ---
 
 *kwalifikator-karnomaterialny v1.4 · Moduł referencyjny dla prawo-polskie-v2*
-*Re-weryfikacja online: 17.07.2026 | KK Dz.U. 2025 poz. 383 t.j. (wersja od 29.01.2026)*
+*Re-weryfikacja online: 17.07.2026 | KK Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342) (wersja od 29.01.2026)*
 *v1.4 (2026-07-17): dodano BLOK R (deepfake/manipulacja głosem-obrazem —
 mapa kwalifikacji 286/190a/270/212/216, brak dedykowanego przestępstwa
 w KK). Rozstrzygnięto NIEROZSTRZYGNIĘTĄ wcześniej rozbieżność: "25 lat

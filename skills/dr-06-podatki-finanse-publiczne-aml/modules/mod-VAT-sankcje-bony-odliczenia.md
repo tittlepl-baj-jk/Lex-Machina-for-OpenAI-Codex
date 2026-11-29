@@ -1,5 +1,8 @@
 # Moduł — VAT: sankcje, dodatkowe zobowiązanie podatkowe, bony SPV/MPV, pusta faktura, wyłączenia i proporcja odliczenia
 
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 > ⚠️ TEN moduł jest CZĘŚCIĄ RODZINY plików VAT, PODZIELONEJ
 > 2026-08-12 (NOTA-4, audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł
 > źródłowy miał 3652 linie). Moduł MACIERZYSTY (z aktualnym stanem
@@ -474,7 +477,7 @@ z zarzutem karnoskarbowym)
   bez NIP
 
 ✅ [VER: lexlege.pl / arslege.pl / przepisy.gofin.pl — zgodne brzmienie
-   art. 108 ust. 1–3, Dz.U. 2025 poz. 775 t.j., 2026-08-12]
+   art. 108 ust. 1–3, Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) t.j., 2026-08-12]
 ⚠️ [ZALECANA WERYFIKACJA RZĄD 1]
 ```
 
@@ -710,7 +713,7 @@ zdrowia, edukacja, finanse, NGO, spółdzielnie)
     mod-odliczenia-uzytek-mieszany-firma-prywatny-KUP.md
 
 ✅ [VER: lexlege.pl — pełny tekst art. 90, 90a, 90b, 90c i 91 ustawy o
-   VAT, Dz.U. 2025 poz. 775 t.j.; pobrane 2026-08-12. Art. 86 ust. 2a–2h i
+   VAT, Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j.; pobrane 2026-08-12. Art. 86 ust. 2a–2h i
    rozporządzenie Dz.U. 2015 poz. 2193 — potwierdzone w 4 niezależnych
    źródłach, w tym interpretacji KIS i opracowaniu KPMG]
 ✅ ZAMKNIĘTE 2026-08-20 (F-18) — metryka rozporządzenia z 17.12.2015 r.

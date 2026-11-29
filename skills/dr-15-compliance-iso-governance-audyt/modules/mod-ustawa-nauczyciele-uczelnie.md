@@ -1,5 +1,9 @@
 # mod-CI-nauczyciele-uczelnie-dyscyplinarne.md — Nauczyciele, uczelnie i postępowania akademickie
 
+**Akt:** KN (Karta Nauczyciela) — t.j. Dz.U. 2026 poz. 515.
+**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
@@ -163,9 +167,9 @@ Oceń:
 ## 12. Quality gate
 Przed odpowiedzią lub pismem zastosuj:
 
-- `shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
+- `prawo-polskie-v2/krajowe/shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
 - `shared/ISAP-AUDIT-PROTOCOL.md`,
 - `shared/TEMPORAL-LAW-CHECK.md`,
 - `shared/LEGAL-QUALITY-GATE.md`,
 - `shared/RISK-ASSESSMENT.md`, jeżeli istnieje,
-- `shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.
+- `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.

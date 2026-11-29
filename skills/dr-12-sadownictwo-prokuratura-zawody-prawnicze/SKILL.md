@@ -1,6 +1,6 @@
 ---
 name: dr-12-sadownictwo-prokuratura-zawody-prawnicze
-version: "4.23"
+version: "4.41"
 description: "Sądownictwo, prokuratura i zawody prawnicze: ustrój sądów, prokuratura, adwokaci, radcowie, notariusze, komornicy, koszty i odpowiedzialność zawodowa."
 dependencies:
   requires:
@@ -250,9 +250,9 @@ LEKCJA: bramka kompletności listy — przed każdym wnioskiem „N z 24” zest
 podtabelę z aktualną listą izb NRA, a nie z poprzednią wersją podtabeli.
 ```
 
-## DEFINICJE — shared/definicje/
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/
 
-- `definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE: pełnomocnik —
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE: pełnomocnik —
   konflikt interesów i interes własny (zakaz reprezentowania sprzecznych
   interesów, skutek: odpowiedzialność dyscyplinarna ≠ automatyczna nieważność
   postępowania, art. 379 KPC), pełnomocnik jako świadek w tej samej sprawie
@@ -263,7 +263,8 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W29 Pełnomocnik / obrońca z urzędu (art. 117 KPC / art. 78-81a KPK —
   obligatoryjny vs fakultatywny, kryteria ETPCz art. 6 §3 lit. c)
 
-## Moduły (13 łącznie — ✓ 13 OK, ☐ 0 STUB)
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
+## Moduły (14 łącznie — ✓ 14 OK, ☐ 0 STUB)
 
 ```
 SĄDOWNICTWO I PROCEDURA:
@@ -296,6 +297,13 @@ SĄDOWNICTWO I PROCEDURA:
               ogólnego"). Komplementarny z mod-KPC-arbitraz-mediacja-ADR
               powyżej.
 
+SĄD WŁAŚCIWY (siedziby i obszary sądów powszechnych):
+  [✓] NOWY  mod-wlasciwosc-miejscowa-sadow-powszechnych
+              (rozporządzenie MS z 28.12.2018, t.j. Dz.U. 2026 poz. 492;
+               319 SR → SO → SA, zakres spraw, 9 miast dzielonych;
+               aplikacja: court_for_address i SĄD SPRAWY; bez aplikacji:
+               references/wlasciwosc-sadow-tj-2026-492.tsv)
+
 PROKURATURA I ORGANY OCHRONY PRAWA:
   [✓] OK    mod-PrProkuratura-organy-ochrony-prawa
               (Prawo o prokuraturze Dz.U. 2026 poz. 810 t.j. ze zm.;
@@ -305,7 +313,8 @@ PROKURATURA I ORGANY OCHRONY PRAWA:
 REGULATORZY:
   [✓] OK    mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF
               (decyzje sektorowe, kary, Dz.U. 2025 poz. 1714 UOKiK,
-               Dz.U. 2026 poz. 43 URE, Dz.U. 2024 poz. 1221 UKE;
+               Dz.U. 2026 poz. 43 URE, Dz.U. 2024 poz. 1221 UKE
+               (zm. m.in. Dz.U. 2026 poz. 815, od 4.07.2026);
                ⚠️ kontrola sądowa: WSA/NSA wg PPSA lub SOKiK — weryfikuj)
 
 ODPOWIEDZIALNOŚĆ DYSCYPLINARNA:
@@ -348,6 +357,8 @@ view dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/[nazwa-modulu].md
 ```
 view dr-12-sadownictwo-prokuratura-zawody-prawnicze/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-12-sadownictwo-prokuratura-zawody-prawnicze/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

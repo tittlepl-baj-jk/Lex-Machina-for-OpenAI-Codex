@@ -7,7 +7,7 @@
 
 > ⛔ HARD GATE — kary umowne, stopy odsetek, limity z KC zawsze weryfikuj
 > w ELI (RZĄD 1) przed podaniem kwot. Weryfikacja: ELI (RZĄD 1) → KC → art. 484
-> (ISAP wyłącznie jako adres dla człowieka — kanon E-1…E-5, `shared/HIERARCHIA-ZRODEL.md`).
+> (ISAP wyłącznie jako adres dla człowieka — kanon E-1…E-5, `JUR:hierarchia-zrodel`).
 
 > **v1.18 — źródła metodologiczne (zastępuje wcześniejszą heurystykę
 > „Likely × 2" bez podstawy):**
@@ -122,8 +122,8 @@ WNIOSKI:
 **Zasady rachunku**
 0. ⛔ **Arytmetykę wykonuje narzędzie, nie model** (F-215, od 1.44): gdy host ma wykonanie
    kodu, zapisz liczby wyekstrahowane z umowy (każda z polem `zrodlo` = §/ust.) do JSON i uruchom
-   `python shared/tools/kontrakt_rachunek.py ekspozycja --json dane.json` (schemat: docstring i
-   `shared/tools/test_kontrakt_rachunek.py`, przypadek `TM04`). Linię `R-EKS:` bierzesz z pola
+   `python analizator-umow-v1/scripts/kontrakt_rachunek.py ekspozycja --json dane.json` (schemat: docstring i
+   `analizator-umow-v1/scripts/test_kontrakt_rachunek.py`, przypadek `TM04`). Linię `R-EKS:` bierzesz z pola
    `linia_R_EKS` wyniku. Pojedyncze działanie: `kontrakt_rachunek.py oblicz "190*2*160"`.
    Liczba bez źródła → narzędzie zwraca `BRAK_ZRODLA` (egzekwuje WD-2). Bez wykonania kodu —
    rachunek ręczny jak niżej, z adnotacją `[rachunek ręczny — niezweryfikowany narzędziem]`.
@@ -305,7 +305,7 @@ Wartość umowy: [X] PLN
 
 ---
 
-*← Powrót do routingu: `view references/mod-J0-routing.md`*
+*← Powrót do routingu: `view JUR:umowy-j0-routing`*
 *Powiązane: Moduł D.2 (scoring balansu), Moduł F (raport końcowy)*
 *Weryfikacja przepisów: ELI (RZĄD 1) → KC art. 361, 471, 484*
 *Stawki NBP: web_search "stopa referencyjna NBP [rok]"*

@@ -1,5 +1,8 @@
 # mod-KK-slupy-fikcyjna-reprezentacja-spolki
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 **Wersja:** 1.0 | **Dodano:** 2026-07-17
 **Rola w systemie:** odpowiedź na pytanie użytkownika o dwa zjawiska
 korporacyjno-karne dotąd nieobecne w systemie: (1) "słupy" jako
@@ -22,7 +25,7 @@ decyzyjnej, podczas gdy rzeczywisty decydent pozostaje ukryty. Typowe
 konteksty: wyłudzenia kredytów (art. 297 KK), oszustwa (art. 286 KK),
 "znikający podatnik" w karuzelach VAT (fikcyjne faktury), maskowanie
 rzeczywistego beneficjenta przed wierzycielami/organami (patrz też
-`shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — warstwa
+`prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — warstwa
 cywilno-podatkowa/AML tego samego zjawiska, UBO/CRBR — NIE duplikuj,
 ten moduł dostarcza warstwę KARNĄ).
 
@@ -294,7 +297,7 @@ START: Czy osoba formalnie pełni funkcję (prezes/wspólnik) BEZ
 
 ## 15. INTEGRACJA Z SYSTEMEM
 
-- **`shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md`** — warstwa
+- **`prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md`** — warstwa
   cywilno-podatkowa/AML tego samego zjawiska (UBO, powiernictwo, CRBR)
   — NIE duplikuj, ten moduł dostarcza wyłącznie warstwę karną.
 - **`mod-KK-art270-310-falszerstwa-dokumentow.md`** — zbieg przy

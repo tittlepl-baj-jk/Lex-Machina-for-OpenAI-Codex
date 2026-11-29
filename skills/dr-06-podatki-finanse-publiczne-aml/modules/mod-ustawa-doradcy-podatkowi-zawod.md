@@ -1,6 +1,12 @@
 # mod-ustawa-doradcy-podatkowi-zawod — Doradca podatkowy jako zawód zaufania publicznego
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
+**Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
+**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
+**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 **Status:** moduł NOWY — utworzony 2026-06-14 (audyt: pokrycie "zawodów zaufania
 publicznego" — grupa (c) zawody powstałe w wyniku rozwoju gospodarki rynkowej,
 analiza Senatu OT-625).
@@ -13,8 +19,8 @@ w isap.sejm.gov.pl przed każdym powołaniem.
 
 ```
 Ustawa o doradztwie podatkowym (z 5.07.1996):
-  Ostatni POTWIERDZONY t.j.: Dz.U. 2021 poz. 2117 (obwieszczenie
-  Marszałka Sejmu z 14.10.2021) ✅ VER: isap.sejm.gov.pl 2026-06-14
+  Aktualny t.j.: Dz.U. 2026 poz. 1274 ✅ [VER] RZĄD 1 2026-10-09 (ELI): najnowszy t.j. aktu
+  DU/1996/475, brak nowelizacji po t.j. Poprzedni: Dz.U. 2021 poz. 2117 (wygaśnięcie aktu)
   ⚠️ MOŻLIWY NOWSZY T.J. — ustawa była nowelizowana po 2021 r. (patrz
   nowelizacja 2025 poniżej). Sprawdź na ELI (RZĄD 1), czy istnieje
   nowszy tekst jednolity przed cytowaniem numeracji artykułów.
@@ -139,7 +145,7 @@ Kwalifikacja: postępowanie dyscyplinarne KIDP / spór cywilny (odpowiedzialnoś
   ↓
 Środek: odwołanie dyscyplinarne / skarga do WSA / pozew cywilny
   ↓
-Walidacja: shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
+Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
 ```
 
 ---
@@ -173,8 +179,8 @@ web_search: "ustawa o doradztwie podatkowym tekst jednolity 2026 isap"
 ## QUALITY GATE
 
 ```
-□ Czy sprawdzono, czy istnieje nowszy t.j. niż Dz.U. 2021 poz. 2117 (ustawa
-  nowelizowana po 2021 — w szczególności Dz.U. 2025 poz. 1882)?
+□ Czy sprawdzono, czy istnieje nowszy t.j. niż Dz.U. 2026 poz. 1274
+  (stan 2026-10-09: brak nowelizacji po t.j.)?
 □ Czy zweryfikowano aktualny zakres czynności doradztwa podatkowego (art. 2)
   po nowelizacji 2025/1882 — NIE zakładać starego zakresu z pamięci?
 □ Czy rozróżniono krąg podmiotów uprawnionych do doradztwa podatkowego
@@ -205,13 +211,15 @@ web_search: "ustawa o doradztwie podatkowym tekst jednolity 2026 isap"
 
 | Źródło | URL | Zakres |
 |---|---|---|
-| ISAP — tekst jednolity | isap.sejm.gov.pl | Dz.U. 2021 poz. 2117, Dz.U. 2025 poz. 1882 |
+| ISAP — tekst jednolity | isap.sejm.gov.pl | Dz.U. 2026 poz. 1274, Dz.U. 2025 poz. 1882 |
 | Krajowa Izba Doradców Podatkowych | kidp.pl | Lista, samorząd, sąd dyscyplinarny |
 | podatki.gov.pl/narzedzia/eureka | podatki.gov.pl | Interpretacje, MDR |
 
 ---
 
 ## ⚖️ DISCLAIMER
+
+**Dokumenty samorządu zawodowego** (uchwały, kodeks etyki, regulaminy, rejestr członków): `view prawo-polskie-v2/krajowe/shared/SAMORZADY-ZAWODOWE-DOKUMENTY.md` — sekcja 4 (KIDP); RZĄD 1 tylko z oficjalnego portalu samorządu.
 
 Po zakończeniu analizy: `view shared/DISCLAIMER.md` — wariant wg trybu (PRAWNIK/LAIK).
 

@@ -1,7 +1,12 @@
 # mod-SUS-ZUS-ubezpieczenia-spoleczne
 
+**Akt:** SUS (ustawa o systemie ubezpieczeń społecznych) — t.j. Dz.U. 2026 poz. 1474 (stan 2026-10-04; zm. 2025/1413 od 2026-11-01 — art. 45, 50; 2026/507 [OD 2028-11-01: 2026/507] — art. 36b, 43).
+**Akt:** FUS (ustawa o emeryturach i rentach z FUS) — t.j. Dz.U. 2025 poz. 1749 (zm. 2025/718 i 2025/1159 od 2026-01-01 — m.in. art. 80, 94, 115–118a, 129–130, 138, 144; 2026/425 od 2026-04-14 — art. 50e; 2026/26 [OD 2027-01-01: 2026/26] — art. 5, 5a, 13, 14, 50c, 50d, 119, 126, 134, część przepisów od 2026-04-13).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** SUS — Dz.U. 2026 poz. 199 t.j. | FUS — Dz.U. 2025 poz. 1749 t.j. | Ustawa orzecznicza — Dz.U. 2026 poz. 26 | KPC art. 477⁸–477¹⁴ — Dz.U. 2026 poz. 468
+**Źródło weryfikacji:** SUS — Dz.U. 2026 poz. 1474 t.j. (ELI 2026-11-11) | FUS — Dz.U. 2025 poz. 1749 t.j. | Ustawa orzecznicza — Dz.U. 2026 poz. 26 | KPC art. 477⁸–477¹⁴ — Dz.U. 2026 poz. 468
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
@@ -30,7 +35,7 @@ Ubezpieczenia społeczne (emerytalne, rentowe, chorobowe, wypadkowe), odwołanie
 
 | Akt | Dz.U. |
 |---|---|
-| Ustawa SUS (system ubezpieczeń społecznych) | Dz.U. 2026 poz. 199 t.j. |
+| Ustawa SUS (system ubezpieczeń społecznych) | Dz.U. 2026 poz. 1474 t.j. |
 | Ustawa FUS (świadczenia z Funduszu Ubezpieczeń Społecznych) | Dz.U. 2025 poz. 1749 t.j. |
 | Ustawa zasiłkowa (świadczenia pieniężne w razie choroby i macierzyństwa) | weryfikuj aktualny t.j. w ELI (RZĄD 1) |
 | Ustawa orzecznicza (reforma orzecznictwa ZUS) | Dz.U. 2026 poz. 26 |
@@ -102,7 +107,7 @@ Składki / Podleganie ubezpieczeniom → Sąd OKRĘGOWY (BEZ WZGLĘDU na
      ⛔ nie „30 dni od wyroku SA"] SKARGA KASACYJNA → SN (przymus adwokacki) <!-- T28-OK: cytat opisowy — dokumentacja korekty -->
 ```
 
-> ⚠️ **POMINIĘCIE SPRZECIWU = sąd ODRZUCI odwołanie (art. 477¹⁴a KPC)**
+> ⚠️ **POMINIĘCIE SPRZECIWU = sąd ODRZUCI odwołanie oparte wyłącznie na zarzutach do orzeczenia lekarza orzecznika (art. 477⁹ § 3¹ KPC)** — KOREKTA 2026-11-19: było „art. 477¹⁴a”; art. 477¹⁴a dotyczy przekazania sprawy organowi rentowemu przez sąd II instancji (t.j. 2026/468).
 > Pułapka: Orzeczenie pozornie korzystne (np. błędna data niezdolności) → złóż sprzeciw kwestionując datę!
 
 ---
@@ -260,7 +265,7 @@ web_search: "renta niezdolność do pracy biegły sądowy orzecznictwo SN sn.pl"
 
 ## ŹRÓDŁA ONLINE
 
-- Ustawa SUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000199
+- Ustawa SUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260001474
 - Ustawa FUS: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20251749
 - ZUS (wnioski): https://www.zus.pl
 - SN (orzeczenia): https://www.sn.pl
@@ -365,7 +370,7 @@ REKOMENDACJA: □ Odwołanie do sądu  □ Wniosek o przeliczenie  □ Biegły l
 ⭐ ZNACZENIE STRATEGICZNE: narzędzie PREWENCYJNE przy planowaniu modelu
 współpracy (B2B/zlecenie) budzącego wątpliwości co do ryzyka uznania
 za STOSUNEK PRACY — patrz test G.1 w `analizator-umow-v1/references/
-b2b-podwykonawcze.md` oraz reforma PIP 2026 (`mod-ustawa-PIP-
+prawo-polskie-v2/krajowe/analizator-umow-v1/references/b2b-podwykonawcze.md` oraz reforma PIP 2026 (`mod-ustawa-PIP-
 inspekcja-pracy.md` sekcja 6.2, DR-05) — pozytywna interpretacja
 uzyskana PRZED rozpoczęciem współpracy wzmacnia pozycję przedsiębiorcy
 przy kontroli.
@@ -374,3 +379,22 @@ GOTOWY WZÓR WNIOSKU: `pisma-proste-v2/references/SPJ-interpretacja-
 zus.md` (dodany 2026-07-21) — pełne elementy, opłata, właściwość,
 strategia równoległego wniosku do GIP.
 ```
+
+## Odwołanie do sądu w praktyce (dodano 2026-11-19)
+
+> Praktyka ze źródeł (2026-11-19): każda reguła ma źródło (Pn). Orzeczenia przytoczone przez źródła wtórne oznaczone `[ORZ-DO-WERYFIKACJI]` — przed powołaniem `weryfikator-orzeczen`. Tezy źródeł starszych niż t.j. sprawdzone z t.j.; rozbieżność = KOREKTA.
+
+### SO-3 — Odwołanie od decyzji ZUS (KRUS) do sądu
+
+- **Droga:** na piśmie do organu, który wydał decyzję (albo do jego protokołu); także do protokołu w sądzie (art. 477⁹ § 1, § 5). Organ przekazuje odwołanie do sądu w 30 dni albo sam zmienia/uchyla decyzję, jeśli uzna odwołanie za słuszne w całości (§ 2); przy zwłoce — ponaglenie (§ 7).
+- **Termin:** miesiąc od doręczenia; spóźnione — odrzucenie, chyba że przekroczenie nienadmierne i niezawinione (§ 3). Bezczynność organu — odwołanie w każdym czasie po 2 miesiącach od zgłoszenia roszczenia (§ 4).
+- **Sprzeciw do komisji lekarskiej — bramka (art. 477⁹ § 3¹):** gdy decyzja opiera się na orzeczeniu lekarza orzecznika, od którego nie wniesiono sprzeciwu, a odwołanie zawiera wyłącznie zarzuty co do tego orzeczenia — odrzucenie. Sprawdź w aktach: czy był sprzeciw; jeśli nie — czy odwołanie ma inne zarzuty niż medyczne. [OD 2027-01-01: 2026/26] — nowe brzmienie (orzeczenie także osoby wykonującej samodzielny zawód medyczny; sprzeciw rozpatruje lekarz orzecznik w trybie ponownego rozpatrzenia, nie komisja lekarska).
+- **Nowe okoliczności zdrowotne:** powstałe po orzeczeniu — organ kieruje do lekarza orzecznika zamiast do sądu (§ 2¹); powstałe po złożeniu odwołania — sąd uchyla decyzję i umarza (art. 477¹⁴ § 4).
+- **Zakres sporu wyznacza decyzja (P7):** nie dochodzi się w sądzie prawa, o którym decyzja nie rozstrzygała `[ORZ-DO-WERYFIKACJI: SN II UKN 204/99, 23.11.1999]`; nowe żądanie sąd przekazuje organowi (art. 477¹⁰ § 2). Odwołanie przysługuje od decyzji, nie od pism informacyjnych ZUS (P7).
+- **Treść (art. 477¹⁰ § 1):** oznaczenie decyzji, zwięzłe zarzuty, wnioski, uzasadnienie, podpis. Orzecznictwo jest odformalizowane — wystarcza wyraźne niezadowolenie i wola zmiany `[ORZ-DO-WERYFIKACJI: SN III UK 52/09, 10.12.2009]` (P7); pismo nazwane „sprzeciwem” złożone w terminie może być odwołaniem (P7). Mimo to w piśmie zawodowym: konkretne zarzuty (co organ pominął, jak błędnie policzył staż, które dokumenty zignorował) i wnioski dowodowe (świadkowie, biegły właściwej specjalności).
+- **Braki formalne (P7):** brak podpisu albo oznaczenia decyzji nieusunięty po wezwaniu → zwrot; prawomocny zwrot = uprawomocnienie decyzji `[ORZ-DO-WERYFIKACJI: SN I UZ 7/09, 21.04.2009]`.
+- **Rozstrzygnięcie sądu:** oddalenie albo zmiana i orzeczenie co do istoty (art. 477¹⁴ § 1–2); uchylenie i przekazanie tylko przy decyzji z rażącym naruszeniem procedury nakładającej zobowiązanie/obniżającej świadczenie (§ 2¹). Wniosek pisma: o zmianę decyzji i przyznanie/ustalenie prawa — nie o „uchylenie” (poza § 2¹).
+
+#### Źródła praktyki (odczyt 2026-11-19)
+
+- P7 — Spór z ZUS: odwołanie od decyzji organu rentowego, rp.pl (24.04.2012; przepisy sprawdzone z t.j. 2026/468): https://pro.rp.pl/zus/art13772711-spor-z-zus-odwolanie-od-decyzje-organu-rentowego

@@ -15,6 +15,22 @@ Przed napisaniem pisma:
 3. Sprawdź właściwość sądu (SR/SO + miejscowość)
 4. Oblicz opłatę lub wskaż zwolnienie (patrz MOD-OPLATY)
 
+### SZ0a — NAGŁÓWEK I STYL OBOWIĄZKOWE (F-242, 2026-11-20)
+
+Każde pismo (w czacie i w aplikacji) ma, bez wyjątku:
+- miejscowość i datę (data dzisiejsza);
+- sąd/organ z wydziałem i adresem;
+- `Sygn. akt` — z akt sprawy lub karty sprawy (w aplikacji: sygnatura sprawy);
+- uczestnika/nadawcę: imię i nazwisko albo nazwę oraz adres — z dokumentów sprawy albo z papieru
+  firmowego (w aplikacji: Ustawienia > Papier firmowy, wstawiane do nagłówka pliku z logo);
+- pozostałe strony z adresami i pełnomocnikami, jak w aktach;
+- podpis: imię i nazwisko nadawcy.
+Dane obecne w aktach lub na papierze firmowym wpisuj — nigdy ⬛. Luka tylko na dane, których nie ma
+nigdzie, z pytaniem w uwagach poza pismem.
+Styl profesjonalny, kancelaryjny: rzeczowo, terminologia procesowa, bez publicystyki i ocen
+emocjonalnych; objętość według sprawy (bez stałego limitu stron); plik na papierze firmowym z
+numeracją stron.
+
 ---
 
 ## SZ-NAGŁÓWEK UNIWERSALNY
@@ -69,7 +85,7 @@ Wartość przedmiotu sporu: [kwota cyframi] zł
 (słownie: [kwota słownie] złotych)
 
 Opłata sądowa: [kwota] zł — ⛔ najpierw sprawdź ZWOLNIENIA (art. 94–103 KSCU),
-  potem kwotę z `shared/TABELE-OPLAT.md`; cap opłaty stosunkowej z art. 13 ust. 2
+  potem kwotę z `JUR:oplaty-sadowe`; cap opłaty stosunkowej z art. 13 ust. 2
   to 100 000 zł od 23.09.2025, nie 200 000 zł
                / wniosek o zwolnienie od kosztów w odrębnym piśmie
 
@@ -263,8 +279,9 @@ I. STAN FAKTYCZNY
 
 II. PODSTAWA PRAWNA
    [Przepis ogólny → przepis szczególny → przepisy wykonawcze]
-   [Format: "Podstawę prawną niniejszego żądania stanowi art. X §Y
-    ustawy z dnia [...] (t.j. Dz.U. [...]), zgodnie z którym [istota]."]
+   [Format: "Podstawę prawną niniejszego żądania stanowi art. X § Y
+    ustawy z dnia [...] r. o [...] (Dz. U. z RRRR r. poz. N), zgodnie z którym [istota]."
+    Zapis powołania: JUR:format-cytowania]
 
 III. ANALIZA PRAWNA
     III.1 [Nazwa roszczenia/zarzutu]
@@ -326,7 +343,7 @@ Po uzasadnieniu, przed podpisem:
 TEZY DOWODOWE I WSKAZANIE DOWODÓW
 
 Teza 1: [Treść — jedno zdanie]
-Podstawa: art. X §Y [ustawa] (Dz.U. rok poz. nr t.j.)
+Podstawa: art. X § Y [ustawa] (Dz. U. z RRRR r. poz. N) — zapis: JUR:format-cytowania
 Klasyfikacja: A / B / C / D
 Dowody:
   • [Nazwa dowodu] (str. X akt / zał. nr Y)
@@ -349,14 +366,14 @@ Teza 2: [...]
 
 ```
 Przed redakcją (W2.1) wczytaj DODATKOWO:
-  view shared/MOD-BUDOWA-ARGUMENTU.md     (schemat 7-el.)
-  view shared/MOD-KOSZT-ODPOWIEDZI.md     (KO-2/KO-6 inline)
-  view shared/MOD-SKUTEK-PROCESOWY.md     (SP-1 — nowe)
-  view shared/MOD-MIKROPODSUMOWANIA.md    (MK-1 — nowe)
+  view modules/MOD-BUDOWA-ARGUMENTU.md     (schemat 7-el.)
+  view modules/MOD-KOSZT-ODPOWIEDZI.md     (KO-2/KO-6 inline)
+  view modules/MOD-SKUTEK-PROCESOWY.md     (SP-1 — nowe)
+  view modules/MOD-MIKROPODSUMOWANIA.md    (MK-1 — nowe)
   view shared/STRATEGIA-PROCESOWA.md
 
 Po W2 (przed W3):
-  view shared/MOD-STRESS-TEST.md          (ST-1 — OBOWIĄZKOWY)
+  view modules/MOD-STRESS-TEST.md          (ST-1 — OBOWIĄZKOWY)
   → Wykonaj ST-1. Wyświetl raport ST-2 użytkownikowi.
   → STATUS PASS → kontynuuj do W3/AUDYT-KOŃCOWY
   → STATUS FAIL → wróć do W2.2 + ST-FIX + ponów ST-1

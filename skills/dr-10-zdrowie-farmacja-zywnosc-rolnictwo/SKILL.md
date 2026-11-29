@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.52"
+version: "3.65"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -77,10 +77,11 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-106 Status gołębi: drób vs zwierzęta gospodarskie (ORKA-REG-07 — tożsamość
   biologiczna ≠ tożsamość prawna; różne definicje sektorowe)
 
-## DEFINICJE — shared/definicje/ (nieobecne — adnotacja audytowa 2026-06-14)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (nieobecne — adnotacja audytowa 2026-06-14)
 
-Ta dziedzina nie ma dedykowanego pliku w `shared/definicje/`. Zdrowie, farmacja, żywność, rolnictwo — pojęcia dziedzinowe (świadczenie zdrowotne, podmiot leczniczy, produkt leczniczy) zdefiniowane wprost w aktach sektorowych (ustawa o działalności leczniczej, Prawo farmaceutyczne) i pokryte w modułach DR-10. Żaden plik shared/definicje/ nie obejmuje tej dziedziny.
-## Moduły (31 łącznie — ✓ 31 OK, ☐ 0 STUB)
+Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zdrowie, farmacja, żywność, rolnictwo — pojęcia dziedzinowe (świadczenie zdrowotne, podmiot leczniczy, produkt leczniczy) zdefiniowane wprost w aktach sektorowych (ustawa o działalności leczniczej, Prawo farmaceutyczne) i pokryte w modułach DR-10. Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
+## Moduły (32 łącznie — ✓ 32 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-13 (F-45, częściowa):** dodano formalne wpisy `[✓]`
 dla dwóch modułów niżej — istniały fizycznie od 2026-08-12 (podział
@@ -194,13 +195,13 @@ ZAWODY MEDYCZNE:
 
 WYROBY MEDYCZNE I CHEMIA:
   [✓] OK    mod-ustawa-produkty-biobojcze
-              (produkty biobójcze: Dz.U. 2021 poz. 24 + BPR 528/2012)
+              (produkty biobójcze: Dz.U. 2026 poz. 1502 t.j. + BPR 528/2012)
   [✓] OK    mod-REACH-CLP-chemikalia
               (REACH 1907/2006 + CLP 1272/2008 — rejestracja, SVHC, karty SDS)
 
 ŻYWNOŚĆ, WETERYNARIA, ROLNICTWO:
   [✓] OK    mod-ustawa-rolne-zywnosc-weterynaria
-              (bezpieczeństwo żywności Dz.U. 2023 poz. 1448 + inspekcja weterynaryjna
+              (bezpieczeństwo żywności Dz.U. 2026 poz. 1399 + inspekcja weterynaryjna
                Dz.U. 2024 poz. 12 + ARiMR/PROW + IJHARS)
   [✓] OK    mod-ustawa-bezpieczenstwo-zywnosci
   [✓] NOWY  mod-ustawa-hodowla-zdrowie-zwierzat
@@ -224,6 +225,8 @@ EDUKACJA I SPORT:
               (edukacja specjalna, dostępność dla osób z niepełnosprawnościami)
   [✓] OK    mod-ustawa-sport-turystyka-imprezy-masowe
               (ustawa o sporcie + imprezy masowe + usługi turystyczne)
+  [✓] NOWY  mod-ustawa-system-informacji-ochrona-zdrowia-SIOZ
+              (SIOZ: SIM, EDM, IKP, rejestry medyczne, dostęp do danych; t.j. Dz.U. 2026 poz. 1304; zm. 2025/1705 od 1.01.2027)
 ```
 
 ---
@@ -239,6 +242,8 @@ view dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/[nazwa-modulu].md
 ```
 view dr-10-zdrowie-farmacja-zywnosc-rolnictwo/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

@@ -8,13 +8,19 @@ source_policy: "RZĄD 1 ELI / tekst ujednolicony"
 
 # Kodeks wykroczeń — art. 65–69 — instytucje państwowe, samorządowe i społeczne
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
+**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (po t.j. bez zmian, ELI 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 ## 1. Źródło i zakres
 
-**Baza:** Kodeks wykroczeń, t.j. Dz.U. 2025 poz. 734, z późniejszymi zmianami.
+**Baza:** Kodeks wykroczeń, t.j. Dz.U. 2026 poz. 1372 (stan 23.09.2026; poprzednio 2025/734).
 ELI publikuje tekst ujednolicony; przy każdej konkretnej kwalifikacji odczytaj
 aktualne brzmienie jednostki i datę czynu.
 
-- https://eli.gov.pl/eli/DU/2025/734/ogl
+- https://eli.gov.pl/eli/DU/2026/1372/ogl
 - tekst ujednolicony ELI: D20250734Lj.pdf
 
 Moduł domyka lukę pomiędzy `mod-KW-art49-64-porzadek-publiczny.md`
@@ -49,7 +55,7 @@ a `mod-KW-art70-118-bezpieczenstwo-osoba-zdrowie.md`.
 ## 4. Quality gate
 
 - [ ] odczytano aktualny tekst ujednolicony KW na dzień czynu;
-- [ ] sprawdzono wszystkie późniejsze nowelizacje po t.j. 2025/734;
+- [ ] sprawdzono wszystkie późniejsze nowelizacje po t.j. 2026/1372;
 - [ ] ustalono właściwy organ i podstawę jego kompetencji;
 - [ ] zweryfikowano stronę podmiotową;
 - [ ] sankcja/kwota/nawiązka została odczytana świeżo, nie z pamięci;

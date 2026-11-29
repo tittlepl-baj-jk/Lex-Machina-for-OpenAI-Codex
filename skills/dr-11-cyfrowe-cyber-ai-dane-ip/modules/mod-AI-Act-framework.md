@@ -1,5 +1,15 @@
 # Moduł [AB] — Prawo AI / AI Act
 
+**Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59, 59a).
+**Akt:** KSC (ustawa o krajowym systemie cyberbezpieczeństwa) — t.j. Dz.U. 2026 poz. 20 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 1, 2, 2a, 3, 3a, 4, 5, 5a, 6, 7, 7a, 7b, 7c, 7d, 7e, 7f, 7g, 7i, 7j, 7k; 2026/815 od 2026-07-04 — art. 15, 26, 46; 2026/1003 od 2026-10-28 — art. 26; 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
+**Akt:** PrAut (ustawa o prawie autorskim i prawach pokrewnych) — t.j. Dz.U. 2025 poz. 24 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 22; 2026/1477 od 2026-11-10 — art. 5, 35, 127).
+**Akt:** PWP (Prawo własności przemysłowej) — t.j. Dz.U. 2023 poz. 1170 (zm. po t.j.: 2026/1296 od 2026-11-06 — art. 296).
+**Akt:** URTV (ustawa o radiofonii i telewizji) — t.j. Dz.U. 2022 poz. 1722 (zm. po t.j.: 2024/96 od 2024-01-26 — zakres: tekst nowelizacji w ELI; 2024/1222 od 2024-11-10 — art. 4, 26, 37, 38a, 38b, 40; 2026/1003 od 2026-10-28 — art. 6; 2026/1296 od 2026-11-06 — art. 10, 10a, 47t).
+**Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** KP (Kodeks pracy) — t.j. Dz.U. 2026 poz. 1245.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 > **Plik:** `dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-AI-Act-framework.md`
 > **Wersja:** 1.2 (2026-09-27, FAZA 3E — naprawa F-205)
 > **Status:** AKTUALIZOWANY — luki U-14 domknięte: art. 25, art. 6 ust. 3, zał. III (pełna, poprawiona lista), art. 13 ust. 3
@@ -24,8 +34,10 @@ PRAWO UE (bezpośrednio stosowane w Polsce — bez transpozycji):
 ETAPY STOSOWANIA AI Act (zweryfikowano 2026-05-25):
   02.02.2025  → Przepisy o systemach zakazanych (art. 5) + AI Literacy (art. 4)
   02.08.2025  → Organy krajowe + kary za naruszenia zakazów + modele GPAI (art. 51–55)
-  02.08.2026  → Systemy wysokiego ryzyka (aneks III) — pełne obowiązki
-  02.08.2027  → Niektóre systemy wbudowane (aneks I)
+  02.08.2026  → ogólna data stosowania (pozostałe przepisy, m.in. art. 50)
+  02.12.2027  → Systemy wysokiego ryzyka (aneks III) — rozdz. III sekcje 1–3
+  02.08.2028  → Systemy wysokiego ryzyka z art. 6 ust. 1 (aneks I)
+  (art. 113 po zmianie rozporządzeniem (UE) 2026/1744 ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27])
 
 PRAWO POLSKIE:
   ⚡ POPRAWKA PILNA 2026-07-27 (FAZA 3E/ZASADA 14) — moduł był
@@ -86,7 +98,7 @@ POWIĄZANE:
 □ Rozpoznawanie emocji w miejscu pracy i edukacji (wyjątki: medycyna, bezpieczeństwo)
 ```
 
-### Systemy WYSOKIEGO RYZYKA (Aneks III — od 02.08.2026)
+### Systemy WYSOKIEGO RYZYKA (Aneks III — od 02.12.2027, art. 113 po zmianie 2026/1744)
 
 ```
 ⚡ POPRAWKA 2026-09-27 (FAZA 3E, F-205, U-14) — lista niżej była BŁĘDNA:
@@ -212,6 +224,27 @@ przedstawia dokumentację tej oceny.
 Komisja ma wydać wytyczne wykonawcze do art. 6 najpóźniej 02.02.2026 r.
 (art. 6 ust. 5) — sprawdź, czy już opublikowane, przy każdym użyciu.
 ```
+
+### Deepfake i przejrzystość treści syntetycznych (art. 3 pkt 60, art. 50)
+
+✅ [VER: Cellar, CELEX 32024R1689, wersja PL (Dz.Urz. L 2024/1689, xhtml) — art. 3 pkt 60, art. 50 ust. 4,
+art. 96 ust. 1 lit. d — odczyt 2026-10-31, RZĄD 1]
+
+- **Definicja (art. 3 pkt 60):** „deepfake” to wygenerowane lub zmanipulowane przez AI obrazy, treści dźwiękowe
+  lub wideo, **które przypominają istniejące osoby, przedmioty, miejsca, podmioty lub zdarzenia**, **które odbiorca
+  mógłby niesłusznie uznać za autentyczne lub prawdziwe**. Dwa warunki łącznie; test obiektywny („mógłby”) —
+  nie wymaga zamiaru ani faktycznego wprowadzenia w błąd.
+- **Głos AI „który niczego nie udaje”:** konkluzja zależy od pierwszego warunku — głos przypominający istniejącą
+  osobę może być deepfake'iem bez względu na intencję; głos niepodobny do nikogo — co do zasady nie. Nie opieraj
+  konkluzji na samym braku zamiaru wprowadzenia w błąd.
+- **Obowiązek ujawnienia (art. 50 ust. 4):** podmiot stosujący system AI generujący/manipulujący treści deepfake
+  ujawnia ich sztuczne wygenerowanie lub zmanipulowanie (wyjątki: ściganie przestępstw; dla treści artystycznych,
+  satyrycznych, fikcyjnych — złagodzony sposób ujawnienia). Obowiązki z art. 50 innych ustępów (oznakowanie treści
+  syntetycznych przez dostawców, informacja o interakcji z AI) — pobierz brzmienie przed zastosowaniem.
+- **Soft law — zawsze wskaż:** art. 96 ust. 1 lit. d zobowiązuje Komisję do wytycznych dotyczących **praktycznego
+  wdrażania obowiązków przejrzystości z art. 50**; wytyczne i kodeksy praktyk mogą doprecyzować kryterium
+  „istniejących” osób. W odpowiedzi wskaż ich istnienie/znaczenie jako soft law; treść i sygnaturę dokumentu
+  Komisji podawaj tylko po weryfikacji narzędziem (bez sygnatur z pamięci).
 
 ### ⭐ Art. 25 — Odpowiedzialność w całym łańcuchu wartości AI
 
@@ -412,10 +445,10 @@ AI Act (Rozp. UE 2024/1689):
   → Etapy stosowania (OBOWIĄZUJĄCE na 2026-07-27):
     ✅ 02.02.2025: Zakazy (art. 5) + AI Literacy (art. 4) — OBOWIĄZUJĄ
     ✅ 02.08.2025: GPAI (art. 51–55) + organy krajowe — OBOWIĄZUJĄ
-    ⏳ 02.08.2026: Systemy wysokiego ryzyka (Aneks III) — ZA OK. TYDZIEŃ,
-       jeszcze nie weszło w życie na dzień audytu (26.07.2026), ale BARDZO
-       BLISKO — sprawdź ponownie przy każdym użyciu w lipcu/sierpniu 2026
-    ⏳ 02.08.2027: Systemy wbudowane (Aneks I) — JESZCZE NIE
+    ⏳ 02.12.2027: Systemy wysokiego ryzyka (Aneks III) — przesunięte z 02.08.2026
+       rozporządzeniem (UE) 2026/1744 (tekst skonsolidowany 02024R1689-20260727)
+    ⏳ 02.08.2028: Systemy wysokiego ryzyka z Aneksu I — JESZCZE NIE
+    ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27]
 
 Polska ustawa o systemach AI:
   ⚡ PODPISANA PRZEZ PREZYDENTA 24.07.2026 r. — prace parlamentarne
@@ -452,5 +485,5 @@ Polska ustawa o systemach AI:
     krajowej — ustawa krajowa dotyczy nadzoru/egzekwowania
 
 web_search: "ustawa o systemach sztucznej inteligencji Dziennik Ustaw data wejścia w życie"
-web_search: "AI Act systemy wysokiego ryzyka 2 sierpnia 2026"
+web_search: "AI Act art. 113 tekst skonsolidowany systemy wysokiego ryzyka 2027"
 ```

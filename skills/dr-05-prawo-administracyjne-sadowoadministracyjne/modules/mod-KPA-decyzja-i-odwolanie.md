@@ -1,5 +1,9 @@
 # Moduł — KPA: decyzja administracyjna i odwołanie (elementy, procedura, postanowienia, zażalenia)
 
+**Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
+
 > ⚠️ TEN moduł jest CZĘŚCIĄ RODZINY plików KPA, PODZIELONEJ
 > 2026-08-12 (NOTA-4, audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł
 > źródłowy osiągnął 1115 linii, ~2,8x próg 400 linii). RODZINA
@@ -187,6 +191,28 @@ wpia.uwm.edu.pl [materiał akademicki].
 
 ---
 
+### Ostateczność a prawomocność decyzji — pytanie „klauzula ostateczności czy prawomocności?”
+
+✅ [VER: ELI DU/2025/1691 (KPA t.j.), art. 16 — odczyt 2026-10-31; DU/2026/143 (PPSA t.j.), art. 52 § 3 — odczyt 2026-10-31, RZĄD 1]
+
+- **art. 16 § 1 KPA:** decyzja, od której nie służy odwołanie ani wniosek o ponowne rozpatrzenie → **ostateczna**.
+- **art. 16 § 3 KPA:** decyzja ostateczna, której nie można zaskarżyć do sądu → **prawomocna**.
+- **art. 52 § 3 PPSA:** gdy stronie przysługuje wniosek o ponowne rozpatrzenie sprawy (decyzje ministrów, organów
+  centralnych), strona może wnieść skargę do WSA **bez** skorzystania z tego wniosku (wyjątek: minister spraw
+  zagranicznych w sprawach z ustawy o cudzoziemcach i konsul).
+- ⛔ **„Klauzula prawomocności” to instytucja KPC (art. 363–364)** — sąd stwierdza prawomocność orzeczenia sądu.
+  Decyzja administracyjna nie dostaje klauzuli z KPC; organ może natomiast **stwierdzić ostateczność, a po upływie
+  terminu do skargi (albo po prawomocnym wyroku sądu administracyjnego) — prawomocność**, w praktyce adnotacją lub
+  **zaświadczeniem** (art. 217 KPA).
+- ⛔ **Konkluzja przy pytaniu „klauzula/stwierdzenie ostateczności czy prawomocności?” dla decyzji zaskarżalnej
+  do WSA (np. zezwolenie ministra): PRAWOMOCNOŚĆ** — decyzja ministra staje się ostateczna po upływie terminu na
+  wniosek o ponowne rozpatrzenie (lub po jego rozpoznaniu), ale ponieważ można ją zaskarżyć do WSA (art. 52 § 3
+  PPSA — także bez wniosku), **prawomocna** jest dopiero po bezskutecznym upływie terminu do skargi albo po
+  prawomocnym oddaleniu skargi (art. 16 § 3 KPA). To prawomocność potwierdza się zaświadczeniem organu, które
+  wydał decyzję (art. 217 KPA; wydawanie takich zaświadczeń przez organ — praktyka, nie wymóg przepisu — oznacz).
+  Nie zaczynaj odpowiedzi od „ostateczność” — wskaż ją jako etap wcześniejszy.
+
+
 ## 3e. ⭐⭐⭐ POSTANOWIENIA I ZAŻALENIA (art. 123-126, 141-144 KPA) —
 dodano 2026-08-12, na żądanie użytkownika — dotąd CAŁKOWICIE
 nieobecne, mimo że MODUŁ WIELOKROTNIE odsyła do "postanowień" w
@@ -260,3 +286,23 @@ rp.pl [Z cytowanym wyrokiem WSA Warszawa], przepisy.gofin.pl
 ## Połącz z
 - DR-05/mod-KPA-postepowanie-administracyjne (moduł MACIERZYSTY)
 - DR-05/mod-KPA-tryby-nadzwyczajne-i-strategia (wznowienie/nieważność MOGĄ dotyczyć też postanowień)
+
+## Odwołanie w praktyce (dodano 2026-11-19)
+
+> Praktyka ze źródeł (2026-11-19): każda reguła ma źródło (Pn). Orzeczenia przytoczone przez źródła wtórne oznaczone `[ORZ-DO-WERYFIKACJI]` — przed powołaniem `weryfikator-orzeczen`. Tezy źródeł starszych niż t.j. sprawdzone z t.j.; rozbieżność = KOREKTA.
+
+### SO-5 — Odwołanie od decyzji administracyjnej (KPA)
+
+- **Treść (art. 128):** nie wymaga szczegółowego uzasadnienia — wystarczy niezadowolenie; przepisy szczególne mogą wymagać więcej (sprawdź ustawę materialną: podatkowe, budowlane, środowiskowe). Praktyka (P9): przy sprawach złożonych formułuj zarzuty precyzyjnie, bo wyznaczają kierunek kontroli i przyszłą skargę do WSA.
+- **Droga i termin (art. 129):** do organu odwoławczego za pośrednictwem organu, który wydał decyzję; 14 dni od doręczenia (od ogłoszenia — decyzja ustna). Częsty błąd: złożenie wprost do organu wyższego stopnia (P10) — organ przekazuje pismo (art. 65 § 1 KPA), a podanie wniesione do organu niewłaściwego przed upływem terminu uważa się za wniesione w terminie (art. 65 § 2) — ale przekazanie wydłuża sprawę; wnoś za pośrednictwem organu I instancji i zachowaj dowód nadania (P9). Uchybienie terminu: prośba o przywrócenie w 7 dni od ustania przyczyny z dopełnieniem czynności (art. 58 § 1–2); o przywróceniu terminu do odwołania postanawia ostatecznie organ odwoławczy (art. 59 § 2).
+- **Autokontrola (art. 132):** organ I instancji może uwzględnić odwołanie w całości, gdy wniosły je wszystkie strony albo pozostałe się zgodziły; inaczej przekazuje akta w 7 dni (art. 133).
+- **Postępowanie wyjaśniające w II instancji (art. 136 § 2–3):** na zgodny wniosek stron zawarty w odwołaniu organ odwoławczy przeprowadza je sam zamiast kasacji — rozważ ten wniosek, gdy zależy na czasie.
+- **Rozstrzygnięcia (art. 138):** utrzymanie, uchylenie i orzeczenie co do istoty, umorzenie; kasacja tylko przy naruszeniu procedury i istotnym zakresie do wyjaśnienia (§ 2), z wytycznymi wykładni (§ 2a).
+- **Zakaz reformationis in peius (art. 139):** wyjątek — rażące naruszenie prawa lub interesu społecznego; oceń ryzyko przed wniesieniem odwołania od decyzji częściowo korzystnej.
+- **Niedopuszczalność i uchybienie terminu** stwierdza organ odwoławczy postanowieniem ostatecznym (art. 134) — droga dalej: przywrócenie terminu (art. 58–59 KPA); zaskarżalność postanowienia do WSA sprawdź w PPSA przed wskazaniem tej drogi.
+- Silnik ogólny: `references/engines/admin-pleading-engine-v8.md`.
+
+#### Źródła praktyki (odczyt 2026-11-19)
+
+- P9 — Odwołanie od decyzji administracyjnej, e-prawnik.pl i infor.pl (omówienia art. 128–129 KPA): https://e-prawnik.pl/artykuly/odwolanie-od-decyzji-administracyjnej.html
+- P10 — Postępowanie sądowoadministracyjne — zajęcia 5, Wydział Prawa UWr: https://prawo.uni.wroc.pl/sites/default/files/students-resources/Post%C4%99powanie%20s%C4%85dowoadministracyjne%20-%20zaj%C4%99cia%205.pdf

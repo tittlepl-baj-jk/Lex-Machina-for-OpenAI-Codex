@@ -1,5 +1,30 @@
 # CHANGELOG — dr-11-cyfrowe-cyber-ai-dane-ip
 
+- 3.42 (2026-11-27): commercial-legal-pl v0.8 (Apache 2.0, opracowanie własne): monitoring pracowników z AI (J21.7b), AI Act od strony dostawcy (AI.4.5), DPA (RO.4b), NDA K-8, nowe pola eksploatacji, doręczenia, rozpiska terminów; AI Act art. 113 po rozp. (UE) 2026/1744 — systemy WR zał. III od 02.12.2027, zał. I od 02.08.2028 (EUR-Lex 02024R1689-20260727); świadek KPC/KPK — poprawione art. 271 i 261 KPC, 168a KPK, tabela różnic (ELI: KPC 2026/468, KPK 2026/490, KPW 2026/1336, KPA 2025/1691)
+- 3.41 (2026-11-15): DR-02: testy prawa upadłościowego (okno znacznika poziomu A); odesłania do KATALOG-TJ w DR; mapy_tj zachowuje katalog w przebiegu dziennym; check_procedowane zarejestrowany
+- 3.40 (2026-11-15): Pełny katalog obowiązujących t.j. (2 664 akty z ELI) w KATALOG-TJ dziedzin i prawo-polskie-v2: dziedzina z nagłówka modułu, podstawy prawnej aktu wykonawczego albo tytułu; monitoring projektów ustaw (PROJEKTY-W-TOKU), lista zmian od ostatniej aktualizacji systemu (ZMIANY-OD-AKTUALIZACJI, STAN-AKTUALIZACJI.json)
+- 3.39 (2026-11-14): Konwencja t.j.: KATALOG-TJ.md w DR-01…15 i prawo-polskie-v2 (akty z nagłówków modułów), MAPA-AKTOW tylko routing z sufiksem t.j., scripts/mapy_tj.py w dziennym workflow ELI
+- 3.38 (2026-11-14): Mapy aktów w jednej konwencji t.j.: MAPA-AKTOW DR-01…15 uzupełnione o 105 aktów z nagłówków modułów (sekcja RAG bez wpływu na routing), sufiks t.j. w tabelach routingu, LEGAL-REGISTRY: 247 tekstów jednolitych systemu; scripts/mapy_tj.py w dziennym workflow ELI
+- 3.37 (2026-11-14): DR-11: wskazania z kwalifikatorem (UODO, KSC 2026/20, PKE 2024/1221, PrAut, PWP, UZNK 2026/85); MiCA — brak krajowej ustawy wykonawczej w ELI, organ oznaczony jako niezweryfikowany
+- 3.36 (2026-11-13): mod-ustawa-uslugi-elektroniczne: zakaz niezamówionej informacji handlowej — art. 398 Prawa komunikacji elektronicznej (Dz.U. 2024 poz. 1221); art. 10 UŚUDE uchylony (ELI 2026-11-13)
+- 3.35 (2026-11-11, ELI 2026-11-11): MAPA-AKTOW: prawo autorskie — zmiana po t.j. 2026/1477 (art. 35¹ ust. 7 wynagrodzenie za użyczanie, nowy art. 127², od 10.11.2026); moduły bez zmian (przepisy nieomawiane).
+- 3.34 (2026-11-06): migracja prawa polskiego E3: ścieżki odwołań do modułów przeniesionych z shared i skilli wykonawczych do prawo-polskie-v2/krajowe/ (treść bez zmian)
+- 3.33 (2026-10-31, BENCHMARK-02-LIVE): SKILL.md: sekcja Pułapki (deepfake + wytyczne KE; pola eksploatacji + art. 65 § 2 KC).
+- 3.32 (2026-10-31, BENCHMARK-02): mod-AI-Act-framework: deepfake (art. 3 pkt 60, art. 50 ust. 4) i wytyczne KE jako soft law (art. 96 ust. 1 lit. d; Cellar PL) — benchmark 02 P08. mod-PrAut-wlasnosc-intelektualna-IP: klauzula „wszelkie pola eksploatacji” — konkluzja warunkowa z art. 65 § 2 KC; art. 41 ust. 4 bez „nieważności” — P09/P10.
+- 3.31 (2026-10-31, AUDYT-2026-10-31): MAPA-AKTOW: u.o.d.o. — zmiana po t.j. 2026/1003 art. 123 (art. 59a, od 11.08.2026; ELI RZĄD 1).
+- 3.30 (2026-10-20, AUDYT-2026-10-20g): SKILL.md: znacznik `lex:wykonuje-aplikacja: REJESTR-MODULOW` nad rejestrem modułów — w trybie mechanicznym aplikacja podaje modelowi indeks nazw (moduły aktów dobiera z MAPA-AKTOW), w AUTO rejestr w całości
+- 3.29 (2026-10-20, AUDYT-2026-10-20c): DU/2026/1296 (implementacja DSA, w mocy 6.11.2026): mod-ustawa-uslugi-elektroniczne (uchylony rozdz. 3 — art. 12–15, koordynator Prezes UKE, organy, skarga, sąd okręgowy, kary), mod-DSA (status: ustawa uchwalona i ogłoszona), MAPA-AKTOW (u.ś.u.d.e., PrAut, PWP).
+
+- 3.28 (2026-10-12b, AUDYT-2026-10-12b): KSC: zmiany po t.j. 2026/20 (252, 815, 1003, 1206) i dosłowne zmiany z art. 20 ustawy 2026/815 (było „brak dalszych nowelizacji”); PKE: art. 42 uchylony przez 2026/815 (od 4.07.2026); MAPA-AKTOW. ELI 2026-10-12.
+
+- 3.27 (2026-10-09h, AUDYT-2026-10-09h): mod-ustawa-informatyzacja: zapytanie weryfikacyjne na t.j. 2026/1241 (było wygasłe 2025/1703).
+
+- 3.26 (2026-10-09g, AUDYT-2026-10-09g): ⛔ SKILL.md: Prawo komunikacji elektronicznej Dz.U. 2024 poz. 1221 (było 1220 — rozp. MF); ustawa o ochronie danych osobowych t.j. 2019/1781 — nowelizacje po t.j. 2026/252 art. 16, 2026/548 art. 38. ELI 2026-10-09.
+
+- 3.25 (2026-10-09c, AUDYT-2026-10-09c): mod-KSC-NIS2: linia „Hasła spraw” (ransomware, atak hakerski, incydent, CSIRT). Treść prawna bez zmian.
+
+- 3.24 (2026-10-09, AUDYT-2026-10-09): informatyzacja — t.j. Dz.U. 2026 poz. 1241; KP w RODO — t.j. 2026/1245 (ELI 2026-10-09).
+
 - 3.23 (2026-10-05m, AUDYT-2026-10-05m): mod-RODO-DSAR: „Hasła spraw” zawężone do terminów żądań osób (bez ogólnych słów, które dawały fałszywe trafienia). Treść prawna bez zmian.
 
 - 3.22 (2026-10-05l, AUDYT-2026-10-05l): Linie „Hasła spraw” w modułach RODO (DSAR, RCP/DPA, DPIA), UODO, usług elektronicznych, prawa autorskiego (IP, media/wizerunek) i DSA — sprawy RODO trafiają do właściwego modułu. Treść prawna bez zmian.

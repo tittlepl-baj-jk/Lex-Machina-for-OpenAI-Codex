@@ -140,12 +140,16 @@ def main():
         ("T8", "T8 WYSOKI — Zakres tytuł-vs-treść", "test_title_scope_match.py", repo_args),
         ("T9", "T9 WYSOKI — Przeniesienia do shared", "test_moved_to_shared.py", repo_args),
         ("T11", "T11 WYSOKI — Synchronizacja aktów", "check_sync_aktow.py", repo_args + ["--limit", "10"]),
+        # AUDYT-2026-10-09: T15 (ELI, sieć) nie był w zestawie — 17 map wskazywało t.j.,
+        # które ELI oznacza „wygaśnięcie aktu”, i żaden test zestawu tego nie zgłosił.
+        # Bez sieci kod 2 (BŁĄD, nie blocker): wynik do przejrzenia, nie pusty sukces.
+        ("T15", "T15 WYSOKI — aktualność t.j. w mapach aktów (Sejm ELI, sieć)", "audit_tj_inventory.py", ["--root", str(root), "--mode", "maps"]),
         ("T12", "T12 ŚREDNI — Zgodność wersji/changelogu", "check_wersje_changelog.py", [str(root)]),
         ("T13", "T13 ŚREDNI — Długość modułów", "check_dlugosc_modulow.py", [str(root)]),
         ("T14", "T14 KRYTYCZNY — description ≤200", "check_description.py", [str(root)]),
         ("T17", "T17 KRYTYCZNY — kontrakt routera", "test_router_contract.py", repo_args),
         ("T18", "T18 KRYTYCZNY — spójność map pokrycia i routingu", "check_coverage_coherence.py", [str(root)]),
-        ("T19", "T19 KRYTYCZNY — F-108: 52/52 inventory, 52/52 COV, 0 FULL i metryki", "test_f108_consistency.py", []),
+        ("T19", "T19 KRYTYCZNY — F-108: 52/52 inventory, 52/52 COV, 0 FULL i metryki", "test_f108_consistency.py", repo_args),
         ("T19b", "T19b — F-108/46: stawki, rejestr 52/52, propagacja, mutacje", "test_f108_trade.py", repo_args),
         ("T22", "T22 KRYTYCZNY — samo-rejestracja frontmatteru", "check_frontmatter_rejestracja.py", [str(root)]),
         # F-189 (2026-09-16): T28 i T29 są offline i deterministyczne. SKRYPTY-RECZNE
@@ -159,8 +163,6 @@ def main():
         ("T32", "T32 WYSOKI — tabele satelickie opłat: kwota bez podstawy", "check_tabele_satelickie.py", ["--repo-root", str(root)]),
         # 2026-09-17r: kontrola PO wydaniu. Brak katalogu paczek → PASS, więc test nie przeszkadza
         # w środowiskach bez wydań; rozjazd paczka↔drzewo jest jednak twardym FAIL.
-        ("T33", "T33 WYSOKI — zgodność wydanych paczek z drzewem", "check_wydanie.py", ["--repo-root", str(root)]),
-        # 2026-09-26 (F-196): T33 porównuje z katalogiem wydań sesji; w repozytorium był bezprzedmiotowy.
         ("T34", "T34 KRYTYCZNY — drzewo ↔ paczki ZIP repozytorium", "check_archiwa_repo.py", ["--repo-root", str(root)]),
         # 2026-09-26 (F-200): bramka materiału wejściowego wołana, nie kopiowana.
         ("T35", "T35 KRYTYCZNY — wywołanie MOD-WEJSCIE-DOKUMENTU u konsumentów", "check_wejscie_dokumentu.py", ["--repo-root", str(root)]),
@@ -183,6 +185,16 @@ def main():
         # 2026-10-04e: mapy aktów czytelne maszynowo i kompletne wobec modułów (F-229).
         ("T45", "T45 KRYTYCZNY — mapy aktów: struktura tabel, pokrycie modułów, odesłania", "check_mapy_aktow.py", ["--repo-root", str(root)]),
         ("T46", "T46 WYSOKI — litery Mac CE w aktach 2000–2009: mapa, wykrycie, pagina, zgodność PY↔JS", "test_mac_ce_litery.py", ["--repo-root", str(root)]),
+        ("T47", "T47 WYSOKI — wyjątek RZĄD 1: czysty tekst ujednolicony Konstytucji (zgł. #83)", "test_konstytucja_tekst_czysty.py", ["--repo-root", str(root)]),
+        # 2026-10-11 (AUDYT-2026-10-11b, zewnętrzne code review): testy jednostkowe skilli nie były
+        # wołane przez nic (test_cbosa_parser.py nie importował się od dodania); 0 testów = FAIL.
+        ("T48", "T48 KRYTYCZNY — testy jednostkowe skilli (unittest, offline)", "check_testy_skilli.py", ["--repo-root", str(root)]),
+        # 2026-10-11: mutacje z AUDYT-2026-10-10a utrwalone — każdy bloker musi umieć się nie udać.
+        ("T49", "T49 KRYTYCZNY — mutacje: każdy bloker wykrywa wprowadzony defekt", "test_mutacje_zestawu.py", ["--repo-root", str(root)]),
+        # 2026-11-06: migracja prawa polskiego — klucze JUR: i równoważność przeniesionych wierszy.
+        ("T50", "T50 WYSOKI — klucze jurysdykcji JUR: i równoważność migracji", "check_jurysdykcja.py", [str(root)]),
+        # 2026-11-10: LEGAL GAUNTLET v3 cz. VII — każdy test T01–T38 ma regułę w skillach albo jawną LUKĘ z etapem.
+        ("T51", "T51 KRYTYCZNY — kontrakt testów akceptacyjnych LEGAL GAUNTLET v3", "check_gauntlet_akceptacja.py", ["--repo-root", str(root)]),
         ("MOCK", "MOCK — self-test sync_dzu_eli wobec lokalnego mock-ELI", "mock_eli_server_test.py", []),
     ]:
         sekcja(label)
@@ -204,7 +216,16 @@ def main():
     # T34–T36 dołączyły 2026-09-26 (F-196, F-200, F-201).
     # T38 dołączył 2026-09-27e (AUDYT-2026-09-27e).
     # T39 i T40 dołączyły 2026-09-29 (F-215, F-216/F-217); T41 — 2026-09-29c (limit plików).
-    BLOCKERY = ("T1", "T6_T7", "T18", "T19", "T19b", "T22", "T28", "T29", "T30", "T34", "T35", "T36", "T38", "T39", "T40", "T41", "T43", "T44", "T45", "T46")
+    # 2026-10-11 (AUDYT-2026-10-11b, zewnętrzne code review — „CI uruchamia garstkę, część nie
+    # potrafi się nie udać”): blokerem jest każdy test deterministyczny i offline; wcześniej
+    # KRYTYCZNE T14, T17, T42 i WYSOKIE T47 były zielone bez względu na wynik. Poza blokerami
+    # zostają: T3 i T8 (heurystyki, wymagają osądu) i T15 (sieć: ELI Sejmu). T33 usunięty (6.251):
+    # był pustym sukcesem, kontrolę paczek pełni T34 (także `--archiwa` dla wydań sesji). T50 blokuje
+    # od migracji E3 (treść krajowa tylko przez klucze JUR:). Każdy bloker ma mutację w T49
+    # poza T19b (własne mutacje w pamięci) i T30 (wymaga historii dziennika).
+    BLOCKERY = ("T1", "T2", "T6_T7", "T9", "T11", "T12", "T13", "T14", "T17", "T18", "T19", "T19b",
+                "T22", "T23", "T28", "T29", "T30", "T32", "T34", "T35", "T36", "T38", "T39", "T40",
+                "T41", "T42", "T43", "T44", "T45", "T46", "T47", "T48", "T49", "T50", "T51", "MOCK")
     critical_fail = False
     for key, code in results.items():
         if code == "MANUAL":

@@ -1,5 +1,8 @@
 # KRO — część 7: procedura, dowody, zmiana imienia i nazwiska
 
+**Akt:** KRO — t.j. Dz.U. 2026 poz. 236 (po t.j. bez zmian).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
+
 > Część modułu `mod-KRO-rodzinne.md` (podział 2026-08-20, naprawa F-78 —
 > plik źródłowy przekroczył 1600 linii). Pełny indeks i zasady użycia:
 > zobacz plik nadrzędny w katalogu `modules/`. To NIE jest samodzielny
@@ -218,7 +221,7 @@ t.j. Dz.U. 2021 poz. 1988 ze zm.:
   w tym module)
 
 ⭐⭐ OPŁATA: opłata SKARBOWA za wydanie decyzji — **37 zł** (załącznik do
-  ustawy o opłacie skarbowej, cz. I pkt 7 — ✅ RZĄD 1 2026-09-17n, t.j. Dz.U. 2025 poz. 1154;
+  ustawy o opłacie skarbowej, cz. I pkt 7 — ✅ RZĄD 1 2026-09-17n, t.j. Dz.U. 2026 poz. 1395 (od 23.10.2026; poprzednio 2025 poz. 1154);
   nie podlega opłacie m.in. sprawa o zmianę imienia lub nazwiska BEZPRAWNIE zmienionego
   (wyłączenie z art. 2 ust. 1 u.o.s. — dokładny punkt: odczyt przy sprawie))
 

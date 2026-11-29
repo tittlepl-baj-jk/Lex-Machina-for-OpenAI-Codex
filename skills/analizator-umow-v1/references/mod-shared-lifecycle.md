@@ -52,6 +52,19 @@ FORMAT KALENDARZA:
   [RRRR-MM-DD]  | Opcja przedłużenia — złożyć  | [Klient]       | ⚠ WYSOKI
   [RRRR-MM-DD]  | Przegląd cen (klauzula §X)   | [Obie]         | ℹ INFO
   [RRRR-MM-DD]  | Koniec umowy / odnowienie    | [Monitorować]  | ⚠ WYSOKI
+
+ROZPISKA TERMINÓW JAKO OSOBNY PRODUKT (dodane 2026-11-27; atrybucja Apache 2.0: zasada
+z commercial-legal-pl v0.8, matematyka-kontraktowa, opracowanie własne):
+  □ Przy analizie i przy projekcie umowy: osobna sekcja odpowiedzi (albo załącznik)
+    z tabelą powyżej, nie terminy rozproszone w tekście analizy.
+  □ Każdy wiersz: postanowienie źródłowe (§ / ust.), zdarzenie początkowe, sposób
+    liczenia, wynik. Reguły KC ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf, 2026-11-27]:
+    art. 111 (termin w dniach kończy się z upływem ostatniego dnia; dnia zdarzenia nie
+    liczy się), art. 112 (tygodnie/miesiące/lata — dzień odpowiadający nazwą lub datą,
+    brak takiego dnia → ostatni dzień miesiąca), art. 114 (bez ciągłości: miesiąc = 30
+    dni, rok = 365), art. 115 (koniec w dzień wolny lub sobotę → następny dzień roboczy).
+  □ Daty i okresy liczy narzędzie `shared/tools/kontrakt_rachunek.py` (F-215), nie model;
+    termin bez zdarzenia początkowego w umowie = ⬛ BRAK_ZRODLA, nie data szacowana.
 ```
 
 ---
@@ -244,6 +257,6 @@ KLAUZULA WALORYZACYJNA:
 
 ---
 
-*← Powrót do routingu: `view references/mod-J0-routing.md`*
+*← Powrót do routingu: `view JUR:umowy-j0-routing`*
 *Podstawa prawna: KC art. 123, 391, 471, 484, 491–493, 358¹ — weryfikuj: ELI (RZĄD 1)*
-*Powiązane: mod-shared-ryzyko-kwant.md (kwantyfikacja kar), mod-shared-fm-hardship.md*
+*Powiązane: mod-shared-ryzyko-kwant.md (kwantyfikacja kar), JUR:umowy-shared-fm-hardship*

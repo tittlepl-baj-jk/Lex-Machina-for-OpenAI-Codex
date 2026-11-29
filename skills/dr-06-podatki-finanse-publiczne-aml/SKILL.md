@@ -1,6 +1,6 @@
 ---
 name: dr-06-podatki-finanse-publiczne-aml
-version: "3.96"
+version: "3.99.22"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
 dependencies:
   requires:
@@ -68,14 +68,14 @@ W sprawach podatkowych sama treść modułu lokalnego jest tylko punktem startu;
 - Ten sam akt NIE może pokrywać dwóch różnych DR-skills
 - **Zakaz cytowania przepisów z pamięci modelu podczas sesji — każde brzmienie weryfikuj w ELI (RZĄD 1)**
 - **Stawki podatkowe, kwoty wolne, progi — ZAWSZE weryfikuj przed podaniem (zmieniane co roku!)**
-- Źródło podstawowe: ELI (RZĄD 1); ISAP — adres dla człowieka; LEX/Legalis, potem ArsLege — gdy aktu nie da się pobrać z RZĘDU 1 (awaria serwera, timeout, blokada) (kanon E-1…E-5: `shared/HIERARCHIA-ZRODEL.md`)
+- Źródło podstawowe: ELI (RZĄD 1); ISAP — adres dla człowieka; LEX/Legalis, potem ArsLege — gdy aktu nie da się pobrać z RZĘDU 1 (awaria serwera, timeout, blokada) (kanon E-1…E-5: `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md`)
 
-## DEFINICJE — shared/definicje/ (bezpośrednie, lazy loading per temat)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (bezpośrednie, lazy loading per temat)
 
-- `definicje/DEF-PODATKOWE.md` — dochód/przychód/koszty (wykładnia MF),
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PODATKOWE.md` — dochód/przychód/koszty (wykładnia MF),
   koszty uzyskania ZPCh, definicje podatkowe ustawowe
 
-- `definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE: rzeczywisty
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE: rzeczywisty
   beneficjent/UBO (AML art. 2 ust. 2 pkt 1, próg 25%, CRBR, kara do 1 mln zł)
   + alert: 3 RÓŻNE definicje "rzeczywistego właściciela" (AML/CIT-WHT art.4a
   pkt29/KSH art.4§1pkt4) — nie mylić
@@ -109,6 +109,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   (✅ [VER] RZĄD 1 2026-09-16). Opis zamiaru legislacyjnego, nie stanu prawa —
   przed powołaniem wskaż pozycję Dz.U. z odczytu treści
 
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
 ## Moduły (47 łącznie — ✓ 47 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-14:** dodano `mod-OP-dzial-IV-rozdzial-11-dowody.md`
@@ -283,7 +284,7 @@ art. 43 ust. 3–5, centralizacja rozliczeń JST.
 DWA NOWE MODUŁY):** przeprowadzono audyt pokrycia ustawy o VAT
 **według systematyki ustawy** (13 działów), a nie — jak dotąd —
 według historii pytań użytkownika. Struktura ustawy zweryfikowana
-online (t.j. Dz.U. 2025 poz. 775; potwierdzono BRAK nowszego tekstu
+online (t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263); potwierdzono BRAK nowszego tekstu
 jednolitego na 12.08.2026). Wynik: pokrycie globalne ~55–60%, ale
 skrajnie nierówne — Dział IX ~90%, Dział VII ~5%.
 
@@ -616,7 +617,7 @@ przez cross-reference, bez duplikacji treści).
   [✓] NOWY  mod-ustawa-oplata-skarbowa
               (dodany 2026-09-16, O-11(d): przedmiot, zobowiązani i solidarność,
                powstanie obowiązku = termin zapłaty, zwolnienia podmiotowe, zwrot
-               z terminem 5 lat, organ — wójt/burmistrz; t.j. Dz.U. 2025 poz. 1154, RZĄD 1)
+               z terminem 5 lat, organ — wójt/burmistrz; t.j. Dz.U. 2026 poz. 1395, RZĄD 1 2026-10-31)
   [✓] NOWY  mod-ustawa-podatek-wydobycie-kopalin
               (dodany 2026-09-16, F-190: podatek od wydobycia miedzi, srebra,
                gazu i ropy — t.j. Dz.U. 2026 poz. 454, RZĄD 1; wcześniej widmowe
@@ -683,7 +684,7 @@ przez cross-reference, bez duplikacji treści).
   [✓] OK    mod-limit-platnosci-gotowkowych
               (v1.1.0, dodany 2026-07-27, ZAREJESTROWANY 2026-08-14
                przy naprawie F-33: art. 19 Prawa przedsiębiorców
-               [t.j. Dz.U. 2025 poz. 1480] — limit płatności
+               [t.j. Dz.U. 2026 poz. 1484] — limit płatności
                gotówkowych między przedsiębiorcami i skutki
                podatkowe jego przekroczenia)
   [✓] OK    mod-ustawa-rachunkowosci
@@ -728,7 +729,7 @@ przez cross-reference, bez duplikacji treści).
                atestacji sprawozdawczości ESG/CSRD; harmonogram ESG
                wielokrotnie odraczany — zawsze weryfikuj online)
   [✓] NOWY  mod-ustawa-doradcy-podatkowi-zawod
-              (Dz.U. 2021 poz. 2117 + nowelizacja Dz.U. 2025 poz. 1882
+              (Dz.U. 2026 poz. 1274 t.j., obejmuje nowelizację Dz.U. 2025 poz. 1882
                [rozszerzenie zakresu doradztwa + zmiana PPSA]; zawód
                zaufania publicznego — samorząd KIDP; krąg uprawnionych
                szerszy niż tylko doradcy podatkowi — adwokaci/radcowie/
@@ -747,8 +748,10 @@ view dr-06-podatki-finanse-publiczne-aml/modules/[nazwa-modulu].md
 view dr-06-podatki-finanse-publiczne-aml/MAPA-AKTOW.md
 ```
 
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-06-podatki-finanse-publiczne-aml/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+
 Bazy aktów (rejestry pomocnicze — kierunek, nie weryfikacja; KROK 2C
-`shared/PRAWO-HARDGATE.md` obowiązuje przy każdym użyciu):
+`prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` obowiązuje przy każdym użyciu):
 
 ```
 view dr-06-podatki-finanse-publiczne-aml/references/BAZA-AKTOW-OKOLOPODATKOWYCH.md   (akty podatkowe i okołopodatkowe)

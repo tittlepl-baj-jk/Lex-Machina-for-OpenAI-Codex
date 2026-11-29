@@ -22,16 +22,16 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o samorządzie pielęgniarek i położnych | Dz.U. 2025 poz. 1760 t.j. ze zm. | `mod-ustawa-pielegniarka-polozna` — odpowiedzialność zawodowa | ✅ aktywny |
 | Ustawa o medycynie laboratoryjnej | Dz.U. 2025 poz. 1295 t.j. ze zm. | `mod-ustawa-diagnostyka-laboratoryjna` | ✅ aktywny |
 | Ustawa o wyrobach medycznych | Dz.U. 2024 poz. 1620 t.j. (akt pierwotny: Dz.U. 2022 poz. 974) | `mod-wyroby-medyczne` | ✅ aktywny; fresh gate |
-| Ustawa o produktach biobójczych | Dz.U. 2021 poz. 24 t.j. ze zm. | `mod-ustawa-produkty-biobojcze` | ✅ aktywny |
+| Ustawa o produktach biobójczych | Dz.U. 2026 poz. 1502 t.j. ze zm. | `mod-ustawa-produkty-biobojcze` | ✅ aktywny |
 | Prawo oświatowe | Dz.U. 2026 poz. 820 t.j. ze zm. | `mod-ustawa-oswiata-szkolnictwo-wyzsze` + `mod-prawa-ucznia` | ✅ aktywny; temporal gate zmian po t.j. |
-| Prawo o szkolnictwie wyższym i nauce | Dz.U. 2024 poz. 1571 t.j. ze zm. | `mod-ustawa-oswiata-szkolnictwo-wyzsze` | ✅ aktywny |
+| Prawo o szkolnictwie wyższym i nauce | Dz.U. 2026 poz. 1362 t.j. (stan 10.09.2026; zastąpił 2024/1571; 2026/637 od 1.01.2027 w przypisach t.j.) | `mod-ustawa-oswiata-szkolnictwo-wyzsze` | ✅ aktywny |
 | Edukacja specjalna / dostępność | Prawo oświatowe jw. + Dz.U. 2024 poz. 1411 t.j. | `mod-ustawa-edukacja-specjalna-dostepnosc` | ✅ aktywny |
 | Ustawa o sporcie | Dz.U. 2026 poz. 95 t.j. ze zm. | `mod-ustawa-sport-turystyka-imprezy-masowe` | ✅ aktywny |
 | Ustawa o bezpieczeństwie imprez masowych | Dz.U. 2023 poz. 616 t.j. ze zm. | `mod-ustawa-sport-turystyka-imprezy-masowe` | ✅ aktywny |
 | Ustawa o imprezach turystycznych i powiązanych usługach turystycznych | Dz.U. 2026 poz. 925 t.j. ze zm. | `mod-ustawa-sport-turystyka-imprezy-masowe` | ✅ aktywny |
 | Ustawa o jakości handlowej artykułów rolno-spożywczych / IJHARS | Dz.U. 2023 poz. 1980 t.j. ze zm. | `mod-ustawa-rolne-zywnosc-weterynaria` | ✅ aktywny |
 | ARiMR / WPR / PROW | właściwe akty bieżące | `mod-ustawa-rolne-zywnosc-weterynaria` | ✅ aktywny; fresh gate |
-| Ustawa o bezpieczeństwie żywności i żywienia | Dz.U. 2023 poz. 1448 t.j. ze zm. | `mod-ustawa-bezpieczenstwo-zywnosci` | ✅ aktywny |
+| Ustawa o bezpieczeństwie żywności i żywienia | Dz.U. 2026 poz. 1399 t.j. (✅ RZĄD 1 2026-10-31; po t.j. brak zmian) | `mod-ustawa-bezpieczenstwo-zywnosci` | ✅ aktywny |
 | Ustawa o Inspekcji Weterynaryjnej | Dz.U. 2024 poz. 12 t.j. ze zm. | `mod-ustawa-inspekcja-weterynaryjna` | ✅ aktywny |
 | Zdrowie / hodowla / dobrostan zwierząt | ustawa z 21.11.2025 o zdrowiu zwierząt Dz.U. 2025 poz. 1795 (w mocy 18.03.2026, cz. 18.12.2025; zastąpiła dawny reżim weterynaryjny — akty uchylone i wykonawcze czytać u źródła) ✅ [VER] 2026-10-06 ELI; pozostałe właściwe ustawy krajowe i akty UE na dzień sprawy | `mod-ustawa-hodowla-zdrowie-zwierzat` | ✅ aktywny; fresh gate |
 | Zezwolenia hodowlane / gatunki / gatunki inwazyjne | właściwe ustawy krajowe + CITES / rozporządzenie (WE) nr 338/97 | `mod-ustawa-hodowla-zezwolenia-gatunki` | ✅ aktywny; fresh gate |
@@ -39,6 +39,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o zawodzie lekarza weterynarii i izbach lekarsko-weterynaryjnych | Dz.U. 2026 poz. 125 t.j. ze zm. | `mod-ustawa-lekarz-weterynarii-zawod` | ✅ aktywny |
 | Psycholog — aktualnie obowiązujący reżim zawodowy | akt obowiązujący na dzień sprawy | `mod-ustawa-psycholog-zawod` | ✅ aktywny; temporal gate |
 | Zawody prawnicze pokrewne występujące w sprawach DR-10 | właściwe ustawy korporacyjne | `mod-ustawa-zawody-prawnicze-pokrewne` + routing DR-12/DR-06 | ✅ routing |
+| Ustawa o systemie informacji w ochronie zdrowia (SIM, EDM, IKP, rejestry medyczne) | Dz.U. 2026 poz. 1304 t.j.; ⏳ zm. Dz.U. 2025 poz. 1705 (art. 3 ust. 3 pkt 11, art. 5, art. 24) od 1.01.2027 ✅ [VER: ELI DU/2026/1304 text.pdf, RZĄD 1, 2026-10-20] | `mod-ustawa-system-informacji-ochrona-zdrowia-SIOZ` | ✅ NOWY 2026-10-20 |
 
 ## Reguły runtime
 

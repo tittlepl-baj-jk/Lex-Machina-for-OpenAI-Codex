@@ -1,5 +1,11 @@
 # KKS — Kodeks karny skarbowy — moduł operacyjny
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
+**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (po t.j. bez zmian, ELI 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 **Stan weryfikacji:** 2026-08-28  
 **Tekst jednolity bazowy:** Dz.U. 2025 poz. 633  
 **Źródło kanoniczne:** ELI/ISAP  
@@ -27,7 +33,7 @@ tj. 26.12.2026**.
 ## 1a. TERMINY I PROGI KKS (dodane 2026-09-16g, F-135)
 
 ✅ [VER] RZĄD 1 2026-09-16g — odczyt treści `Dz.U. 2025 poz. 633`; zmiany po t.j. sprawdzone.
-Tabela kanoniczna: `shared/terminy.md`, sekcja KKS.
+Tabela kanoniczna: `prawo-polskie-v2/krajowe/shared/terminy.md`, sekcja KKS.
 
 | Termin / wartość | Instytucja | Podstawa |
 |---|---|---|
@@ -49,7 +55,7 @@ Tabela kanoniczna: `shared/terminy.md`, sekcja KKS.
 | ⏳ **14 dni** od doręczenia mandatu | **mandat karny zaoczny** — zapłata; prawomocność z chwilą zapłaty w terminie; wpłata po terminie — zabezpieczenie, jeżeli postępowanie wszczęto w 14 dni od wpłaty, inaczej zwrot | art. 138 § 1 pkt 3, § 4 pkt 3, § 5a–5b KKS **w brzmieniu od 26.12.2026** (`Dz.U. 2026 poz. 846`) |
 
 ⛔ **Kwoty „krotności" liczy się według minimalnego wynagrodzenia z CZASU CZYNU**
-(art. 53 § 3, § 14–16) — nie z dnia orzekania. Kotwica kwotowa: `shared/oplaty/04-wartosci-powtarzalne-kotwice.md`.
+(art. 53 § 3, § 14–16) — nie z dnia orzekania. Kotwica kwotowa: `prawo-polskie-v2/krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md`.
 ⛔ **Art. 16 § 5:** czynny żal jest bezskuteczny po rozpoczęciu przeszukania, **czynności
 sprawdzającej** lub kontroli zmierzającej do ujawnienia czynu (chyba że nie dała podstaw do
 wszczęcia postępowania). **Art. 16a § 3:** korekta nie działa po wszczęciu postępowania

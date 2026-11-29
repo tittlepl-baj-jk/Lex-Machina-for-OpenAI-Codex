@@ -14,7 +14,7 @@ Skanuje cały `` i wykrywa:
 
 ```
 python3 ci_check_shared.py --repo-root "$LEX_MACHINA_SKILLS_ROOT"
-bash install_precommit_hook.sh "$LEX_MACHINA_SKILLS_ROOT"   # podpina jako git hook
+bash install_precommit_hook.sh "$LEX_MACHINA_SKILLS_ROOT"   # podpina jako git hook; istniejący hook tylko z --force (kopia .bak), --test uruchamia
 ```
 
 Pierwsze uruchomienie na produkcyjnym stanie silnika (2026-07-12): 0 zerwanych
@@ -59,7 +59,13 @@ Deterministyczny guard bieżącego benchmarku 52 aktów. Chroni rozdzielenie
 `routing != COV != FULL`, końcowy wynik 52/52 COV przy 0 FULL, obecność
 current-state modułów domykających F-108 oraz zestaw krytycznych korekt metryk
 Dz.U. z audytu 2026-08-28. Jest uruchamiany przez
-`run_regression_suite.py` i jego FAIL jest blockerem strukturalnym.
+`run_regression_suite.py` (z `--repo-root`) i jego FAIL jest blockerem strukturalnym.
+Wiersze Dz.U. sprawdza w najnowszej `references/mapa_dzu_RRRR-MM-DD.md` (od 2026-10-10).
+
+## _lex_common.py — wspólne narzędzia (import, nie test)
+
+Graf odwołań T43/T44 (`RefGraph`, indeks odwrotny nazwa pliku -> źródła) i inwentarz
+modułów T1/T2/T13 (`module_files`: `modules/**`, także bez prefiksu `mod-`). Od 2026-10-10.
 
 ## check_sieroty.py — T43 sieroty (pliki bez ścieżki wywołania)
 
@@ -92,4 +98,12 @@ parsujące Markdown — tabela bez nagłówka albo wiersz z nadmiarową komórk�
 
 ```
 python3 check_mapy_aktow.py --repo-root "$LEX_MACHINA_SKILLS_ROOT"
+```
+
+## build_ramie_kontrolne.py, ocena_transkryptow_f113.py — odmowy i selftest
+
+```
+python3 build_ramie_kontrolne.py --selftest        # out==src, out w src, src w out, /, $HOME, --force bez znacznika
+python3 ocena_transkryptow_f113.py --selftest      # brak katalogu, mapowanie.json, X###.txt, resztki tmp, --dry-run
+python3 ocena_transkryptow_f113.py anonimizuj katalog/ --dry-run
 ```

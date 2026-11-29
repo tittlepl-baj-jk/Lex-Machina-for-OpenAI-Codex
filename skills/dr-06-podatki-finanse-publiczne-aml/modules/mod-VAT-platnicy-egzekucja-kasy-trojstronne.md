@@ -1,9 +1,13 @@
 # Moduł — VAT: płatnicy i sprzedaż egzekucyjna (art. 18, 106c), kasy rejestrujące — reżim ustawowy (art. 111–111b), wewnątrzwspólnotowe transakcje trójstronne — procedura uproszczona (art. 135–138)
 
-> **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2025 poz. 775**.
-> ⚠️ NOWELIZACJE PO t.j.: Dz.U. 2025 poz. 894, 896, 1203, 1811; Dz.U. 2026 poz. 507 (⛔ w życie 14.10.2026 — do tej daty NIE stosować), 846.
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+> **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
+> ⚠️ t.j. 2026/1263 OBEJMUJE Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811; Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 846. ⏳ Po t.j.: Dz.U. 2026 poz. 1270 [OD 2027-01-01: 2026/1270] — sprawdź w ELI przed każdym powołaniem.
 >
-> ⛔ **HARD GATE — patrz `shared/PRAWO-HARDGATE.md`.** Kwoty ulg, progów i kar
+> ⛔ **HARD GATE — patrz `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`.** Kwoty ulg, progów i kar
 > zmieniają się nowelizacjami i rozporządzeniami — każda liczba w tym module
 > jest PUNKTEM STARTOWYM wymagającym weryfikacji w ELI (RZĄD 1) na datę czynności.
 >
@@ -345,7 +349,7 @@ Dział III art. 18, Dział XI rozdz. 3 w wymiarze ustawowym, Dział XII rozdz. 8
 ## ŹRÓDŁA WERYFIKACJI (zweryfikowane online 2026-08-12)
 
 ```
-RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775
+RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09)
 RZĄD 2 — struktura i brzmienie: lexlege.pl / arslege.pl (stan 12.08.2026)
 RZĄD 2 — praktyka art. 18/106c: prawo.pl (01.2026), poradnikprzedsiebiorcy.pl
   (04.2026 i 03.2026 — wątek KSeF a komornik), porozmawiajmyopodatkach.pl,
@@ -379,5 +383,5 @@ RZĄD 2 — trójstronne: interpretacja KIS 0114-KDIP1-2.4012.141.2025.1.RM
   poradnikprzedsiebiorcy.pl (04.2026), isp-modzelewski.pl
 ⛔ ŻADNA sygnatura ani interpretacja z tego modułu NIE MOŻE trafić do pisma
   procesowego bez uprzedniej weryfikacji przez `orzeczenia-sadowe-v2` /
-  EUREKA — zgodnie z shared/PRAWO-HARDGATE.md.
+  EUREKA — zgodnie z prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md.
 ```

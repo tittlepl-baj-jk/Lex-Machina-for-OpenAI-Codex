@@ -54,13 +54,19 @@ class EditionTests(unittest.TestCase):
         widget = (SKILLS / "analizator-dowodow-v3/assets/widget-kreator.html").read_text(encoding="utf-8")
         self.assertIn("function submit()", widget)
         self.assertIn("function go(", widget)
-        function = widget.split("async function autoFill(){", 1)[1]
-        self.assertLess(function.index("return;"), function.index("fetch("))
+        if "async function autoFill(){" in widget:
+            function = widget.split("async function autoFill(){", 1)[1]
+            self.assertLess(function.index("return;"), function.index("fetch("))
+        else:
+            self.assertIn("function autoFill(){", widget)
+            self.assertNotIn("fetch(", widget)
         endpoint = "https://" + "api.anthropic.com"
         self.assertNotIn(endpoint, widget)
 
     def test_krs_fixture_contains_only_invalid_synthetic_pesels(self):
-        text = (SKILLS / "audyt-systemu-v4/mcp-servers/krs-example/fixtures/krs_odpisy.json").read_text(encoding="utf-8")
+        paths = list(SKILLS.glob("*/mcp-servers/krs-example/fixtures/krs_odpisy.json"))
+        self.assertEqual(len(paths), 1)
+        text = paths[0].read_text(encoding="utf-8")
         identifiers = re.findall(r"(?<!\d)\d{11}(?!\d)", text)
         self.assertTrue(identifiers)
         self.assertEqual(set(identifiers), {"90010100000"})

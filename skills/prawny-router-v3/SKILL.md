@@ -1,11 +1,11 @@
 ---
 name: prawny-router-v3
-version: "3.67"
+version: "3.81"
 type: orchestration
 status: production
 entrypoint: SKILL.md
 compatibility: "web_search, web_fetch, file_read (view), create_file, show_widget — lub równoważne funkcje hosta wg shared/UNIVERSAL-RUNTIME-ADAPTER.md"
-description: "UŻYWAJ ZAWSZE i AUTOMATYCZNIE przy każdej sprawie prawnej, w każdej jurysdykcji. Wczytaj przed analizą, oceną cudzego materiału lub pismem; uruchamia HARD GATE i routing."
+description: "UŻYWAJ ZAWSZE, gdy użytkownik prosi o analizę prawną, pismo lub ocenę materiału prawnego, w każdej jurysdykcji. Nie przy wzmiankach prawnych w pracy nad kodem (licencje, RODO)."
 dependencies:
   requires:
     - shared
@@ -68,7 +68,7 @@ escalation:
   - brak źródła dla powołania po wykorzystaniu dostępnych alternatyw
     → oznacz ⚠️ [NIEWERYFIKOWANE] i poinformuj użytkownika, nie kontynuuj cicho
   - "sprawa transgraniczna / prawo obce → pomiń prawo-polskie-v2 i ISAP,
-    ale NIE pomijaj weryfikacji — view shared/MIEDZYNARODOWE-GATES.md +
+    ale NIE pomijaj weryfikacji — view shared/MIEDZYNARODOWE-GATES.md (common law / system mieszany: + shared/RODZINA-PRAWA-COMMON-LAW.md; prawo nordyckie: + shared/RODZINA-PRAWA-NORDYCKIE.md) +
     shared/HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md, kanał RZĘDU 1 przełączony
     na depozytariusza/EUR-Lex/bazy organów; pozostałe zasady HG aktywne (UP-5)"
   - użytkownik zagubiony / brak klasyfikacji → [7] FALLBACK, nie zgadywanie dziedziny
@@ -92,11 +92,11 @@ limitations:
   - nie ingeruje w kontrolę jakości pipeline'u pisma-procesowe-v3 (tylko deleguje)
 required_modules:
   - shared/MCP-INTEGRACJA.md  # opcjonalny — patrz KROK 1; tani gdy MCP niepodłączone
-  - shared/PRAWO-HARDGATE.md
-  - shared/HIERARCHIA-ZRODEL.md
+  - JUR:weryfikacja-przepisow-kanon
+  - JUR:hierarchia-zrodel
   - shared/DOSTEP-MASZYNOWY-API.md  # JAK wywołać API/serwis (nagłówki, ścieżki,
                                     # tokeny, limity); wczytaj przy kanale kodu
-  - shared/PORTALE-BRANZOWE-RZAD-2B.md
+  - JUR:portale-branzowe
   - shared/MOD-STEP-TRACKER.md
   - shared/MOD-REJESTR-POKRYCIA-JEDNOSTEK.md
   - shared/MOD-KONTEKST-SESJI.md
@@ -105,12 +105,12 @@ required_modules:
   - shared/MOD-SKAN-DOWODOW-KOMPLETNY.md
   - shared/MOD-REJESTR-ZALACZNIKOW-CHECKPOINT.md
   - shared/MOD-PORCJOWANIE-DOWODOW.md
-  - shared/PRE-W2-VERIFICATION-GATE.md
+  - JUR:pre-w2-verification-gate
   - shared/CP-GATE.md
   - shared/DISCLAIMER.md
   - references/KROK0A-anonimizer.md
   - references/KROK1-detekcja.md
-  - shared/TABELE-OPLAT.md   # kolejnosc siegania po kwoty; KROK 0 = czy strona
+  - JUR:oplaty-sadowe   # kolejnosc siegania po kwoty; KROK 0 = czy strona
                             # w ogole placi (art. 94-103 KSCU)
   - references/PROFIL-LEKKI.md
   - references/ZRODLA-AKTOW-FALLBACK.md
@@ -120,25 +120,25 @@ required_modules:
   - shared/MOD-REM-GATE.md
   - dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
 changelog: |
-  Wersja bieżąca: 3.67 (2026-10-06): HARD-GATES-ORZECZNICTWO: karta SN; SAOS RZĄD 3 tylko zastępczo
+  Wersja bieżąca: 3.81 (2026-11-24): Oznaczenia lex:wykonuje-aplikacja: bramka anonimizera (ANONIMIZER), detekcja trybu (TRYB), renderowanie widgetow (WIDGET-HOST); tresc bez zmian dla czatu
+  3.80 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
+  3.79 (2026-11-13): UP-5: kanał prawa UE = eurlex_tekst / Cellar REST (Accept xhtml, pol); eur-lex.europa.eu w kanale kodu daje HTTP 202 i 0 B (pomiar 2026-11-13) — usunięto sprzeczne zdanie „curl działa dla eur-lex”.
+  3.78 (2026-11-09): UP-5 — rodzina prawa nordyckiego: shared/RODZINA-PRAWA-NORDYCKIE.md (NR-1…NR-6: państwo i UE/EOG, ustawy wspólne a krajowe, nauka o źródłach, orzecznictwo bez stare decisis, brak kodeksu cywilnego, forma)
+  3.77 (2026-11-08): UP-5 — rodzina common law i systemy mieszane: shared/RODZINA-PRAWA-COMMON-LAW.md (CL-1…CL-7: jurysdykcja, moc wiążąca, ratio, losy precedensu, ustawa a precedens, odróżnienie, forma pisma)
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
-
-<!-- Codex integration: source frontmatter preserved. -->
-> Przed wykonaniem w Codex odczytaj `../shared/CODEX-ADAPTER.md`.
-
-## ŁADOWANE ZAWSZE — BEZWZGLĘDNIE
+## ŁADOWANE ZAWSZE — BEZWZGLĘDNIE <!-- Codex: ../shared/CODEX-ADAPTER.md -->
 
 W każdej sprawie prawnej, przed analizą:
 
-1. `view shared/PRAWO-HARDGATE.md` — świeża weryfikacja każdego powołania w tej turze.
-2. `view references/KROK0A-anonimizer.md` — zamknij bramkę anonimizera.
+1. `view JUR:weryfikacja-przepisow-kanon` — świeża weryfikacja każdego powołania w tej turze.
+2. `view references/KROK0A-anonimizer.md` — zamknij bramkę anonimizera. <!-- lex:wykonuje-aplikacja-linia: ANONIMIZER -->
 3. `view references/KROK1-detekcja.md` — ustal tryb i jurysdykcję.
    Gdy w tej turze użytkownik dostarczył dokument, akta, korespondencję lub wklejony
    tekst: `view shared/MOD-WEJSCIE-DOKUMENTU.md` — WD-1 przed analizą, WD-2 przy każdym
    cytacie z materiału, WD-3 przed wynikiem (F-200; treści reguł nie kopiuje się — T35).
 4. Wykonaj routing [1]–[11], wczytaj PRIMARY i wypisz ślad KROKU 3A.
-5. Przy pierwszym URL: `view shared/HIERARCHIA-ZRODEL.md`; każdy URL musi mieć RZĄD 1/2A/2B/3.
+5. Przy pierwszym URL: `view JUR:hierarchia-zrodel`; każdy URL musi mieć RZĄD 1/2A/2B/3.
    Dla aktów polskich wykonaj też `view references/ZRODLA-AKTOW-FALLBACK.md`.
 6. Przed wysłaniem: `view references/SELF-CHECK.md` i wykonaj inwentarz VER-GRAIN.
 7. Ostatnim elementem odpowiedzi prawnej musi być disclaimer z `shared/DISCLAIMER.md`.
@@ -189,15 +189,16 @@ w plikach systemu są **adresami logicznymi** — nie odczytuj ich dosłownie.
 Zapamiętaj mapę `skill → katalog` na sesję. Nazwa skilla w odwołaniu musi występować
 w `dependencies.requires`; w przeciwnym razie zgłoś błąd ścieżki.
 
----
-
 # Router Prawny v3 — Spis Treści i Sekwencja Główna
 
-## PREFERENCJE UŻYTKOWNIKA (aktywne globalnie)
+## PREFERENCJE UŻYTKOWNIKA (aktywne w całej sprawie prawnej obsługiwanej przez router)
+
+UP-1…UP-6 obowiązują od wczytania routera do końca sprawy prawnej — nie w rozmowach
+bez sprawy prawnej (np. praca nad kodem z wzmianką o licencji lub RODO).
 
 ```
 UP-1: router→v3 ZAWSZE pierwszy (przed jakimkolwiek skillem dziedzinowym) — każda jurysdykcja
-UP-2: ELI PIERWSZY — kanon E-1…E-5 (shared/HIERARCHIA-ZRODEL.md):
+UP-2: ELI PIERWSZY — kanon E-1…E-5 (JUR:hierarchia-zrodel):
       E-1 ELI (api.sejm.gov.pl/eli kanałem kodu → eli.gov.pl) — brzmienie, t.j., status;
       E-2 ISAP — wyłącznie adres dla człowieka i pomocnicza identyfikacja;
       E-3 LEX / Legalis → E-4 ArsLege — gdy aktu nie da się pobrać z RZĘDU 1
@@ -207,14 +208,14 @@ UP-2: ELI PIERWSZY — kanon E-1…E-5 (shared/HIERARCHIA-ZRODEL.md):
 UP-3: Sprawy karne → KROK1-detekcja.md kieruje do dr-03; kwalifikacja przez
          view dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
 UP-4: HYBRID-VALIDATION przed każdym .docx
-UP-5: Zagraniczne → pomiń prawo-polskie-v2 + ISAP; wczytaj
+UP-5: Zagraniczne → pomiń prawo-polskie-v2 + ISAP (rodzina common law / system mieszany: także shared/RODZINA-PRAWA-COMMON-LAW.md, CL-1…CL-7; rodzina nordycka: shared/RODZINA-PRAWA-NORDYCKIE.md, NR-1…NR-6); wczytaj
          shared/MIEDZYNARODOWE-GATES.md + shared/HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md;
          PODMIANA BRAMEK: OŚ-GATE→MG-1 (ratyfikacja i zakres), WYJ-GATE→MG-2
          (wykładnia KWPT art. 31-33). ⛔ CN-GATE i REM-GATE NIE są podmieniane —
-         działają w obu ścieżkach. Kanał: bash/curl DZIAŁA dla eur-lex.europa.eu
-         i legal.un.org (zmierzone 2026-09-05, korekta F-162 — poprzednie brzmienie
-         „NIE bash/curl" było fałszywe); dla unoosa/cites/icsid/uncitral
-         web_search→web_fetch. Tabela kanałów: HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md §2
+         działają w obu ścieżkach. Prawo UE: treść = eurlex_tekst (Cellar; bez MCP
+         curl Cellar, HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md §2); eur-lex.europa.eu w kanale
+         kodu = HTTP 202, 0 B (2026-11-13), to nie „akt niedostępny”. legal.un.org: curl;
+         unoosa/cites/icsid/uncitral: web_search→web_fetch.
 UP-6: KAŻDA sprawa → CN-GATE przed analizą (shared/MOD-CN-GATE.md) i REM-GATE
          przed oddaniem (shared/MOD-REM-GATE.md). Bez podmiany, bez wyjątku
          jurysdykcyjnego
@@ -235,7 +236,7 @@ KROK 0-ST → ⛔ [ST-INIT — STEP-TRACKER] (zaraz po HG-ACTIVE, przed jakimkol
 KROK 0-RPK → Gdy zakres obejmuje ≥10 ponumerowanych jednostek albo pracę
           partiami nad wyliczoną listą: view shared/MOD-REJESTR-POKRYCIA-JEDNOSTEK.md
           i wykonaj RPK-INIT/RPK-COMMIT/RPK-RESUME zgodnie z modułem.
-KROK 0A → [ANONIMIZER] → view references/KROK0A-anonimizer.md
+KROK 0A → [ANONIMIZER] → view references/KROK0A-anonimizer.md <!-- lex:wykonuje-aplikacja-linia: ANONIMIZER -->
 KROK 0B → [KONTEKST SESJI] → wykryj czy użytkownik wkleił/wgrał plik
           kontekstu (# KONTEKST SESJI...) lub czy napisał "masz kontekst" /
           "wczytaj sesję" / "plik z poprzedniej sesji" — jeśli TAK:
@@ -251,7 +252,7 @@ KROK 0D → [STATUS PODMIOTÓW — OZNACZENIE ⬛] → obowiązkowy gdy w materi
           ⛔ Każdy podmiot niebędący osobą prywatną = natychmiast ⬛ [DO WERYFIKACJI]
           ⛔ Status ⬛ utrzymuje się aż do faktycznego web_search/web_fetch w tej sesji
           ⛔ ZAKAZ wstawiania danych ⬛ do pisma / argumentacji bez weryfikacji
-          Szczegóły + STATUS-LIFECYCLE: view shared/PRE-W2-VERIFICATION-GATE.md (PRE-W2.0)
+          Szczegóły + STATUS-LIFECYCLE: view JUR:pre-w2-verification-gate (PRE-W2.0)
           Wyjątki (NIE oznaczaj): imię/nazwisko, adres, PESEL osoby fizycznej
 KROK 1  → [DETEKCJA TRYBU + HARD GATE] → view references/KROK1-detekcja.md
 KROK 2  → [ROUTING [1]–[11]] → poniżej w tym pliku
@@ -286,6 +287,11 @@ KROK 3A → [ŚLAD ROUTINGU — OBOWIĄZKOWY]
           pominięciem karanym jako uchybienie (patrz F-113 zakres (a)).
           `ROUTER-WCZYTANY: TAK` wymaga faktycznego odczytu w tej turze;
           kontrolę antyfasadową wykonaj z `references/SELF-CHECK.md`.
+          📍 MIEJSCE W ODPOWIEDZI: blok sporządzasz po KROK 3, ale w GOTOWEJ
+          odpowiedzi umieszczasz go PO treści merytorycznej, przed zastrzeżeniem
+          (disclaimer pozostaje ostatni) — odpowiedź zaczyna się od konkluzji
+          (KONKLUZJA-GATE). Wyjątek: nagłówek ⛔ TRYB ZDEGRADOWANY zostaje na
+          początku. Opis wykonanych bramek: zwięźle, w tym samym końcowym bloku.
 KROK 4  → Wykonaj analizę / zbierz dane
 KROK 5  → Sprawdź TYP WYJŚCIA → SEKWENCJA END-TO-END → poniżej
 KROK 5B → [EXPORT KONTEKSTU] → po KROK 5 jeśli sesja zawierała KROK 3B
@@ -303,11 +309,12 @@ KROK 6  → Jeśli pismo → generuj .docx
 KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 ```
 
-> ⛔ KROK 0A jest BRAMKĄ TWARDĄ. Żaden kolejny krok nie może być wykonany
+> ⛔ KROK 0A jest BRAMKĄ TWARDĄ. Żaden kolejny krok nie może być wykonany <!-- lex:wykonuje-aplikacja-linia: ANONIMIZER -->
 > jeśli KROK 0A nie jest zamknięty (decyzja_sesji ≠ null).
 
 ---
 
+<!-- lex:wykonuje-aplikacja: ROUTING -->
 ## KROK 2 — ROUTING [1]–[11]
 
 ### [1] DOKUMENT / UMOWA
@@ -315,9 +322,12 @@ KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 → PRIMARY: `view analizator-umow-v1/SKILL.md`
 → SECONDARY: `orzeczenia-sadowe-v2` · FALLBACK: `przewodnik-prawny-v2`
 → „Na umowie zlecenie / o pracę / o dzieło” to podstawa zatrudnienia osoby, nie umowa do analizy → [10].
+→ [1] wchodzi, gdy umowa jest przedmiotem pracy: analiza, sprawdzenie, napisanie, negocjacje, podpisanie, klauzule, zapisy. Umowa jako tło sporu („brak zgodności towaru z umową”, „deweloper nie wykonał umowy”, „umowa międzynarodowa”) → [10].
+→ ⛔ Dostarczony dokument z kategorii [1] (umowa, aneks, porozumienie, ugoda, regulamin, OWU, statut, uchwała organu spółki, pełnomocnictwo, polityka RODO, procedura, oferta, oświadczenie woli, testament — plik lub wklejony tekst) przy innym PRIMARY ([2] wezwanie lub pismo przeciwnika, [3]/[4] pismo, [6], [7] „co mam zrobić”, [10]) → `analizator-umow-v1` jako SECONDARY obowiązkowo, co najmniej w zakresie CAL-GATE (kontrola relacji między postanowieniami całego dokumentu). Ocena takiego dokumentu punkt po punkcie bez CAL-GATE = uchybienie.
 
 ### [2] AKTA / WYROK / ANALIZA SZANS
-`wyrok / nakaz zapłaty / wezwanie / pismo przeciwnika / "jakie mam szanse" / "oceń szanse" / "szanse wygrania" / analiza akt / analiza pozycji`
+`wyrok / nakaz zapłaty / wezwanie / pismo przeciwnika / "przeanalizuj wyrok" / "przeanalizuj orzeczenie" / "przeanalizuj postanowienie" / "analiza wyroku" / "analiza postanowienia" / "oceń wyrok" / "oceń postanowienie" / "jakie mam szanse" / "oceń szanse" / "szanse wygrania" / analiza akt / analiza pozycji`
+→ Analiza wyroku, który użytkownik ma (także wyroku sądu apelacyjnego), to [2], nie [3]: „apelacyjny” nazywa sąd, nie pismo. Wyroku trzeba najpierw poszukać → [5] (`orzeczenia-sadowe-v2`), potem jego analiza (`analiza-sadowa-v6` jako SECONDARY).
 → PRIMARY: `view analiza-sadowa-v6/SKILL.md`
 → SECONDARY: `analizator-dowodow-v3`, `orzeczenia-sadowe-v2` · FALLBACK: `przewodnik-prawny-v2`
 
@@ -332,7 +342,8 @@ KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 → NIE używaj gdy >1 wątek → [3] · Wyjście: **obowiązkowo .docx**
 
 ### [5] ORZECZNICTWO
-`"znajdź wyrok" / "precedens" / "linia orzecznicza" / weryfikacja sygnatury`
+`"znajdź wyrok" / "znajdź orzeczenie" / "wyszukaj wyrok" / "wyszukaj orzeczenie" / "podaj wyrok" / "podaj orzeczenie" / "zweryfikowany wyrok" / "wyrok Sądu Najwyższego" / "orzeczenie Sądu Najwyższego" / "orzecznictwo" / "precedens" / "linia orzecznicza" / weryfikacja sygnatury`
+→ Wyszukanie lub weryfikacja orzeczenia („wyszukaj wyrok SN”, „podaj zweryfikowany wyrok”) to [5], nie [2]: [2] analizuje wyrok, który użytkownik ma; nazwa sądu (SN, NSA) wskazuje źródło, nie dziedzinę sprawy.
 → PRIMARY: `view orzeczenia-sadowe-v2/SKILL.md`
 → SECONDARY: `analiza-sadowa-v6`
 
@@ -340,7 +351,7 @@ KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 `maile / SMS / nagrania / faktury / terminy procesowe / policz termin / termin na wniesienie / jako dowód / czy to dowód / moc dowodowa / koszty sądowe / opłaty komornicze`
 → PRIMARY: `view analizator-dowodow-v3/SKILL.md`
 → SECONDARY: `analiza-sadowa-v6`
-→ Maile / SMS / nagrania wskazują [6], gdy pytanie dotyczy dowodu (ocena, wykorzystanie); sama opowieść o sprawie („SMS-y i śledzenie”) → [10].
+→ Maile / SMS / nagrania / faktury wskazują [6], gdy pytanie dotyczy dowodu (ocena, wykorzystanie); sama opowieść o sprawie („SMS-y i śledzenie”, „wystawiłem fakturę, a kontrahent nie płaci”) → [10].
 
 ### [7] ZAGUBIONY / FALLBACK
 `"co mam zrobić" / "od czego zacząć" / wyjaśnienie wyniku / walidacja przepisu`
@@ -351,6 +362,7 @@ KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 `świadek / cross-examination / biegły / pytania do świadka / rozbicie zeznania`
 → PRIMARY: `view przesluchanie-swiadkow-v2-min90/SKILL.md`
 → SECONDARY: `analizator-dowodow-v3`, `analiza-sadowa-v6`
+→ [8] wchodzi przy przygotowaniu przesłuchania, pytań do świadka lub biegłego albo rozbiciu zeznania. Świadek lub biegły wspomniany w opowieści o sprawie („biegły nie stawił się na rozprawę”) → [10]; biegły rewident to nie biegły sądowy → [10].
 
 ### [9] ANALIZA PRZEPISU
 `"art. X" / "§ Y" / przesłanki / wykładnia / "czy mnie dotyczy"`
@@ -382,8 +394,6 @@ Przy nakładaniu się skilli: `view shared/ACTIVATION-MATRIX.md`.
 
 **Zasada odciążenia routera:** Router NIE jest bazą prawa materialnego — tylko orkiestruje.
 Nie dubluj treści modułów dziedzinowych w routerze.
-
----
 
 ## KROK 5–6 — SEKWENCJA END-TO-END
 
@@ -508,13 +518,11 @@ przepisu" i nic nie mówi o „nie zaniż środka naprawczego". Zmierzone
 w partii P4 — obszar rubryki wart 35 pkt niedopracowany, bo droga główna
 została poprawnie zamknięta.
 
----
-
 ## REGUŁY NADRZĘDNE
 
 - **Reguła 1 — wejście:** router jest pierwszym krokiem; wczytaj PRIMARY przed analizą.
 - **Reguła 1C — pliki:** wykonaj KROK 0C i PD0; status krytyczny blokuje analizę.
-- **Reguła 2 — anonimizacja:** zamknij KROK 0A przed analizą.
+- **Reguła 2 — anonimizacja:** zamknij KROK 0A przed analizą. <!-- lex:wykonuje-aplikacja-linia: ANONIMIZER -->
 - **Reguła 3 — HARD GATE:** przed analizą wykonaj KROK 1B.
 - **Reguła 4 — niejednoznaczność:** zadaj jedno pytanie, nie zakładaj trybu.
 - **Reguła 5 — kreator:** żądanie kreatora uruchamia go natychmiast.
@@ -523,7 +531,7 @@ została poprawnie zamknięta.
 - **Reguła 7B — menu:** pytanie o możliwości → przewodnik, KROK M.
 - **Reguła 7C — Q&A:** pytania użytkownika → przewodnik, KROK Q.
 - **Reguła 8 — termin:** termin zawity sprawdź przed pozostałymi kwestiami.
-- **Reguła 9 — trwałość HARD GATE:** każda tura podlega `shared/PRAWO-HARDGATE.md`.
+- **Reguła 9 — trwałość HARD GATE:** każda tura podlega `JUR:weryfikacja-przepisow-kanon`.
 - **Reguła 10 — walidacja:** przed generowaniem wykonaj HYBRID-VALIDATION; zero ⬛ przed oddaniem.
 - **Reguła 11 — dostawa:** `present_files` po walidacji, przed disclaimerem.
 - **Reguła 11a — kroki:** wykonaj ST-INIT i blokujące ST-FINAL z `shared/MOD-STEP-TRACKER.md`.
@@ -534,7 +542,7 @@ została poprawnie zamknięta.
 - **Reguła 12d — próba przed znacznikiem (REM-0):** ⛔ ZANIM oznaczysz powołanie ⚠️ [NIEWERYFIKOWANE] — spróbuj je pobrać, DWUKANAŁOWO: `bash_tool`/`curl` ORAZ `web_search`→`web_fetch`. Kanały mają różne listy dozwolonych domen, więc HTTP 403 w jednym nie dowodzi niczego o drugim (`ohchr.org`: curl 403, web_fetch pełny tekst RZĘDU 1). Znacznik dopuszczalny wyłącznie po porażce w OBU kanałach, zapisanej z kanałem i kodem — „brak dostępu" bez kodu nie jest zapisem porażki, tylko zapisem, że nie wiadomo, czy próbowano. Trzecie wystąpienie tej klasy błędu w tym systemie (F-151, F-162, F-164).
 - **Reguła 14 — ślad weryfikacji:** wykonaj `shared/WERYFIKACJA-SLAD.md`.
 - **Reguła 14a — forma znacznika ✅ (AF-7):** znacznik `✅ [VER]` bez trzech pól — kanału odczytu, identyfikatora aktu lub orzeczenia oraz daty odczytu W TEJ turze — jest NIEWAŻNY i czyta się go jak `⚠️ [NIEWERYFIKOWANE]`. Reguła jest składniowa i sprawdzalna z zewnątrz bez dostępu do logów. Zmierzone: w arkuszu testowym 24 gołe „✅ [VER]", z pięciu sprawdzonych dwa fałszywe (F-169).
-- **Reguła 15 — sygnatury:** wykonaj `shared/SYGNATURY.md` oraz standard istnienia orzeczenia
+- **Reguła 15 — sygnatury:** wykonaj `JUR:sygnatury-repertoria` oraz standard istnienia orzeczenia
   (statusy ✅ ISTNIEJE + TREŚĆ / 🟧 ISTNIEJE, TREŚĆ NIEODCZYTANA / ⚠️ NIEPOTWIERDZONE, zakaz łączenia
   sygnatury i daty z różnych rekordów): `view prawny-router-v3/references/HARD-GATES-ORZECZNICTWO.md`.
 - **Reguła 16 — disclaimer:** wykonaj KROK 7.
@@ -547,16 +555,16 @@ została poprawnie zamknięta.
   `view prawny-router-v3/references/ROUTING-OPPONENT-ANALYSIS-V9.md` (słabości, riposta) oraz
   `view prawny-router-v3/references/ROUTING-CONTRADICTION-INTELLIGENCE-V10.md` (sprzeczności, przyznania).
 - **Reguła 18 — PRE-W2:** przed W2 każdego pisma wczytaj
-  `shared/PRE-W2-VERIFICATION-GATE.md`; zweryfikuj online sąd, organ i podmioty.
+  `JUR:pre-w2-verification-gate`; zweryfikuj online sąd, organ i podmioty.
 - **Reguła 19 — strategia:** dla pisma z ≥2 ścieżkami lub anomalią podmiotową wczytaj
   `shared/MOD-STRATEGIA-WYBOR.md` przed W1.3.
 - **Reguła 20 — checkpointy:** wykonuj `shared/CP-GATE.md`; po STOP zakończ turę.
 - **Reguła 20a — status pisma:** DRAFT/FINAL i checkpointy pisma prowadzi `pisma-procesowe-v3`.
 - **Reguła 21 — zlecenie złożone:** przypisz PRIMARY osobno każdemu komponentowi i nie
   omijaj checkpointu jednego komponentu z powodu równoległego wykonania innych.
-- **Reguła 22 — świadek:** frazy „pytania do świadka”, „przesłuchanie”,
-  „kontrprzesłuchanie” lub ich synonimy wymagają przed odpowiedzią odczytu
-  `przesluchanie-swiadkow-v2-min90/SKILL.md` i wejścia od PRE-W1a.
+- **Reguła 22 — świadek:** „pytania do świadka”, „przesłuchanie”, „kontrprzesłuchanie” → odczyt
+  `przesluchanie-swiadkow-v2-min90/SKILL.md` od PRE-W1a; podważenie zeznań lub ich wiarygodności →
+  też `shared/MOD-ATAK-NA-SWIADKA.md` (SW-DETECT-HARD, inwentarz SW-INW) przed CP-1b (F-240).
 - **Reguła 23 — re-check każdej tury:** jeżeli odpowiedź wspomina, potwierdza, koryguje
   albo ocenia przepis, sygnaturę lub kwalifikację, ponownie wykonaj HARD GATE
   dla każdego powołania w tej turze.
@@ -572,8 +580,6 @@ została poprawnie zamknięta.
 - **Reguła 27 — audyt klucza:** werdykt „PEŁNA ZGODNOŚĆ” jest dozwolony wyłącznie przy
   `P=N`, `O=0`, `U=0` i rachunku `P + O + U = N`.
 
----
-
 ## SELF-CHECK (przed każdą odpowiedzią)
 
 Wykonaj w całości: `view prawny-router-v3/references/SELF-CHECK.md`.
@@ -588,27 +594,32 @@ Bramki blokujące:
 - VER-GRAIN i właściwe reguły warunkowe wykonane;
 - aktywne checkpointy, PRE-W2, RPK i ST-FINAL zamknięte;
 - przy ≥2 datach w stanie faktycznym blok OŚ-GATE jest WIDOCZNY w odpowiedzi przed konkluzją;
+- KONKLUZJA-GATE: pierwsze zdanie odpowiada wprost na pytanie — przy pytaniu zamkniętym
+  („czy…”, „czy można…”, „czy przysługuje…”, „czy obejmuje…”) zaczyna się od „Tak”, „Nie”
+  albo „Tak, ale…/Nie, chyba że…” z podstawą; „to zależy” tylko z odpowiedzią dla wariantu
+  typowego i jednym zdaniem, od jakiego faktu zależy zmiana; konkluzja warunkowa (nazwana),
+  gdy rozstrzyga wykładnia lub orzecznictwo, a nie sam przepis; skutek prawny (nieważność,
+  bezskuteczność, wygaśnięcie) tylko w brzmieniu przepisu;
 - disclaimer jest ostatnim elementem odpowiedzi prawnej.
 
 Niespełnienie któregokolwiek punktu → STOP; wykonaj brakujący krok albo uruchom
 jawny TRYB ZDEGRADOWANY.
 
-## RENDEROWANIE WIDGETÓW
+## RENDEROWANIE WIDGETÓW <!-- lex:wykonuje-aplikacja: WIDGET-HOST -->
 
 > Pliki `.jsx` przez `present_files` NIE renderują się w claude.ai.
 > Jedyna poprawna metoda inline: `show_widget` z HTML (vanilla JS).
 > Pliki .docx / .pdf → present_files (dokumenty do pobrania — tu zasada nie dotyczy).
 
-**Anonimizer — aktualny standard:**
-`view prawny-router-v3/anonimizer/anonimizer-skill.md`
+**Anonimizer — aktualny standard:** <!-- lex:wykonuje-aplikacja-linia: ANONIMIZER -->
+`view prawny-router-v3/anonimizer/anonimizer-skill.md` <!-- lex:wykonuje-aplikacja-linia: ANONIMIZER -->
 
 ---
 
+<!-- lex:wykonuje-aplikacja: ROUTING -->
 ## POKRYCIE DZIEDZINOWE (wczytuj tylko gdy potrzebne)
 
-```text
-view prawny-router-v3/references/pokrycie-dziedzinowe.md
-```
+`view prawny-router-v3/references/pokrycie-dziedzinowe.md`
 
 Tylko gdy: pytanie o dostępność modułu, audyt systemu, budowanie kombinacji multi-skill.
 

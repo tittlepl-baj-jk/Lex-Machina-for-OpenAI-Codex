@@ -1,5 +1,9 @@
 # KC — część 8: dzikie mieszkanie/samowolne zajęcie pustostanu, powiązania
 
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j., wszystkie w mocy: 2026/473, 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06 — zakres: nagłówek mod-KPC-art162-zastrzezenie-protokol; z przepisów powołanych w module zmieniony tylko art. 17 — dodany pkt 4⁶).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
+
 > Część modułu `mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md`
 > (podział 2026-08-20, naprawa F-78 — plik źródłowy przekroczył 1300
 > linii). Pełny indeks i zasady użycia: zobacz plik nadrzędny w katalogu
@@ -211,7 +215,7 @@ web_search: "zasiedzenie nieruchomość art 172 KC dobra zła wiara termin SN or
 - **Kredyty frankowe (abuzywność klauzul, art. 385¹ KC)** →
   mod-KC-kredyty-frankowe.md (wydzielony moduł, temat masowy)
 - **Definicje szkody/odpowiedzialności (art. 415, 442¹, 361 KC)** →
-  shared/definicje/DEF-ODPOWIEDZIALNOSC-SZKODA.md C.2-C.3 (kanoniczna
+  prawo-polskie-v2/krajowe/shared/definicje/DEF-ODPOWIEDZIALNOSC-SZKODA.md C.2-C.3 (kanoniczna
   definicja dwóch reżimów odpowiedzialności; tabela w sekcji 3 PROCEDURA
   powyżej jest praktyczną wersją porównawczą dla kwalifikacji sprawy —
   oba ujęcia są celowo zachowane, gdyż służą różnym celom)

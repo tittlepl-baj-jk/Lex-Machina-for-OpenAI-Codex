@@ -1,7 +1,7 @@
 ---
 name: mod-AK-energetyczne-oze-ure
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 description: |
   Moduł prawa energetycznego i OZE. Stosuj przy URE, koncesjach, taryfach, prosumentach,
   fotowoltaice, przyłączeniach, odmowie przyłączenia, reklamacji energii/gazu/ciepła,
@@ -11,6 +11,12 @@ compatibility:
 ---
 
 # mod-AK — Prawo Energetyczne / OZE / URE
+
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
+**Akt:** PrEn (Prawo energetyczne) — t.j. Dz.U. 2026 poz. 43 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 2, 3, 4, 4j, 5, 5ad, 5ga, 5gb, 6g, 6h, 6i, 7, 16, 31d, 49, 71, 72, 306i, 777; 2026/607 od 2026-05-21 — art. 23r, 35; 2026/900 od 2026-07-21 — art. 3, 3a, 4j, 5, 7, 7b, 11, 23, 32, 33, 43, 45, 46, 47, 54, 62c; 2026/1348 od 2026-10-17 — art. 3, 4k, 7, 9g, 9j, 9ja, 11, 11t, 11y, 11zc, 11zh, 11zha, 20d, 20e, 20f, 28, 32d, 43c, 56; 2026/1347 [OD 2026-12-01: 2026/1347] — art. 3, 7, 7a, 9g, 16, 23, 56).
+**Akt:** UOZE (ustawa o odnawialnych źródłach energii) — t.j. Dz.U. 2026 poz. 68 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 9, 38ac, 38ad, 69b, 69c, 70b, 81, 120; 2026/900 od 2026-07-21 — art. 47, 116, 135, 152; 2026/912 od 2026-07-31 — art. 2, 133; 2026/1347 [OD 2026-12-01: 2026/1347] — art. 2, 2a, 4, 7, 8, 8a, 9, 11, 12, 19, 23, 25, 28, 30, 31, 31a, 31b, 33, 38c, 38da).
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 ## AKTY PRAWNE — WERYFIKUJ
 
@@ -138,6 +144,24 @@ ograniczenie zmian warunków przyłączenia (art. 7 ust. 8i3) — zakres czasowy
 
 ---
 
+## ⏳ NOWELIZACJE `Dz.U. 2026 poz. 1347` (OZE) i `poz. 1348` (PE) — ogł. 16.10.2026
+
+✅ [VER] RZĄD 1 2026-10-20 — 1347: metadane ELI i text.pdf (art. 1–6, 41); 1348: tylko metadane ELI.
+
+| Akt | Co zmienia 1347 | Od kiedy (art. 41) |
+|---|---|---|
+| ustawa o OZE (t.j. `2026/68`) | art. 1 — m.in. biometan i aukcje biometanu, spółdzielnie energetyczne (art. 13–14 przejściowe) | 1.12.2026; pkt 48 lit. c–e: 17.10.2026; pkt 19, pkt 57 lit. e: 19.10.2026; pkt 3: 17.01.2027; aukcje biometanu: 17.02.2027 |
+| Prawo energetyczne (t.j. `2026/43`) | art. 4: art. 3 pkt 3a (paliwa gazowe obejmują biometan, biogaz, biogaz rolniczy), art. 7 (ust. 1e–1ef: odmowa przyłączenia instalacji biometanu, lokalizacja alternatywna, deklaracja zawarcia umowy; ust. 2a pkt 3–4: termin pierwszego dostarczenia biometanu do 60 mies.; ust. 8d⁵, 8d¹²: mikroinstalacja z magazynem — moc magazynu do 2,2× mocy mikroinstalacji nie wlicza się), art. 9g, art. 16 | 1.12.2026 |
+| Prawo energetyczne | art. 4 pkt 3, 4, 7, 8: art. 7a ust. 5–7, art. 7a¹, art. 23 ust. 2 pkt 18b lit. m, art. 56 (gazociągi bezpośrednie) | 17.10.2027 |
+| kogeneracja (t.j. `2025/602`) | art. 5: uchylenia w art. 2 pkt 40, art. 11 pkt 2 lit. b, art. 14 ust. 2 pkt 1 lit. c, art. 94 ust. 1 pkt 2 lit. b | 1.12.2026 |
+| Prawo budowlane | art. 3: art. 9a — art. 9 nie stosuje się do gazociągu bezpośredniego biogazu, biogazu rolniczego, biometanu | 17.10.2027 |
+
+Przepisy przejściowe 1347: art. 12–40 (m.in. wnioski o przyłączenie złożone przed wejściem w życie — art. 31–34; art. 9g PE — art. 35). `1348` (ustawa z 18.09.2026 o zmianie PE; w mocy 17.10.2026, art. 1 pkt 1, 4–6, 12, pkt 15 lit. a tiret pierwsze, lit. c i d oraz art. 7–9 od 31.10.2026) ✅ [VER: ELI DU/2026/1348 text.pdf, RZĄD 1, 2026-10-20]:
+- PE: art. 3 pkt 97–100 (nowe definicje), 4k, 7 ust. 3df, 9g ust. 4 pkt 5b–5c, 9j i nowe art. 9ja–9je (dane grafikowe), 11, 11t, 11y, 11zc, nowy 11zha, 28, 32d, 43c („organom administracji miar”), 56 (kary);
+- zmiana sprzedawcy energii (art. 15 ustawy): od 19.10.2026 do rozpoczęcia przez OSD zadań z rozdz. 2d PE (centralny system informacji rynku energii), najpóźniej do 19.04.2028 — OSP i OSD umożliwiają zmianę sprzedawcy najpóźniej w 21 dni od poinformowania o nowej umowie; art. 14 — postępowanie OSD, gdy dla punktu poboru nie jest realizowana umowa sprzedaży lub kompleksowa;
+- kary URE: art. 11 ustawy (niewszczynanie i umorzenie postępowań z art. 56 ust. 1 pkt 30d w związku z art. 11t ust. 3); art. 3 ustawy — nowe art. 20e–20f ustawy 2021/1093 (odstąpienie od kar dla OSD, który zawarł umowę przed 19.10.2026);
+- przy sprawie: odczytaj brzmienie PE w ELI na datę zdarzenia (nowelizacje po t.j. 2026/43: 516, 607, 900, 1347, 1348).
+
 ## PROSUMENT / PV
 
 Sprawdzaj: data zgłoszenia, system rozliczeń, moc instalacji, umowa kompleksowa, reklamacje faktur, błędy licznika, niedotrzymanie terminów.
@@ -187,7 +211,7 @@ Matryca dowodowa: fakt → dowód → ciężar dowodu → luka
   ↓
 Dobór pisma/środka: wniosek / odwołanie / zażalenie / skarga / pozew / zawiadomienie
   ↓
-Walidacja formalna: shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
+Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   ↓
 Ocena ryzyka: shared/RISK-ASSESSMENT.md + shared/QUALITY-CHECK.md
   ↓
@@ -262,16 +286,16 @@ Przed końcową odpowiedzią sprawdź:
 □ Czy podano ryzyka przeciwnika/organu?
 □ Czy wskazano słabe punkty klienta?
 □ Czy każdy przepis i Dz.U. ma kontrolę ISAP albo oznaczenie braku weryfikacji?
-□ Czy użyto shared/MODULE-STANDARD-POLISH-LAW.md?
+□ Czy użyto prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md?
 ```
 
 ## 8. Łącz obowiązkowo z
 
 | Potrzeba | Moduł współdzielony / skill |
 |---|---|
-| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `shared/ISAP-METRYKI-AKTOW.md` |
+| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md` |
 | stan prawny w czasie | `shared/TEMPORAL-LAW-CHECK.md` |
-| braki formalne | `shared/BRAKI-FORMALNE.md` |
+| braki formalne | `prawo-polskie-v2/krajowe/shared/BRAKI-FORMALNE.md` |
 | warunki skuteczności | `shared/WARUNKI-SKUTECZNOSCI.md` |
 | dowody | `shared/DOWODY-METODOLOGIA.md` + `analizator-dowodow-v3` |
 | ryzyka | `shared/RISK-ASSESSMENT.md` |

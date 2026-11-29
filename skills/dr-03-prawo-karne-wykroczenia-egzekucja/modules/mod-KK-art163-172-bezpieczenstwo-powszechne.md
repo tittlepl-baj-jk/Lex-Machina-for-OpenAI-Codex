@@ -1,5 +1,9 @@
 # mod-KK-art163-172-bezpieczenstwo-powszechne
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 **Wersja:** 1.0 | **Dodano:** 2026-07-17
 **Rola w systemie:** wypełnia lukę podniesioną do wysokiego priorytetu
 przez użytkownika — bezpieczeństwo INFRASTRUKTURY KRYTYCZNEJ w obecnym
@@ -118,11 +122,24 @@ strajkową (pkt 5, klauzula generalna).
 
 ⚠️ **Uwaga terminologiczna:** KK posługuje się pojęciem "urządzenie
 użyteczności publicznej", NIE formalnym terminem "infrastruktura
-krytyczna" (który jest zdefiniowany USTAWOWO gdzie indziej — ustawa o
-zarządzaniu kryzysowym, patrz `shared/SAMORZADY-ZAWODOWE-DOKUMENTY.md`
-sekcja o zarządzaniu kryzysowym oraz `dr-01/mod-stany-nadzwyczajne-
+krytyczna" (który jest zdefiniowany USTAWOWO gdzie indziej — art. 3 pkt 2
+ustawy o zarządzaniu kryzysowym, t.j. Dz.U. 2026 poz. 574 ze zm., odczyt ELI
+2026-10-09; ⏳ Po t.j.: Dz.U. 2026 poz. 815 (od 4.07.2026) nadała art. 3
+pkt 2 nowe brzmienie: "infrastrukturze krytycznej – należy przez to rozumieć
+obiekt, urządzenie, instalację, sieć, system lub usługę lub połączone ze sobą
+funkcjonalnie obiekty, urządzenia, instalacje, sieci, systemy lub usługi
+niezbędne do: a) realizacji ważnych interesów państwa, w tym zapewnienia
+funkcjonowania organów administracji publicznej, b) zapewnienia
+funkcjonowania przedsiębiorstw, c) zaspokajania oraz utrzymywania potrzeb
+obywateli, w tym potrzeb o charakterze lokalnym, d) zapewnienia świadczenia
+usług kluczowych" (zm. Dz.U. 2026 poz. 815, od 4.07.2026); patrz `dr-08-samorzad-terytorialny-prawo-lokalne/modules/
+mod-ustawa-zarzadzanie-kryzysowe.md` oraz `dr-01/mod-stany-nadzwyczajne-
 sytuacje-kryzysowe.md`). Przy konkretnej sprawie sprawdź, czy dany obiekt
-jest formalnie wpisany na listę infrastruktury krytycznej (co może
+jest formalnie wpisany do wykazu infrastruktury krytycznej prowadzonego
+przez dyrektora Rządowego Centrum Bezpieczeństwa (art. 6r ust. 1 ustawy
+o zarządzaniu kryzysowym; zm. Dz.U. 2026 poz. 815, od 4.07.2026; do czasu
+sporządzenia tego wykazu w mocy pozostaje dotychczasowy jednolity wykaz —
+art. 31 ust. 1 ustawy zmieniającej) (co może
 wpływać na kwalifikację dodatkową lub okoliczności obciążające), ale
 SAMO zastosowanie art. 165 §1 pkt 3 NIE WYMAGA takiego formalnego wpisu —
 wystarczy, że urządzenie służy dostarczaniu wody/światła/ciepła/gazu/

@@ -9,6 +9,12 @@ z upstream są odróżniane od zmian przygotowanych specjalnie dla Codex.
 
 Brak zmian.
 
+## [0.9.0] - 2026-11-29
+
+- Zsynchronizowano rozwijane źródło autora `a4bc587942c03001ee47ed660a79cb8db5397bf8`, w tym router 3.81.
+- Dostosowano adapter Codex, ścieżki testów Windows i kontrole kreatora oraz przykładu KRS do nowej struktury.
+- Zachowano rozróżnienie źródła autora i nieoficjalnej integracji Codex.
+
 ## [0.8.0] - 2026-10-26
 
 - zsynchronizowano oficjalny kanał stabilny 07.10.2026 z commitu `01fbd85`;

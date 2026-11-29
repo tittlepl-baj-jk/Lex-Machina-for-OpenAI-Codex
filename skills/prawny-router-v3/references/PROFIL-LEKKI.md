@@ -1,7 +1,8 @@
 # PROFIL-LEKKI — kolejność odczytu zasobów obowiązkowych
 
 > **Plik:** `prawny-router-v3/references/PROFIL-LEKKI.md`
-> **Wersja:** 1.2 (2026-09-10b) — rdzeń po F-180;
+> **Wersja:** 1.3 (2026-10-10) — koszty zmierzone ponownie (`wc -c`), ST jako bezwarunkowy;
+>              1.2 (2026-09-10b) — rdzeń po F-180;
 >              1.1 (2026-09-10) — przesłanka kosztowa skorygowana (F-179);
 >              1.0 wprowadzona w routerze 3.43, flaga F-173.
 > **Status:** KANONICZNY dla kolejności odczytu. Nie zawiera treści merytorycznej.
@@ -39,22 +40,31 @@ Wersja 1.0 (2026-09-10) uzasadniała profil pomiarem „≈219 kB ≈ 54 tys. to
 ścieżki obowiązkowej". **Ta liczba była fałszywa w przesłance.** Sumowała
 zasoby, które nigdy nie były ładowane bezwarunkowo: `MOD-CN-GATE`,
 `MOD-REM-GATE`, `MOD-WYJATEK-GATE`, `MOD-OS-CZASU-PRZESLANEK`,
-`HIERARCHIA-ZRODEL`, `MOD-STEP-TRACKER` i `DISCLAIMER` mają wyzwalacze
-warunkowe zapisane u siebie i podlegają leniwemu ładowaniu (lazy loading) —
+`HIERARCHIA-ZRODEL` i `DISCLAIMER` mają wyzwalacze
+warunkowe zapisane u siebie (`MOD-STEP-TRACKER` — zob. korekta 1.3 niżej) i podlegają leniwemu ładowaniu (lazy loading) —
 host wczytuje treść zasobu dopiero przy `view`, nie z góry.
 
 ⛔ To jest ta sama klasa błędu co **F-164** (REM-0): reguła zbudowana na tezie
 o świecie, której nikt nie zmierzył. Odnotowane jawnie, bo wersja 1.0 trafiła
 do wydania 3.43.
 
-### Rzeczywisty model kosztu — zmierzony 2026-09-10
+### Rzeczywisty model kosztu — zmierzony ponownie 2026-10-10 (`wc -c`, wersja rozwojowa)
+
+Tokeny szacowane przy ≈3,7 B/token (polski tekst z diakrytykami) — szacunek, nie pomiar tokenizera.
 
 | Warstwa | Kiedy w kontekście | Rozmiar |
 |---|---|---:|
 | `name` + `description` 32 skilli | **zawsze**, niezależnie od sprawy | ≈5,9 kB ≈ 1,5 tys. tokenów |
-| Rdzeń R-1…R-5 (router, KROK 0A, KROK 1, PRAWO-HARDGATE, SELF-CHECK) | po wyzwoleniu routera — **bezwarunkowo, w każdej sprawie** | ≈100 kB ≈ 25 tys. tokenów |
-| Zasoby warunkowe (CN, REM, WYJ, OŚ, HIERARCHIA, ST, DISCLAIMER, …) | wyłącznie po padnięciu wyzwalacza | 0–113 kB |
+| Rdzeń R-1…R-5 (router, KROK 0A, KROK 1, PRAWO-HARDGATE, SELF-CHECK) | po wyzwoleniu routera — **bezwarunkowo, w każdej sprawie** | ≈102,8 kB ≈ 28 tys. tokenów |
+| `MOD-STEP-TRACKER` | ⛔ **praktycznie bezwarunkowo** — router KROK 0-ST (ST-INIT w każdej sesji) | ≈12,4 kB ≈ 3,4 tys. tokenów |
+| Rdzeń + CN-GATE + REM-GATE (UP-6: każda sprawa) | w praktyce w każdej sprawie z rozstrzygnięciem i oddaniem wyniku | ≈126 kB ≈ 34 tys. tokenów |
+| Zasoby warunkowe (CN, REM, WYJ, OŚ, HIERARCHIA, DISCLAIMER, …) | wyłącznie po padnięciu wyzwalacza | 0–103 kB |
 | PRIMARY + moduły dziedzinowe + materiał sprawy | po routingu | zmienne |
+
+Typowa sprawa polska (rdzeń + CN + REM + PROFIL-LEKKI + STEP-TRACKER +
+UNIVERSAL-RUNTIME-ADAPTER + HIERARCHIA-ZRODEL + ZRODLA-AKTOW-FALLBACK +
+WYJATEK-GATE + DISCLAIMER): **≈220 kB ≈ 55–60 tys. tokenów** przed PRIMARY
+i materiałem sprawy. Odroczenie zmienia moment odczytu, nie tę sumę.
 
 Wniosek, którego wersja 1.0 nie postawiła: **koszt stały systemu jest znikomy
 (≈1,5 tys. tokenów), a warstwa warunkowa była leniwa, zanim ten plik powstał.**
@@ -85,7 +95,7 @@ staje się pominięciem.** Ten plik zamyka go trzema rzeczami:
 
 ⛔ Korzyść jest **audytowa, nie wydajnościowa.** Redukcja rdzenia to osobna
 robota i wykonuje się ją w samych plikach rdzenia, nie tutaj — pierwszy krok
-wykonano w F-180 (`PRAWO-HARDGATE.md` 41 → 29 kB przez wydzielenie gałęzi
+wykonano w F-180 (`JUR:weryfikacja-przepisow-kanon` 41 → 29 kB przez wydzielenie gałęzi
 warunkowych), i to on, a nie ten plik, zmniejszył koszt.
 
 ---
@@ -98,14 +108,14 @@ Pięć pozycji. Kolejność wiążąca.
 R-1  prawny-router-v3/SKILL.md          — jesteś tutaj, routing i reguły
 R-2  references/KROK0A-anonimizer.md    — bramka twarda, blokuje wszystko dalej
 R-3  references/KROK1-detekcja.md       — tryb, jurysdykcja, hard gate
-R-4  shared/PRAWO-HARDGATE.md           — zakaz cytowania z pamięci
+R-4  JUR:weryfikacja-przepisow-kanon           — zakaz cytowania z pamięci
 R-5  references/SELF-CHECK.md           — przed wysłaniem odpowiedzi
 ```
 
 ⛔ Żadna z tych pięciu pozycji NIE PODLEGA odroczeniu w żadnym profilu.
 Brak którejkolwiek → `⛔ TRYB ZDEGRADOWANY`, nie „profil jeszcze lżejszy”.
 
-Koszt rdzenia: ≈104 kB ≈ 26 tys. tokenów.
+Koszt rdzenia: ≈102,8 kB ≈ 28 tys. tokenów (pomiar 2026-10-10; z `MOD-STEP-TRACKER`, ładowanym w KROKU 0-ST, ≈115 kB ≈ 31 tys.).
 
 ---
 
@@ -117,27 +127,29 @@ przez F-113.
 
 | Zasób | Wyzwalacz odczytu | Najpóźniejszy moment |
 |---|---|---|
-| `shared/PRAWO-HARDGATE-BLOKADA.md` | B-1/B-2 zwrócił blokadę **i** kanał kodu też zawiódł | ⛔ przed nadaniem znacznika 🟨 lub ⚠️ |
+| `JUR:prawo-hardgate-blokada` | B-1/B-2 zwrócił blokadę **i** kanał kodu też zawiódł | ⛔ przed nadaniem znacznika 🟨 lub ⚠️ |
 | `shared/PRAWO-HARDGATE-AKT-MIEJSCOWY.md` | przedmiotem sprawy jest akt prawa miejscowego | przed pierwszą próbą weryfikacji tego aktu |
-| `shared/TABELE-OPLAT.md` | ⛔ zamierzasz podać KWOTĘ opłaty, taksy albo wyliczenia | przed pierwszą liczbą — KROK 0 to pytanie, czy strona w ogóle płaci |
-| `shared/HIERARCHIA-ZRODEL.md` | pierwszy URL w odpowiedzi | przed nadaniem pierwszego znacznika RZĄD |
+| `JUR:oplaty-sadowe` | ⛔ zamierzasz podać KWOTĘ opłaty, taksy albo wyliczenia | przed pierwszą liczbą — KROK 0 to pytanie, czy strona w ogóle płaci |
+| `JUR:hierarchia-zrodel` | pierwszy URL w odpowiedzi | przed nadaniem pierwszego znacznika RZĄD |
 | `references/ZRODLA-AKTOW-FALLBACK.md` | pierwszy akt polski | przed pierwszą próbą pobrania tekstu |
 | `shared/MOD-CN-GATE.md` | pierwsze rozstrzygnięcie / zarzut / roszczenie / kwalifikacja | przed sformułowaniem tego rozstrzygnięcia |
 | `shared/MOD-WYJATEK-GATE.md` | ≥1 powołany artykuł | przy pierwszym powołaniu aktu |
 | `shared/MOD-OS-CZASU-PRZESLANEK.md` | ≥2 daty w stanie faktycznym | przed konkluzją |
 | `shared/MOD-REM-GATE.md` | oddajesz analizę / opinię / raport / pismo | przed HYBRID-VALIDATION |
 | `shared/DISCLAIMER.md` | odpowiedź zawiera treść prawną | KROK 7 |
-| `shared/MOD-STEP-TRACKER.md` | ST-INIT: każda sesja · FAZA 2/3: ścieżka dokumentu | przed pierwszym `present_files` |
+| `shared/MOD-STEP-TRACKER.md` | ⛔ ST-INIT: każda sesja (router KROK 0-ST — faktycznie bezwarunkowo) · FAZA 2/3: ścieżka dokumentu | ST-INIT: zaraz po HG-ACTIVE; FAZA 3: przed pierwszym `present_files` |
 | `shared/DOSTEP-MASZYNOWY-API.md` | użycie kanału kodu (`bash`/`curl`) | przed pierwszym wywołaniem |
 | `shared/MOD-SKAN-DOWODOW-KOMPLETNY.md` | obecność plików lub wzmianka o załącznikach | KROK 0C |
 | `shared/MOD-PORCJOWANIE-DOWODOW.md` | materiał przekracza próg porcjowania | po SD-VER |
 | `shared/MOD-REJESTR-ZALACZNIKOW-CHECKPOINT.md` | ≥1 załącznik do pisma | przed W3 |
 | `shared/MOD-KONTEKST-SESJI.md` | plik kontekstu / fraza importu | KROK 0B |
 | `shared/MOD-REJESTR-POKRYCIA-JEDNOSTEK.md` | ≥10 ponumerowanych jednostek | RPK-INIT |
-| `shared/PRE-W2-VERIFICATION-GATE.md` | ścieżka pisma, przed W2 | przed W2 |
+| `JUR:pre-w2-verification-gate` | ścieżka pisma, przed W2 | przed W2 |
 | `shared/CP-GATE.md` · `shared/HYBRID-VALIDATION.md` | ścieżka pisma | przed generowaniem `.docx` |
 | `shared/MCP-INTEGRACJA.md` | host zgłasza podłączone MCP | KROK 1 |
 | `shared/MIEDZYNARODOWE-GATES.md` + `HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md` | jurysdykcja obca (UP-5) | zamiast OŚ/WYJ, przed analizą |
+| `shared/RODZINA-PRAWA-COMMON-LAW.md` | jurysdykcja common law albo dziedzina systemu mieszanego oparta na common law (UP-5) | przed pierwszym powołaniem ustawy lub orzeczenia |
+| `shared/RODZINA-PRAWA-NORDYCKIE.md` | jurysdykcja rodziny nordyckiej: DK, FI, IS, NO, SE, FO (UP-5) | przed pierwszym powołaniem ustawy, orzeczenia lub prac przygotowawczych |
 | `references/AUDYT-KLUCZA-ODPOWIEDZI.md` | kategoria [11] | przed werdyktem porównawczym |
 | `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md` | sprawa karna, po decyzji frameworku | przed kwalifikacją |
 

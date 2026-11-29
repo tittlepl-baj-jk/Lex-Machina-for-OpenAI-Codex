@@ -125,7 +125,13 @@ def build(checkout: Path, output: Path, channel: str, date: str) -> dict:
         link = "CODEX-ADAPTER.md" if name == "shared" else "../shared/CODEX-ADAPTER.md"
         note = ("\n<!-- Codex integration: source frontmatter preserved. -->\n"
                 f"> Przed wykonaniem w Codex odczytaj `{link}`.\n\n")
-        path.write_text(text[:match.end()] + note + text[match.end():].lstrip("\n"), encoding="utf-8")
+        if name == "prawny-router-v3":
+            body = text[match.end():].lstrip("\n")
+            first, separator, rest = body.partition("\n")
+            text = text[:match.end()] + first + f" <!-- Codex: ../shared/CODEX-ADAPTER.md -->" + separator + rest
+        else:
+            text = text[:match.end()] + note + text[match.end():].lstrip("\n")
+        path.write_text(text, encoding="utf-8")
         changes.append({"path": f"skills/{name}/SKILL.md", "change": "Codex resource resolver note; original YAML preserved"})
     (skills / "shared" / "CODEX-ADAPTER.md").write_text(ADAPTER, encoding="utf-8")
     changes.append({"path": "skills/shared/CODEX-ADAPTER.md", "change": "Windows/Codex resource and artifact mapping"})
@@ -170,6 +176,17 @@ def build(checkout: Path, output: Path, channel: str, date: str) -> dict:
             changes.append({"path": path.relative_to(output).as_posix(),
                             "change": "Normalize Windows path separators before checking registrations, references and allowlists; no exclusions added"})
 
+    common = skills / "audyt-systemu-v4" / "scripts" / "_lex_common.py"
+    if common.exists():
+        text = common.read_text(encoding="utf-8")
+        before = "rel = os.path.relpath(ap, base)"
+        if before in text:
+            text = text.replace(before, before + '.replace(os.sep, "/")')
+            text = text.replace("x in dp + '/'", 'x in dp.replace(os.sep, "/") + "/"')
+            common.write_text(text, encoding="utf-8")
+            changes.append({"path": common.relative_to(output).as_posix(),
+                            "change": "Normalize reference graph paths on Windows without changing graph rules"})
+
     endpoints = 0
     for path in sorted(skills.rglob("*")):
         if not path.is_file() or path.suffix not in {".html", ".jsx", ".js", ".py"}:
@@ -193,7 +210,9 @@ def build(checkout: Path, output: Path, channel: str, date: str) -> dict:
     # Official connector examples contain real register extracts. Replace exposed
     # 11-digit personal identifiers with a deliberately invalid synthetic fixture.
     for relative in ["audyt-systemu-v4/mcp-servers/krs-example/fixtures/krs_odpisy.json",
-                     "audyt-systemu-v4/mcp-servers/krs-example/test_normalizacja.mjs"]:
+                     "audyt-systemu-v4/mcp-servers/krs-example/test_normalizacja.mjs",
+                     "prawo-polskie-v2/mcp-servers/krs-example/fixtures/krs_odpisy.json",
+                     "prawo-polskie-v2/mcp-servers/krs-example/test_normalizacja.mjs"]:
         path = skills / relative
         if not path.exists():
             continue

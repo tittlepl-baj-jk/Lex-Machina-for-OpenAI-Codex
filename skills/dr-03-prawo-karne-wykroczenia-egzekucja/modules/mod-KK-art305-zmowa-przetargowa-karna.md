@@ -1,4 +1,7 @@
 # Zmowa przetargowa — ujęcie karne (art. 305 KK) v2.0.0 (dodany 2026-07-16,
+
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
 # CAŁKOWICIE PRZEBUDOWANY 2026-07-27, ZASADA 14)
 
 > ⛔ Do 2026-07-16 art. 305 KK istniał w systemie WYŁĄCZNIE w ujęciu
@@ -17,7 +20,7 @@
 > ROZSZERZYŁA zakres przepisu z samych przetargów PUBLICZNYCH na
 > również przetargi PRYWATNE i aukcje. Naprawiono w całości na podstawie
 > DOSŁOWNEGO tekstu z lexlege.pl (Rząd 2B, "Stan prawny aktualny na
-> dzień: 17.07.2026", t.j. Dz.U. 2025 poz. 383), dodatkowo potwierdzone przez
+> dzień: 17.07.2026", t.j. Dz.U. 2025 poz. 383 (obecny t.j. Dz.U. 2026 poz. 1342)), dodatkowo potwierdzone przez
 > Bird & Bird [Rząd 2B-adjacent, kancelaria międzynarodowa,
 > twobirds.com] i adwokat-skoczylas.pl [Rząd 3, maj 2026].
 

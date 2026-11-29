@@ -1,11 +1,17 @@
 # Przedawnienie karalności i wykonania kary (art. 101-105 KK) v1.0.0 (dodany 2026-07-16)
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 > ⛔ Do 2026-07-16 przedawnienie karalności miało dedykowane omówienie tylko
 > dla wykroczeń (KW) i przestępstw skarbowych (KKS) — dla przestępstw
 > powszechnych z KK temat pojawiał się WYŁĄCZNIE incydentalnie. Ten moduł
 > naprawia tę lukę.
 > ✅ Brzmienie art. 101–105 zweryfikowane 2026-08-26 w urzędowym tekście
-> jednolitym KK: Dz.U. 2025 poz. 383. Każdorazowo sprawdź późniejsze
+> jednolitym KK: Dz.U. 2026 poz. 1342. Każdorazowo sprawdź późniejsze
 > nowelizacje i prawo intertemporalne przed użyciem w konkretnej sprawie.
 > ⚠️ Nowelizacja 2023 (Dz.U. 2022 poz. 2600, wejście w życie 01.10.2023) WYDŁUŻYŁA
 > terminy przedawnienia karalności — sprawdzaj ZAWSZE, czy czyn popełniono
@@ -47,7 +53,7 @@ liczy się od dnia, gdy skutek nastąpił — art. 101 §3)
 │  która wydłużyła ten termin z 30 DO 40 LAT. Ironicznie, ten sam moduł
 │  już wcześniej ostrzegał o istnieniu tej nowelizacji, ale nie
 │  zastosował jej do własnej liczby. Potwierdzone w 7+ źródłach: rp.pl
-│  (Rząd 2B, aktualizacja 13.04.2026), arslege.pl [t.j. Dz.U. 2025 poz. 383],
+│  (Rząd 2B, aktualizacja 13.04.2026), arslege.pl [t.j. Dz.U. 2025 poz. 383 (obecny t.j. Dz.U. 2026 poz. 1342)],
 │  gov.pl [publikacja R. Kmiecik, Prokuratura i Prawo], kglegal.pl,
 │  zzbudowlani.pl, adwokat-grube.pl, tvn24.pl)
 │
@@ -177,7 +183,7 @@ służbą, oraz zbrodni międzynarodowych.
 | Kategorie czynów na szkodę małoletniego wymienione w art. 101 § 4 | przedawnienie nie może nastąpić przed ukończeniem przez pokrzywdzonego 40. r.ż. | j.w. + odpowiedni okres; sprawdź art. 105, bo wskazane tam typy nie przedawniają się w ogóle |
 
 > ⚠️ **POPRAWKA 2026-07-26c (WERYFIKACJA BEZPOŚREDNIO NA ISAP —
-> api.sejm.gov.pl/eli/acts/DU/2025/383/text.pdf, Rząd 1, pobrane
+> api.sejm.gov.pl/eli/acts/DU/2025/383/text.pdf, Rząd 1, pobrane — (obecny t.j. Dz.U. 2026 poz. 1342)
 > dosłownie):** poprzednia poprawka W TEJ SAMEJ SESJI (26n) nadal miała
 > błąd — dosłowne brzmienie art. 102 §1 KK: "Jeżeli w okresie, o którym
 > mowa w art. 101, wszczęto postępowanie, karalność przestępstw

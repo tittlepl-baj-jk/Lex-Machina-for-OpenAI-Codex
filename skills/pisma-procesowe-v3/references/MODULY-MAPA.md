@@ -45,6 +45,8 @@ W2 — PROJEKT PISMA
 MOD-SZABLONY           W2.1       zawsze gdy redagujesz pismo
                                    (SZ1/SZ3 → szablony eksperckie w
                                    references/templates/ — pozew, odpowiedź na pozew)
+MOD-PISMO-W-TOKU       W1.2c-PT   pismo w toku sprawy po rozprawie: forma (art. 205³ § 5,
+                                   art. 235¹ k.p.c.), zakres = teza dowodowa, styl kancelaryjny, czysty tekst
 MOD-ROUTE              —          WYŁĄCZNIE informacyjna matryca pytań TAK/NIE;
                                    NIE jest routerem, NIE wczytuj jako krok;
                                    view modules/MOD-ROUTE.md (tylko na żądanie)
@@ -52,11 +54,14 @@ MOD-DOWODY             W2.1       gdy użytkownik dostarczył dowody/dokumenty
 MOD-OBAL               W2.1       gdy riposta / odpowiedź na pozew / obalanie
 MOD-OPLATY             W2.1       gdy pismo wszczynające postępowanie
 MOD-ADMIN              W2.1       gdy sprawa adm./KPA/PPSA/WSA/NSA
+ŚRODKI ODWOŁAWCZE      W1.2       gdy apelacja / zażalenie / odwołanie: moduł DR
+                                   środka (DR-02 KPC, DR-03 KPK, DR-04 ZUS, DR-05 KPA),
+                                   sekcja „w praktyce” — wybór środka, terminy, zarzuty
 MOD-TIMING             W2.1       gdy timing złożenia jest istotny (pierwsza
                                    rozprawa <14 dni / prekluzja / korzystne
                                    postanowienie); view shared/MOD-TIMING.md
 MOD-DOKTRYNA           W2.1       gdy uzasadnienie powołuje komentarze lub
-                                   literaturę prawniczą; view shared/MOD-DOKTRYNA.md
+                                   literaturę prawniczą; view modules/MOD-DOKTRYNA.md
 MOD-INTRO              W2.2       executive summary — zawsze przy: pozew /
                                    apelacja / pismo >3 str.; view shared/MOD-INTRO.md
 MOD-ATAK-NA-DRAFT      W2.4       zawsze — bez warunku aktywacji
@@ -69,7 +74,7 @@ MOD-PRAWO              W3.1       wbudowany w procedurę ⚠️Pn (hardgate + is
 ISAP-AUDIT-PROTOCOL    W3.1       gdy akty mogły być nowelizowane między datą
                                    zdarzenia a datą pisma; view shared/ISAP-AUDIT-PROTOCOL.md
 MOD-ORZE               W3.2       wbudowany w procedurę ⚠️On (→ orzeczenia-sadowe-v2)
-ORZECZENIA-HIERARCHIA  W3.2       gdy pismo powołuje orzecznictwo; view shared/ORZECZENIA-HIERARCHIA.md
+ORZECZENIA-HIERARCHIA  W3.2       gdy pismo powołuje orzecznictwo; view JUR:orzecznictwo-hierarchia
 MOD-FAKTY / FAKTY_v2   W3.3       gdy pismo z dostarczonych materiałów źródłowych
 MOD-WALIDACJA A–J      W3.4       zawsze — bloki A–J z triggerami per blok (patrz §W3.4)
 LEGAL-QUALITY-GATE     W3.4/W3.6a bramka jakości prawa: PASS/WARN/FAIL
@@ -106,7 +111,7 @@ ENGINES SPECJALISTYCZNE — MATRYCA AKTYWACJI
 pleading-engine-v8     W1/W2      zawsze przy piśmie złożonym (pozew, odpowiedź,
                                    replika, pismo dowodowe, zabezpieczenie) — matryca
                                    roszczenia, audyt anty-polemika, konstrukcja pisma;
-                                   adresat zażalenia → shared/ZAZALENIE-ADRESAT-GATE.md;
+                                   adresat zażalenia → JUR:zazalenie-adresat-gate;
                                    silnik specjalistyczny typu pisma (appellate/
                                    prosecution/admin) ma pierwszeństwo co do struktury;
                                    view references/engines/pleading-engine-v8.md
@@ -160,7 +165,7 @@ judicial-cred-v10      W1.2       view references/engines/judicial-credibility-s
 Pliki kanoniczne shared (kolejność ładowania w W3):
 ```
 view shared/MOD-STEP-TRACKER.md             (KROK 0-TRACKER, zawsze — ST-INIT przed pipeline)
-view shared/PRAWO-HARDGATE.md
+view JUR:weryfikacja-przepisow-kanon
 view shared/INTAKE-GAP.md
 view shared/CLAIM-VALIDATION.md             (W1.2a, zawsze)
 view shared/HYBRID-VALIDATION.md
@@ -173,7 +178,7 @@ view shared/POST-VALIDATION.md              (W3.7 K2 — zawsze)
 view shared/MOD-PEER-REVIEW.md              (W3.7 K1 — warunkowo)
 view shared/MOD-INTRO.md                    (W2.2 — pozew/apelacja/>3str)
 view shared/MOD-KONCENTRACJA.md             (W3.4 Blok C — zawsze)
-view shared/MOD-DOKTRYNA.md                 (W2.1 — gdy doktryna w uzasadnieniu)
+view modules/MOD-DOKTRYNA.md                 (W2.1 — gdy doktryna w uzasadnieniu)
 view shared/MOD-TIMING.md                   (W2.1 — gdy timing istotny)
 view shared/raport-sytuacyjny-integracja.md
 view shared/MOD-WARIANTY-POZWU.md           (W1.2b, gdy aktywny)

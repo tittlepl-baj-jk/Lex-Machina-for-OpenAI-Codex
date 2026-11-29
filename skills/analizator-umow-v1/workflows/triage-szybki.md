@@ -53,7 +53,7 @@ gdy już wiadomo, że trzeba.
 - szerokie wyłączenia odpowiedzialności (szkody pośrednie, lucrum cessans) —
   zwykle akceptowalne w B2B, ale wymaga świadomej zgody klienta,
 - zakaz konkurencji / non-solicitation — sprawdź ekwiwalent, czas, zakres
-  (routing `zakaz-konkurencji.md`),
+  (routing `JUR:umowy-zakaz-konkurencji`),
 - poufność bez wskazanego okresu po zakończeniu umowy lub bez wyłączeń —
   routing `poufnosc-nda.md` (Moduł K),
 - przeniesienie praw autorskich „do wszystkich utworów" bez pól eksploatacji
@@ -63,7 +63,7 @@ gdy już wiadomo, że trzeba.
   konsensusu klienta,
 - klauzula audytu/inspekcji po stronie kontrahenta — sprawdź zakres,
 - brak umowy powierzenia danych (art. 28 RODO) mimo przetwarzania danych
-  osobowych — routing `mod-shared-rodo.md`,
+  osobowych — routing `JUR:umowy-shared-rodo`,
 - wynagrodzenie uzależnione od czynników zewnętrznych (KPI, success fee) bez
   zdefiniowanych metryk,
 - klauzula jednostronnej zmiany zakresu świadczeń — typowa nierównowaga.
@@ -108,7 +108,7 @@ obu → 🟢.
 
 Gdy dokument ma limit odpowiedzialności, karę umowną, indemnifikację lub automatyczne
 przedłużenie: wykonaj **R-EKS** (`references/mod-shared-ryzyko-kwant.md`, RK.2a — E1–E4).
-Z wykonaniem kodu: `shared/tools/kontrakt_rachunek.py ekspozycja` (pkt 0 RK.2a) oraz
+Z wykonaniem kodu: `analizator-umow-v1/scripts/kontrakt_rachunek.py ekspozycja` (pkt 0 RK.2a) oraz
 `kontrakt_rachunek.py slownie --plik <umowa>` — rozbieżność kwoty cyfrą/słownie to ustalenie, nie „literówka”.
 Kategorię ustalasz na **policzonej** ekspozycji, nie na etykiecie klauzuli. Wynik R-EKS
 trafia do notatki triage jedną linią.
@@ -146,11 +146,11 @@ nie zastępuje tego — jest pierwszym filtrem.
 
 **Kiedy NIE używać triage — od razu pełna analiza (F.1):**
 - wartość umowy > 100 000 PLN (już objęte obowiązkowym F.1 w FAZA 0 SKILL.md),
-- transakcje M&A (routing `mod-MA-transakcje.md`),
+- transakcje M&A (routing `JUR:umowy-ma-transakcje`),
 - umowa o pracę / B2B z elementami kontroli — ryzyko reklasyfikacji
-  (routing `b2b-podwykonawcze.md` G.1/G.1B),
+  (routing `JUR:umowy-b2b-podwykonawcze` G.1/G.1B),
 - dokumenty wpływające na strukturę kapitałową/korporacyjną klienta
-  (routing `mod-FA-founders-dokumenty-zalozycielskie.md`),
+  (routing `JUR:umowy-fa-founders-dokumenty-zalozycielskie`),
 - klient sygnalizuje wprost „to jest dla nas ważne, sprawdź dokładnie".
 
 ## Powiązania

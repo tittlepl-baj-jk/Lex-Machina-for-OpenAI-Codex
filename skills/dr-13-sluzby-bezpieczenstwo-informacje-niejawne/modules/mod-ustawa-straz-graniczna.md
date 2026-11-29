@@ -1,5 +1,14 @@
 # mod-BY-straz-graniczna-procedury.md — Straż Graniczna — czynności, cudzoziemcy, granica i dyscyplinarki
 
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a, 88b, 89, 90, 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 3, 14b, 14c, 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15g, 15h; 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d, 25, 28a, 71a, 72, 94, 106, 145kc, 145ke; 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** USGr (ustawa o Straży Granicznej) — t.j. Dz.U. 2026 poz. 367 (zm. po t.j.: 2026/646 od 2026-06-01 — art. 41i; 2026/821 od 2026-06-23 — art. 37b, 37c, 55, 90a; 2026/815 od 2026-07-04 — art. 10e, 23; 2026/864 od 2026-10-01 — art. 1, 20, 20a, 20c, 20e, 30, 30a, 30b, 34a, 75a, 76, 94, 106; 2026/1281 od 2026-10-31 — art. 9e; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 125b, 125e).
+**Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
+**Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. po t.j.: 2025/1794 od 2026-01-01 — art. 2, 3, 7, 13, 24, 58, 58a, 58b, 64a, 99, 104, 105, 144, 144a; 2026/203 od 2026-03-05 — art. 25, 25a, 60, 77c, 77d, 87, 87a, 113b, 113c, 120b, 120c, 207a, 207b, 223, 223a, 299, 334, 449, 450, 451).
+**Akt:** UOchr (ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP) — t.j. Dz.U. 2026 poz. 862.
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607y, 607ya, 607zb; 2026/901 od 2026-07-21 — art. 87).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
@@ -21,6 +30,8 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - wersję na dzień sporządzania pisma,
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
+
+- ⚡ **Kontrola operacyjna od 31.10.2026** — Straż Graniczna: art. 9e (zmiany: art. 2 ustawy 2026/1281; nowy ust. 21 — roczna informacja MSWiA dla Sejmu i Senatu, pierwsza do 30.06.2027): sąd i prokurator mogą żądać informacji w toku i zakończyć kontrolę z urzędu, sąd uzasadnia postanowienia, materiały niszczy się w 3 miesiące; kontrola zarządzona przed 31.10.2026 → art. 11 ustawy 2026/1281. Szczegóły: `mod-ustawa-sluzby-operacyjne-retencja-danych`. ✅ [VER: ELI DU/2026/1281, RZĄD 1, 2026-11-04]
 
 ## 2. Zakres spraw
 - kontrola graniczna
@@ -159,12 +170,12 @@ Oceń:
 ## 12. Quality gate
 Przed odpowiedzią lub pismem zastosuj:
 
-- `shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
+- `prawo-polskie-v2/krajowe/shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
 - `shared/ISAP-AUDIT-PROTOCOL.md`,
 - `shared/TEMPORAL-LAW-CHECK.md`,
 - `shared/LEGAL-QUALITY-GATE.md`,
 - `shared/RISK-ASSESSMENT.md`, jeżeli istnieje,
-- `shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.
+- `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.
 
 ---
 
@@ -180,11 +191,14 @@ Ustawa o Straży Granicznej:
     BYŁA już odnotowana w lokalnej mapie DR-13 (audyt 2026-07-02iii),
     ale NIGDY nie trafiła do TEGO pliku — TERAZ zsynchronizowane
   → Dz.U. 2025 poz. 1366 — ⚡ zakwaterowanie funkcjonariuszy SG
+  ⏳ Po t.j.: Dz.U. 2026 poz. 646, 815 (od 4.07.2026 — art. 4: nowe brzmienie art. 10e ust. 1
+    [urządzenia uniemożliwiające telekomunikację] i art. 23 ust. 1 [ŚPB: „art. 12 ust. 1
+    pkt 1–13 i 16–23"]), 821, 864, 1123, 1281
   ✅ VER: isap.sejm.gov.pl 2026-07-21 (poprzednia weryfikacja 2026-06-05
     była NIEAKTUALNA co do numeru t.j.)
 
 Ustawa o cudzoziemcach — Dz.U. 2025 poz. 1079 t.j. — weryfikuj w ELI (RZĄD 1)
-Ustawa o udzielaniu ochrony cudzoziemcom — Dz.U. 2024 poz. 1546 t.j. — weryfikuj
+Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP — Dz.U. 2026 poz. 862 t.j. ✅ [VER] RZĄD 1 2026-10-09 (ELI). ⛔ BŁĄD SKORYGOWANY: było `Dz.U. 2024 poz. 1546` — to t.j. rozporządzenia RM w sprawie zaświadczeń o pomocy de minimis (inny akt)
 
 Kluczowe sprawy SG:
   Detencja cudzoziemca:
@@ -251,7 +265,7 @@ Kluczowe sprawy SG:
   rozpocząć się NIE WCZEŚNIEJ niż po 7 DNIACH i NIE PÓŹNIEJ niż w
   CIĄGU 30 DNI (⭐ MECHANIZM IDENTYCZNY jak ogólne zasady kontroli
   przedsiębiorcy z Rozdziału 5 Prawa przedsiębiorców, patrz
-  `mod-KSH-spolki-handlowe.md` sekcja 1a, DR-02 — PO upływie 30 dni
+  `mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md` (DR-02) cz. B — PO upływie 30 dni
   zawiadomienie WYGASA, wymaga PONOWNEGO doręczenia)
 □ BEZ zawiadomienia — w określonych, WYJĄTKOWYCH okolicznościach
   (⚠️ dokładny katalog wyjątków analogiczny do ogólnych zasad Prawa
@@ -279,7 +293,7 @@ Kluczowe sprawy SG:
 □ Kontrolowany MOŻE złożyć SPRZECIW wobec podjęcia i wykonywania przez
   organy kontroli (W TYM inspektorów pracy I funkcjonariuszy SG)
   czynności NARUSZAJĄCYCH przepisy ustawy — analogicznie do
-  MECHANIZMU już opisanego w `mod-KSH-spolki-handlowe.md` sekcja 1a
+  MECHANIZMU już opisanego w `mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md` (DR-02) cz. B
   (DR-02) dla kontroli WIOŚ/innych organów — TEN SAM instrument
   proceduralny, TERAZ potwierdzony jako STOSOWANY RÓWNIEŻ wobec SG
 □ PRZYKŁADOWE podstawy sprzeciwu: BRAK zawiadomienia kontrolowanego o

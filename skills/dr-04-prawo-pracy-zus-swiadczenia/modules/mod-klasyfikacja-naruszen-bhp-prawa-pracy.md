@@ -1,4 +1,7 @@
 # Naruszenia BHP i prawa pracy — klasyfikacja według rodzaju i adresat zgłoszenia
+
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³d, 94³, 94³ᵃ: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 v1.0.0 (dodany 2026-07-27, na wyraźne żądanie użytkownika — domyka
 lukę odkrytą przy okazji korekty mod-ustawa-sygnalisci.md: prawo
 pracy/BHP NIE jest objęte trybem ustawy o sygnalistach, więc wymaga
@@ -48,7 +51,7 @@ Adresat: PODWÓJNA ŚCIEŻKA RÓWNOLEGLE —
       WSTRZYMANIU PRAC w trybie natychmiastowym (art. 11 ustawy o PIP)
   (b) Policja/Prokuratura — PIP jako instytucja ma OBOWIĄZEK
       zawiadomienia (art. 304 §2 KPK — zob.
-      `shared/ZAWIADOMIENIA-KRZYZOWE.md`), bo to PRZESTĘPSTWO, nie
+      `prawo-polskie-v2/krajowe/shared/ZAWIADOMIENIA-KRZYZOWE.md`), bo to PRZESTĘPSTWO, nie
       tylko naruszenie administracyjne
 Rozgraniczenie od TYPU 1: brak bezpośredniego związku przyczynowego
   między naruszeniem a KONKRETNYM zagrożeniem → SPADA do wykroczenia
@@ -132,7 +135,7 @@ Wskaźniki: zatrzymanie dokumentów tożsamości, izolacja, długi za
   "transport"/zakwaterowanie, brak swobody rozwiązania stosunku,
   nieproporcjonalne kary umowne uniemożliwiające odejście
 Adresat: ESKALACJA NATYCHMIASTOWA do Policji/Prokuratury/Straży
-  Granicznej — zob. `shared/ZAWIADOMIENIA-KRZYZOWE.md` sekcja "HANDEL
+  Granicznej — zob. `prawo-polskie-v2/krajowe/shared/ZAWIADOMIENIA-KRZYZOWE.md` sekcja "HANDEL
   LUDŹMI" dla pełnej procedury, numerów kontaktowych i podstawy
   prawnej (art. 189a KK, art. 240 KK — wzmocniony obowiązek
   zawiadomienia). PIP NIE jest tu adresatem docelowym, tylko
@@ -170,7 +173,7 @@ Adresat: jeśli naruszenie ma ZNAMIONA KORUPCJI (np. żądanie łapówki
 
 ## CROSS-REFERENCJE
 
-- Mechanizm zawiadomień krzyżowych (art. 304 KPK) → `shared/ZAWIADOMIENIA-KRZYZOWE.md`
+- Mechanizm zawiadomień krzyżowych (art. 304 KPK) → `prawo-polskie-v2/krajowe/shared/ZAWIADOMIENIA-KRZYZOWE.md`
 - Katalog dziedzin sygnalisty (potwierdzenie że prawo pracy JEST wyłączone) → `dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-sygnalisci.md`
 - Mobbing/dyskryminacja, szczegóły odszkodowania → `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-KP-mobbing-dyskryminacja.md`
 - PIP ogólnie (kontrola, decyzje, wymiana danych z ZUS/KAS) → `dr-04-prawo-pracy-zus-swiadczenia/modules/mod-ustawa-PIP-inspekcja-pracy.md`

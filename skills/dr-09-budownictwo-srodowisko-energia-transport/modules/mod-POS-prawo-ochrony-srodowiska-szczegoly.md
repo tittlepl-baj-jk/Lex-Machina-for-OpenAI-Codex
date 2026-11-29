@@ -1,5 +1,18 @@
 # Moduł — Prawo Ochrony Środowiska: Szczegółowy Framework
 
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
+**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453.
+**Akt:** UOOS (ustawa o udostępnianiu informacji o środowisku, udziale społeczeństwa i ocenach oddziaływania na środowisko) — t.j. Dz.U. 2026 poz. 670 (zm. po t.j.: 2026/1097 od 2026-09-02 — art. 1, 2, 15, 17a, 17b, 20, 39b, 72; 2026/1157 od 2026-09-16 — art. 21; 2026/875 [OD 2027-01-01: 2026/875] — art. 21, 59a, 63, 72, 72a, 72b, 72c, 74).
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328.
+**Akt:** PrWod (Prawo wodne) — t.j. Dz.U. 2026 poz. 1335 (zm. po t.j.: 2026/1358 od 2026-11-03 — art. 16, 44, 45, 46, 46a, 47, 240, 344, 345, 346, 347).
+**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 1, 2, 8f, 8g, 8h, 14, 15, 17, 20, 37ea, 37eb, 37eba, 37ebb, 37ec, 37ed, 37ee, 37eea, 37ef, 37efa, 37g; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
+**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18).
+**Akt:** UZSS (ustawa o zapobieganiu szkodom w środowisku i ich naprawie) — t.j. Dz.U. 2020 poz. 2187.
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 ## ZAKRES MODUŁU — ROZGRANICZENIE (ustalony 2026-09-10g)
 
 ⛔ Ten moduł **nie jest drugą wersją** `mod-POS-prawo-ochrony-srodowiska.md`.
@@ -38,9 +51,9 @@ odpowiedzialność za szkodę w środowisku, predykcja wyniku.
 | Akt | Tekst jednolity | ⛔ KROK 2C — nowelizacje PO tekście jednolitym |
 |---|---|---|
 | UOOŚiS | **Dz.U. 2026 poz. 670** ✅ [VER] RZĄD 1 — najnowszy | **1**: Dz.U. 2026 poz. 1097 |
-| POŚ | **Dz.U. 2025 poz. 647** ✅ [VER] RZĄD 1 — najnowszy | **9**: Dz.U. 2025 poz. 1080, 1812, 1863; 2026 poz. 426, 605, 607, 635, 912, 982 |
-| Ustawa o ochronie przyrody | **Dz.U. 2026 poz. 13** ✅ [VER] RZĄD 1 — najnowszy | **3**: Dz.U. 2026 poz. 426, 737, 912 |
-| KK (art. 181–188a) | **Dz.U. 2025 poz. 383** ✅ [VER] RZĄD 1 — najnowszy | **4**: Dz.U. 2025 poz. 1818, 1872; 2026 poz. 902, 988 |
+| POŚ | **Dz.U. 2026 poz. 1453 t.j.** ✅ [VER] RZĄD 1 ELI 2026-11-11 — najnowszy (poprzedni t.j. 2025 poz. 647) | **0** po t.j.; t.j. obejmuje 2025 poz. 1080, 1812, 1863; 2026 poz. 176 (⏳ art. 421d od 18.02.2027), 426, 605, 607, 635, 912, 982, 1157 |
+| Ustawa o ochronie przyrody | **Dz.U. 2026 poz. 1315** t.j. (ogł. 9.10.2026; obejmuje zm. 2026/426, 737, 912) (ELI 2026-10-12) | **0** |
+| KK (art. 181–188a) | **Dz.U. 2026 poz. 1342** t.j. (najnowszy; tekst w ELI od 2026-10-20; poprzedni Dz.U. 2025 poz. 383 ✅ [VER] RZĄD 1) | **0** (t.j. obejmuje Dz.U. 2025 poz. 1818, 1872; 2026 poz. 902, 988; art. 181–188a bez zmian wobec 2025/383 ✅ [VER] RZĄD 1 2026-10-20) |
 | KPA | **Dz.U. 2025 poz. 1691** ✅ [VER] RZĄD 1 — najnowszy | **0** |
 
 ⛔ **POŚ ma dziewięć nowelizacji po tekście jednolitym** — to najbardziej ruchliwy
@@ -140,7 +153,7 @@ ORGANIZACJA EKOLOGICZNA (art. 44 u.u.i.ś.):
 
 ## KARY ADMINISTRACYJNE — WIOŚ
 
-### Administracyjne kary pieniężne (POŚ art. 298–318 — Dz.U. 2025 poz. 647)
+### Administracyjne kary pieniężne (POŚ art. 298–318 — Dz.U. 2026 poz. 1453 t.j.)
 
 ```
 NARUSZENIA KARALNE ADMINISTRACYJNIE (m.in.):
@@ -168,13 +181,13 @@ OBSZARY SPECJALNEJ OCHRONY PTAKÓW (OSO) i SPECJALNEJ OCHRONY SIEDLISK (SOO):
   → DŚU dla inwestycji na obszarach Natura 2000 lub w sąsiedztwie: zawsze wymagana OOŚ
   → Organ: RDOŚ (dla I grupy) lub uzgodnienie RDOŚ (dla II grupy)
   → Zakaz pogarszania stanu siedlisk i gatunków chronionych (art. 33 ustawy o ochr. przyrody
-    Dz.U. 2026 poz. 13 t.j.)
+    Dz.U. 2026 poz. 1315 t.j.)
 
 DEROGACJE (wyjątkowe zezwolenia na odstępstwo):
   → RDOŚ może zezwolić gdy: nadrzędny interes publiczny + brak alternatyw + kompensacja
   → Decyzja RDOŚ → podlega kontroli WSA
 
-⚠️ Weryfikuj ustawa o ochronie przyrody: Dz.U. 2026 poz. 13 t.j. z 08.01.2026 w ELI (RZĄD 1).
+⚠️ Weryfikuj ustawa o ochronie przyrody: Dz.U. 2026 poz. 1315 t.j. (ogł. 9.10.2026) w ELI (RZĄD 1).
 ```
 
 ---

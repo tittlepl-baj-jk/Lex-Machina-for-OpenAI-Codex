@@ -1,5 +1,18 @@
 # CHANGELOG — dr-01-ustroj-konstytucyjny-i-zrodla-prawa
 
+- 3.26 (2026-11-15): DR-02: testy prawa upadłościowego (okno znacznika poziomu A); odesłania do KATALOG-TJ w DR; mapy_tj zachowuje katalog w przebiegu dziennym; check_procedowane zarejestrowany
+- 3.25 (2026-11-15): Pełny katalog obowiązujących t.j. (2 664 akty z ELI) w KATALOG-TJ dziedzin i prawo-polskie-v2: dziedzina z nagłówka modułu, podstawy prawnej aktu wykonawczego albo tytułu; monitoring projektów ustaw (PROJEKTY-W-TOKU), lista zmian od ostatniej aktualizacji systemu (ZMIANY-OD-AKTUALIZACJI, STAN-AKTUALIZACJI.json)
+- 3.24 (2026-11-14): Konwencja t.j.: KATALOG-TJ.md w DR-01…15 i prawo-polskie-v2 (akty z nagłówków modułów), MAPA-AKTOW tylko routing z sufiksem t.j., scripts/mapy_tj.py w dziennym workflow ELI
+- 3.23 (2026-11-14): Mapy aktów w jednej konwencji t.j.: MAPA-AKTOW DR-01…15 uzupełnione o 105 aktów z nagłówków modułów (sekcja RAG bez wpływu na routing), sufiks t.j. w tabelach routingu, LEGAL-REGISTRY: 247 tekstów jednolitych systemu; scripts/mapy_tj.py w dziennym workflow ELI
+- 3.22 (2026-11-14): DR-01: wszystkie 15 modułów w formacie wskazań z kwalifikatorem (poprawki: art. 157-160 Konstytucji, referendum lokalne, inicjatywa obywatelska, referendum zatwierdzające)
+- 3.21 (2026-11-06): migracja prawa polskiego E3: ścieżki odwołań do modułów przeniesionych z shared i skilli wykonawczych do prawo-polskie-v2/krajowe/ (treść bez zmian)
+- 3.20 (2026-10-20, AUDYT-2026-10-20g): SKILL.md: znacznik `lex:wykonuje-aplikacja: REJESTR-MODULOW` nad rejestrem modułów — w trybie mechanicznym aplikacja podaje modelowi indeks nazw (moduły aktów dobiera z MAPA-AKTOW), w AUTO rejestr w całości
+- 3.19 (2026-10-12b, AUDYT-2026-10-12b): mod-stany-nadzwyczajne-sytuacje-kryzysowe: ustawa o zarządzaniu kryzysowym po zm. Dz.U. 2026 poz. 815 (od 4.07.2026) — nowy art. 1 ust. 1, definicja sytuacji kryzysowej i planów zarządzania kryzysowego dosłownie; ⏳ 2026/1206 (od 11.01.2027); ochrona ludności — zm. 2025/1705, 2026/646, 815. ELI 2026-10-12.
+
+- 3.18 (2026-10-09f, AUDYT-2026-10-09f): mod-mandat-posla-senatora: źródło kanoniczne t.j. Dz.U. 2026 poz. 1282 (było wygasłe 2024/907; ELI 2026-10-09).
+
+- 3.17 (2026-10-09, AUDYT-2026-10-09): mandat posła i senatora — t.j. Dz.U. 2026 poz. 1282 (ELI 2026-10-09; poprzedni 2024/907 wygasł).
+
 - 3.16 (2026-10-05l, AUDYT-2026-10-05l): mod-stany-nadzwyczajne: linia „Hasła spraw” (słowa, którymi klient opisuje sprawę; aplikacja dobiera po nich moduł). Treść prawna bez zmian.
 
 - 3.15 (2026-10-04n, AUDYT-2026-10-04n): Historia zmian SKILL.md i modułów przeniesiona z plików roboczych do `references/HISTORIA-ZMIAN-PLIKOW.md` (plik historyczny, niewczytywany przez model). Treść robocza bez zmian.

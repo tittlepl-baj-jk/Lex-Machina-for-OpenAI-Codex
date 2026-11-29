@@ -1,9 +1,15 @@
 # Moduł — VAT: przeliczanie walut obcych (art. 31a–31b), rachunek VAT i uwolnienie środków (art. 108b), system zwrotu podatku podróżnym TAX FREE (art. 126–130)
 
-> **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2025 poz. 775**.
-> ⚠️ NOWELIZACJE PO t.j.: Dz.U. 2025 poz. 894, 896, 1203, 1811; Dz.U. 2026 poz. 507 (⛔ w życie 14.10.2026 — do tej daty NIE stosować), 846.
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zt, 52zu; 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1347 [OD 2026-12-01: 2026/1347] — art. 14; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce, 45cf; 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38za, 38zb; 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+> **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
+> ⚠️ t.j. 2026/1263 OBEJMUJE Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811; Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 846. ⏳ Po t.j.: Dz.U. 2026 poz. 1270 [OD 2027-01-01: 2026/1270] — sprawdź w ELI przed każdym powołaniem.
 >
-> ⛔ **HARD GATE — `shared/PRAWO-HARDGATE.md`.**
+> ⛔ **HARD GATE — `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`.**
 >
 > ⚠️ **PRZYPOMNIENIE GLOBALNE RODZINY mod-VAT-*:** termin podstawowy zwrotu
 > różnicy podatku wynosi **40 dni** (art. 87 ust. 2 zd. 1), **NIE 60**.
@@ -145,7 +151,7 @@
   □ ZGODA/określenie niższej kwoty = POSTANOWIENIE → **ZAŻALENIE**
   □ ODMOWA = DECYZJA → **ODWOŁANIE**
   ⛔⛔ To jest dokładnie ten typ rozróżnienia, który jest przedmiotem
-  bramki `shared/ZAZALENIE-ADRESAT-GATE.md` — przy redagowaniu pisma
+  bramki `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` — przy redagowaniu pisma
   URUCHOM tę bramkę i zweryfikuj adresata oraz termin, zamiast
   przyjmować je z tego modułu.
 
@@ -246,7 +252,7 @@
   zbiorcza korekta opustowa (ust. 2)?
 □ RACHUNEK VAT: forma rozstrzygnięcia ustalona (postanowienie vs decyzja)
   i dobrany WŁAŚCIWY środek zaskarżenia? ⛔ URUCHOMIONO
-  shared/ZAZALENIE-ADRESAT-GATE.md?
+  prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md?
 □ RACHUNEK VAT: czy 60-dniowy termin z art. 108b ust. 3 nie został
   pomylony ze zwrotem różnicy podatku (40 dni, art. 87)?
 □ RACHUNEK VAT przy likwidacji: sprawdzono rachunek TECHNICZNY
@@ -277,7 +283,7 @@
 - DR-06/`mod-VAT-ewidencja-deklaracje` (pole TAX FREE w JPK_V7)
 - DR-06/`mod-prawo-bankowe-KNF-BFG` (art. 62b, 62e Prawa bankowego —
   katalog wypłat z rachunku VAT, rachunek techniczny)
-- `shared/ZAZALENIE-ADRESAT-GATE.md` (⛔ OBOWIĄZKOWO przy piśmie
+- `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` (⛔ OBOWIĄZKOWO przy piśmie
   kwestionującym rozstrzygnięcie z art. 108b)
 - `orzeczenia-sadowe-v2` (TSUE ws. wniosku syndyka o środki z rachunku
   VAT — ✅ ZWERYFIKOWANE 2026-08-20, patrz niżej sygn. C-709/22)
@@ -287,7 +293,7 @@
 ## ŹRÓDŁA WERYFIKACJI (zweryfikowane online 2026-08-12)
 
 ```
-RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775
+RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09)
 RZĄD 1/2 — puesc.gov.pl, biznes.gov.pl (TAX FREE: warunki, próg 200 zł,
   próg zwolnienia podmiotowego 240 000 zł od 1.01.2026, kasa online)
 RZĄD 2 — brzmienie art. 108b ust. 1: przepisy.gofin.pl

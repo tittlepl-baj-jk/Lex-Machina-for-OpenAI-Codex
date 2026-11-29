@@ -1,7 +1,7 @@
 ---
 name: mod-AP-oswiata-szkolnictwo-wyzsze
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 description: |
   Moduł prawa oświatowego i szkolnictwa wyższego. Stosuj przy szkołach, uczelniach,
   decyzjach rektora/dziekana, skreśleniu z listy studentów, pomocy materialnej,
@@ -13,6 +13,11 @@ compatibility:
 ---
 
 # mod-AP — Oświata / Szkolnictwo Wyższe / Kuratorium / Uczelnie
+
+**Akt:** UZPs (ustawa o zawodzie psychologa i samorządzie zawodowym psychologów) — t.j. Dz.U. 2019 poz. 1026 (zm. po t.j.: 2026/187 od 2026-03-05 — art. 8).
+**Akt:** PrOsw (Prawo oświatowe) — t.j. Dz.U. 2026 poz. 820 (zm. po t.j.: 2026/982 od 2026-08-06 — art. 136, 147, 150; 2026/904 od 2026-09-01 — art. 1, 85, 85a; 2026/1036 od 2026-09-01 — art. 26, 68, 98, 98a, 99, 102, 102a, 172, 173; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 13, 31).
+**Akt:** PSWN (Prawo o szkolnictwie wyższym i nauce) — t.j. Dz.U. 2026 poz. 1362.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 ## AKTY PRAWNE
 
@@ -54,13 +59,16 @@ Ustal, czy akt jest decyzją administracyjną, czynnością wewnętrzną, uchwa�
 ## 1A. AUTONOMIA UCZELNI (dodano 2026-07-27, na żądanie użytkownika)
 
 **Podstawa:** art. 3 ust. 1 oraz art. 9 ustawy z 20.07.2018 r. — Prawo o
-szkolnictwie wyższym i nauce (Dz.U. 2024 poz. 1571 t.j.). Zweryfikowano
+szkolnictwie wyższym i nauce (Dz.U. 2026 poz. 1362 t.j., stan 10.09.2026;
+art. 3 ust. 1 i art. 9 bez zmian względem 2024/1571 — ELI text.pdf, 2026-10-22). Zweryfikowano
 BEZPOŚREDNIO przez isap.sejm.gov.pl (Rząd 1, pobrany PDF ustawy) oraz
 lexlege.pl/arslege.pl/inforlex.pl (Rząd 2B) — wszystkie zgodne.
 ✅ FAZA 3E ZAMKNIĘTA 2026-08-21 (F-45): numer 2024.1571 PONOWNIE
 POTWIERDZONY jako aktualny (isap.sejm.gov.pl bezpośredni wpis, brak
 nowszego obwieszczenia t.j. znalezionego mimo upływu ~2 lat — ustawa
 rzadziej konsolidowana niż Prawo oświatowe).
+⬆ 2026-10-22: nowy t.j. Dz.U. 2026 poz. 1362 (obwieszczenie 17.09.2026,
+ogł. 21.10.2026) zastąpił 2024.1571; art. 3 ust. 1 i art. 9 bez zmian.
 
 ```
 Art. 3 ust. 1: "Podstawą systemu szkolnictwa wyższego i nauki jest
@@ -185,7 +193,7 @@ Matryca dowodowa: fakt → dowód → ciężar dowodu → luka
   ↓
 Dobór pisma/środka: wniosek / odwołanie / zażalenie / skarga / pozew / zawiadomienie
   ↓
-Walidacja formalna: shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
+Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   ↓
 Ocena ryzyka: shared/RISK-ASSESSMENT.md + shared/QUALITY-CHECK.md
   ↓
@@ -260,16 +268,16 @@ Przed końcową odpowiedzią sprawdź:
 □ Czy podano ryzyka przeciwnika/organu?
 □ Czy wskazano słabe punkty klienta?
 □ Czy każdy przepis i Dz.U. ma kontrolę ISAP albo oznaczenie braku weryfikacji?
-□ Czy użyto shared/MODULE-STANDARD-POLISH-LAW.md?
+□ Czy użyto prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md?
 ```
 
 ## 8. Łącz obowiązkowo z
 
 | Potrzeba | Moduł współdzielony / skill |
 |---|---|
-| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `shared/ISAP-METRYKI-AKTOW.md` |
+| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md` |
 | stan prawny w czasie | `shared/TEMPORAL-LAW-CHECK.md` |
-| braki formalne | `shared/BRAKI-FORMALNE.md` |
+| braki formalne | `prawo-polskie-v2/krajowe/shared/BRAKI-FORMALNE.md` |
 | warunki skuteczności | `shared/WARUNKI-SKUTECZNOSCI.md` |
 | dowody | `shared/DOWODY-METODOLOGIA.md` + `analizator-dowodow-v3` |
 | ryzyka | `shared/RISK-ASSESSMENT.md` |

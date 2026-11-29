@@ -13,7 +13,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 
 ## Kodeks pracy
 
-**Baza operacyjna:** Dz.U. 2025 poz. 277 t.j.; ELI wskazuje późniejsze akty zmieniające, dlatego przy każdej konkretnej jednostce obowiązuje fresh gate do tekstu ujednoliconego i daty wejścia w życie.
+**Baza operacyjna:** Dz.U. 2026 poz. 1245 t.j.; ELI wskazuje późniejsze akty zmieniające, dlatego przy każdej konkretnej jednostce obowiązuje fresh gate do tekstu ujednoliconego i daty wejścia w życie.
 
 | Zakres | Status bieżący | Dowód pokrycia |
 |---|---|---|
@@ -36,7 +36,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 
 ## Ustawa o systemie ubezpieczeń społecznych (SUS)
 
-**Baza operacyjna:** Dz.U. 2026 poz. 199 t.j.; fresh gate przed cytowaniem jednostki.
+**Baza operacyjna:** Dz.U. 2026 poz. 1474 t.j. (ELI 2026-11-11); fresh gate przed cytowaniem jednostki.
 
 | Zakres | Status bieżący | Dowód pokrycia |
 |---|---|---|

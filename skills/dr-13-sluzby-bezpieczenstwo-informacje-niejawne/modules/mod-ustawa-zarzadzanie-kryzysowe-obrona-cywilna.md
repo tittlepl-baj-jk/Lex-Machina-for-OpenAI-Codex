@@ -1,6 +1,11 @@
 # mod-BH — Ochrona ludności i obrona cywilna
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574.
+**Akt:** UOLOC (ustawa o ochronie ludności i obronie cywilnej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1907.
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 Status modułu: produkcyjny `.md skill`, stan kontrolny 2026-05-28. Źródła prawa: wyłącznie ISAP dla aktów krajowych oraz oficjalne źródła UE dla prawa UE.
 
 ## Kiedy używać
@@ -14,6 +19,8 @@ ochrona ludności, obrona cywilna, obowiązki JST, przedsiębiorców i podmiotó
 | Ustawa o ochronie ludności i obronie cywilnej | Dz.U. 2024 poz. 1907 |
 | Zmiana ustawy o ochronie ludności i obronie cywilnej (zm. 2025) | Dz.U. 2025 poz. 1705 |
 | Zmiana ustawy o ochronie ludności i obronie cywilnej (zm. 2026) | Dz.U. 2026 poz. 646 |
+| Zmiana ustawy o ochronie ludności i obronie cywilnej — art. 27 ustawy z 29.05.2026 o zmianie ustawy o zarządzaniu kryzysowym (art. 5 ust. 2, art. 15 ust. 1 pkt 6, art. 38, 40, 44) | ⏳ Po t.j.: Dz.U. 2026 poz. 815 (od 4.07.2026) |
+| Ustawa o zarządzaniu kryzysowym (plany zarządzania kryzysowego — art. 3 pkt 16, do których odsyłają art. 5 ust. 2 i art. 38 ustawy o ochronie ludności) | t.j. Dz.U. 2026 poz. 574; ⏳ Po t.j.: Dz.U. 2026 poz. 815 (od 4.07.2026), Dz.U. 2026 poz. 1206 [OD 2027-01-11: 2026/1206] (od 11.01.2027) |
 | Program Ochrony Ludności i Obrony Cywilnej 2025–2026 | M.P. 2025 poz. 541 |
 | KPA | Dz.U. 2025 poz. 1691 |
 
@@ -24,12 +31,12 @@ ochrona ludności, obrona cywilna, obowiązki JST, przedsiębiorców i podmiotó
 Przed analizą użyj:
 
 - `shared/ISAP-AUDIT-PROTOCOL.md`
-- `shared/LEGAL-REGISTRY.md`
+- `prawo-polskie-v2/krajowe/shared/LEGAL-REGISTRY.md`
 - `shared/LEGAL-LIFECYCLE-MANAGEMENT.md`
 - `shared/TEMPORAL-LAW-CHECK.md`
 - `shared/LEGAL-QUALITY-GATE.md`
 - `shared/RISK-ASSESSMENT.md`
-- `shared/FORMAL-CHECK.md` — jeżeli wynikiem ma być pismo.
+- `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md` — jeżeli wynikiem ma być pismo.
 
 ## Workflow kancelaryjny
 
@@ -109,7 +116,7 @@ Matryca dowodowa: fakt → dowód → ciężar dowodu → luka
   ↓
 Dobór pisma/środka: wniosek / odwołanie / zażalenie / skarga / pozew / zawiadomienie
   ↓
-Walidacja formalna: shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
+Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   ↓
 Ocena ryzyka: shared/RISK-ASSESSMENT.md + shared/QUALITY-CHECK.md
   ↓
@@ -184,16 +191,16 @@ Przed końcową odpowiedzią sprawdź:
 □ Czy podano ryzyka przeciwnika/organu?
 □ Czy wskazano słabe punkty klienta?
 □ Czy każdy przepis i Dz.U. ma kontrolę ISAP albo oznaczenie braku weryfikacji?
-□ Czy użyto shared/MODULE-STANDARD-POLISH-LAW.md?
+□ Czy użyto prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md?
 ```
 
 ## 8. Łącz obowiązkowo z
 
 | Potrzeba | Moduł współdzielony / skill |
 |---|---|
-| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `shared/ISAP-METRYKI-AKTOW.md` |
+| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md` |
 | stan prawny w czasie | `shared/TEMPORAL-LAW-CHECK.md` |
-| braki formalne | `shared/BRAKI-FORMALNE.md` |
+| braki formalne | `prawo-polskie-v2/krajowe/shared/BRAKI-FORMALNE.md` |
 | warunki skuteczności | `shared/WARUNKI-SKUTECZNOSCI.md` |
 | dowody | `shared/DOWODY-METODOLOGIA.md` + `analizator-dowodow-v3` |
 | ryzyka | `shared/RISK-ASSESSMENT.md` |

@@ -1,5 +1,10 @@
 # mod-KKW-kodeks-karny-wykonawczy.md — Kodeks karny wykonawczy
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (po t.j. bez zmian, ELI 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 ✅ NAPRAWA 2026-08-14 (F-75): plik od utworzenia (2026-05-28) nosił
 WEWNĘTRZNĄ nazwę "mod-BZ-sluzba-wiezienna-wykonawcze.md" niezgodną z
 nazwą na dysku — naprawione. WAŻNIEJSZE: moduł nie zawierał ANI JEDNEGO
@@ -17,7 +22,7 @@ dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo
 dla komentarza.
 
 > ⛔ HARDGATE — zweryfikuj aktualny t.j. na ISAP. Akt bazowy: KKW,
-> Dz.U. 2025 poz. 911 t.j.
+> Dz.U. 2026 poz. 1307 t.j. (obwieszczenie z 4.09.2026, ogł. 8.10.2026; obejmuje 2025/1423)
 
 ---
 
@@ -45,7 +50,7 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
 ⭐⭐⭐ ART. 161 §3-4 — TERMIN KARENCJI PO ODMOWIE (⭐⭐⭐ KLUCZOWY
   przepis praktyczny, uzależniony od WYMIARU KARY — dwa różne okresy).
   ⛔ NAPRAWIONE 2026-08-22 (weryfikacja HYBRID-VAL, RZĄD 1: lexlege.pl
-  stan prawny na 17.08.2026, Dz.U. 2025 poz. 911 t.j. — poprzednia wersja
+  stan prawny na 17.08.2026, Dz.U. 2025 poz. 911 (obecny t.j. Dz.U. 2026 poz. 1307) t.j. — poprzednia wersja
   tej sekcji cytowała próg 3 lata/3+6 mies., co jest STARĄ wersją
   przepisu sprzed nowelizacji z 7.07.2022 (Dz.U. 2022 poz. 2600); wyniki
   wyszukiwania są w tej materii silnie zaśmiecone nieaktualnymi/
@@ -430,12 +435,13 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
   kompetencji "lub przekaza..." — urwana w źródle, NIE w pełni
   potwierdzona] (⭐⭐⭐ KLUCZOWY mechanizm kontroli sądowej — sędzia
   penitencjarny jako organ NADZORU nad decyzjami dyrektora ZK w
-  sprawach dyscyplinarnych, komplementarny do skargi z art. 144 §5)
+  sprawach dyscyplinarnych; art. 144 § 5 uchylony — kontrola decyzji
+  dyrektora ZK: skarga do sądu z art. 7 § 1 KKW, ELI 2026-11-13)
 
 ⚠️ POZOSTAJE DO POGŁĘBIENIA: pełny katalog art. 143 §1 (pkt 4-7 poza
-  już wymienionymi), dokładna treść art. 148-149, tryb i termin skargi
-  z art. 144 §5 (czy to skarga do sędziego penitencjarnego, czy inny
-  organ — NIE jednoznacznie potwierdzone w tej sesji, wymaga
+  już wymienionymi), dokładna treść art. 148-149; art. 144 § 5 jest
+  uchylony — tryb skargi: art. 7 KKW (pobierz z ELI; termin i sąd
+  właściwy — art. 7 § 2–3), wymaga
   rozróżnienia od mechanizmu z art. 148 wyżej).
 ```
 
@@ -446,7 +452,7 @@ z tą instytucją (sprawa Marek Petelski — art. 161 § 4, ryzyko
 
 ```
 ✅ Zweryfikowane RZĄD 1: arslege.pl, lexlege.pl, przepisy.gofin.pl —
-zgodne przy każdym cytowanym artykule, stan Dz.U. 2025 poz. 911 t.j.
+zgodne przy każdym cytowanym artykule, stan Dz.U. 2025 poz. 911 (obecny t.j. Dz.U. 2026 poz. 1307) t.j.
 Struktura: Oddział 1 (Wykonywanie orzeczeń, 9-17a), Oddział 2
 (Postępowanie przed sądem, 18-24), Oddział 3 (Postępowanie egzekucyjne,
 25-31 — ⚠️ POPRAWKA: mapa pokrycia BŁĘDNIE podawała górną granicę jako
@@ -595,7 +601,7 @@ oddzielny temat).
 ## 0T. TERMINY KKW — warstwa proceduralna (odtworzone 2026-09-16, F-189)
 
 ✅ [VER] RZĄD 1 2026-09-16 — odczyt treści `Dz.U. 2025 poz. 911`.
-Tabela kanoniczna: `shared/terminy.md`, sekcja „Postępowanie wykonawcze karne (KKW)".
+Tabela kanoniczna: `prawo-polskie-v2/krajowe/shared/terminy.md`, sekcja „Postępowanie wykonawcze karne (KKW)".
 
 | Termin | Czynność | Podstawa |
 |---|---|---|
@@ -792,9 +798,9 @@ Oceń:
 ## 12. Quality gate
 Przed odpowiedzią lub pismem zastosuj:
 
-- `shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
+- `prawo-polskie-v2/krajowe/shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
 - `shared/ISAP-AUDIT-PROTOCOL.md`,
 - `shared/TEMPORAL-LAW-CHECK.md`,
 - `shared/LEGAL-QUALITY-GATE.md`,
 - `shared/RISK-ASSESSMENT.md`, jeżeli istnieje,
-- `shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.
+- `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.

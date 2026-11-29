@@ -1,7 +1,7 @@
 ---
 name: mod-AI-telekom-cyber-nis2
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 description: |
   Moduł telekomunikacji, cyberbezpieczeństwa i usług cyfrowych. Stosuj przy UKE,
   prawie komunikacji elektronicznej, NIS2/KSC, incydentach, DSA, usługach online,
@@ -11,6 +11,15 @@ compatibility:
 ---
 
 # mod-AI — Telekomunikacja / Cyberbezpieczeństwo / NIS2 / Usługi Cyfrowe
+
+**Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59, 59a).
+**Akt:** KSC (ustawa o krajowym systemie cyberbezpieczeństwa) — t.j. Dz.U. 2026 poz. 20 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 1, 2, 2a, 3, 3a, 4, 5, 5a, 6, 7, 7a, 7b, 7c, 7d, 7e, 7f, 7g, 7i, 7j, 7k; 2026/815 od 2026-07-04 — art. 15, 26, 46; 2026/1003 od 2026-10-28 — art. 26; 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
+**Akt:** PKE (Prawo komunikacji elektronicznej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1221.
+**Akt:** UInf (ustawa o informatyzacji działalności podmiotów realizujących zadania publiczne) — t.j. Dz.U. 2026 poz. 1241.
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+**Hasła spraw:** ransomware, atak hakerski, zaszyfrowane dane, okup, incydent, zgłoszenie incydentu, CSIRT.
 
 ## AKTY PRAWNE — WERYFIKUJ
 
@@ -77,7 +86,7 @@ Matryca dowodowa: fakt → dowód → ciężar dowodu → luka
   ↓
 Dobór pisma/środka: wniosek / odwołanie / zażalenie / skarga / pozew / zawiadomienie
   ↓
-Walidacja formalna: shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
+Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   ↓
 Ocena ryzyka: shared/RISK-ASSESSMENT.md + shared/QUALITY-CHECK.md
   ↓
@@ -152,16 +161,16 @@ Przed końcową odpowiedzią sprawdź:
 □ Czy podano ryzyka przeciwnika/organu?
 □ Czy wskazano słabe punkty klienta?
 □ Czy każdy przepis i Dz.U. ma kontrolę ISAP albo oznaczenie braku weryfikacji?
-□ Czy użyto shared/MODULE-STANDARD-POLISH-LAW.md?
+□ Czy użyto prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md?
 ```
 
 ## 8. Łącz obowiązkowo z
 
 | Potrzeba | Moduł współdzielony / skill |
 |---|---|
-| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `shared/ISAP-METRYKI-AKTOW.md` |
+| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md` |
 | stan prawny w czasie | `shared/TEMPORAL-LAW-CHECK.md` |
-| braki formalne | `shared/BRAKI-FORMALNE.md` |
+| braki formalne | `prawo-polskie-v2/krajowe/shared/BRAKI-FORMALNE.md` |
 | warunki skuteczności | `shared/WARUNKI-SKUTECZNOSCI.md` |
 | dowody | `shared/DOWODY-METODOLOGIA.md` + `analizator-dowodow-v3` |
 | ryzyka | `shared/RISK-ASSESSMENT.md` |
@@ -174,6 +183,7 @@ Przed końcową odpowiedzią sprawdź:
 
 ```
 AKTUALNY TEKST JEDNOLITY USTAWY O KSC: Dz.U. 2026 poz. 20 t.j.
+  ⏳ Po t.j.: Dz.U. 2026 poz. 252, 815 (od 4.07.2026), 1003, 1206 — t.j. NIE oddaje stanu bieżącego
   (obwieszczenie Marszałka Sejmu z 29.12.2025) — POPRAWKA 2026-07-26
   (audyt pełnego systemu, T3): moduł wcześniej wspominał TYLKO nowelizację
   (poz. 252) bez podania aktualnego numeru bazowego t.j. — luka domknięta.
@@ -192,7 +202,25 @@ Kluczowe zmiany wdrażające NIS2 (Dyrektywa 2022/2555):
   → CSIRT sektorowe: dla każdego sektora/podsektora
   
 ✅ [VER] RZĄD 1 2026-09-16k — odczyt treści `Dz.U. 2026 poz. 252` (ogłoszona 2.03.2026,
-w życie 3.04.2026) na tle t.j. `Dz.U. 2026 poz. 20`. Brak dalszych nowelizacji w metryce ELI.
+w życie 3.04.2026) na tle t.j. `Dz.U. 2026 poz. 20`.
+⏳ Po t.j. (ELI 2026-10-12): Dz.U. 2026 poz. 252, 815 (od 4.07.2026), 1003, 1206
+  — (poprzednio: „Brak dalszych nowelizacji w metryce ELI” — NIEAKTUALNE).
+  Dz.U. 2026 poz. 815 art. 20 (zm. Dz.U. 2026 poz. 815, od 4.07.2026):
+  → art. 15 ust. 7 pkt 2 KSC — zamiast właściciela/posiadacza obiektów IK z wykazu
+    z art. 5b ust. 7 pkt 1 uzk: „operatorem infrastruktury krytycznej, o którym mowa
+    w art. 3 pkt 3a ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym”
+  → art. 26 ust. 3 pkt 13 — zamiast części Raportu o zagrożeniach bezpieczeństwa
+    narodowego: „propozycji do ujęcia w projekcie Krajowej Oceny Ryzyka, o której mowa
+    w art. 6e ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym,
+    dotyczących cyberbezpieczeństwa”; art. 26 ust. 5 pkt 1 — skreślone odesłanie do
+    jednolitego wykazu IK; art. 26 ust. 7 pkt 5 i 6 — „wykazem, o którym mowa
+    w art. 6r ust. 1 ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym”
+  → art. 46 ust. 1b (nowy): „System teleinformatyczny zapewnia wymianę informacji
+    między organami do spraw podmiotów krytycznych, o których mowa w art. 6zk ust. 1
+    ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym, dyrektorem Rządowego
+    Centrum Bezpieczeństwa a podmiotami krytycznymi, o których mowa w art. 3 pkt 1a
+    tej ustawy.”
+  Treść Dz.U. 2026 poz. 1003 i 1206 — odczytać u źródła przy sprawie.
 
 ZGŁASZANIE INCYDENTU POWAŻNEGO (art. 11 ust. 1 pkt 4–4c KSC w brzmieniu od 3.04.2026):
   → WCZESNE OSTRZEŻENIE — niezwłocznie, nie później niż w ciągu 24 GODZIN od wykrycia

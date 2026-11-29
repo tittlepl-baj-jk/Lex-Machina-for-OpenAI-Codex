@@ -27,7 +27,11 @@ BLOK 0.2 — Sprawdź czy MOD-FAKTY (FAKTY_v2.md) został uruchomiony dla tego p
 
 BLOK 0.3 — Wynik MOD-FAKTY:
   ✅ Brak ⛔ FIKCJA i ⛔ BRAK ŹRÓDŁA → zamknij Block Zero, przejdź do Fazy 1
-  ⛔ Wykryto FIKCJA lub BRAK ŹRÓDŁA  → BLOKADA FINALIZACJI
+  ⚠️ BRAK ŹRÓDŁA wyłącznie z powodu BRAK-DOK, zaakceptowany przez użytkownika
+     lub oznaczony „według informacji strony” (CP-GATE §3B)
+     → zamknij Block Zero; plik DRAFT zapisz z sekcją „UWAGI REDAKCYJNE —
+       dokumenty do uzupełnienia”. Nie blokuj zapisu pliku.
+  ⛔ Wykryto FIKCJA lub inny BRAK ŹRÓDŁA  → BLOKADA FINALIZACJI
     → Wyświetl komunikat blokady z listą elementów do uzupełnienia
     → Czekaj na dane od użytkownika
     → Po uzupełnieniu: wróć do BLOK 0.2
@@ -74,6 +78,8 @@ Na podstawie typu pisma — czy użytkownik nie pominął:
 □ Czy żądanie jest precyzyjne i wykonalne przez sąd/organ?
 □ Czy termin do złożenia pisma nie jest zagrożony?
 □ Czy podstawa prawna po weryfikacji online nadal pasuje?
+□ Czy zapis każdego powołania aktu jest zgodny z JUR:format-cytowania (F1–F9)?
+  Narzędzie, gdy dostępne: walidator_cytowan.py --document PLIK --format (kod 3 = popraw przed .docx)
 ```
 
 ### 1.2 Klasyfikacja wykrytych braków
@@ -153,8 +159,19 @@ Pozostałe braki: 🔴 [n] · 🟡 [n] · ⬛ [n] pól
 
 ## FAZA 3 — ZAKOŃCZENIE
 
+**F3.0 FILE CHECK (G99, T33)** — plik końcowy (.docx) zgodny z zatwierdzonym projektem, przed present_files:
+
 ```
-□ Zero braków 🔴 i 🟡 → "Pismo gotowe do złożenia."
+python3 shared/tools/zgodnosc_pliku.py --projekt projekt.md --plik pismo.docx
+  (albo export_gate.py ... --projekt projekt.md)
+P1/P2 kwoty · P3 daty · P4 rachunek „A + B = C” · P5–P8 spis załączników, numeracja, odwołania „zał. nr N”
+Kod 4 = FILE CHECK FAIL → status pliku DRAFT_UNVERIFIED (MOD-SLOWNIK-STATUSOW §5), popraw plik, nie projekt,
+chyba że błąd jest w projekcie; po poprawce ponów F3.0. Bez narzędzia: porównaj ręcznie te same pozycje.
+```
+
+```
+□ Zero braków 🔴 i 🟡 i FILE CHECK PASS → "Pismo gotowe do przeglądu i podpisu" (READY_FOR_HUMAN_REVIEW;
+  złożenie i podpis to czynności użytkownika, nie pisz, że pismo złożono)
 □ Pozostałe ⬛ → "Wyszukaj ⬛ w tekście i uzupełnij przed złożeniem."
 □ Użytkownik powiedział "gotowe" przy otwartych 🔴 → przypomnij raz, nie naciskaj
 □ Pismo [3] lub [4] wg routera → uruchom docx-skill i present_files

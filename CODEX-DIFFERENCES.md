@@ -1,8 +1,8 @@
 # Różnice edycji Codex wobec oficjalnej wersji
 <!-- Autor: [CODEX] | Utworzony: 2026-10-26 -->
 
-Źródło: `01fbd85b2ec810b39de22483838878b19c2433f7`, katalog
-`Wersja stabilna rozpakowana 07.10.2026`. Integracja nie jest rozszerzeniem
+Źródło: `a4bc587942c03001ee47ed660a79cb8db5397bf8`, katalog
+`Wersja rozwojowa rozpakowana`. Integracja nie jest rozszerzeniem
 metodologii prawnej autora. Generator `scripts/build_port.py` zapisuje każdą
 adaptację w `manifest.json` -> `changes`.
 
@@ -14,7 +14,7 @@ adaptację w `manifest.json` -> `changes`.
 | Ścieżki | Wspólny adapter, historyczne przykłady bash/Claude | Mały adapter lokalizacji Codex/Windows; zachować źródłowe adresy logiczne |
 | Testy Windows | Podprocesy bez jawnego UTF-8 | Dodać UTF-8 i wyłączyć tworzenie cache Pythona |
 | Testy ścieżek Windows | T22/T43/T44 porównują backslash z rejestrem zawierającym slash | Normalizować separator przed porównaniem; nie dodawać wyjątków ani nie wyłączać testów |
-| Kreator HTML | Przycisk autoFill zawiera fetch do API innego dostawcy AI | Przycisk pokazuje wyjaśnienie, ręczne dane nadal działają; endpoint wyłączony |
+| Kreator HTML | Bieżący autoFill działa lokalnie | Zachowano lokalny mechanizm i sprawdzono brak bezpośredniego wywołania API Anthropic |
 | Testowe odpisy KRS | Ekstrakty rejestru zawierają jawne identyfikatory w wolnym tekście | Zastąpić syntetycznymi wartościami o błędnej sumie kontrolnej, zachowując test maskowania |
 | Aktualizacja | Oficjalne źródło i dwa kanały | Porównywać katalog źródłowy autora; osobno sprawdzać wydanie integracji |
 | EMM | Nie jest częścią upstream | Zachować lokalnie; nie dołączać spraw ani prywatnych plików do wydania |

@@ -58,20 +58,21 @@ WYKRYJ w treści wiadomości użytkownika SŁOWA KLUCZOWE sugerujące załączni
   "protokół" / "wyrok" / "pismo" (bez wyraźnego cytowania treści w wiadomości)
 
 SPRAWDŹ: czy w bieżącej wiadomości faktycznie istnieje plik do odczytania?
-  TEST 1: czy w uploads/ jest plik?  → bash: ls -la /mnt/user-data/uploads/ 2>/dev/null
+  TEST 1: czy w katalogu załączników hosta jest plik?  → natywny listing plików hosta
+          (claude.ai: bash: ls -la /mnt/user-data/uploads/ 2>/dev/null;
+          UNIVERSAL-RUNTIME-ADAPTER §4)
   TEST 2: czy w kontekście jest blok <uploaded_files> z ścieżkami plików?
   TEST 3: czy użytkownik wkleił treść dokumentu bezpośrednio w wiadomości?
 
 WYNIK:
   Słowa kluczowe + BRAK pliku + BRAK treści wklejonej:
-    → ⛔ SD-GATE-0-STOP
+    → SD-GATE-0-INFO (bez STOP — CP-GATE §3B BRAK-DOK)
     → Wyświetl komunikat:
       "⚠️ W treści wiadomości wskazujesz na załączniki/dowody, ale nie wykryłem
-       żadnych wgranych plików. Przed przystąpieniem do analizy i generowania
-       pisma, proszę wgrać dokumenty, o których mowa.
-       Nie mogę przystąpić do pracy bez faktycznego odczytania dowodów —
-       pominięcie dokumentów to błąd krytyczny."
-    → STOP. Czekaj na wgranie plików.
+       wgranych plików: [lista]. Pracuję na tym, co jest w wiadomości; twierdzenia
+       oparte na tych dokumentach oznaczam „według informacji strony”.
+       Wgraj je, jeśli je masz — uwzględnię je od kolejnego kroku."
+    → Kontynuuj do FAZY 1. Brakujące pozycje -> REJESTR BRAK-DOK.
 
   Słowa kluczowe + JEST plik LUB wklejona treść:
     → Kontynuuj do FAZY 1.
@@ -88,7 +89,8 @@ WYNIK:
 ⛔ HARD GATE: Nie przystępuj do analizy żadnego pliku bez wykonania SD-INW.
 
 KROK SD-INW.1 — Zidentyfikuj WSZYSTKIE pliki dostępne do analizy:
-  Źródło A: /mnt/user-data/uploads/ → bash: ls -la /mnt/user-data/uploads/
+  Źródło A: katalog załączników hosta → natywny listing plików
+            (claude.ai: bash: ls -la /mnt/user-data/uploads/)
   Źródło B: bloki <uploaded_files> w kontekście
   Źródło C: treść wklejona przez użytkownika
 
@@ -244,7 +246,11 @@ KROK SD-VER.2 — Klasyfikacja wyników:
   ✅ KOMPLET: wszystkie pliki odczytane, wszystkie strony ✅
     → Kontynuuj do W1.3 / MD1 / macierzy
 
-  ⚠️ BRAKI ISTOTNE: ≥1 plik ze statusem ⬜ lub str. odczytane < N_stron:
+  ✅ KOMPLET Z BRAKAMI: wszystkie WGRANE pliki odczytane, ale rejestr aplikacji /
+     treść sprawy wskazuje dokumenty, których nie ma (BRAK-DOK, CP-GATE §3B)
+    → Wypisz brakujące pozycje (co wiadomo o każdej) i kontynuuj jak KOMPLET
+
+  ⚠️ BRAKI ISTOTNE: ≥1 WGRANY plik ze statusem ⬜ lub str. odczytane < N_stron:
     → Wróć do SD-READ.1 dla brakujących plików/stron
     → Nie kontynuuj do analizy bez zamknięcia braków
 
@@ -297,8 +303,8 @@ KROK SD-VER.3 — Wygeneruj RAPORT SD-VER (wyświetl użytkownikowi):
 ⛔ SD-GATE-4: BRAMKA PRE-GENERACJI
 
 Przed uruchomieniem W2 (projekt pisma) / MD2 (macierz dowód-teza):
-  □ SD-REJ istnieje i jest kompletny (każdy D[id] = ✅)?
-  □ SD-VER.2 = KOMPLET?
+  □ SD-REJ istnieje i jest kompletny (każdy wgrany D[id] = ✅; BRAK-DOK nie liczy się)?
+  □ SD-VER.2 = KOMPLET lub KOMPLET Z BRAKAMI?
   □ SD-FAKTY wypełnione dla każdego D[id]?
 
   Którykolwiek = NIE:

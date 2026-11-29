@@ -1,5 +1,8 @@
 # KRO — część 5: pochodzenie dziecka (macierzyństwo, ojcostwo, surogacja)
 
+**Akt:** KRO — t.j. Dz.U. 2026 poz. 236 (po t.j. bez zmian).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
+
 > Część modułu `mod-KRO-rodzinne.md` (podział 2026-08-20, naprawa F-78 —
 > plik źródłowy przekroczył 1600 linii). Pełny indeks i zasady użycia:
 > zobacz plik nadrzędny w katalogu `modules/`. To NIE jest samodzielny
@@ -234,7 +237,7 @@ stanu prawnego, zweryfikuj status legislacyjny PRZED każdym użyciem.**
 ## ZAPRZECZENIE OJCOSTWA — TERMINY ZAWITE
 
 > ✅ [VER] RZĄD 1 2026-09-12k, ponownie 2026-09-16 (F-189) — odczyt treści
-> `Dz.U. 2026 poz. 236`. Tabela kanoniczna: `shared/terminy.md` (KRO).
+> `Dz.U. 2026 poz. 236`. Tabela kanoniczna: `prawo-polskie-v2/krajowe/shared/terminy.md` (KRO).
 > ⛔ NAPRAWIONE: poprzednio „matka — 6 miesięcy od urodzenia", „dziecko —
 > 3 lata od pełnoletności" (termin dziecka zawyżony TRZYKROTNIE — kierunek
 > niebezpieczny), „prokurator — brak terminu" (połowa normy).

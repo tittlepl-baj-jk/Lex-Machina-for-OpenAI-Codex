@@ -28,7 +28,7 @@
 > a nie `web_fetch`.
 
 ⛔ **Ten plik NIE rozstrzyga, czy z danego źródła wolno cytować.** To robi
-`shared/HIERARCHIA-ZRODEL.md` (moc źródła) i `shared/PRAWO-HARDGATE.md`
+`JUR:hierarchia-zrodel` (moc źródła) i `JUR:weryfikacja-przepisow-kanon`
 (obowiązek weryfikacji). Tu jest wyłącznie **jak** wywołać, żeby dostać
 odpowiedź zamiast fałszywej awarii.
 
@@ -43,26 +43,30 @@ rozbieżności rozstrzyga pomiar, nie ten plik.
 ## 0. ZASADA INNEJ DROGI — gdy źródło się nie otwiera (od 1.9)
 
 Gdy treść nie otwiera się jednym narzędziem lub kanałem, a jest publicznie
-dostępna inną drogą — **użyj tej drogi**. `robots.txt` ani blokada jednego
-narzędzia nie rozstrzygają o pobraniu pojedynczego publicznego dokumentu
-potrzebnego w sprawie.
+dostępna inną **dozwoloną** drogą — **użyj tej drogi**. Blokada jednego
+narzędzia (np. `ROBOTS_DISALLOWED` z `web_fetch`) nie oznacza braku źródła.
+Zakaz w `robots.txt` serwera i ochronę techniczną (WAF, weryfikacja człowieka)
+respektuj — nie obchodź ich kanałem automatycznym; skorzystaj z przeglądarki
+użytkownika, innego publikatora albo pliku od użytkownika.
 
 | Objaw | Czym jest | Reakcja |
 |---|---|---|
-| `ROBOTS_DISALLOWED` / `PERMISSIONS_ERROR` z `web_fetch` | ograniczenie NARZĘDZIA | kanał kodu wg §1; przeglądarka; inny endpoint |
-| `robots.txt` serwera zakazuje ścieżki | wskazówka dla robotów masowych | pojedynczy dokument pobierz inną dostępną drogą (kanał kodu, przeglądarka, inny format, urzędowy mirror) |
-| 403/502/strona zastępcza zależna od klienta | kształt żądania | §1 (UA, `Accept`, ścieżka); gdy portal działa tylko z przeglądarką — przeglądarka |
+| `ROBOTS_DISALLOWED` / `PERMISSIONS_ERROR` z `web_fetch` | ograniczenie NARZĘDZIA (sprawdź `robots.txt` serwera) | gdy serwer nie zakazuje — kanał kodu wg §1 lub inny endpoint; gdy zakazuje — wiersz niżej |
+| `robots.txt` serwera zakazuje ścieżki | zakaz dla automatów | nie odpytuj automatycznie; inny publikator/urzędowy mirror, przeglądarka użytkownika albo plik od użytkownika |
+| 403/502/strona zastępcza zależna od klienta | kształt żądania | §1 (neutralny UA, `Accept`, ścieżka) |
+| 403 WAF / strona weryfikacji człowieka (np. `sn.pl`) | ochrona techniczna | **nie obchodź** bez udziału użytkownika; przeglądarka konektora SN (`sn_captcha_auto`) tylko po zatwierdzeniu przez użytkownika w oknie czatu albo w panelu wyszukiwania; inaczej sesja zweryfikowana przez użytkownika, źródło zastępcze albo plik od użytkownika |
 | awaria, timeout, przeciążenie | stan SERWERA | ponowienie, inny host tego samego publikatora, potem źródło zastępcze |
 | logowanie, licencja/paywall, CAPTCHA, klucz API | zabezpieczenie dostępu | **nie łam**; LEX/Legalis tylko przy dostępie kancelarii; inaczej źródło zastępcze albo plik od użytkownika |
 
 Kolejność prób: (1) inny kanał tego samego źródła → (2) inny host tego samego
 publikatora (np. `api.sejm.gov.pl/eli` ↔ `eli.gov.pl` ↔ `dziennikustaw.gov.pl`;
-Cellar dla EUR-Lex) → (3) przeglądarka → (4) źródło zastępcze wg kanonu
+Cellar dla EUR-Lex) → (3) przeglądarka użytkownika (jego sesja) → (4) źródło zastępcze wg kanonu
 E-1…E-5 → (5) prośba do użytkownika o plik.
 
 Granice, które zostają:
 - bez łamania logowania, używania cudzych danych dostępowych, obchodzenia
-  licencji/paywalla, CAPTCHA i innych zabezpieczeń technicznych;
+  licencji/paywalla, CAPTCHA, WAF, zakazu `robots.txt` i innych zabezpieczeń
+  technicznych (także przez podszywanie się pod przeglądarkę);
 - bez masowego pobierania ponad potrzebę sprawy; respektuj limity zapytań;
 - w śladzie zawsze podaj kanał, którym pobrano treść (np. „pobrano
   przeglądarką — `web_fetch` zablokowany”), i nazwij przyczynę blokady
@@ -92,27 +96,28 @@ centrum danych jest dla WAF-ów kilku polskich serwisów **silniejszym** sygnał
 bota niż uczciwe `curl/8.5.0`. Nie „naprawiaj" HTTP 502 łańcuchem
 przeglądarkowym — to go powoduje.
 
-### ⚠️ WYJĄTEK ZMIERZONY — `sn.pl` wymaga UA przeglądarkowego (2026-09-13)
+### ⛔ `sn.pl` — ochrona WAF; przeglądarka tylko po zatwierdzeniu użytkownika (zmienione 2026-10-10)
 
-Reguła neutralnego UA jest **domyślna, nie uniwersalna**. Jeden host zachowuje
-się odwrotnie:
+Pomiar 2026-09-13: `sn.pl/index.php?option=com_ajax&plugin=snproxy&…` pod
+`curl/8.5.0` → **403 (strona WAF serwisu)**. To ochrona techniczna, nie błąd
+kształtu żądania — w zwykłych zapytaniach (`web_fetch`, `curl`) **nie obchodź jej
+łańcuchem przeglądarkowym** (§0). Przy 403 WAF / captcha:
 
-| Wywołanie | `curl/8.5.0` | UA Chrome |
-|---|---|---|
-| `sn.pl/index.php?option=com_ajax&plugin=snproxy&…` | **403 (strona WAF serwisu)** | **200, JSON** |
-| `orzeczenia.ms.gov.pl` | 200 | 502 |
+1. **Sesja użytkownika** — przeglądarkę uruchamia się wyłącznie po zatwierdzeniu
+   przez użytkownika w oknie czatu albo w panelu wyszukiwania: aplikacja Lex Machina
+   pokazuje okno weryfikacji `sn.pl`, konektor SN (`sn_captcha_auto`) otwiera
+   przeglądarkę użytkownika (Edge/Chrome; weryfikację przechodzi człowiek, bez
+   podmiany User-Agenta); zapisana sesja służy dalszym zapytaniom.
+2. **SAOS** — wyłącznie dla orzeczeń SN sprzed 2017 (okno pokrycia, §3).
+3. **Plik od użytkownika** (pobrany przez niego z `sn.pl`).
 
-Minimalny warunek dla `sn.pl`: **sam nagłówek `User-Agent` przeglądarkowy**
-wystarcza (zmierzone: `Accept: */*` bez `Sec-Fetch-*` i bez `Referer` → 200).
-Pełny łańcuch przeglądarkowy nie jest wymagany.
-
-⛔ **Skutek:** reguła §1 czytana jako globalna sama odcinała dostęp do jedynego
-dziś żywego kanału RZĘDU 1 dla orzecznictwa SN. Wyjątek jest wąski i dotyczy
-wyłącznie `sn.pl` — dla pozostałych hostów obowiązuje `curl/8.5.0`.
+Równolegle wolno szukać tropów (sygnatur) w `web_search` — tylko trop, nie
+weryfikacja (`orzeczenia-sadowe-v2`, Faza 1-0). ⛔ Brak odpowiedzi `sn.pl` ≠
+nieistnienie orzeczenia → `OUT_OF_SCOPE`, nigdy `NOT_FOUND`.
 
 #### Rozszerzenie pomiaru — 2026-09-13d, F-190 (12 hostów, oba reżimy)
 
-Wyjątek `sn.pl` potwierdzony niezależnie. Pomiar dokłada **drugi kierunek**:
+Blokada WAF `sn.pl` pod UA neutralnym potwierdzona niezależnie. Pomiar dokłada **drugi kierunek**:
 łańcuch przeglądarkowy nie jest tylko „zbędny", lecz **aktywnie odrzucany** przez
 dwa dalsze kanały RZĘDU 1/2A — i dotyczy to **całej rodziny** Portali Orzeczeń,
 nie samego agregatu.
@@ -128,9 +133,9 @@ nie samego agregatu.
 | `orzeczenia.nsa.gov.pl` (CBOSA) | 503 | 503 (martwy w obu) |
 
 ⛔ **Reguła po tym pomiarze — trzy reżimy, nie dwa:** (a) domyślnie `curl/8.5.0`;
-(b) `sn.pl` — UA przeglądarkowy; (c) SAOS i **każdy** host `orzeczenia.*.gov.pl` —
+(b) `sn.pl` — neutralny UA, a przy 403 WAF sesja użytkownika (bez podmiany UA, wyżej); (c) SAOS i **każdy** host `orzeczenia.*.gov.pl` —
 neutralny **obowiązkowo**, łańcuch przeglądarkowy je psuje. Nie ma ustawienia
-globalnego, które obsłuży (b) i (c) naraz — dobór jest per-host.
+globalnego „naprawiającego" (b) — przy WAF decyduje człowiek, nie nagłówek.
 
 ⚠️ **Pułapka zaobserwowana w sesji 2026-09-13d (do nie powtórzenia):** po
 przełączeniu wszystkich sond na łańcuch przeglądarkowy cztery Portale Orzeczeń
@@ -250,7 +255,7 @@ Wyszukiwanie po tytule: `/eli/acts/search?publisher=DU&year={rok}&title={fraza}`
 ⛔ **Skutek praktyczny dla reguły „ISAP każdy przepis":** brzmienie
 **weryfikuj przez ELI**, a **ISAP powołuj jako adres dla człowieka** w piśmie.
 To nie jest obejście HARD GATE — ELI jest tym samym publikatorem w RZĘDZIE 1
-(patrz `shared/HIERARCHIA-ZRODEL.md`, REALIA DOSTĘPNOŚCI).
+(patrz `JUR:hierarchia-zrodel`, REALIA DOSTĘPNOŚCI).
 
 ---
 
@@ -267,7 +272,7 @@ i ponownie 2026-09-17u). Kanał „wyszukiwarka → pobranie strony" działa, al
 
 ```
 curl -sL -H "Accept: application/xhtml+xml" -H "Accept-Language: pol" \
-     -o akt.xhtml "http://publications.europa.eu/resource/celex/32016R0679"
+     -o akt.xhtml "https://publications.europa.eu/resource/celex/32016R0679"
 ```
 
 | Nagłówek `Accept` | Wynik (2026-09-17u) |
@@ -278,12 +283,19 @@ curl -sL -H "Accept: application/xhtml+xml" -H "Accept-Language: pol" \
 
 ⭐ Zaleta wobec pobrania strony: **cały akt trafia do pliku**, więc artykuły z końca
 (np. art. 83 RODO) wycina się lokalnie, bez limitu kontekstu. Adres buduje się z numeru
-CELEX: `resource/celex/<CELEX>`. Język wskazuje `Accept-Language` (`pol`).
+CELEX: `https://publications.europa.eu/resource/celex/<CELEX>`. Język wskazuje `Accept-Language` (`pol`).
+⚠️ Przy 303 z `Location: http://…` przepisz adres na `https://` przed kolejnym żądaniem
+(nie podążaj ślepo `-L` na `http://`).
 ⚠️ Dokument to XHTML z Dz.Urz. UE — przed cięciem usuń znaczniki i scal białe znaki.
 ⚠️ Cellar podaje **wersję pierwotną** aktu; wersję skonsolidowaną trzeba wskazać numerem
 CELEX wersji skonsolidowanej (`0` + numer + data, np. `02016R0679-20160504`).
 
-### SAOS — `www.saos.org.pl` (SN, NSA/WSA, sądy powszechne, TK, KIO)
+### SAOS — `www.saos.org.pl` (sądy powszechne bieżąco; SN do 2016, TK do 2015, KIO do 2018; bez NSA/WSA)
+
+⭐ **Rola w kolejności odkrywania** (kanon: `orzeczenia-sadowe-v2`, Faza 1-0): SAOS
+do wyszukiwania tematycznego orzeczeń starszych i sądów powszechnych oraz jako
+cytator; nie przy znanej sygnaturze i nie dla nowszych orzeczeń SN/TK/KIO
+(poza zasięgiem). Odkrycie ≠ weryfikacja.
 
 Dokumentacja: `www.saos.org.pl/help/index.php/dokumentacja-api`. Bez klucza.
 
@@ -304,7 +316,7 @@ Dalej: `courtType` (`COMMON`/`SUPREME`/`ADMINISTRATIVE`/`CONSTITUTIONAL_TRIBUNAL
 dokładne, wielkość liter bez znaczenia. Zmierzone 2026-09-13: `III CZP 25/11` → 1,
 `iii czp 25/11` → 1, `III CZP 999/11` → 0, `CZP 25/11` (bez izby) → 0.
 ⛔ **Nie używaj `all=` do sprawdzania, czy sygnatura istnieje** — `all=III CZP 999/11`
-zwraca **67 576 trafień** na fabrykacie. Procedura: `shared/SYGNATURY.md`, V-SYG-0.
+zwraca **67 576 trafień** na fabrykacie. Procedura: `JUR:sygnatury-repertoria`, V-SYG-0.
 
 ⚠️ `pageSize` **≥ 10** — mniej to HTTP 400. Indeks bywa wolny, nie skracaj timeoutu.
 
@@ -364,7 +376,9 @@ słowa są wyszukiwane osobno („IV CKN 1525/00” → 42 tys. trafień zamiast
 
 ### ⭐ SN — `sn.pl`, proxy AJAX `snproxy` (JSON, nieudokumentowane, zmierzone 2026-09-13)
 
-⛔ Wymaga **UA przeglądarkowego** — wyjątek od §1, patrz tam.
+⛔ Chronione WAF-em: przy 403/captcha **nie podmieniaj UA** — sesja zweryfikowana
+przez użytkownika (okno `sn.pl` w aplikacji Lex Machina), SAOS dla SN sprzed 2017
+albo plik od użytkownika (§1, wyjątek `sn.pl`).
 
 ⚠️ **Sprostowanie 2026-09-13d (F-187):** wcześniejszy zapis „`sn.pl` bez `www.` —
 `www.sn.pl` jest poza listą dozwolonych domen" **już nie obowiązuje**. Zmierzone
@@ -438,13 +452,13 @@ w obrębie sądu**, więc portal lokalny zamienia AMBIGUOUS na rozstrzygnięcie.
 
 Wykaz hostów sądów z licznikami dokumentów jest w drzewie na
 `orzeczenia.ms.gov.pl/search/advanced` (sekcja „Portale sądów wraz z liczbą
-opublikowanych orzeczeń"). ➜ realizacja: **V-SYG-0.6** w `shared/SYGNATURY.md`.
+opublikowanych orzeczeń"). ➜ realizacja: **V-SYG-0.6** w `JUR:sygnatury-repertoria`.
 
 ### Pozostałe
 
 | Źródło | Kanał | Uwaga |
 |---|---|---|
-| `orzeczenia.nsa.gov.pl` | HTML server-side | **FRESH-PROBE obowiązkowy.** Pomiar 2026-09-13b/c w tamtym runtime: 503 na wszystkich ścieżkach; nie jest to globalny status źródła. Gdy portal odpowiada właściwym HTML-em → użyj direct CBOSA wg sekcji niżej i `shared/SYGNATURY.md` V-SYG-0.7. Gdy direct zawiedzie → V-SYG-0.5 fallback indeksowy. |
+| `orzeczenia.nsa.gov.pl` | HTML server-side | **FRESH-PROBE obowiązkowy.** Pomiar 2026-09-13b/c w tamtym runtime: 503 na wszystkich ścieżkach; nie jest to globalny status źródła. Gdy portal odpowiada właściwym HTML-em → użyj direct CBOSA wg sekcji niżej i `JUR:sygnatury-repertoria` V-SYG-0.7. Gdy direct zawiedzie → V-SYG-0.5 fallback indeksowy. |
 
 ### ⭐ CBOSA — direct HTML adapter (NSA/WSA, stan operacyjny 2026-09-14)
 
@@ -493,7 +507,7 @@ submit=Szukaj
 - 0 exact-match po kompletnym wyniku → NOT_FOUND;
 - 1 → FOUND; >=2 → AMBIGUOUS.
 
-Pełny kontrakt: `shared/SYGNATURY.md`, V-SYG-0.7.
+Pełny kontrakt: `JUR:sygnatury-repertoria`, V-SYG-0.7.
 Implementacja produkcyjna: `shared/CBOSA-ADAPTER.md`
 i implementacja referencyjna opisana w `shared/CBOSA-ADAPTER.md`.
 
@@ -572,7 +586,7 @@ raportować `DIRECT_LIVE` ani ✅ [VER]. Globalny status śladu pozostaje zgodny
 z `shared/WERYFIKACJA-SLAD.md`.
 
 ⛔ Brak exact-hit w retrieval = `OUT_OF_SCOPE`, nigdy `NOT_FOUND`.
-Pełny kontrakt: `shared/SYGNATURY.md`, V-SYG-0.5.
+Pełny kontrakt: `JUR:sygnatury-repertoria`, V-SYG-0.5.
 | `ipo.trybunal.gov.pl`, `otkzu.trybunal.gov.pl` | HTML | osiągalne (`/ipo/Szukaj` → 200). Wyszukiwarka to JSF/PrimeFaces z `ViewState` — **POST-only**, `Sprawa?sygnatura=` nie jest kluczem. Stały adres karty sprawy (GET, bez sesji): `ipo.trybunal.gov.pl/ipo/view/sprawa.xhtml?pokaz=dokumenty&sygnatura=K+28%2F05`; dokumenty `Sprawa?dokument=…&sprawa=…`. OTK ZU: `otkzu.trybunal.gov.pl/Wyszukiwanie` (pole Sygnatura), pozycje `/{rok}/{A\|B}/{poz}`, PDF `downloadOTK?mpo=`. Konektor `tk` (2026-10-06): karta IPO → OTK ZU → formularz JSF IPO; **SAOS nie jest źródłem TK**. Pomiar na żywo: `test_poprawnosci.mjs` (10c) |
 | `etpcz.ms.gov.pl` | HTML | Baza MS orzeczeń ETPCz (polskie tłumaczenia, wybrane orzeczenia; ten sam silnik co Portal Orzeczeń). Stałe linki: treść `/etpccontent/$N/{id}`, metryka `/detailsetpc/$N/{id}`; id `990000000000001_I_ETPC_{nr skargi 6 cyfr}_{20RR}_{Wy\|De}_{data}_{nr}` (rok zawsze „20”+RR: 34503/97 → `2097`). Konektor `etpcz` (2026-10-06): formularz wyszukiwarki odczytywany z HTML; pomiar na żywo: G40B |
 | `hudoc.echr.coe.int` | ⚠️ HTML | ⛔ **Sprostowanie (F-186a, zamknięta 2026-09-13c):** ścieżka `/app/query/results` zwraca **404** (zmierzone w dwóch wariantach zapytania) — zapis z wersji 1.0 był nieprawdziwy. ✅ Działa pobranie dokumentu po `itemid`: `GET /app/conversion/docx/html/body?library=ECHR&id=001-57619` → 200, pełny tekst HTML (zmierzone: 177 kB). Wyszukiwanie po frazie pozostaje nierozstrzygnięte maszynowo |
@@ -613,7 +627,7 @@ wtedy odpis PDF.
 
 ✅ **Adapter kodu (F-204, 2026-09-26):** `shared/tools/adapter_krs_vat.py` —
 własny odczyt KRS + WL bez serwerów zewnętrznych, wpięty w
-`shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md` §ISU-1b. Schemat JSON KRS
+`JUR:identyfikacja-strony-umowy` §ISU-1b. Schemat JSON KRS
 zmierzony LIVE tą sesją (KRS 0000010681, ORANGE POLSKA S.A. — ta sama
 para NIP/REGON co w przykładzie WL niżej, potwierdzenie krzyżowe dwóch
 rejestrów). Szczegóły i stan weryfikacji: `shared/tools/README.md`.
@@ -652,7 +666,7 @@ weryfikacji razem z datą.
 | **BZP** | `bzp.uzp.gov.pl/Default.aspx` | ⚠️ ~20% żądań → 404, ponawiaj |
 | **EUR-Lex** | `eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:…` | HTML |
 | **Cellar SPARQL** | ✅ `publications.europa.eu/webapi/rdf/sparql` | ⛔ tylko ta ścieżka; root → 301 poza listę |
-| **EUREKA (interpretacje MF)** | ✅ **zmierzone 2026-09-27k** | Wyszukiwarka: **POST** `eureka.mf.gov.pl/api/public/v1/wyszukiwarka/informacje/?size=&page=&sort=DT_WYD%2Cdesc` z ciałem JSON (`filter`, `columns`, `searchQuery`) — sesje F-158(b) próbowały GET i dostawały powłokę SPA. Dokument: GET `/informacje/{ID}` (treść w `dokument.fields[]`). ⛔ Filtr `SYG` jest **prefiksowy** („…678.2026” trafia „…678.2026.1.WK”) — kontrola istnienia wymaga post-checku tożsamości. ⛔ `STATUS_INFORMACJI`: 27 Aktualna, 29 Nieaktualna/Zmieniona/Wygaszona/Archiwalna (**22 328** dok.), 30 Nieaktualna, 33 Usunięta — sprawdzaj przed powołaniem. Konektor: `audyt-systemu-v4/mcp-servers/eureka-example`. |
+| **EUREKA (interpretacje MF)** | ✅ **zmierzone 2026-09-27k** | Wyszukiwarka: **POST** `eureka.mf.gov.pl/api/public/v1/wyszukiwarka/informacje/?size=&page=&sort=DT_WYD%2Cdesc` z ciałem JSON (`filter`, `columns`, `searchQuery`) — sesje F-158(b) próbowały GET i dostawały powłokę SPA. Dokument: GET `/informacje/{ID}` (treść w `dokument.fields[]`). ⛔ Filtr `SYG` jest **prefiksowy** („…678.2026” trafia „…678.2026.1.WK”) — kontrola istnienia wymaga post-checku tożsamości. ⛔ `STATUS_INFORMACJI`: 27 Aktualna, 29 Nieaktualna/Zmieniona/Wygaszona/Archiwalna (**22 328** dok.), 30 Nieaktualna, 33 Usunięta — sprawdzaj przed powołaniem. Konektor: `prawo-polskie-v2/mcp-servers/eureka-example`. |
 | **RCL** | ⛔ `legislacja.rcl.gov.pl` | 503 `connection timeout` (2026-09-13c) — host NA liście, nie odpowiada. **Brak zamiennika** dla przebiegu prac legislacyjnych |
 
 ---
@@ -663,7 +677,7 @@ weryfikacji razem z datą.
 2. Sprawdź **ścieżkę roboczą** zamiast roota.
 3. Ponów (limity tempa, hosty niedeterministyczne).
 4. Dopiero potem: `references/ZRODLA-AKTOW-FALLBACK.md` (routera) lub
-   `shared/HIERARCHIA-ZRODEL.md` → kanał zastępczy RZĘDU 1.
+   `JUR:hierarchia-zrodel` → kanał zastępczy RZĘDU 1.
 5. Jeśli nadal brak potwierdzenia — ⚠️ `[NIEWERYFIKOWANE]` i **poinformuj
    użytkownika**. ⛔ Nigdy cicho.
 

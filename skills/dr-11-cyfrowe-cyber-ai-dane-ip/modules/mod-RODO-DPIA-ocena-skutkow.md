@@ -1,5 +1,8 @@
 # Moduł [BB] — DPIA / Ocena skutków dla ochrony danych (art. 35–36 RODO)
 
+**Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59, 59a).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 **Hasła spraw:** ocena skutków dla ochrony danych, DPIA, monitoring wizyjny, wysokie ryzyko przetwarzania, profilowanie, nowa technologia
 
 > **Dodano:** 2026-07-05 (AUDYT-2026-07-05a) — wypełnienie luki operacyjnej RODO.
@@ -7,10 +10,10 @@
 > **Charakter:** moduł OPERACYJNY (proces + draft), komplementarny do merytorycznych
 > mod-RODO-GDPR-2016-679 i mod-RODO-szczegolowy — nie duplikuje ich treści.
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 ---
 WSPÓLNE ZASADY DLA MODUŁU:
-- przed cytowaniem przepisu zastosuj `shared/PRAWO-HARDGATE.md` (RODO → EUR-Lex/CELLAR:
+- przed cytowaniem przepisu zastosuj `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` (RODO → EUR-Lex/CELLAR:
   CELEX 32016R0679; wykaz operacji UODO → uodo.gov.pl; ustawa o ochronie danych → ISAP/ELI);
 - ślad weryfikacji wg `shared/WERYFIKACJA-SLAD.md` (gradient: parafraza wytycznych EROD = poziom TREŚĆ);
 - moduł składa DRAFT — decyzja administratora i wniosek do UODO należą do człowieka.

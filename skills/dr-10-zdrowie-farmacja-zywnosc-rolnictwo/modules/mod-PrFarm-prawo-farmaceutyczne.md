@@ -1,6 +1,17 @@
 # Moduł [AA] — Prawo Farmaceutyczne
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103).
+**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38d, 38e).
+**Akt:** UIA (ustawa o izbach aptekarskich) — t.j. Dz.U. 2025 poz. 1693.
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a).
+**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 7, 10, 14, 26, 30a, 30b, 35; 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
+**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132c, 132d; 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a, 189a, 189b; 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a).
+**Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
+**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399.
+**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 **Zakres:** Dopuszczanie produktów leczniczych do obrotu (pozwolenie, import
 docelowy), wytwarzanie i GMP, reklama produktów leczniczych, obrót
 (apteki ogólnodostępne, hurtownie, punkty apteczne), Apteka dla
@@ -71,7 +82,7 @@ Rozdz. 9  Przepisy karne i kary (art. 124–134) → sankcje
 Pogłębione zagadnienia (reklama produktów leczniczych, odpowiedzialność karna,
 nadzór GIF/URPL, procedury rejestracyjne) — patrz sekcje CZĘŚĆ I–VIII powyżej
 oraz `mod-wyroby-medyczne.md` (CZĘŚĆ IX — wydzielona 2026-06-12). Terminy i
-roszczenia procesowe → `shared/TERM-CALC.md`, `shared/ROSZCZENIA.md`.
+roszczenia procesowe → `prawo-polskie-v2/krajowe/shared/TERM-CALC.md`, `shared/ROSZCZENIA.md`.
 
 ---
 
@@ -139,7 +150,7 @@ Matryca dowodowa: fakt → dowód → ciężar dowodu → luka
   ↓
 Dobór pisma/środka: wniosek / odwołanie / zażalenie / skarga / pozew / zawiadomienie
   ↓
-Walidacja formalna: shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
+Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   ↓
 Ocena ryzyka: shared/RISK-ASSESSMENT.md + shared/QUALITY-CHECK.md
   ↓
@@ -214,16 +225,16 @@ Przed końcową odpowiedzią sprawdź:
 □ Czy podano ryzyka przeciwnika/organu?
 □ Czy wskazano słabe punkty klienta?
 □ Czy każdy przepis i Dz.U. ma kontrolę ISAP albo oznaczenie braku weryfikacji?
-□ Czy użyto shared/MODULE-STANDARD-POLISH-LAW.md?
+□ Czy użyto prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md?
 ```
 
 ## 8. Łącz obowiązkowo z
 
 | Potrzeba | Moduł współdzielony / skill |
 |---|---|
-| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `shared/ISAP-METRYKI-AKTOW.md` |
+| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md` |
 | stan prawny w czasie | `shared/TEMPORAL-LAW-CHECK.md` |
-| braki formalne | `shared/BRAKI-FORMALNE.md` |
+| braki formalne | `prawo-polskie-v2/krajowe/shared/BRAKI-FORMALNE.md` |
 | warunki skuteczności | `shared/WARUNKI-SKUTECZNOSCI.md` |
 | dowody | `shared/DOWODY-METODOLOGIA.md` + `analizator-dowodow-v3` |
 | ryzyka | `shared/RISK-ASSESSMENT.md` |
@@ -294,15 +305,20 @@ NIA (Naczelna Izba Aptekarska):
   → Zakaz: sieci apteczne (>1% aptek w woj.), hurtownie, producenci, sklepy ogólne
   → "Apteka dla aptekarza": zasada z nowelizacji 2017 r. — weryfikuj aktualne wyjątki
 □ Lokal: spełnia wymagania architektoniczne i sanitarne (rozporządzenie MZ)
-□ Kierownik apteki: farmaceuta z 5-letnim stażem (art. 88 PF)
+□ Kierownik apteki (art. 88 ust. 2 PF): 5 lat stażu w aptece ogólnodostępnej albo specjalizacja + 2 lata stażu
 □ Godziny otwarcia: min. 8h/dobę, w woj. i powiatach wg rozporządzenia
 □ Przynależność do izby aptekarskiej
-□ Brak podstaw odmowy z art. 104 PF (zbyt wiele aptek w gminie: 1 apteka / 3 000 mieszkańców)
+□ Brak przesłanek odmowy z art. 99 ust. 3 i 3a PF (niżej)
 
-KRYTERIUM DEMOGRAFICZNO-GEOGRAFICZNE (art. 99 ust. 3a PF):
-  → 1 apteka na 3 000 mieszkańców w gminie (pkt 3a: uwzględnia się gminę)
-  → max 1% aptek w województwie (art. 99 ust. 3a pkt 3b PF)
-  ⚠️ Brak ustawowego kryterium odległości między aptekami — weryfikuj aktualny stan orzecznictwa NSA
+PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
+  → ust. 3 pkt 1: hurtownia / pośrednictwo w obrocie lekami — odmowa
+  → ust. 3 pkt 2–3: więcej niż 1% aptek ogólnodostępnych w województwie (sam, podmioty kontrolowane, grupa kapitałowa)
+  → ust. 3a: wnioskodawca/wspólnik prowadzi (sam lub przez spółki/podmioty kontrolowane/grupę) co najmniej 4 apteki
+  → ust. 3b: DEMOGRAFIA I ODLEGŁOŚĆ — co najmniej 3000 mieszkańców gminy na 1 aptekę ORAZ co najmniej 500 m
+    (w linii prostej, między wejściami do izb ekspedycyjnych) od najbliższej apteki; liczba mieszkańców wg GUS (ust. 3c)
+  → ust. 3d: wyłączenie ograniczeń z ust. 3b m.in. przy odległości co najmniej 1000 m (pkt 1) — pozostałe wyjątki odczytaj
+  ✅ [VER: ELI DU/2026/612 art. 88, 99, RZĄD 1, 2026-11-14] (poprzednio błędnie: „art. 104”, „art. 99 ust. 3a pkt 3b”,
+     „brak ustawowego kryterium odległości”)
 ```
 
 ### Cofnięcie zezwolenia (art. 103 PF)

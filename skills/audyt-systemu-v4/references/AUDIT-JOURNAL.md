@@ -1,5 +1,41 @@
 # AUDIT-JOURNAL — Dziennik Audytów Systemu Prawnego AI
 
+
+## AUDYT-2026-10-04-PrUp — pełny korpus i procedury syndyka
+
+Zakres: lokalne rozszerzenie linii rozwojowej; punkt wyjścia
+`f66715f290fe998b091eb577ffbc61384c56a9c2`. Bez publikacji upstream i bez zmian
+w produkcyjnych sprawach. Wersje: DR-02 3.62, prawo-polskie-v2 6.36,
+audyt-systemu-v4 6.166.
+
+Źródła RZĄD 1 odczytane 04.10.2026: ELI DU/2026/913 (metryka, pełny PDF),
+relacje DU/2003/535 oraz nowelizacja DU/2026/1206 (art. 7 i 57). KPC 2026/468
+art. 130 odczytany pomocniczo; użycie w sprawie wymaga osobnej kontroli zmian KPC.
+
+Wykonano:
+- zastosowanie korekt art. 239/240, kategorii zaspokojenia i wyjątków od KRZ;
+- usunięcie konfliktujących opisów konsumenta (491^14a vs 491^16;
+  celowość vs umyślność) oraz nadmiernie szerokiego opisu art. 128;
+- zachowanie pełnego PDF i ekstrakcji, indeks 603 jawnych nagłówków i mapa
+  70 węzłów struktury; uchylone/pominięte części jawne;
+- pięć modułów: źródło i wersje, zgłoszenia/lista, podział funduszów,
+  syndyk/likwidacja, konsument; routing w czterech rejestrach;
+- czytnik Python z identyfikacją indeksów górnych, granic artykułów,
+  kontrolą integralności i porównaniem źródła/relacji online;
+- rejestr źródła i częściowego opracowania per artykuł; wykryte ustępy
+  pozostają ekstrakcją pomocniczą, nie deklaracją audytu wszystkich ustępów;
+- odnotowanie zmiany art. 452 ust. 1 i 456 ust. 1 od 11.01.2027.
+
+Testy czytnika: 18 przypadków offline obejmujących odczyt, numery indeksowane,
+nieznane przepisy, integralność, nowe nowelizacje i awarię ELI. Rzeczywisty odczyt
+art. 240 z --verify-online potwierdził zgodność PDF i relacji. To nie jest
+benchmark jakości rozstrzygnięć prawnych. Wyniki walidatorów rejestracji,
+routingu, wersji i paczek są dołączone do raportu dostawy.
+
+Otwarte: F-230 — pogłębianie komentarza i niezależna walidacja przypadków,
+wersje historyczne i przepisy wykonawcze dobierane do konkretnej sprawy.
+Dostęp do całej ustawy nie jest deklaracją komentarza FULL ani wdrożenia produkcyjnego.
+
 > ⛔ **F-198 ZAMKNIĘTA JAKO ADNOTACJA (2026-09-26, wariant „zostaw z adnotacją" z
 > WARN-OTWARTE.md) — trzy wpisy poniżej (23c, 23b, 23) stoją tu WBREW FAZIE 7A.**
 > Zostały dopisane na POCZĄTKU pliku zamiast na końcu (reguła kanoniczna od
@@ -69675,6 +69711,21 @@ Jak w § 2B. Wszystkie twierdzenia o treści zmian — RZĄD 1 (ELI `text.pdf`);
 1. Po ogłoszeniu nowego rozp. WT — FAZA 3E na parametrach WT (F-224); do tego czasu każde powołanie WT wymaga ustalenia, czy inwestor złożył oświadczenie z art. 102a.
 2. Mapy w modułach podawały datę ogłoszenia jako datę obwieszczenia (2025/1783) — przy kolejnych t.j. odczytywać `announcementDate` z ELI, nie `promulgation`.
 
+## AUDYT-2026-10-04-PrUp-PrRestr
+
+Zakres: pełne korpusy i procedury obu ustaw. PrUp 603, PrRestr 407 jawnych
+nagłówków, bez nieprzypisanych jednostek. Przepisy pominięte w t.j. zachowano
+w pełnych pierwotnych PDF-ach. Dodano 11 źródeł pomocniczych i 11 modułów.
+Naprawy: zabezpieczenia i zgody po reformie, uchylone 181/186 PrRestr,
+nowe większości grupowe, 211b/218a PZU, przyszłe 156 ust. 5 pkt 4 PrRestr,
+266f PrUp (odesłanie zamiast domniemanego wynagrodzenia), usunięcie dawnego
+rozróżnienia trybów upadłości i utożsamienia miesiąca z 30 dniami.
+Czytnik odmawia znanej niewłaściwej wersji przy jawnej dacie i nie oznacza
+offline jako świeżej weryfikacji. Źródło i routing nie są dowodem pełnej
+wykładni wszystkich wyjątków; F-239 pozostaje jawna dla niezależnej walidacji.
+Wyniki automatyczne i sprawdzenia scenariuszy: delivery/WERYFIKACJA.json
+oraz references/insolvency/scenariusze-weryfikacji.md.
+
 ---
 
 ## AUDYT-2026-10-04b — TRYB STRUKTURA: sieroty i relikty w całym systemie; T43 `check_sieroty.py` (6.161)
@@ -69890,6 +69941,222 @@ Bez nowych numerów; Dz.U. 2026 poz. 1243 — ✅ [VER] RZĄD 1 2026-10-04 (już
 ### 5. STRUKTURA SYSTEMU — SNAPSHOT
 Liczby plików bez zmian. Podbicia: DR-03 3.50 → **3.51**, DR-09 3.42 → **3.43**, prawo-polskie-v2 6.35 → **6.36**, audyt 6.165 → **6.166**.
 
+
+## AUDYT-2026-10-12a — uwagi zgłaszającego do #109 i #110 (6.222)
+
+- #109, Windows: `walidator_cytowan.py --format` z naruszeniami na konsoli cp1250 → UnicodeEncodeError („✗”), kod 1 zamiast 3; `test_cli_kod_wyjscia_3` nie przechodził na Windows. Odtworzone (PYTHONIOENCODING=cp1250: kod 1). Poprawka: `sys.stdout.reconfigure(encoding="utf-8")` na początku main() (propozycja zgłaszającego); test `test_cli_kod_wyjscia_3_konsola_cp1250` — bez poprawki FAIL, z poprawką 20/20 OK; self-test 32/32.
+- #109, wzory zapisu: MOD-PRACODAWCA-RZECZYWISTY:153 `art. 58 §1 KC (Dz.U. z 2026 r. poz. 795 t.j.)` → pełny tytuł i `Dz. U. z RRRR r. poz. N; dalej: k.c.`; przy okazji cytat art. 58 § 1 był skrócony bez zaznaczenia (brak „prawna sprzeczna z ustawą albo”) — teraz dosłownie z t.j. ELI DU/2026/795 (PDF, 2026-10-12; t.j. z 17.06.2026, bez zmian ogłoszonych później). MOD-DOKTRYNA:38 `art. X KC (Dz.U. ... poz. ...)` → `art. X k.c.` + odesłanie do FORMAT-CYTOWANIA sekcja 1.
+- Test agentów na wzorach z MOD-PRACODAWCA-RZECZYWISTY: weryfikator-isap — art. 58 § 1 k.c. (DU/2026/795) i art. 23¹ § 1 k.p. (DU/2026/1245) ✅, brak zmian ogłoszonych po t.j., zapis do pisma zgodny z FORMAT-CYTOWANIA. weryfikator-orzeczen — I PK 241/13: FOUND (SAOS 104820; sn.pl 403), data zgodna, ale ⛔ ZAKRES: SN uchylił wyrok przyjmujący nieważność z art. 58 § 1 k.c., spór o nadgodziny; moduł powoływał go jako poparcie nieważności, a „tezę” skrócił bez zaznaczenia → poprawione (tylko definicja obejścia, cytat dosłowny, WARN-ZAKRES).
+- #110, agenci (porównanie z plikami zgłaszającego): przejęte — liczba zmian po t.j. i wybór zapisu (≤ 5 / „z późn. zm.”), PDF tylko w katalogu tymczasowym, `Art. 77[2]` → `art. 77²` (weryfikator-isap); walidator uruchamiany w recenzji i .docx przez python-docx (recenzent-niezalezny); zapis orzeczenia z datą słownie i rodzajem ze źródła (weryfikator-orzeczen). Zostaje: dziedziczenie MCP z `disallowedTools`, werdykt PEER-OK/UWAGI/STOP z MOD-PEER-REVIEW.
+- Wersje: shared 3.99.31, pisma-procesowe-v3 5.41, audyt-systemu-v4 6.222.
+
+## AUDYT-2026-10-11b — uwagi z zewnętrznego code review: separator tysięcy, blokada czasowa, CI (6.221)
+
+- Źródło: recenzja kodu przekazana przez właściciela (osoba z doświadczeniem ponad 1000 code review). Każda uwaga sprawdzona na `main` 8d4dbe977.
+- ⛔ `kontrakt_rachunek.py`: spacja nie była separatorem tysięcy — „1 500 000 zł (słownie: jeden milion pięćset tysięcy złotych)” → ROZBIEŻNOŚĆ (para z „000”); narzędzie nie czytało własnego `fmt()`. Poprawione (SEP_TYS z kropką, spacją, U+00A0, U+202F; `oblicz` „1 500”), grosze „50/100” doliczane. analizator-umow-v1 1.49.
+- `prup.py article`: blokada czasowa działała tylko z `--as-of`; teraz domyślnie na dziś. Bez regresji dziś (jedyna nowelizacja w snapshocie od 11.01.2027); test art. 452 nie wygaśnie. dr-02 3.94.
+- CI uruchamiał 5 skryptów, zestaw tylko kompilował. ⛔ Trzy luki potwierdzone: (1) testy skilli (insolvency, prup, cbosa_parser, walidator, eli, krs/vat, mcp, kontrakt) nie wołane przez nic — `test_cbosa_parser.py` nie importował się od dodania (orzeczenia-sadowe-v2 2.29: stdlib, 24/24); (2) KRYTYCZNE T14, T17, T42 i WYSOKIE T47 poza blokerami — zielony wynik końcowy niezależnie od nich; (3) T43 uznawał wzmiankę w skrypcie audytu za ścieżkę wywołania (sierota maskowana nazwą w skrypcie — zmierzone na mutacji). T33 w repozytorium sprawdza 0 paczek (pusty sukces) — poza blokerami, rolę pełni T34.
+- Nowe: T48 (testy jednostkowe skilli, 0 testów = FAIL), T49 (31 mutacji na kopii korpusu; kontrola na czystej kopii; każdy bloker poza T19b i T30 wykrywa defekt). Blokery: wszystkie deterministyczne offline; poza: T3, T8 (heurystyki), T15 (sieć), T33. CI: job `regression-suite` (Python 3.11, Node 22, python-docx) uruchamia pełny zestaw.
+- Potwierdzone bez zmian (uwagi pozytywne recenzji): paczki deterministyczne (T34), brak sekretów (T40), instalator scala `claude_desktop_config.json`.
+- Wersje: analizator-umow-v1 1.49, dr-02-prawo-cywilne-rodzinne-gospodarcze 3.94, orzeczenia-sadowe-v2 2.29, audyt-systemu-v4 6.221.
+
+## AUDYT-2026-10-11a — format powołań (zgł. #109), subagenci Claude Code (zgł. #110), monitoring t.j. poza DR (6.220)
+
+- Źródło: zgłoszenia #109 i #110 (KajetanCiunelis), wersja rozwojowa 8be00e7. Wzorzec sprawdzony w RZĘDZIE 1: ZTP t.j. ELI DU/2026/300 (text.pdf): § 57, § 59 ust. 1, § 154 ust. 3, § 158 ust. 1, 5–7, § 162 ust. 2 pkt 1 („Dz. U.”). Wszystkie 11 lokalizacji z tabeli zgłoszenia potwierdzone.
+- #109: `shared/FORMAT-CYTOWANIA.md` (pierwszeństwo nad innymi wzorami; „Dz. U.”, „z … r.”, bez „t.j.”, „z późn. zm.” powyżej 5 zmian, zmiany ogłoszone; k.p.c., § 1, bez przecinków, indeks górny; skrót wprowadzony przy pierwszym powołaniu; metryka ELI/URL/status tylko pod `CZĘŚĆ ROBOCZA`), kontrola F1–F9. Szablony poprawione w PRAWO-HARDGATE (format; URL KROK 5A do logu), W3-WERYFIKACJA, MOD-SZABLONY, MOD-PRAWO, MOD-BUDOWA-ARGUMENTU, MOD-ELIMINACJA-TEZ, SPH-inne, SPF-SPG; bramki FORMAL-CHECK, LEGAL-QUALITY-GATE, AUDYT-KONCOWY, HYBRID-VALIDATION; pisma-proste KROK 9d. ⛔ Błąd merytoryczny przy okazji: SPH „art. 102 §1” u.k.s.c. → „art. 102 ust. 1” (ELI DU/2025/1228). DISCLAIMER: nieaktualne metryki adwokatury/radców (po t.j. po 4 zmiany) zastąpione tytułami ustaw.
+- `walidator_cytowan.py --format` (kod 3; 1 ma pierwszeństwo), regex artykułu ze skrótami z kropkami/mieszanymi, jednostkami i indeksami górnymi, warianty dziennika (`Dz.U.RRRR.N`, bez rocznika, `Nr N, poz. N`), .docx z tabelami i superscriptem, `KPC` = `k.p.c.` w logu. Testy: unittest 19/19 (z python-docx), self-test 32/32, export_gate self-test bez zmian. Rejestry metryk (MAPA-AKTOW, ISAP-METRYKI-AKTOW) nie przepisywane — reguła dotyczy tekstu dla adresata.
+- #110: `shared/agents/` — weryfikator-isap, weryfikator-orzeczen, recenzent-niezalezny (`disallowedTools: Write, Edit, NotebookEdit`, MCP dziedziczone). Bloki „W Claude Code / gdzie indziej” w W3.1, W3.2, W3.7; MOD-PEER-REVIEW: przegląd w tym samym kontekście oznaczany jako własny. Sprawdzone: `claude plugin validate --strict` (agent z błędnym frontmatterem wykrywany, te trzy czyste, `openai.yaml` obok bez wpływu); `claude -p --plugin-dir shared` widzi `shared:recenzent-niezalezny`, `shared:weryfikator-isap`, `shared:weryfikator-orzeczen`; przebieg weryfikator-isap na art. 102 ust. 1 u.k.s.c. zgodny z niezależnym odczytem ELI (t.j., 3 zmiany, daty, brzmienie). Wnioski z przebiegu wpisane do reguły: myślnik tylko przed tytułem-nazwą, wymienia się zmiany ogłoszone.
+- Monitoring t.j. poza DR (polecenie właściciela): ROUTING-MAP — sekcja „SKILLE WYKONAWCZE I SHARED”; MONITORING: u.k.s.c. 1003 (28.10.2026), 346 (30.09.2028), adwokatura 1290 (17.10.2026). Luki w DR-12 (ELI `/references`): u.k.s.c. bez zmian po t.j., adwokatura bez 2025/1172, 2026/370, 846, radcy bez 2026/846 — uzupełnione. ⚠️ OTWARTE: treść `mod-KSCU-koszty-sadowe-i-pomoc-prawna` pod kątem 2026/473, 1003, 346 — do TRYB DZU.
+- T47 (czerwony od wprowadzenia na każdym drzewie bez `node_modules`): sonda `wybierzTekstCzysty` importowała serwer isap-eli, a ten `@modelcontextprotocol/sdk` i `zod`; `node_modules` w drzewie zabrania T34. Test uruchamia sondę z hakiem `node --import`, który podstawia zaślepkę za pakiety zewnętrzne — sprawdzana jest prawdziwa funkcja z niezmienionego pliku serwera (dist bez zmian). Mutacja szablonu URL w funkcji → FAIL (2 niezgodności), po przywróceniu OK.
+- Wersje: shared 3.99.30, pisma-procesowe-v3 5.40, pisma-proste-v2 2.29, prawo-polskie-v2 6.59, dr-12 4.26, audyt-systemu-v4 6.220.
+
+## AUDYT-2026-10-10c — konektor SN w Claude Desktop: okno w przeglądarce użytkownika (6.219)
+
+- Problem: `sn_captcha_auto` w Claude Desktop zawsze zwracał błąd — rozszerzenie (lex-machina.mcpb) ma tylko `lex-mcp.mjs` zbudowany z `--external:playwright`, a plugin (Claude Code/Cowork) nie rejestrował serwera `lex-sn` w `.mcp.json`.
+- Zmiana (konektor SN 1.7.0): `sn-example/przegladarka-systemowa.mjs` — Edge/Chrome/Chromium z tymczasowym profilem przez protokół DevTools (własny klient WebSocket, Node 18+), sonda snproxy z karty sn.pl, zapis ciasteczek sn.pl i rzeczywistego User-Agenta, zamknięcie okna i usunięcie profilu (także po zakończeniu serwera). Okno otwiera się tylko po wywołaniu narzędzia zatwierdzonym przez użytkownika; weryfikację przechodzi człowiek. Bez przeglądarki opartej na Chromium (Safari) — `sn_sesja_ustaw`. Ścieżki z Playwrightem bez zmian.
+- `.mcp.json`: `lex-sn`. mcpb-manifest 1.3.4.
+- Testy: test_sady.mjs (wyszukiwanie przeglądarki, ramki WebSocket, pełny przebieg okna na atrapie CDP), test_protokol.mjs; na żywo z Chromium: start 1,5 s, sonda w karcie, ciasteczka, ramka 200 kB, zamknięcie i usunięcie profilu; z `dist/lex-mcp.mjs` przez stdio: `PENDING` w 0,24 s, przeglądarka zamknięta po zakończeniu serwera.
+- ISAP (G17 w aplikacji, 2026-10-10 ~19:00 UTC): `api.sejm.gov.pl/eli/acts/*/text.html` zwraca HTTP 500 w ~0,6 s dla wielu aktów (KC 10/12, KP 4/4, Konstytucja 4/4); metadane aktu i `text.pdf` działają. Awaria po stronie Sejmu, nie kodu.
+- Wersje: audyt-systemu-v4 6.219, shared 3.99.29.
+
+## AUDYT-2026-10-10b — uwagi zewnętrznego wdrożenia, kolejność odkrywania orzeczeń (6.218)
+
+- Źródło: raport użytkownika po wdrożeniu wersji stabilnej 26.09.2026 w Claude Code (Windows). Każda uwaga sprawdzona na origin/main 86af46054 (DEV i STB 07.10.2026).
+- Bezpieczeństwo: ⛔ widget-kreator wysyłał do 7000 znaków rozmowy do api.anthropic.com wbrew UNIVERSAL-RUNTIME-ADAPTER §5 → auto-fill lokalny, kontrola shared/tools/check_widget_no_ai_egress.py. ⛔ DOSTEP-MASZYNOWY-API zalecał UA przeglądarki dla sn.pl (obejście WAF) i podważał robots.txt → usunięte; przy 403 sesja użytkownika (okno sn.pl), SAOS sprzed 2017 albo plik. weryfikator_sygnatur bez UA przeglądarki. Konektor SN bez zmian: przeglądarka (Playwright) uruchamiana tylko po zatwierdzeniu przez użytkownika w oknie czatu albo w panelu wyszukiwania.
+- Audyt: MOD-INTERLINIE `find` bez ścieżki (cwd użytkownika) → obowiązkowy korzeń; zadanie cykliczne tylko na żądanie; dziennik czytany od najnowszego wpisu (FAZA 0, 7A, prompt zadania), reguła 7A zgodna z praktyką (nowy wpis przed dotychczas najnowszym); install_precommit_hook.sh, build_ramie_kontrolne.py, ocena_transkryptow_f113.py zabezpieczone (selftesty 12/12 i 8/8). Serwery MCP zostają w audycie (funkcja konfiguracyjna).
+- Orzecznictwo: kolejność odkrywania wg zmierzonego zasięgu SAOS (SN do 2016, TK do 2015, KIO do 2018, bez NSA/WSA): znana sygnatura → rejestr urzędowy; nowsze → web_search (bez danych sprawy) + wyszukiwarki urzędowe; ze źródła wtórnego tylko sygnatura. CBOSA bez zmian: snapshot 🟨 bez awansu, brak trafień = OUT_OF_SCOPE.
+- Router: opis bez przejmowania wzmianek prawnych w pracy nad kodem; PROFIL-LEKKI z kosztami zmierzonymi (rdzeń ≈103 kB ≈28 tys. tokenów; typowa sprawa ≈221 kB ≈55-60 tys.; STEP-TRACKER faktycznie bezwarunkowy).
+- Inne: /mnt/user-data → katalog hosta (10 miejsc); Cellar po https; mcp-isap: treść t.j. z text.pdf; .claude/ bez osobistych narzędzi autora (tools/claude-dev-config); WERSJA ROZWOJOWA/claude_desktop_config.json na lokalnych serwerach; README: wymagana wersja CLI.
+- Uwagi niepotwierdzone: „żaden skill produkcyjny nie zależy od audytu” (router wymaga audytu, serwery MCP są w audycie); błąd `dependencies` w marketplace.json (CLI 2.1.296 przechodzi walidację); 59 plików wykonywalnych (STB 26.09: 52).
+- Wersje: audyt-systemu-v4 6.218, shared 3.99.28, orzeczenia-sadowe-v2 2.28, prawny-router-v3 3.71, analizator-dowodow-v3 5.16.23, analiza-sadowa-v6 6.16, pisma-procesowe-v3 5.39, przewodnik-prawny-v2 2.11.
+
+## AUDYT-2026-10-10a — testy mutacyjne zestawu regresyjnego, wspólny moduł skryptów (6.217)
+
+- Mutacje (defekt wprowadzony w kopii korpusu, oczekiwany FAIL/WARN): 12 luk, w których zestaw dawał PASS, naprawionych; każda mutacja wykrywana po poprawce, czysty korpus PASS (T34 po przepakowaniu ZIP).
+- T40: skan sekretów obejmuje pliki > 3 MB (AUDIT-JOURNAL.md, repozytorium publiczne). T19: `--repo-root`, najnowsza mapa_dzu zamiast zaszytej 2026-08-28. T12 kontrola 5 (dysk vs dziennik): bieżące formaty wpisów. T9: nazwa przeniesionego pliku z rozróżnieniem wielkości liter. T35: nieistniejący konsument z DEPENDENCY-GRAPH = FAIL B. T43/T44: wspólny graf odwołań, rdzeń-słowo tylko po „/” lub w backtickach. T3: numer z mapy głównej wycisza alarm tylko przy wierszu tego samego aktu. T18/T45: brak ROUTING-MAP, map DR lub pokrycia = FAIL. T46: porównanie treści wzorców Mac CE (JS vs Python). MOCK: górna granica dat i pozycja znana z mapy. T1/T2/T13: moduły z `modules/**` i bez prefiksu `mod-` (T13: 580 plików zamiast 471; T1 bez stałego zwolnienia). T28: wyciszenie W1 tylko przy markerze obok cytatu. T42/T19b: drobne.
+- Optymalizacja: `scripts/_lex_common.py` (graf T43/T44, inwentarz modułów T1/T2/T13), prekompilacja wzorców T28; pakiet offline 42,2 s → 23,3 s.
+- ⚠ Kontrola 5 nie chroni 11 skilli, bo wpisy dziennika podawały „Wersje: N skilli (lista w CHANGELOG)”. Od tego wpisu wersje zawsze jawnie: „skill X.Y”.
+- mapa_dzu: ⛔ wiersz 2023/2759 (t.j. ustawy o prawach konsumenta) miał status OK; ELI DU/2023/2759 — „wygaśnięcie aktu”, zastąpiony przez 2024/1796, potem 2026/1244 → PREV. dr-02 `mod-KC-konsumenckie`: zapytanie na 2026/1244.
+- Wersje: audyt-systemu-v4 6.217, dr-02-prawo-cywilne-rodzinne-gospodarcze 3.93.
+
+## AUDYT-2026-10-09h — odesłania między skillami i t.j. w nagłówkach modułów (6.216)
+
+- Kontrola wszystkich ścieżek do plików w .md korpusu (`view …`, backticki, ścieżki względne): po odsianiu wpisów historycznych w rejestrach deduplikacji (usunięty plik → kanoniczny) jedno żywe martwe odesłanie — `prawo-polskie-v2/SKILL.md` (przykład `modules/mod-KP-kodeks-pracy.md`).
+- t.j. w nagłówkach modułów wobec wiersza MAPA-AKTOW (ELI 2026-10-09): ⛔ dr-04 `mod-ustawa-praca-tymczasowa` podawał t.j. 2025/1682 — to t.j. ustawy o delegowaniu pracowników (DU/2016/868); właściwy t.j. 2025/236 (DU/2003/1608). dr-11 `mod-ustawa-informatyzacja`: zapytanie weryfikacyjne na wygasłym 2025/1703 → 2026/1241. Pozostałe różnice to moduły wieloaktowe (np. KKS w module Ordynacji) — poprawne.
+- Wersje: audyt 6.216, dr-04 3.49, dr-11 3.27, prawo-polskie-v2 6.56.
+
+## AUDYT-2026-10-09g — przegląd aktów w ELI: nowe nowelizacje, daty wejścia w życie na poziomie artykułu, błędne numery (6.215)
+
+### 1. ŹRÓDŁO
+Zlecenie użytkownika: przejrzeć akty pod kątem nowych t.j. i nowelizacji; zaktualizować mapy, RAG i moduły, które się do nich odwołują.
+
+### 2. METODA
+- Wszystkie 406 aktów indeksu RAG (`extractCoreActs` na mapach): najnowszy t.j. aktu bazowego i nowelizacje po t.j. (sekcja ELI „Nowelizacje po tekście jednolitym” ∪ akty zmieniające z promulgacją po t.j.).
+- Wynik: nowszy t.j. niż w mapach — 0. Nowelizacje po t.j. nienazwane w wierszach — 405; zgodnie z F-156 NIE dopisywane hurtowo (liczy je T24, runtime ostrzega przy artykule). Poprawione wyłącznie wiersze z zamkniętą listą lub liczbą („JEDNA nowelizacja”, „zero nowelizacji”, „KROK 2C: …”), która przestała być prawdziwa (18 miejsc).
+- Daty wejścia w życie z tekstu każdej nowelizacji (artykuł zmieniający + przepis końcowy), nie z metadanych ELI.
+- mapa_dzu: opis każdego wiersza OK porównany z tytułem ELI (pełny tytuł, za „jednolitego tekstu”).
+
+### 3. USTALENIA NAZWANE
+- ⛔ Metadane ELI `entryIntoForce` to data głównej części ustawy, nie artykułu: 2026/1206 art. 21 (kredyt konsumencki) i art. 38 (lombardowa) — od 11.01.2027 (wyjątek art. 57), nie 29.09.2026; 2026/1003 art. 118 (ustawa antykorupcyjna) — rozdz. 9, 3 miesiące od ogłoszenia 27.07.2026, nie 11.08.2026.
+- Nowy akt nieobecny w korpusie: Dz.U. 2026 poz. 1270 (zmiana VAT, od 1.12.2026/1.01.2027, etapy do 1.07.2028) — dr-06 MAPA-AKTOW, 10 modułów VAT, ROUTING-MAP, mapa_dzu.
+- Fałszywe listy nowelizacji: KSH („JEDNA” — jest też 2026/644 i ⏳176, ⏳187), lombardowa („zero”), antykorupcja, VAT (lista dotyczyła poprzedniego t.j.), PRD/u.k.p. (brak 2025/820, 1006, 1872), drogi publiczne (brak 2026/815), transport kolejowy/lotniczy/morski/drogowy, POŚ (9 → 10), UOOŚiS (1 → 2).
+- „NIEUSTALONE” rozstrzygnięte: t.j. 2026/1214 (ustawa tytoniowa) obejmuje 2025/427 i 799 (poza art. 2–4 ustawy 2025/427).
+- ⛔ Żywe błędne numery: Prawo wodne 2024/1773 (t.j. ustawy o minimalnym wynagrodzeniu) → 2025/960; ZRID 2024/1641 (rozp. RM) → 2024/311; leśna/łowiecka 2024/1219 (rozp. MSiT) → 2026/663 i 2025/539; KSeF 2021/1237 (nowelizacja oświatowa) → 2021/2076; UPEA „+2026/532” (Aktywny rodzic) usunięte; PKE 2024/1220 → 1221; ABW/AW/CBA 2024/1183 i 1392 → 2026/937 i 2025/712; KPA art. 156 §2 2021/1706 → 2021/1491; próg KPC art. 17 pkt 4 2023/1114 → 2023/614; PrEnergetyczne 2025/459 → 2026/43; upol 2024/1757 — data ustawy 19.11.2024.
+- ⛔ ROUTING-MAP: ustawa o ochronie danych osobowych z 2018 r. opisana jako „stara, ref historyczna” — jest obowiązująca (t.j. 2019/1781; po t.j. 2026/252, 2026/548).
+- ⛔ mapa_dzu: 22 wiersze OK z innym aktem pod numerem → WIERSZ BŁĘDNY/PREV; 12 opisów poprawionych przy poprawnym numerze.
+
+### 4. RAG
+406 aktów; z indeksu wypadły błędne 2024/1219 i 2021/1237; doszły 2026/1270, 2025/960, 2026/663.
+
+### 5. WERSJE
+audyt 6.215, shared 3.99.27, dr-03 3.62, dr-04 3.48, dr-05 3.34, dr-06 3.99, dr-07 3.15, dr-08 3.20, dr-09 3.47, dr-10 3.54, dr-11 3.26, dr-13 3.17, prawo-polskie-v2 6.55.
+
+## AUDYT-2026-10-09f — inspekcja powiązań skille↔shared, przeniesienie plików z jednym konsumentem, błędy t.j. i map, RAG (6.214)
+
+### 1. ŹRÓDŁO
+Zlecenie użytkownika: przejrzeć wszystkie powiązania między skillami a modułami; pliki `shared` wywoływane tylko z jednego skilla przenieść do tego skilla; przy okazji poprawić błędy t.j./aktów, braki odesłań z map do modułów i RAG.
+
+### 2. METODA
+- Graf odwołań: każdy plik `shared` (poza rejestrami) × wszystkie pliki skilli (nazwa unikalna albo ścieżka `shared/...`), osobno odwołania z innych plików `shared` i z kodu aplikacji (`app/lex-runtime`).
+- Kryterium przeniesienia: dokładnie jeden skill-konsument (poza audytem), brak odwołań z plików `shared`, które zostają, brak odczytu ścieżką przez aplikację (np. `shared/MOD-PEER-REVIEW.md`, `shared/ACTIVATION-MATRIX.md` czyta runtime — zostają).
+- Akty: `audit_tj_inventory.py --mode all`, T31 `check_podmiana_aktu.py` (0 kandydatów), T27 `check_status_podstaw.py`, kontrola t.j. w modułach DR wobec MAPA-AKTOW/ROUTING-MAP/mapa_dzu; każdy wynik sprawdzony w ELI (`/acts`, `/references`, `text.pdf`), odczyt 2026-10-09.
+- Mapy: każdy moduł 16 DR ma wiersz w MAPA-AKTOW i ROUTING-MAP (0 braków).
+
+### 3. PRZENIESIENIA (15 plików)
+- `pisma-procesowe-v3/modules/`: MOD-AUDIT-BUNDLE, MOD-DOKTRYNA, MOD-ELIMINACJA-TEZ, MOD-BUDOWA-ARGUMENTU, MOD-KOSZT-ODPOWIEDZI, MOD-MIKROPODSUMOWANIA, MOD-SKUTEK-PROCESOWY, MOD-STRESS-TEST.
+- `prawny-router-v3/references/`: KANCELARIA-WORKFLOW, SOCIAL-SECURITY-LAW-STANDARD, DISCIPLINARY-PROCEEDINGS-STANDARD, JUDICIARY-LEGAL-STANDARD.
+- `orzeczenia-sadowe-v2/references/`: ORZECZENIA-OUTPUT-SCHEMA.
+- `analizator-umow-v1/scripts/`: kontrakt_rachunek.py + test_kontrakt_rachunek.py (T39 na nowej ścieżce).
+- Rejestry: `shared/SKILL.md` (wiersze usunięte, jeden wiersz zbiorczy; plik-most ORZECZENIA-OUTPUT-SCHEMA zniknął z listy odstępstw), `DEPENDENCY-GRAPH.md`.
+
+### 4. BŁĘDY NAZWANE
+- ⛔ dr-03 mod-KK-art163-172: odesłanie „infrastruktura krytyczna — sekcja o zarządzaniu kryzysowym” do `shared/SAMORZADY-ZAWODOWE-DOKUMENTY.md` (rejestr samorządów zawodowych — takiej sekcji nie ma). Teraz: art. 3 pkt 2 ustawy o zarządzaniu kryzysowym (t.j. 2026/574). SAMORZADY po tej korekcie nie miał żadnego konsumenta, choć CHECKLIST-DEDUP wskazuje DR-06/09/10/12 — odesłania dopisane w modułach zawodów (KIDP, IARP/PIIB, NIL, zawody prawnicze); plik zostaje w `shared`.
+- ⛔ Martwe deklaracje konsumenta: MOD-ELIMINACJA-TEZ („analizator-dowodow-v3 BLOK-C”) i MOD-KARTA-DOWODU („BLOK-B2”) — takich bloków w analizator-dowodow-v3 nie ma; usunięte.
+- ⛔ dr-08 + ROUTING-MAP: „ustawa o zarządzaniu kryzysowym i ochronie ludności — Dz.U. 2024 poz. 1907” — dwie ustawy pod jednym numerem. 2024/1907 = ustawa z 5.12.2024 o ochronie ludności i obronie cywilnej (bez t.j.; zm. 2026/646, 2026/815; 2025/1705 od 1.01.2027). Zarządzanie kryzysowe = t.j. 2026/574; po t.j. 2026/815 (od 4.07.2026) i 2026/1206 art. 15 (załącznik, od 11.01.2027 — art. 57). Moduł dr-08 podawał też „ustawa z 2022 r.”.
+- ⛔ dr-13 mod-ustawa-straz-graniczna i mapa_dzu: 2024/1546 opisany jako ustawa o udzielaniu ochrony cudzoziemcom — w ELI t.j. rozp. RM o zaświadczeniach de minimis (DU/2007/354). Poprawnie: t.j. 2026/862.
+- ⛔ shared: ulgowe przejazdy 2024/1914 (nowelizacja ustawy o odpadach) → 2024/380; KRK 2023/1750 (rozp. o programie dla szkół) → 2024/276; lasy 2024/1143 (rozp. o maturze) → 2026/663; poręczenia SP 2024/836 (rozp. o likwidacji funduszy) → 2024/291; praca cudzoziemców 2024/1543 (rozp. MZ) → 2025/1567.
+- Wygasłe t.j. jako aktualna podstawa: doradztwo podatkowe 2021/2117 → 2026/1274 (dr-06, dr-10); mandat posła 2024/907 → 2026/1282 (dr-01); VAT 2025/775 → 2026/1263 (BAZA-AKTOW-OKOLOPODATKOWYCH); choroby zawodowe 2022/1836 → 2026/1297 (shared); mapa_dzu 2024/1837 OK → PREV.
+- Brak wiersza mapy dla aktu w module: rozp. RM w sprawie chorób zawodowych (dr-04 mod-wypadek) — numer w module + wiersze dr-04 MAPA-AKTOW, ROUTING-MAP, mapa_dzu.
+
+### 5. RAG
+`extractCoreActs` (app) na poprawionych mapach: 413 → 406 aktów. 7 wygasłych t.j. trafiało do indeksu z wzmianek historycznych, których filtr nie rozpoznaje („potwierdzony wtedy”, „zastępuje t.j.”, „wiersz podawał”) — zapisane w ROUTING-MAP jako RRRR/NNNN. Zostają celowo: WT 2002/690 (reżim przejściowy) i PKWiU 2015 — runtime oznacza je „akt nieobowiązujący według ELI”.
+
+### 6. FAŁSZYWE ALARMY (bez zmian)
+T27: 2026/875 w dr-03 ma datę 01.01.2027; KW 2023/2119 i KP 2023/1465 — cytaty historyczne; USP 2024/334 — w ELI nadal najnowszy t.j. (wiersz PREV w mapa_dzu to opisany duplikat). TITLE_MISMATCH w BAZA-AKTOW-OKOLOPODATKOWYCH — wiersz z nazwą ustawy przy numerze obwieszczenia t.j.
+
+### 7. WERSJE
+audyt 6.214, shared 3.99.26, analizator-umow-v1 1.48, dr-01 3.18, dr-03 3.61, dr-04 3.47, dr-06 3.98, dr-08 3.19, dr-09 3.46, dr-10 3.53, dr-12 4.25, dr-13 3.16, orzeczenia-sadowe-v2 2.27, pisma-procesowe-v3 5.38, prawny-router-v3 3.70, prawo-polskie-v2 6.54.
+
+## AUDYT-2026-10-07h — CBOSA: wartościowe części PR #84 (etykiety w zagnieżdżonych tabelach, sekcja „powiązane”) (6.211)
+
+### 1. ŹRÓDŁO
+Zlecenie użytkownika: porównać PR #84 (geek111, 2026-10-02, pomiar na żywej stronie CBOSA) z bieżącym konektorem i przenieść to, co faktycznie wartościowe.
+
+### 2. PORÓWNANIE (przypadki z PR #84 uruchomione na kodzie z main)
+- Sekcja „powiązane”: main dawał poprawny FOUND (od 6.205 nadmiar ID to kandydaci filtrowani exact-matchem), ale pobierał zbędne dokumenty. PR #84 pomija `span.powiazane` przy zbieraniu.
+- ⛔ BŁĄD w main: etykieta pola w zagnieżdżonej tabeli (`td.info-list-label > table > td.lista-label`) nie była rozpoznawana — dokument III OSK 1959/22 dawał `sąd: null`, `data: null` (`brak_metadanych`), choć dane są na karcie. 6.207 obsłużył tylko zagnieżdżenie w komórce WARTOŚCI.
+- Sumy kontrolne z PR #84 (brak wpisów per-przykład) — nieaktualne: tych plików nie ma w drzewie.
+- Całego PR nie scalono: cofałby późniejsze zmiany 6.205–6.207 (best-effort sądu/daty, tolerancyjne etykiety, ponowienia).
+
+### 3. ZMIANA
+- `cbosa-mcp-server.js` i `orzeczenia-sadowe-v2/tools/cbosa_parser.py`: komórka `td.info-list-label` traktowana jak etykieta; `span.powiazane` (z zagnieżdżeniem) pomijany przy `/doc/{ID}`. Semantyka best-effort sądu/daty bez zmian.
+- `shared/CBOSA-ADAPTER.md` 1.2.
+- Testy: JS `test_normalizacja.mjs` +2 (31), Python `test_cbosa_parser.py` +2 (30); `dist/lex-mcp.mjs` przebudowany, `zbuduj_pakiet.py --sprawdz` zgodny; `test_protokol.mjs` OK.
+- Wersje: audyt-systemu-v4 6.210 → 6.211, orzeczenia-sadowe-v2 2.25 → 2.26, biblioteka wspólna 3.99.20 → 3.99.21.
+
+### 4. WERYFIKACJA
+Na przypadkach z PR #84: dokument → sąd „Naczelny Sąd Administracyjny”, data 2023-11-29, prawomocność „orzeczenie prawomocne”; lista z „powiązanymi” → jeden kandydat, FOUND. Brak dostępu do żywego CBOSA z tej sesji — weryfikacja na fragmentach HTML zmierzonych przez autora PR.
+## AUDYT-2026-10-07g — PR #95 (równoległa sesja): walidator cytowań i weryfikator sygnatur w wersji pełniejszej; porządki references; .claude (6.210)
+
+### 1. ŹRÓDŁO
+PR #95 (gałąź claude/serene-babbage-2pod4g) — te same zgłoszenia #87, #89, #90 co PR #94, rozwiązane niezależnie; konflikt z main po scaleniu #94 (wersje 6.208/6.209 i 3.99.19 użyte podwójnie).
+
+### 2. PORÓWNANIE I DECYZJA
+- Walidator cytowań: wersja #95 lepsza — pełny identyfikator (sygnatura z literami izby, artykuł z § i kodeksem, Dz.U. rok+pozycja/ELI/WDU). ⛔ Wersja 3.99.19 z main dopasowywała same liczby: cytat „I CSK 123/24” uznawała za potwierdzony zapytaniem o „II CSK 123/24”. Przyjęta wersja #95; `test_walidator_cytowan.py` z main dostosowany (+1 przypadek: różna litera izby).
+- Weryfikator sygnatur: wersja #95 pełniejsza — wszystkie strony Portalu Orzeczeń i SAOS; ⛔ SAOS podaje sygnaturę w `courtCases[].caseNumber`, a 6.208 z main czytał nieistniejące `caseNumbers` (TK/KIO zawsze bez sygnatury). Przyjęta wersja #95 wraz z post-checkiem w konektorze MCP `saos-example`.
+- Porządki references z #95 (archiwalne mapy Dz.U. i listy robocze, zero aktywnych odwołań; T41 zapas) i usunięcie prywatnej konfiguracji `.claude/` z repozytorium (zgł. #87) — przyjęte bez zmian.
+
+### 3. ZMIANY W SCALENIU
+main dołączony do gałęzi #95 (bez przepisywania historii). Historia 6.208/6.209 i 3.99.19 z main zachowana; treść #95 opisana jako audyt 6.210 i biblioteka wspólna 3.99.20. `dist/lex-mcp.mjs` przebudowany ze źródeł po scaleniu; sumy i paczki ZIP odtworzone.
+
+## AUDYT-2026-10-07f — PR #85: pełne korpusy Prawa upadłościowego i restrukturyzacyjnego; mapy aktów; korekta mapy Dz.U. (6.209)
+
+### 1. ŹRÓDŁO
+Zlecenie użytkownika: przejrzeć PR #85 (autor zewnętrzny, 2026-10-04), ustalić, co faktycznie dodaje i jakie akty prawne, dodać akty do map prawo-polskie-v2 i DR-02, wpis w dzienniku. PR był 2 commity za main (rozbieżne wersje, paczki ZIP, rejestry).
+
+### 2. CO DODAJE PR #85
+- Pełne korpusy (PDF + tekst + indeks artykułów + rejestr pokrycia): Prawo upadłościowe — t.j. Dz.U. 2026 poz. 913 (603 jawne nagłówki), Prawo restrukturyzacyjne — t.j. Dz.U. 2026 poz. 533 (407).
+- 11 źródeł pomocniczych w `references/insolvency/sources/`: teksty pierwotne (DU/2003/535, DU/2015/978), poprzednie t.j. (DU/2025/614, DU/2024/1428 — oznaczone jako historyczne), nowelizacje DU/2025/1085, 1170, 1172, DU/2026/176, 331, 340, 1206.
+- Czytniki i testy: `scripts/prup.py`, `prrestr.py`, `insolvency.py`, `build_prup_coverage.py`, `test_prup.py`, `test_insolvency.py`.
+- 19 nowych modułów i 9 przepisanych (PrUp: wniosek, skutki/masa, organy, wierzytelności 235–266, syndyk/likwidacja, podział 335–360, konsument, zakończenie/zakaz/karne, źródła; PrRestr: wejście/plan/test, PZU, PPU/PU, sanacja, procedura/zakończenie, odrębne/międzynarodowe, źródła).
+- Wiersze MAPA-AKTOW DR-02 i ROUTING-MAP prawo-polskie-v2 dla każdego modułu.
+
+### 3. WERYFIKACJA ELI (RZĄD 1, 2026-10-07)
+- DU/2026/913 i DU/2026/533 — obowiązujące, najnowsze t.j. (references base: 2003/535, 2015/978); DU/2025/614 i DU/2024/1428 — wygaśnięcie aktu.
+- Akty zmieniające po t.j.: PrUp — tylko 2026/1206 (art. 7: art. 452 ust. 1, 456 ust. 1; w życie 11.01.2027, art. 57); PrRestr — 2026/1206 (art. 24: art. 4 ust. 2 pkt 4; 11.01.2027) i 2026/176 (art. 24: uchylenie art. 156 ust. 5 pkt 4; art. 35 — 12 mies. od ogłoszenia, 18.02.2027). Zestaw zgodny z metadanymi PR. 2025/1085, 1170, 1172, 2026/331, 340 — ujęte w t.j.
+- PDF-y korpusu bajtowo zgodne z ELI (`text.pdf`): 2026/913, 2026/533, 2026/1206, 2026/176.
+- Licencja doradcy restrukturyzacyjnego: DU/2022/1007 — najnowszy t.j. dla DU/2007/850, brak późniejszych zmian (dopisek „[sprawdź nowszy t.j.]” w ROUTING-MAP zamknięty).
+
+### 4. ZMIANY
+- Scalenie PR #85 na main: konflikty wersji i rejestrów rozstrzygnięte na korzyść main; w `mod-PrUpad-upadlosc-restrukturyzacja` zachowane obie części (hasła spraw z main i blok źródła z PR); paczki ZIP przebudowane.
+- ⛔ Flaga F-230 z PR kolidowała z istniejącą F-230 (AUDYT-2026-10-04h) → przenumerowana na **F-239** (WARN-OTWARTE i wpis AUDYT-2026-10-04-PrUp-PrRestr).
+- MAPA-AKTOW DR-02 i ROUTING-MAP: wiersz zmian po t.j. jeszcze nie w życiu (2026/1206, 2026/176) z temporal gate.
+- ⛔ BŁĄD w `mapa_dzu_2026-10-04.md`: Dz.U. 2025 poz. 1085 opisana jako „KSH — zmiana (nowa ustawa)”; według ELI to ustawa z 25.07.2025 o zmianie PrRestr, PrUp i ustawy o KRZ — poprawione. Wiersze 2026/1206 (dodany DR-02) i 2026/176 uzupełnione o zmiany PrUp/PrRestr; nowy wiersz MONITORING.
+- Wersje: dr-02-prawo-cywilne-rodzinne-gospodarcze 3.64 → 3.65, prawo-polskie-v2 6.45 → 6.46, audyt-systemu-v4 6.208 → 6.209.
+- Synchronizacja z aplikacją Lex-machina-aplikacja 0.1.21: audyt-systemu-v4 6.208 (weryfikator sygnatur — zgł. #90; T22; T41); biblioteka wspólna 3.99.19 (walidator cytowań — zgł. #89).
+- `scripts/repack_development_archives.py` i `scripts/verify_development_archives.py` zsynchronizowane z aplikacją: wersja w tym repozytorium pakowała `.claude-plugin/` i `.mcp.json` do ZIP-ów (poprawka 6.187 nie była przeniesiona) — claude.ai odrzuca takie paczki (T34).
+- Testy PR `test_prup.py`, `test_insolvency.py` (37/37 PASS) wskazane w SKILL.md DR-02 (T43).
+
+### 5. OGRANICZENIA
+F-239 (z PR) pozostaje otwarta: źródło i routing nie są niezależnym audytem wykładni wszystkich wyjątków i odesłań. Treść modułów przejęta z PR bez przeglądu merytorycznego każdego artykułu; skontrolowane: akty, wersje, daty wejścia w życie, zgodność PDF z ELI.
+
+## AUDYT-2026-10-07e — weryfikator sygnatur: FOUND bez post-checku (zgł. #90); T22, T41 (6.208)
+
+**Zgłoszenie.** `weryfikator_sygnatur.py` zwracał FOUND, nie sprawdzając, czy znaleziona sprawa ma pytaną sygnaturę. Potwierdzone w kodzie: gałąź POWSZECHNE budowała trafienia jako `[{"sygnatura": pytana}] * liczba_wyników` — licznik portalu wystarczał do FOUND przy jednym wyniku, a post-check tożsamości działał tylko dla SN. Wyszukiwarka Portalu Orzeczeń jest rozmyta, a ta sama sygnatura występuje w wielu sądach.
+
+**Naprawa.** `ms_wyniki()` odczytuje z listy wyników sygnaturę, sąd i adres `/details/` (układ zmierzony na żywo 2026-10-07). Post-check `tozsame()` dla wszystkich baz. Brak zgodnej przy wynikach nieodczytanych (paginacja, zmiana układu) → OUT_OF_SCOPE z uzasadnieniem, nie NOT_FOUND.
+
+**Pomiar.** `--selftest` PASS (19/19). Na żywo: I ACa 100/19 → FOUND (Sąd Apelacyjny w Poznaniu); I ACa 100/18 → AMBIGUOUS (5); I ACa 999999/19 → NOT_FOUND. Gałąź SN: sn.pl HTTP 403 (blokada po stronie serwera od 2026-10-06, poza zakresem zmiany).
+
+**Przy okazji.** T22 — brak wpisu `scripts/test_konstytucja_tekst_czysty.py`; T41 — 201 plików po 6.207 (dwa osobne testy offline sn/tk wbrew konwencji `test_sady.mjs`), scalone. T47 wymaga `npm ci` w `mcp-servers/` (środowisko, nie wada).
+
+## AUDYT-2026-10-06n — etpcz: wyszukiwanie po frazie zwracało „brak trafienia” mimo trafień; karta Wyszukiwanie: fraza pierwsza (6.203)
+
+### 1. ŹRÓDŁO
+Zlecenie użytkownika: wstawić audyt-systemu-v4 6.202 (paczka użytkownika), sprawdzić działanie wszystkich konektorów w aplikacji i przyjazne przekazywanie danych w wyszukiwarkach; podstawową formą jest szukanie po frazie i ta opcja ma być pierwsza.
+
+### 2. USTALENIA
+- F-237 (BŁĄD): `etpcz_szukaj` po frazie — strona wyników etpcz.ms.gov.pl podaje linki `/detailsetpc/<zakodowana fraza>/<id>`, a `parsujWyniki` i `docIdZ` przyjmowały tylko segment `$N` (link po numerze skargi). Pomiar 2026-10-06: „prawo do sądu” — 741 trafień, 0 odczytanych, status OUT_OF_SCOPE.
+- Pomiar konektorów (test_protokol: 16/16 serwerów; test_poprawnosci: 17 PASS, 4 FAIL po stronie źródeł z sieci CI — WL i sn.pl: ochrona przed botami, CBOSA: ECONNRESET, SO Poznań: niepełny łańcuch TLS; test_sady: OK; G40 aplikacji: 15/15 źródeł, CEIDG bez klucza).
+- Aplikacja (lex-web, poza korpusem): 6 narzędzi bez polskiej nazwy (w tym `sn_szukaj`, więc wyszukiwanie SN po frazie nie było pierwsze), 13 pól SN bez etykiet, pole frazy za sygnaturą (SAOS, TSUE, ETPCz), tytuły „Wynik N” w ETPCz, kod `SN_WERYFIKACJA_WYMAGANA` jako komunikat, surowe wartości statusu („obowiazuje”, „nieznany”), ostrzeżenie konektora o dacie KIO niewyświetlane.
+
+### 3. ZMIANA
+- etpcz-example: rozpoznanie id dokumentu z dowolnym segmentem ścieżki (fraza albo `$N`); test_sady: przypadek strony wyników po frazie; dist/lex-mcp.mjs przebudowany (zbuduj_pakiet.py, esbuild przypięty).
+- F-238 (BŁĄD): T41 (`check_limit_plikow.py`) liczył pliki kanału pluginów (`.claude-plugin/`, `.mcp.json`), których paczka nie zawiera od 6.187 — wersja 6.202 (paczka 198 plików) dawała fałszywy FAIL „200 plików”. T41 liczy teraz to, co wchodzi do paczki; selftest z plikami pluginu.
+- Aplikacja: kolejność narzędzi fraza → sygnatura → odczyt → pobieranie → obsługa dostępu; pole frazy pierwsze (po wymaganym wskazaniu aktu w ISAP); źródła z wyszukiwaniem po frazie oznaczone i pierwsze w grupie; komplet polskich nazw narzędzi i pól (test na katalogu 16 konektorów).
+
+### 4. WERYFIKACJA
+etpcz na żywo po poprawce: „prawo do sądu” — 741 trafień, kandydaci z numerem skargi; numer 43447/19 — FOUND. Wyniki frazowe 10 źródeł przez parser karty Wyszukiwanie: tytuły, sąd, data, status po polsku.
 
 ## AUDYT-2026-10-06k — T11: Dz.U. 2026 poz. 982 dopisana do snapshotu indeksu Dz.U. (6.200)
 
@@ -70599,3 +70866,142 @@ Liczby plików bez zmian (prawo-polskie-v2 8, audyt 189). Podbicia: prawo-polski
 1. Etykieta z notatki nie jest dowodem numeru — ZASADA 8 zadziałała: rozbieżność nazwy i numeru wyszła dopiero po odczycie metryki ELI.
 2. Poprawka RAG wymaga dostępu do gałęzi roboczej aplikacji (poza publicznym repo skilli); po udostępnieniu — zamknąć F-230 testem na obu formatach odwołań.
 3. Wydanie budowane z repozytorium, nie z kopii zainstalowanej (T22 na kopii zainstalowanej = FAIL z założenia).
+
+## AUDYT-2026-10-12b — nowe t.j. z T15 oraz nowelizacje DU/2026/815 i DU/2026/184 w mapach, modułach i RAG (6.223)
+
+- T15 WARN: UPEA DU/2026/268 → **DU/2026/1311** (obwieszczenie 1.09.2026, ogł. 9.10.2026), ochrona przyrody DU/2026/13 → **DU/2026/1315** (obwieszczenie 4.09.2026, ogł. 9.10.2026). Tekst obu t.j. w ELI jeszcze niedostępny (textPDF/textHTML = false, 2026-10-12). Zmiany 516, 739 (UPEA) oraz 426, 737, 912 (ochrona przyrody) ogłoszone i obowiązujące przed obwieszczeniem — objęte t.j. Wyjątek: DU/2026/1003 art. 116 (UPEA art. 17 § 1a) — ogł. 27.07.2026, ale rozdz. 9 wchodzi po 3 miesiącach (art. 127 pkt 2) → 28.10.2026; oznaczone ⏳ po t.j.
+- DU/2026/815 (zarządzanie kryzysowe i 26 innych ustaw, w mocy 4.07.2026, art. 73): mapy dr-09, dr-11, dr-13, dr-14 i ROUTING-MAP — pełne listy zmian po t.j. z ELI (`/references`, 2026-10-12) przy Policji, SG, ŻW, SOP, obronie Ojczyzny, ochronie ludności, śpbp, ppoż., KSC, PKE, megaustawie, Prawie wodnym, odpadach, kontroli inwestycji; moduły trzech paczek (B, C1, C2) — metryki i dosłowne nowe brzmienia tam, gdzie moduł opisywał zmieniony przepis (art. 1, 3 pkt 1, 3 pkt 16 uzk; plany zarządzania kryzysowego; art. 14fa ust. 3 ppoż.; art. 11, 12, 47 śpbp; KSC art. 15, 26, 46; PKE art. 42 uchylony).
+- DU/2026/184 (rzeczy znalezione i art. 187 KC, w mocy 19.05.2026): mod-rzeczy-znalezione-zasiedzenie — ⛔ terminy art. 187 § 1 KC były nieaktualne (rok / 2 lata → 6 miesięcy / rok), broń zgłaszana „zarządcy” → Policji (art. 6), dokumenty z danymi osobowymi i klucze → powiat i zniszczenie; reguła intertemporalna art. 3.
+- Błędy znalezione przy okazji i poprawione: mod-POS „Prawo ochrony środowiska — Dz.U. 2026 poz. 670” (to t.j. ustawy o udostępnianiu informacji o środowisku; POŚ = 2025/647); dr-13 SKILL.md — stare t.j. Policji, SG, ŻW (2024/1589, 1552, 1654); stopki dr-03/dr-08 z UPEA 2023/2505; mod-ustawa-regulatorzy — megaustawa 2025/311 → 2026/562; KSC „brak dalszych nowelizacji”; dr-08 link WDU20241194 (dozór techniczny) przy zarządzaniu kryzysowym; mój błąd w trakcie: „12 zmian” po t.j. ustawy o odpadach — ELI: 11.
+- Bez zmian (celowe przykłady KC DU/1964/93, DU/2019/1145, 2025/1071): analizator-przepisow-v2 SKILL.md ścieżka historyczna, KONEKTORY-REKOMENDOWANE, PRAWO-HARDGATE, przyklad-adapter-normalizujacy, przyklady/przyklad_pisma (wzór błędnego pisma); mapa_dzu_2026-08-28 i 2026-10-04 — migawki datowane.
+- RAG aplikacji (`core-law-index`) buduje listę aktów z MAPA-AKTOW, ROUTING-MAP i sources.json — po synchronizacji pobiera t.j. 1311 i 1315 oraz zapisuje zmiany po t.j.
+- Wersje: audyt-systemu-v4 6.223, dr-01 3.19, dr-02 3.95, dr-03 3.63, dr-05 3.35, dr-08 3.21, dr-09 3.48, dr-11 3.28, dr-12 4.27, dr-13 3.18, dr-14 3.15, prawo-polskie-v2 6.60, shared 3.99.32.
+
+## AUDYT-2026-10-12c — korekta: t.j. UPEA 2026/1311 obejmuje zmianę z 2026/1003 (6.224)
+
+- ⛔ Błąd w AUDYT-2026-10-12b: wpisałem „⏳ po t.j.: 2026/1003 art. 116 (art. 17 § 1a, od 28.10.2026)” i założyłem, że t.j. 1311 tej zmiany nie obejmuje, bo w chwili wpisu tekstu t.j. nie było w ELI (textPDF = false) — wniosek z dat, nie z obwieszczenia. Obwieszczenie z 1.09.2026 (Dz.U. 2026 poz. 1311, text.pdf odczytany 2026-10-12) w pkt 1 ppkt 3 wymienia ustawę o systemach sztucznej inteligencji (poz. 1003) wśród zmian uwzględnionych; art. 17 § 1a podany w dwóch brzmieniach: odnośnik 13 — do wejścia w życie zmiany, odnośnik 14 — w brzmieniu z art. 116 ustawy 2026/1003, od 28.10.2026 (art. 127 tej ustawy przytoczony w pkt 2 obwieszczenia). Brak zmian po t.j.
+- Poprawione: ROUTING-MAP (2 wiersze), dr-05 MAPA-AKTOW i mod-UPEA (4 miejsca), dr-03 mod-grzywny-mandaty-szczegolowe (2), shared ISAP-METRYKI-AKTOW, terminy.md (art. 17 § 1a — oba brzmienia z cytatem: do 27.10.2026 „dla których organem wyższego stopnia jest minister”, od 28.10.2026 także „w stosunku do których brak organu wyższego stopnia”), mapa_dzu_2026-10-04 (1311, 1315).
+- Ochrona przyrody 2026/1315: obwieszczenie z 4.09.2026 potwierdza objęcie zmian 426, 737 i 912 — ustalenie z 12b było trafne.
+- Wersje: audyt-systemu-v4 6.224, dr-03 3.64, dr-05 3.36, prawo-polskie-v2 6.61, shared 3.99.33.
+
+## AUDYT-2026-10-12d — isap_tekst: odczyt PDF t.j. jak RAG aplikacji (6.225)
+- Pomiar wyjściowy (wspólny benchmark z legal-cite-pl, 14 aktów, 6247 art.): `isap_tekst` 5092 zgodnych, 445 z błędną treścią, 532 brakujących — przypisy w treści, nagłówki z indeksem górnym i zakresy nierozpoznane, artykuły drukowane dwukrotnie sklejone.
+- Zmiana: `wspolne/akt-pdf.mjs` (generowany: `npm run build:akt-pdf` w app/lex-runtime) + `tekstZPdf`/`artykulObowiazujacy` w serwerze. Różnice pdf.js 4.10 vs 6.x (elementy „Art”+„.”, „1 )”, „(uchylony) 9)”, „Art. 10. 8)”) usunięte we wspólnym kodzie; serwer zostaje na pdfjs-dist 4.10 (Node ≥ 18).
+- Wynik: 6023 zgodne, 8 błędów (2 to literówki wzorca HTML), 36 braków (te same odmawia legal-cite; 34 to KP 238–241³⁰).
+- Wersje: audyt-systemu-v4 6.225, mcpb 1.3.5.
+
+
+## AUDYT-2026-10-13a — konektory WL i KRS: osoby i adres dla pseudonimizacji (6.226)
+- Powód: aplikacja pseudonimizuje dane firmy (nazwa, adres, osoby reprezentujące) na podstawie NIP/KRS z pisma; `wl_sprawdz_nip` nie zwracał osób, `krs_lookup` adresu.
+- Zmiana: `osobyPodmiotu()` w wl (PESEL odrzucany w konektorze), `adresKRS()` w krs; testy jednostkowe bez sieci.
+- Ograniczenie: API KRS maskuje imiona i nazwiska członków organów; osoby daje tylko biała lista VAT.
+- Wersje: audyt-systemu-v4 6.226, mcpb 1.3.6.
+
+## AUDYT-2026-10-13b — eskalacja i redukcja między pismami prostymi a procesowymi w trybie mechanicznym (6.227)
+
+- Problem (aplikacja Lex Machina, wątek z wybranym skillem wykonawczym): skill nie może sam wczytać pipeline'u drugiego skilla. Komunikat M7 („Kontynuuję z użyciem pisma-procesowe-v3”) obiecywał przejście, którego wątek nie wykona; odpowiedź bez sekcji pisma była blokowana. Test B w pisma-procesowe-v3 nie miał stałego komunikatu, a propozycja bez raportu CP-1a też była blokowana.
+- Zmiana w skillach: M7-eskalacja — w aplikacji z wybranym skillem pytanie o przełączenie zamiast „Kontynuuję…”; KROK 0 Test B — komunikat REDUKCJA DO pisma-proste-v2 / Przyczyna / pytanie, bez pisma. Kryteria eskalacji i Testu B bez zmian.
+- Zmiana w aplikacji (osobny PR w repozytorium aplikacji): komunikaty rozpoznawane jako oferta przełączenia (nie blokada), przełączenie wątku po zgodzie użytkownika, kontrola liczby zarzutów także przy przypiętym pisma-proste-v2.
+- Wersje: pisma-procesowe-v3 5.42, pisma-proste-v2 2.30, audyt-systemu-v4 6.227.
+
+## AUDYT-2026-10-13c — wyniki wyszukiwania jako tropy według gradacji źródeł; NSA/WSA jako snapshot (6.228)
+
+- Zasada właściciela: nie lekceważyć wyników wyszukiwarki, LEX ani Legalis (sygnatury, oznaczenia zmian prawa, daty wejścia nowelizacji), ale każdy wynik weryfikować — zawsze obowiązuje gradacja źródeł.
+- Rozbieżności usunięte: PRAWO-HARDGATE ŹRÓDŁO-3 dawał ✅ [VER: web-fallback] z serwisu tekstów, sprzecznie z E-4 (RZĄD 2B: 🟨/⚠️) i z aplikacją; orzeczenia-sadowe-v2 „jedno trafienie w portalach 1–6 = zweryfikowane” obejmowało CBOSA wbrew regule snapshotu (NSA/WSA 🟨 bez awansu, brak trafienia = OUT_OF_SCOPE); HIERARCHIA-ZRODEL 2A pokazywała CBOSA ze znacznikiem ✅.
+- orzeczenia-sadowe-v2 F-3: tropy z LEX, Legalis i serwisów wtórnych (sygnatura i data, Dz.U. nowelizacji, data wejścia w życie) — weryfikacja w bazie urzędowej i ELI; trop niepotwierdzony = ⚠️. F-1: brak web_search nie wyłącza rejestrów urzędowych. Google → `web_search` z `site:`.
+- Aplikacja (osobny PR): web_search zwraca wyciągnięte tropy z narzędziem weryfikacji; strona logowania LEX/Legalis rozpoznawana przy odczycie.
+- Wersje: shared 3.99.34, orzeczenia-sadowe-v2 2.30, audyt-systemu-v4 6.228.
+
+## AUDYT-2026-10-13d — wyszukiwanie orzeczeń: treść z dokumentu, ciągłość dopytań, G8 dla uchwały SN (6.229)
+
+- Źródło: sesja użytkownika w aplikacji 0.1.27 (wyszukiwanie wyroku o halucynacjach AI pełnomocnika, potem orzeczeń SN o neosędziach).
+- ⛔ Treść dopisana do prawdziwej sygnatury: II SAB/Po 175/26 (WSA Poznań, bezczynność w udostępnieniu informacji publicznej) przedstawiony jako orzeczenie o AI; G8 nie rozpoznawał sygnatur NSA/WSA z częścią „/Po”, „/Wa”, więc odpowiedź przeszła bez kontroli. orzeczenia-sadowe-v2 2.31 Faza 1-Z; aplikacja: CASE_CONTENT_GROUNDING (pojęcia z pytania przypisane orzeczeniu muszą być w tekście pobranym w turze; runda korekty, potem ostrzeżenie). Dodatkowo CASE_SEMANTIC_CHECK: podpięty model w osobnym kontekście (pytanie, twierdzenie odpowiedzi, fragmenty dokumentu) ocenia temat i twierdzenie dla orzeczeń, interpretacji, innych tekstów z sygnaturą i przepisów zweryfikowanych w ELI; werdykt bez dosłownego cytatu z dokumentu jest odrzucany.
+- ⛔ Dopytanie „wyszukaj innego wyroku” uruchamiało analizę sądową (SD-VER bez plików), krótkie „ok, robisz to.” gubiło skill wyszukiwania. Aplikacja: wzorce wyszukania orzeczenia z kilkoma słowami między czasownikiem a „wyrokiem” oraz „inny wyrok”; krótkie dopytanie dziedziczy skill wykonawczy wcześniejszej prośby.
+- ⛔ Uchwała SN I KZP 3/24 zweryfikowana R1, a G8 MISSING_LEDGER_RECORD i zamknięta sesja: rekord pod brzmieniem modelu („uchwała SN, sygn. …”), odpowiedź „sygn. …”. Aplikacja: dopasowanie po sygnaturze znormalizowanej przy weryfikacji (tylko rekord pełnego tekstu).
+- Odpowiedzi-zapowiedzi („Szukam teraz…”, „Przeszukuję bazę pomocniczą SAOS…”) bez wyniku: aplikacja wykonuje dodatkową rundę z narzędziami. Skrócony disclaimer modelu zastępowany tekstem z shared/DISCLAIMER.md. Historia wątku niesie rejestr aplikacji każdej odpowiedzi.
+- Wersje: orzeczenia-sadowe-v2 2.31, audyt-systemu-v4 6.229.
+
+## AUDYT-2026-10-13e — kontrola trafienia: stanowisko organu, określenie sprawy, sąd z sygnatury (6.230)
+
+- Źródło: kalibracja kontroli zgodności dokumentu z tezą na 1000 syntetycznych przypadkach (orzeczenia SN/NSA/WSA/SA/SO/TK/KIO/TSUE, interpretacje KIS, decyzje UODO; 11 typów twierdzeń, 5 kodowań tekstu) oraz 30 rzeczywistych tez (portale urzędowe vs web search/fetch).
+- ⛔ Pułapka „twierdzenie strony jako stanowisko organu” (zarzut skargi, stanowisko wnioskodawcy, zdanie odrębne): orzeczenia-sadowe-v2 2.32 Faza 1-Z pkt 7. Aplikacja: role fragmentów w tekście dla kontrolera i reguła stanowiska organu.
+- Określenie sprawy przed tekstem: pkt 8 (odsiew kandydatów po przedmiocie). Aplikacja: przypięte [OKREŚLENIE SPRAWY]; osobne wywołanie triage nie opłaca się w kontroli następczej (oszczędność < koszt przy ok. 13% trafień nie na temat).
+- ⛔ Sąd przypisany sygnaturze niezgodny z sygnaturą (np. NSA jako SN): aplikacja CASE_COURT_ATTRIBUTION. Polityka korekty: tylko temat NO_MATCH lub twierdzenie nie w pełni wsparte.
+- Wynik: trafność decyzji o korekcie 0,993, pominięte korekty 0/590, fałszywe alarmy 7/410.
+- Wersje: orzeczenia-sadowe-v2 2.32, audyt-systemu-v4 6.230.
+
+## AUDYT-2026-10-14a — wypowiedzenie umowy jako pismo proste (6.231)
+
+- Źródło: seria 200 testów aplikacji (2026-10-14): „Napisz wypowiedzenie tej umowy najmu” z dostarczoną umową trafiało do analizator-umow-v1 i pipeline'u umowy (409), bo żaden schemat pism prostych ani wiersz routera [3]/[4] nie obejmował wypowiedzenia.
+- pisma-proste-v2 2.31: schemat SPN (`references/SPN-wypowiedzenie.md`) — warianty P (z zachowaniem terminu), W-L (wynajmujący lokalu mieszkalnego, art. 11 u.o.p.l.: forma pisemna i przyczyna pod rygorem nieważności), U (uprzedzenie o zaległości: art. 687 KC, art. 11 ust. 2 pkt 2 u.o.p.l.), N (art. 682 KC); termin liczony od doręczenia (art. 61 KC); forma (art. 77 § 2–3 KC).
+- RZĄD 1 (ELI, 2026-10-14): KC t.j. Dz.U. 2026 poz. 795 — art. 61, 77, 365¹, 673, 682, 687, 688, 704, 746, 750 (odczyt brzmienia); u.o.p.l. t.j. Dz.U. 2023 poz. 725 — art. 2, 11; `zmiany_po_tj` puste.
+- Rozszerzenie (2026-10-15, RZĄD 1): KC art. 644, 715, 716, 723, 730, 764¹–764⁴, 812, 830, 844, 869; pr. aut. art. 68 (t.j. Dz.U. 2025 poz. 24; po t.j. Dz.U. 2026 poz. 1296); Prawo energetyczne art. 4j (t.j. Dz.U. 2026 poz. 43; po t.j. Dz.U. 2026 poz. 516, 607, 900 — schemat nakazuje odczyt przed redakcją); Prawo komunikacji elektronicznej art. 304 (Dz.U. 2024 poz. 1221). Aplikacja: wypowiedzenie dostarczonej umowy bez nazwy rodzaju w wiadomości kierowane do wiersza wypowiedzenia z katalogu.
+- Warianty katalogu dwuwyrazowe („Wypowiedzenie najmu”, „Wypowiedz najem”…): wiersz z „Wypowiedzenie umowy najmu” przejmowałby „napisz umowę najmu” (aplikacja dopuszcza pominięcie rzeczownika odczasownikowego), a „wypowiedzenie umowy o świadczenie usług” — „wypowiedzenie umowy o pracę”. Umowa o pracę poza zakresem (dr-04).
+- Orzecznictwo nie powołane w schemacie (sn.pl z automatu: ochrona przed botami; SAOS tylko jako trop) — odesłanie do orzeczenia-sadowe-v2.
+- SPO / SPR (2026-10-15): reklamacja, rękojmia, niezgodność z umową i odstąpienie („zerwanie umowy”) trafiały do pisma-proste-v2 bez żadnego schematu (model bez struktury pisma), „chcę odstąpić od umowy” bez decyzji, „zerwanie umowy z firmą” do analizator-umow-v1. RZĄD 1: u.p.k. t.j. Dz.U. 2026 poz. 1244 — art. 7a, 7aa, 27, 28, 30, 32, 34, 38, 43a–43g, 43m; KC — art. 395, 491, 492, 494, 556, 556¹, 556², 556⁴, 558, 560, 561, 563, 568, 577, 635, 636, 644, 656. Wiersze SPO / SPO-R / SPO-N osobno: parser katalogu w aplikacji pomija jednowyrazowy wariant w wierszu z kilkoma wariantami. Aplikacja: prośba o napisanie samej umowy („napisz umowę … z prawem odstąpienia”) nie wybiera schematu pisma.
+- Wersje: pisma-proste-v2 2.31, audyt-systemu-v4 6.231.
+
+## AUDYT-2026-10-15a — anonimizacja danych sprawy użytkownika w treściach skilli (6.231)
+
+- Źródło: wyszukiwanie na prośbę użytkownika. Przykłady i wpisy historyczne zawierały dane jednej rzeczywistej sprawy: nazwy dwóch spółek, KRS, NIP, REGON, sygnatury dwóch postępowań, imię i nazwisko powoda, adres e-mail i domenę, nazwiska i telefon świadka, imiona z korespondencji.
+- Zamiana na znaczniki: [SPÓŁKA-A], [SPÓŁKA-B], [KRS-A], [KRS-B], [NIP-A], [NIP-B], [REGON-B], [SYGN-SPRAWY], [SYGN-SPRAWY-2], [E-MAIL-POWODA], [DOMENA-POZWANEJ], [ŚWIADEK-K], [ŚWIADEK-P], [TELEFON], [OSOBA-…]; nazwisko w przykładach wariantów pisowni — nazwiska fikcyjne.
+- Zakres: wersja rozwojowa i stabilne (07.10.2026, 26.09.2026) w obu repozytoriach, paczki ZIP (z zachowaniem listy plików), paczki dostawcze z 04.10.2026 (pliki wewnątrz zagnieżdżonych archiwów, CHECKSUMS i SHA256SUMS). `test_router_contract.py`: wzorzec „bez narracji incydentów” na znacznikach. Słowniki prywatności aplikacji (nazwiska PESEL, TERYT) bez zmian — dane referencyjne, nie dane sprawy.
+- Historia commitów na GitHubie zachowuje poprzednie brzmienie; jej przepisanie wymaga osobnej decyzji właściciela.
+
+## AUDYT-2026-10-15b — związek przyczynowy krokowo w skillach (6.232)
+
+- Źródło: przegląd na prośbę użytkownika (2026-10-15): metodę `shared/MOD-GRAF-PRZYCZYNOWY.md` wywoływały tylko analizator-dowodow-v3 (MP13 §13.2a, warunkowo) i chronologia-sprawy-v1 (TRYB C wyłącznie na pytanie użytkownika). Skille, w których związek przyczynowy jest najczęściej przesłanką — analiza-sadowa-v6 (kwalifikacja prawna) i pisma-procesowe-v3 (teza pisma) — nie wywoływały jej wcale; oś czasu mogła zastąpić badanie połączeń samą kolejnością dat.
+- analiza-sadowa-v6 6.17: Przejście II krok 8, linia ZWIĄZEK PRZYCZYNOWY w macierzy fakt-norma, pytanie w PUNKCIE STOP.
+- pisma-procesowe-v3 5.43: W1.2c KROK PRZ przed W1.3 (NIEWYKAZANY → W1.5 ⬛ BRAK) i zakaz przesłanki z samej kolejności dat.
+- chronologia-sprawy-v1 1.18: KROK A5a (obowiązkowy przy ≥2 wątkach ze wspólnymi węzłami, szkodzie/skutku/odpowiedzialności albo pytaniu o przyczynę) i sekcja raportu ZALEŻNOŚCI PRZYCZYNOWE.
+- shared 3.99.35: MOD-GRAF-PRZYCZYNOWY 1.2.0 — lista wywołań; treść metody bez zmian.
+- Aplikacja Lex Machina (osobno): krok ZWIAZEK-PRZYCZYNOWY i OS-CZASU-SPRAWY w rejestrze ścieżki obowiązkowej (warstwa SKILL), runda poprawki przy braku; moduł wczytywany z góry przy pytaniu o związek przyczynowy.
+- Wersje: analiza-sadowa-v6 6.17, pisma-procesowe-v3 5.43, chronologia-sprawy-v1 1.18, shared 3.99.35, audyt-systemu-v4 6.232.
+
+## AUDYT-2026-10-15c — mapy aktów: nowe t.j. 2026 i DU/2026/507 (6.233)
+
+- Źródło: ELI (`api.sejm.gov.pl/eli`, odczyt 2026-10-15, RZĄD 1; obwieszczenia text.pdf i tekst DU/2026/507 odczytane).
+- Transport kolejowy: t.j. Dz.U. 2026 poz. 1324 (obwieszczenie 1.09.2026, ogł. 13.10.2026) zastępuje 2025/1234; obejmuje 2026/41, 815, 912; brak zmian po t.j.
+- Prawo wodne: t.j. Dz.U. 2026 poz. 1335 (obwieszczenie 17.09.2026, ogł. 14.10.2026) zastępuje 2025/960; obejmuje 2025/1535, 2026/445, 605, 815, 1033, 1156 (1156 w tekście jako brzmienie od 1.01.2027); brak zmian po t.j.
+- Ustawa o odpadach: t.j. Dz.U. 2026 poz. 1328 (obwieszczenie 1.09.2026, ogł. 14.10.2026) zastępuje 2023/1587; obejmuje 12 ustaw zmieniających, m.in. 2025/1812, 2026/174, 815, 875 (875 od 1.01.2027); brak zmian po t.j.
+- ⛔ KOREKTA: DU/2026/507 art. 6 (VAT art. 96 ust. 3e–3f) wchodzi w życie 1.11.2028 (art. 31 pkt 4), nie 14.10.2026 — dr-06 (MAPA-AKTOW, 5 modułów VAT, BAZA-AKTOW-OKOLOPODATKOWYCH), ROUTING-MAP, mapa_dzu (wiersz 2026/1263 i MONITORING).
+- DU/2026/507 — tytuł i zakres w mapa_dzu (dwa wiersze: „Prawo przedsiębiorców — zmiana” i „Ustawa SUS — zmiana … zakres do doprecyzowania” zastąpione tytułem urzędowym i zakresem art. 1–11); MONITORING: etapy 1.11.2026, 18.12.2026, 1.11.2028.
+- Nowy wiersz ustawy o CEIDG (t.j. 2026/30; zm. 2026/734, 507) w dr-02 MAPA-AKTOW, ROUTING-MAP i mapa_dzu (TJ, T11); KC ⏳ art. 860 § 3–4 od 1.11.2028 (już w t.j. 2026/795); SUS ⏳ 507 art. 5 od 1.11.2028; rynek pracy 507 art. 11 od 14.10.2026; mod-KSH-spolki-handlowe — spółka cywilna od 1.11.2028 (art. 26 ustawy 507 odczytany).
+- Parser mapy RAG aplikacji (`extractCoreActs`): DU/2026/1324, 1335, 1328, 30 jako t.j. (consolidated); 2025/1234, 2025/960, 2023/1587 nie są już pozycjami głównymi.
+- Wersje: dr-02 3.96, dr-04 3.50, dr-06 3.99.1, dr-09 3.49, prawo-polskie-v2 6.62, shared 3.99.36, audyt-systemu-v4 6.233.
+
+
+## AUDYT-2026-10-27a — przegląd otwartych zgłoszeń: #132 (ochrona przyrody), #86 (skany Dz.U.) (6.244)
+
+- Źródło: przegląd wszystkich otwartych zgłoszeń repozytorium na prośbę użytkownika (2026-10-27).
+- #132: zarzuty sprawdzone w RZĘDZIE 1 — t.j. Dz. U. z 2026 r. poz. 1315 (ELI DU/2026/1315, `isap_tekst`, 0 zmian po t.j.): art. 16, 17, 20 ust. 4 i 4a, 22 ust. 4, 23, 23a, 24; rozporządzenie roślin DU/2014/1409 obowiązuje. Wszystkie potwierdzone. dr-09 3.56: mod-formy-ochrony-przyrody-obszary-chronione 1.1 (szczegóły w CHANGELOG dr-09). Pozostałe moduły zaproponowane w zgłoszeniu (OOŚ, Prawo geologiczne i górnicze, MPZP/WZ) — do osobnego przeglądu.
+- #86: zob. CHANGELOG 6.244. Pomiar na PDF z ELI (2026-10-27): DU/1998/875 — 3/3 strony bez tekstu → OUT_OF_SCOPE; DU/1994/73 — strona 7; DU/1997/483 text.pdf — 12/12 numerów poprawione (Konstytucja i tak czytana z wersji „U”, 6.204).
+- Zgłoszenia już wykonane wcześniej, bez zmian w kodzie: #83 (6.170, 6.204), #109 i #110 (6.220, 6.222), #88 (konektory lex-* zamiast `npx`, README: marketplace z `#<TAG>`), #37 (konektory lex-saos, lex-cbosa, lex-sn), #77 (aplikacja: zasoby natywnego agenta llama.cpp opcjonalne, `buildOptionalLocalLaunchSpec`, testy startu).
+- Bez zmian w kodzie: #82 (konwencja opisów commitów — proces), #10 i #11 (propozycje zewnętrznego pomiaru; wymagają zbioru zgłaszającego).
+- Wersje: dr-09 3.56, audyt-systemu-v4 6.244.
+
+## AUDYT-2026-10-27b — analogie zgłoszeń legal-cite-pl w isap_tekst i skillach (6.245)
+
+- Źródło: prośba użytkownika — przegląd ostatnich zgłoszeń apiotrowski-afk/legal-cite-pl (#13, #12, #11, #7, komentarze w #6) i sprawdzenie analogii na żywym ELI (2026-10-27).
+- Występowały: #12 (jednostka jeszcze nieobowiązująca → pusta treść z FOUND: KPK art. 100a/100b/131a), #13 pkt 2 (dwa brzmienia zdań, KPK art. 505 — ostrzeżenie było, ale `deterministic`; KPK 180, 333, 517d, 589s bez ostrzeżenia), „Art. 1. 1.” z commitu UNNC (KPC art. 131[1a] nierozstrzygnięty mimo daty z odnośnika), #6 etykieta „I)” → u nas punkt „12 )” wycinany jako znacznik odnośnika (O.p. art. 3, 73, 119zw; KPC 485; KPK 237), #11 indeks z literą (`131¹ᵃ` w zapisie górnym nie był normalizowany).
+- Nie występowały: #7 (art. 14 u.ś.u.d.e. bez treści art. 15 — odczyt z PDF), #13 pkt 1 (litera na nowej stronie — brak `na_dzien` do tej pory; KC, KK, KW, u.o.p. bez różnic w pomiarze).
+- Kod: aplikacja `core-law-footnotes.ts` (560c510, testy vitest), `wspolne/akt-pdf.mjs` wygenerowany, `isap-eli-mcp-server.js`; skille: shared 3.99.48 (MCP-INTEGRACJA, weryfikator-isap), analizator-przepisow-v2 2.13 (Moduł 1, 1H).
+- Wersje: audyt-systemu-v4 6.245, shared 3.99.48, analizator-przepisow-v2 2.13.
+
+
+## AUDYT-2026-11-11 — nowe t.j. z ELI: PSP, UFP, polityka rozwoju, POŚ, Prawo geodezyjne, SUS (6.257–6.258)
+
+- Źródło: ELI (`api.sejm.gov.pl/eli`, odczyt 2026-11-11, RZĄD 1): obwieszczenia text.pdf (pkt 1 — ujęte zmiany, pkt 2 — poza t.j.), porównanie t.j. artykuł po artykule, odczyt przepisów zmieniających w ustawach nowelizujących; wykrycie przez T15 (`audit_tj_inventory.py --mode maps`: 14 × NEWER_TJ → 0).
+
+| Było | Jest | Skill — akt |
+|---|---|---|
+| `2025/1312` | **2026/1473** | `dr-13`, prawo-polskie-v2 — ustawa o PSP |
+| `2025/1483` | **2026/1447** | `dr-06`, prawo-polskie-v2 — UFP |
+| `2025/198` | **2026/1366** | `dr-07`, prawo-polskie-v2 — polityka rozwoju |
+| `2025/647` | **2026/1453** | `dr-09`, prawo-polskie-v2 — POŚ |
+| `2024/1151` | **2026/1389** | `dr-09`, prawo-polskie-v2 — Prawo geodezyjne |
+| `2026/199` | **2026/1474** | `dr-04`, prawo-polskie-v2 — SUS |
+
+- Treść: PSP rozdz. 8 zakwaterowanie (2025/1366), art. 106 ust. 1a–1f, 97g; UFP art. 243 ust. 3 pkt 1a; SUS decyzja PIP o stosunku pracy (2026/473: art. 18 ust. 1b, 24 ust. 5h, 36 ust. 4e, 38b) i zmiany ⏳ (2025/1413, 2026/734, 26, 507); POŚ z powoływanych artykułów zmieniony tylko art. 14 ust. 2.
+- ⛔ KOREKTA mapy Dz.U.: 2025/198 to t.j. ustawy o zasadach prowadzenia polityki rozwoju, nie ustawy o funduszach UE.
+- Wersje: dr-04 3.57, dr-06 3.99.13, dr-07 3.20, dr-09 3.60, dr-13 3.22, prawo-polskie-v2 6.83–6.84, audyt-systemu-v4 6.257–6.258.

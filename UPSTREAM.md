@@ -2,6 +2,7 @@
 
 # Upstream i synchronizacja
 
+
 ## Źródło pierwotne
 
 - Projekt: **Lex Machina**
@@ -9,10 +10,10 @@
 - Repozytorium: <https://github.com/michaleiatrak-star/Lex-Machina>
 - Bazowa gałąź: `main`
 - Ostatni zsynchronizowany commit:
-  `01fbd85b2ec810b39de22483838878b19c2433f7`
-- Drzewo źródłowe: `Wersja stabilna rozpakowana 07.10.2026`
-- Git tree źródła: `8d22905837eeec701c1ece4897e090b5df1241b1`
-- Data synchronizacji pełnego drzewa: 2026-10-26
+  `a4bc587942c03001ee47ed660a79cb8db5397bf8`
+- Drzewo źródłowe: `Wersja rozwojowa rozpakowana`
+- Git tree źródła: `acaec7210d00c4bfd8da392c3feb8d4561c9d665`
+- Data synchronizacji pełnego drzewa: 2026-11-29
 - Data utworzenia portu: 2026-08-23
 
 ## Konfiguracja Git
@@ -43,7 +44,7 @@ Michała Wiatraka. Port nie powinien wykonywać automatycznego push do upstream.
 Od 0.8.0 kroki 3-6 realizuje odtwarzalny `scripts/build_port.py`, a listę
 adaptacji zapisuje manifest. `scripts/check_upstream.py` sprawdza bieżący
 katalog źródłowy u autora. Brak nowego tagu portu nie dowodzi aktualności źródła.
-Kanał stabilny jest domyślny; rozwojowy wymaga jawnego wyboru.
+Wydanie 0.9.0 używa kanału rozwojowego, wybranego przez użytkownika.
 
 ## Konwencja commitów
 

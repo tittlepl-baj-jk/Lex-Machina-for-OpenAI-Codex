@@ -49,15 +49,15 @@ Wyniki testów oraz ich ograniczenia: [VALIDATION.md](VALIDATION.md).
 
 ## Źródło i wydanie
 
-- wydanie integracji: `v0.8.0-codex`;
-- kanał domyślny: oficjalny stabilny `Wersja stabilna rozpakowana 07.10.2026`;
-- przypięty commit autora: `01fbd85b2ec810b39de22483838878b19c2433f7`;
-- router stabilny: `3.67`; oryginalny frontmatter pozostaje zachowany;
+- wydanie integracji: `v0.9.0-codex`;
+- kanał: oficjalny rozwojowy `Wersja rozwojowa rozpakowana`;
+- przypięty commit autora: `a4bc587942c03001ee47ed660a79cb8db5397bf8`;
+- router: `3.81`; oryginalny frontmatter pozostaje zachowany;
 - 32 aktywne skille; dokładne wersje i hashe w `manifest.json`.
 
 Zmiana commitu `main` u autora nie musi oznaczać zmiany stabilnego pakietu.
 Kontrola porównuje Git tree wybranego katalogu źródłowego, a nie tylko tagi portu.
-Kanał rozwojowy można wybrać jawnie; nie jest mieszany ze stabilnym.
+Kanał rozwojowy został wybrany przez użytkownika; nie jest mieszany ze stabilnym.
 
 ## Instalacja
 
@@ -75,7 +75,7 @@ opisanych dodatków tej edycji.
 ## Sprawdzanie aktualności u autora
 
 ```text
-python scripts/check_upstream.py --manifest manifest.json --channel stable
+python scripts/check_upstream.py --manifest manifest.json --channel development
 ```
 
 `source_update_available` dotyczy wybranego pakietu autora. Polecenie pobiera
@@ -88,7 +88,7 @@ Potrzebne: Git, Python i PyYAML (`requirements-build.txt`).
 Checkout autora musi być czysty i przypięty do sprawdzonego commitu.
 
 ```text
-python scripts/build_port.py --checkout PATH_TO_OFFICIAL_CHECKOUT --output NEW_CANDIDATE --channel stable --date 2026-10-26
+python scripts/build_port.py --checkout PATH_TO_OFFICIAL_CHECKOUT --output NEW_CANDIDATE --channel development --date 2026-11-29
 python NEW_CANDIDATE/scripts/validate_port.py
 ```
 

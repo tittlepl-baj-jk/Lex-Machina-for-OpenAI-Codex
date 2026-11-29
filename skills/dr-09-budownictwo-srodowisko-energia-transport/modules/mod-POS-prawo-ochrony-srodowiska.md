@@ -1,5 +1,19 @@
 # Moduł [Y] — Prawo Ochrony Środowiska
 
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
+**Akt:** POS (Prawo ochrony środowiska) — t.j. Dz.U. 2026 poz. 1453.
+**Akt:** UOOS (ustawa o udostępnianiu informacji o środowisku, udziale społeczeństwa i ocenach oddziaływania na środowisko) — t.j. Dz.U. 2026 poz. 670 (zm. po t.j.: 2026/1097 od 2026-09-02 — art. 1, 2, 15, 17a, 17b, 20, 39b, 72; 2026/1157 od 2026-09-16 — art. 21; 2026/875 [OD 2027-01-01: 2026/875] — art. 21, 59a, 63, 72, 72a, 72b, 72c, 74).
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
+**Akt:** UOdp (ustawa o odpadach) — t.j. Dz.U. 2026 poz. 1328.
+**Akt:** PrWod (Prawo wodne) — t.j. Dz.U. 2026 poz. 1335 (zm. po t.j.: 2026/1358 od 2026-11-03 — art. 16, 44, 45, 46, 46a, 47, 240, 344, 345, 346, 347).
+**Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
+**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18).
+**Akt:** UZSS (ustawa o zapobieganiu szkodom w środowisku i ich naprawie) — t.j. Dz.U. 2020 poz. 2187.
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 **Zakres:** Decyzje środowiskowe (DŚU — decyzja o środowiskowych uwarunkowaniach);
 ocena oddziaływania na środowisko (OOŚ); pozwolenia zintegrowane (IPPC);
 odpowiedzialność za szkody środowiskowe; ochrona przyrody (obszary Natura 2000,
@@ -23,7 +37,7 @@ odpowiedzialność karna za przestępstwa przeciwko środowisku (KK art. 181–1
    - Sprawca zobowiązany do działań zapobiegawczych / naprawczych
    - Organ: RDOŚ (lub starosta dla wód) nakazuje działania lub prowadzi je na koszt sprawcy
    - Odpowiedzialność niezależna od winy (zasada „zanieczyszczający płaci")
-4. **ODPOWIEDZIALNOŚĆ KARNA (KK art. 181–188a) — Dz.U. 2025 poz. 383 t.j.:**
+4. **ODPOWIEDZIALNOŚĆ KARNA (KK art. 181–188a) — Dz.U. 2026 poz. 1342 t.j.:**
    - **Art. 181 §1 KK**: powodowanie zniszczeń w świecie roślinnym/zwierzęcym w znacznych rozmiarach → **6 miesięcy – 8 lat**
    - **Art. 182 §1 KK**: zanieczyszczenie wody/powietrza/ziemi w znacznych rozmiarach → **6 miesięcy – 8 lat**
    - **Art. 182 §3 KK**: jw. w związku z eksploatacją instalacji wymagającej pozwolenia → **1–10 lat**
@@ -46,12 +60,12 @@ odpowiedzialność karna za przestępstwa przeciwko środowisku (KK art. 181–1
 
 | Akt | Sygnatura t.j. / Uwagi |
 |---|---|
-| **Ustawa o udostępnianiu informacji o środowisku (UOOŚiS)** | **Dz.U. 2026 poz. 670 t.j.** ✅ [VER] RZĄD 1 2026-09-10g — obwieszczenie z 15.05.2026 (wcześniejszy zapis podawał datę 14.06.2024 — błędna), najnowszy. ⛔ KROK 2C: **1** nowelizacja po nim — Dz.U. 2026 poz. 1097 — OOŚ, DŚU, udział społeczeństwa |
-| **Prawo ochrony środowiska (POŚ)** | **Dz.U. 2025 poz. 647 t.j.** ✅ [VER] RZĄD 1 2026-09-10g — najnowszy. ⛔ KROK 2C: **9** nowelizacji po tekście jednolitym — Dz.U. 2025 poz. 1080, 1812, 1863; 2026 poz. 426, 605, 607, 635, 912, 982 (wcześniejszy zapis wymieniał tylko 2025/1812) — pozwolenia, emisje, IPPC |
-| **Ustawa o odpadach** | **Dz.U. 2023 poz. 1587 t.j.** ✅ [VER] RZĄD 1 2026-09-10g — najnowszy tekst jednolity. ⛔ KROK 2C: **10** nowelizacji po nim — Dz.U. 2023 poz. 1597, 1688, 1852, 2029; 2024 poz. 1834, 1911, 1914; 2025 poz. 1812; 2026 poz. 174, 815 (wcześniejszy zapis wymieniał dwie). Tekst jednolity z 2023 r. jest tu szczególnie zwodniczy |
-| **Ustawa o ochronie przyrody** | **Dz.U. 2026 poz. 13 t.j.** ✅ [VER] RZĄD 1 2026-09-10g — najnowszy (poprzedni: Dz.U. 2024 poz. 1478). ⛔ KROK 2C: **3** nowelizacje po nim — Dz.U. 2026 poz. 426, 737, 912 — parki, rezerwaty, Natura 2000, gatunki chronione |
+| **Ustawa o udostępnianiu informacji o środowisku (UOOŚiS)** | **Dz.U. 2026 poz. 670 t.j.** ✅ [VER] RZĄD 1 2026-09-10g — obwieszczenie z 15.05.2026 (wcześniejszy zapis podawał datę 14.06.2024 — błędna), najnowszy. ⛔ KROK 2C (✅ [VER] RZĄD 1 2026-10-09 (ELI, daty z przepisów o wejściu w życie)): **2** nowelizacje po nim w mocy — Dz.U. 2026 poz. 1097 art. 3 (od 2.09.2026), 1157 art. 5 (od 16.09.2026); ⏳ 2026 poz. 875 art. 10 (od 1.01.2027) — OOŚ, DŚU, udział społeczeństwa |
+| **Prawo ochrony środowiska (POŚ)** | **Dz.U. 2026 poz. 1453 t.j.** ✅ [VER] RZĄD 1 ELI 2026-11-11 (obwieszczenie 22.10.2026, stan na 14.10.2026; ELI 2026-11-11; obejmuje Dz.U. 2025 poz. 1080 (art. 135), 1812 (art. 193 ust. 1c, 211a), 1863 (art. 400b, 401d); 2026 poz. 176 (art. 421d, ⏳ od 18.02.2027), 426 (art. 400q), 605 (art. 195, 400a, 400b), 607 (art. 400k, 401, 401c), 635 (art. 421l), 912 (art. 14 ust. 2 — plany adaptacji związku metropolitalnego, art. 17, 18, 18ca–18cb, 80d, 91, 92, 96), 982 (art. 400b), 1157 (art. 274, 285b, 286); poprzedni t.j. 2025.647). Przepisy powoływane w tym module (art. 3, 5, 6, 10–12, 14, 25, 29, 33, 44, 66, 71, 180–182, 298, 378, 415) — zmieniony tylko art. 14 ust. 2 — pozwolenia, emisje, IPPC |
+| **Ustawa o odpadach** | **Dz.U. 2026 poz. 1328 t.j.** (obwieszczenie 1.09.2026, ogł. 14.10.2026, stan prawny 24.08.2026) ✅ [VER] RZĄD 1 2026-10-15 (ELI) — najnowszy tekst jednolity; brak zmian po t.j. Obejmuje 12 ustaw zmieniających, m.in. Dz.U. 2023 poz. 1597, 1688, 1852, 2029; 2024 poz. 1834, 1911, 1914; 2025 poz. 1812; 2026 poz. 174, 815 (od 4.07.2026 — art. 14: nowe brzmienie art. 25 ust. 6i pkt 2, odesłanie do wykazu z art. 6r ust. 1 ustawy o zarządzaniu kryzysowym), 875 (w tekście jako brzmienie od 1.01.2027 — przed tą datą stosuj brzmienie dotychczasowe). Poprzedni t.j. 2023/1587 nie jest już aktualny |
+| **Ustawa o ochronie przyrody** | **Dz.U. 2026 poz. 1315 t.j.** (ELI 2026-10-12) — najnowszy, ogł. 9.10.2026 (poprzednie: 2026 poz. 13, 2024 poz. 1478); obejmuje nowelizacje 2026 poz. 426, 737, 912; brak zmian po t.j. — parki, rezerwaty, Natura 2000, gatunki chronione |
 | **Ustawa o zapobieganiu szkodom w środowisku i ich naprawie** | **t.j. Dz.U. 2020 poz. 2187** ✅ [VER] RZĄD 1 2026-09-10g — najnowszy, **ZERO** nowelizacji po tekście jednolitym (potwierdzone `/references`); poprzednio VER 2026-08-24 (ISAP WDU20200002187 — obwieszczenie Marszałka Sejmu z 18.11.2020, zastępuje t.j. Dz.U. 2019 poz. 1862) + RZĄD 2B (prawo.pl, infor.pl) + źródło rządowe (pgi.gov.pl). ⚠️ KOREKTA 2026-08-24 (F-125): wcześniej stało „Dz.U.2007.75.493 — **brak nowszego t.j.**” — twierdzenie NIEPRAWDZIWE, sprzeczne z własną mapą centralną, która od dawna oznaczała rocznik 2007 jako `PREV`. Zapis w notacji LEX ukrywał to przed testami T3/T11 (ślepota naprawiona przy F-125). ⚠️ NIEUSTALONE, czy po 2020 r. ogłoszono kolejny t.j. — zweryfikuj w ISAP przed powołaniem |
-| **Kodeks karny art. 181–188a** | **Dz.U. 2025 poz. 383 t.j.** ✅ [VER] RZĄD 1 2026-09-10g — najnowszy. ⛔ KROK 2C: **4** nowelizacje po nim — Dz.U. 2025 poz. 1818, 1872; 2026 poz. 902, 988 |
+| **Kodeks karny art. 181–188a** | **Dz.U. 2026 poz. 1342 t.j.** (najnowszy; tekst w ELI od 2026-10-20) — poprzedni Dz.U. 2025 poz. 383 t.j. ✅ [VER] RZĄD 1 2026-09-10g. KROK 2C: **0** nowelizacji po t.j. 2026/1342 (ELI); t.j. obejmuje 2025 poz. 1818, 1872; 2026 poz. 902, 988; art. 181–188a w 1342 bez zmian wobec 2025/383 ✅ [VER] RZĄD 1 2026-10-20 (text.pdf obu t.j.) |
 | **KPA** | **Dz.U. 2025 poz. 1691 t.j.** ✅ [VER] RZĄD 1 2026-09-10g — najnowszy, zero nowelizacji po tekście jednolitym. Postępowanie przed organami ochrony środowiska |
 | **Rozporządzenie OOŚ** | Rozporządzenie Rady Ministrów w sprawie przedsięwzięć — weryfikuj aktualny t.j. w isap |
 
@@ -74,7 +88,7 @@ Odwołanie → GDOŚ (Generalny Dyrektor Ochrony Środowiska)
     ↓ skarga do WSA
 
 POZWOLENIA ZINTEGROWANE (IPPC / IED):
-I instancja — **zależy od rodzaju instalacji** (art. 378 POŚ Dz.U. 2025 poz. 647):
+I instancja — **zależy od rodzaju instalacji** (art. 378 POŚ Dz.U. 2026 poz. 1453 t.j.):
   → **Marszałek Województwa** — instalacje IPPC mogące zawsze znacząco oddziaływać na środowisko, duże fermy, instalacje komunalne
   → **Starosta / Prezydent miasta na prawach powiatu** — pozostałe instalacje IPPC
   → RDOŚ — instalacje na terenach zamkniętych (wojskowych)
@@ -140,7 +154,7 @@ Inwestycja na obszarze Natura 2000
 
 *⚠️ Moduł strategiczny — wszystkie przepisy i orzecznictwo wymagają weryfikacji
 online w ISAP / orzeczenia.nsa.gov.pl / sn.pl przed powołaniem.*
-*Weryfikacja: 22.05.2026 | UOOŚiS: Dz.U. 2024 poz. 1112 t.j. | POŚ: Dz.U. 2025 poz. 647 t.j. | Ochrona przyrody: Dz.U. 2026 poz. 13 t.j. z 08.01.2026 ✅ VER: 2026-06-05 (poprzedni: Dz.U. 2024 poz. 1478) | KK: Dz.U. 2025 poz. 383 t.j.*
+*Weryfikacja: 22.05.2026 | UOOŚiS: Dz.U. 2024 poz. 1112 t.j. | POŚ: Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11) | Ochrona przyrody: Dz.U. 2026 poz. 1315 t.j. (ELI 2026-10-12) (poprzednie: 2026 poz. 13, 2024 poz. 1478) | KK: Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342)*
 *Zakaz cytowania przepisów i kar z pamięci — każdy artykuł weryfikuj w ELI (RZĄD 1)*
 
 ---
@@ -156,4 +170,4 @@ view dr-09-budownictwo-srodowisko-energia-transport/modules/mod-ustawa-lesna-low
 view dr-09-budownictwo-srodowisko-energia-transport/modules/mod-PrWodne-gospodarka-sciekowa.md
 ```
 
-Metryki kontrolne: Prawo ochrony środowiska — Dz.U. 2026 poz. 670 z koniecznością sprawdzenia zmian po t.j.; ustawa o ochronie przyrody — Dz.U. 2026 poz. 13; Prawo wodne — Dz.U. 2025 poz. 960.
+Metryki kontrolne: Prawo ochrony środowiska — Dz.U. 2026 poz. 1453 t.j. (ELI 2026-11-11; obejmuje nowelizacje dotąd wymieniane jako zmiany po t.j.: 2025 poz. 1080, 1812, 1863; 2026 poz. 176, 426, 605, 607, 635, 912, 982, 1157) (⛔ KOREKTA 2026-10-12: było „2026 poz. 670” — to t.j. ustawy o udostępnianiu informacji o środowisku); ustawa o ochronie przyrody — Dz.U. 2026 poz. 1315 t.j. (brak zmian po t.j., ELI 2026-10-12); Prawo wodne — Dz.U. 2026 poz. 1335 t.j. (obejmuje 2025/1535, 2026/445, 605, 815, 1033 i 1156 — brzmienie od 1.01.2027; brak zmian po t.j., ELI 2026-10-15).

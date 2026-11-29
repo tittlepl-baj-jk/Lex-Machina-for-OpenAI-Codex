@@ -1,10 +1,11 @@
 # mod-KPC-egzekucja-windykacja
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** KPC — Dz.U. 2026 poz. 468 t.j. | KSCU — Dz.U. 2025 poz. 1228 t.j. | Ustawa o kosztach komorniczych (u.k.k.) — Dz.U. 2024 poz. 377 t.j. | Ustawa o komornikach sądowych — Dz.U. 2026 poz. 881 t.j. | ✅ ELI 2026-08-25
+**Źródło weryfikacji:** KPC — t.j. Dz.U. 2026 poz. 468 | KSCU — t.j. Dz.U. 2025 poz. 1228 (zm. 2026/473 — art. 35 ust. 2, 36a, 96 ust. 1 pkt 8, w brzmieniu od 2026-07-08; 2026/1003 — art. 3 ust. 2 pkt 9, 32, od 2026-10-28; 2026/346 [OD 2028-09-30: 2026/346] — art. 52 ust. 2, 53 ust. 3: opłaty od wniosków przy wzorcach S24) | Ustawa o kosztach komorniczych (KosztKom, u.k.k.) — Dz.U. 2024 poz. 377 t.j. | Ustawa o komornikach sądowych (KomSad) — Dz.U. 2026 poz. 881 t.j. | ✅ ELI 2026-08-25
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 **⚠️ Nowelizacja KPC:** Dz.U. 2025 poz. 1172 — wejście w życie 01.03.2026; weryfikuj aktualne przepisy.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: terminy zarzutów i sprzeciwu — art. 480² § 2; EPU — art. 505²⁹ᵃ, 505³⁶; art. 805; opłaty komornicze — u.k.k. t.j. 2024/377 art. 27, 48). **Zmiany KPC po t.j. 2026/468 (ELI 2026-11-13, wszystkie w mocy):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). Brzmienie po zmianie: tekst nowelizacji w ELI.
 
 ---
 
@@ -38,9 +39,12 @@ Windykacja polubowna, postępowanie sądowe o zapłatę (nakazowe, upominawcze, 
   skorygowano po głębszym sprawdzeniu chronologii (potwierdzone w 5+
   źródłach z 2023 r.: kancelaria-szip.pl, traple.pl, followlegal.pl,
   prawobiznesu.com, LinkedIn/M.Soszka — wszystkie zgodne co do daty i
-  kwoty). WYJĄTKI od tego progu (do SR mimo wysokiej wartości):
-  alimenty, naruszenie posiadania, rozdzielność majątkowa małżonków,
-  uzgodnienie treści KW, EPU)
+  kwoty). WYJĄTKI od tego progu wg art. 17 pkt 4 (t.j. 2026/468, ELI 2026-11-13):
+  alimenty, naruszenie posiadania, ustanowienie rozdzielności majątkowej
+  między małżonkami, sprawy w EPU — „uzgodnienie treści KW” NIE jest w tym
+  katalogu (wcześniejszy wpis błędny). Inne sprawy SO bez względu na wartość:
+  art. 17 pkt 1–4⁶, m.in. pkt 4⁶ (roszczenia z rozdz. 4e UŚUDE, w brzmieniu
+  od 2026-11-06, 2026/1296))
 □ Czy istnieje tytuł wykonawczy (wyrok / nakaz z klauzulą)?
 □ Czy dłużnik ma majątek: rachunek bankowy / nieruchomość / wynagrodzenie?
 □ Czy roszczenie jest przedawnione?
@@ -96,9 +100,9 @@ CZY roszczenie pieniężne, dłużnik w Polsce, max 3-letnie?
 
 | Tryb | Warunki | Środek dłużnika | Termin | Skutek |
 |---|---|---|---|---|
-| Nakazowy (art. 485 KPC) | Dokumenty z art. 485 §1–2 | **Zarzuty** | 2 tygodnie od doręczenia | Sprawa na rozprawę; nakaz nie traci mocy automatycznie |
-| Upominawczy | Roszczenie pieniężne, niebudzące wątpliwości | **Sprzeciw** | 2 tygodnie od doręczenia | Nakaz traci moc; sprawa do trybu zwykłego |
-| EPU | Roszczenie pieniężne, nie przedawnione | **Sprzeciw** | 2 tygodnie od doręczenia | Nakaz traci moc; przekazanie do SR właściwości ogólnej dłużnika |
+| Nakazowy (art. 485 KPC) | Dokumenty z art. 485 §1–2 | **Zarzuty** (art. 493) | **miesiąc** od doręczenia w UE, 3 miesiące poza UE (art. 480² § 2 pkt 3–4) | Sprawa na rozprawę; nakaz nie traci mocy automatycznie |
+| Upominawczy | Roszczenie pieniężne, niebudzące wątpliwości | **Sprzeciw** (art. 505) | 2 tygodnie od doręczenia w kraju; miesiąc w innym państwie UE; 3 miesiące poza UE (art. 480² § 2 pkt 1, 2, 4) | Nakaz traci moc w części zaskarżonej (art. 505 § 2); sprawa według przepisów ogólnych (art. 480¹ § 2) |
+| EPU | Roszczenie wymagalne w ciągu 3 lat przed wniesieniem pozwu (art. 505²⁹ᵃ) | **Sprzeciw** | jak w upominawczym (art. 480² § 2) | Nakaz traci moc; sąd **umarza** postępowanie w tym zakresie (art. 505³⁶) — powód wnosi pozew w zwykłym trybie |
 
 > ⚠️ Terminy ZAWITE — niedotrzymanie = utrata prawa do zaskarżenia. Weryfikuj art. 491–505 KPC w ELI (RZĄD 1).
 
@@ -137,12 +141,12 @@ Wniosek o klauzulę (art. 781 KPC):
         małżonkowi dłużnika, lub na rzecz/przeciwko innej osobie niż
         wskazana w tytule (np. następca prawny) → 50 zł
       • Odpis tytułu egzekucyjnego (jeśli potrzebny) → 6 zł/strona
-  → Zażalenie na postanowienie o klauzuli: 7 dni od doręczenia (art. 795 KPC)
+  → Zażalenie na postanowienie o klauzuli: tydzień (art. 394 § 2); dla dłużnika biegnie od doręczenia zawiadomienia o wszczęciu egzekucji (art. 795 § 2)
     ⛔ ADRESAT — PUŁAPKA: mimo literalnego brzmienia "sąd drugiej instancji"
     w art. 795 §2, zażalenie jest w rzeczywistości POZIOME (SN, uchwała
     III CZP 58/20 z 20.08.2021) — rozpoznaje INNY SKŁAD TEGO SAMEGO sądu
     rejonowego, za pośrednictwem sądu, który wydał postanowienie. Pełny
-    wzorzec: `shared/ZAZALENIE-ADRESAT-GATE.md` (dodano 2026-08-20, F-13)
+    wzorzec: `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` (dodano 2026-08-20, F-13)
 
 Klauzula na małżonka dłużnika (art. 787 KPC):
   → Wierzyciel wykazuje dokumentem, że zobowiązanie powstało za zgodą małżonka
@@ -178,6 +182,25 @@ Termin na wniesienie pozwu po udzieleniu zabezpieczenia: 2 tygodnie (art. 733 KP
 ⚠️ Weryfikuj art. 730–757 KPC w ELI (RZĄD 1).
 ```
 
+### Nakaz zapłaty jako tytuł zabezpieczenia a wstrzymanie jego wykonania (art. 492 KPC)
+
+Brzmienie: ✅ [VER: ELI DU/2026/468 (KPC t.j.), art. 492 i 820 — odczyt 2026-10-31, RZĄD 1]
+
+| Jednostka | Treść | Skutek |
+|---|---|---|
+| art. 492 § 1 | nakaz zapłaty **z chwilą wydania** stanowi **tytuł zabezpieczenia**, wykonalny bez klauzuli | zabezpieczenie (np. zajęcie rachunku) bez odrębnego postanowienia |
+| art. 492 § 2 | powód wskazuje sposób zabezpieczenia; **sąd na wniosek pozwanego może ograniczyć zabezpieczenie**; art. 742 odpowiednio | ochrona pozwanego przed nadmiernym zabezpieczeniem |
+| art. 492 § 3 | nakaz z **weksla lub czeku** staje się **natychmiast wykonalny** po upływie terminu do zaspokojenia; po wniesieniu zarzutów sąd **na wniosek pozwanego może wstrzymać wykonanie nakazu** | dotyczy wykonalności (egzekucji) z § 3 |
+| art. 820 § 2 | na wniosek dłużnika postępowanie **egzekucyjne** ulega zawieszeniu, jeżeli sąd wstrzymał wykonanie tytułu | wstrzymanie działa w egzekucji |
+
+⛔ **Pytanie „czy wstrzymanie wykonania nakazu wekslowego blokuje zabezpieczenie na podstawie nakazu?”**
+→ **Konkluzja domyślna: NIE.** Wstrzymanie z § 3 odnosi się do natychmiastowej wykonalności (egzekucji), a § 1 jest
+odrębnym skutkiem — nakaz pozostaje tytułem zabezpieczenia. Ochroną pozwanego przed zabezpieczeniem jest **wniosek
+o ograniczenie zabezpieczenia (art. 492 § 2)** oraz art. 742, a nie samo wstrzymanie wykonania. [wniosek z wykładni
+systemowej § 1–3 i art. 820 § 2; orzecznictwo do sprawdzenia narzędziami — nie podawaj sygnatur z pamięci]
+→ Odpowiedz wprost „nie” z tą podstawą; dopiero potem zastrzeżenie: jeżeli postanowienie o wstrzymaniu wyraźnie
+obejmuje też zabezpieczenie, rozstrzyga jego treść.
+
 ---
 
 ## 6. POSTĘPOWANIE EGZEKUCYJNE
@@ -196,8 +219,10 @@ Wybór komornika (art. 10 u.k.s.):
   → WYJĄTEK: egzekucja z nieruchomości → wyłącznie komornik rewiru
 
 Zawiadomienie dłużnika (art. 805 KPC):
-  → Komornik doręcza odpis wniosku wierzyciela
-  → Wzywa do zapłaty w terminie 7 dni od doręczenia
+  → Przy pierwszej czynności egzekucyjnej komornik doręcza zawiadomienie o
+    wszczęciu egzekucji (treść tytułu, sposób egzekucji, pouczenia, odpis tytułu)
+  → Od doręczenia tego zawiadomienia biegnie miesiąc na zapłatę z niższą opłatą
+    3% (art. 27 ust. 2 u.k.k.) i termin dłużnika na zażalenie na klauzulę (art. 795 § 2)
 ```
 
 ### Sposoby egzekucji — szczegóły
@@ -237,12 +262,12 @@ Z WIERZYTELNOŚCI (art. 895–912 KPC):
 
 ```
 Opłata egzekucyjna (od dłużnika):
-  → 10% wyegzekwowanego świadczenia (art. 27 §1 u.k.k.)
-  → 3% jeśli dłużnik sam zapłacił w ciągu 1 miesiąca od zawiadomienia (art. 27 §2)
-  → Min. 150 zł, max 50 000 zł (weryfikuj aktualne progi w u.k.k.)
+  → 10% wyegzekwowanego świadczenia (art. 27 ust. 1 u.k.k., t.j. Dz.U. 2024 poz. 377)
+  → 3%, gdy dłużnik wpłaci komornikowi w miesiąc od doręczenia zawiadomienia o wszczęciu egzekucji (art. 27 ust. 2)
+  → u.k.k. w art. 27 nie przewiduje kwot minimalnej ani maksymalnej opłaty (dawne „150 zł / 50 000 zł” — nieaktualne)
 
 Wniosek o obniżenie opłaty (art. 48 u.k.k.):
-  → Termin: 7 dni od czynności
+  → Termin: 7 dni od doręczenia postanowienia o pobraniu lub ustaleniu opłaty (art. 48 ust. 2)
   → Przesłanki: szczególne okoliczności, nakład pracy komornika, sytuacja dłużnika
 ```
 
@@ -309,7 +334,7 @@ Mediacja (art. 183¹ i n. KPC):
 
 ---
 
-## 9. KOSZTY SĄDOWE (KSCU — Dz.U. 2024 poz. 959)
+## 9. KOSZTY SĄDOWE (KSCU — t.j. Dz.U. 2025 poz. 1228; poprzedni t.j. 2024/959 nieaktualny)
 
 > ⚠️ Weryfikuj aktualne stawki w KSCU w ELI (RZĄD 1).
 

@@ -1,10 +1,21 @@
 # mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa.md — Państwowa Straż Pożarna, Ochotnicze Straże Pożarne, ochrona przeciwpożarowa
 
-Status: moduł prawa polskiego klasy wzorcowej (poziom A wg `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`). Stan metodyczny: 2026-07-07 — naprawa WARN-29 (audyt kompletności DR-13 z 2026-07-06, sesja dedykowana). Źródła prawa muszą być każdorazowo weryfikowane w ISAP / Dzienniku Ustaw; LEX/Legalis/portale branżowe dopuszczalne wyłącznie pomocniczo.
+**Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27).
+**Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17).
+**Akt:** UPSP (ustawa o Państwowej Straży Pożarnej) — t.j. Dz.U. 2026 poz. 1473.
+**Akt:** UOPpoz (ustawa o ochronie przeciwpożarowej) — t.j. Dz.U. 2025 poz. 188.
+**Akt:** UOSP (ustawa o ochotniczych strażach pożarnych) — t.j. Dz.U. 2025 poz. 244 (zm. po t.j.: 2025/900 od 2026-04-08 — art. 1, 10, 29; 2026/426 od 2026-04-14 — art. 56; 2026/180 od 2026-05-18 — art. 11; 2026/1159 od 2026-09-16 — art. 1, 2, 2a, 3, 7, 124o, 124z).
+**Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
+**Akt:** UOLOC (ustawa o ochronie ludności i obronie cywilnej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1907.
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607y, 607ya, 607zb; 2026/901 od 2026-07-21 — art. 87).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+Status: moduł prawa polskiego klasy wzorcowej (poziom A wg `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`). Stan metodyczny: 2026-07-07 — naprawa WARN-29 (audyt kompletności DR-13 z 2026-07-06, sesja dedykowana). Źródła prawa muszą być każdorazowo weryfikowane w ISAP / Dzienniku Ustaw; LEX/Legalis/portale branżowe dopuszczalne wyłącznie pomocniczo.
 
 ## 1. Akty i źródła do weryfikacji
-- Ustawa z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej — Dz.U. 2025 poz. 1312 t.j. (obwieszczenie Marszałka Sejmu 15.09.2025; VER: isap.sejm.gov.pl WDU20250001312)
-- Ustawa z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej — Dz.U. 2025 poz. 188 t.j. (obwieszczenie Marszałka Sejmu 5.02.2025; VER: isap.sejm.gov.pl WDU20250000188)
+- Ustawa z dnia 24 sierpnia 1991 r. o Państwowej Straży Pożarnej — Dz.U. 2026 poz. 1473 t.j. (obwieszczenie Marszałka Sejmu 2.10.2026, stan prawny na 23.09.2026; VER: ELI DU/2026/1473, 2026-11-11). Uwzględnia zmiany: Dz.U. 2025 poz. 1366, 2026 poz. 252, 646, 821, 1123. Poza t.j. (pkt 2 obwieszczenia): przepisy przejściowe i końcowe tych ustaw (m.in. art. 12, 13, 15, 18, 23 ustawy 2025/1366 — dotychczasowe lokale i kwatery). ⏳ Zmiana z 2026 poz. 1123 [OD 2028-01-01: 2026/1123] (art. 5: art. 105b ust. 2 pkt 5 lit. a, art. 105e ust. 8) od 1.01.2028.
+- Ustawa z dnia 24 sierpnia 1991 r. o ochronie przeciwpożarowej — Dz.U. 2025 poz. 188 t.j. (obwieszczenie Marszałka Sejmu 5.02.2025; VER: isap.sejm.gov.pl WDU20250000188); ⏳ Po t.j.: Dz.U. 2026 poz. 815 (od 4.07.2026 — art. 5: nowe brzmienie art. 14fa ust. 3)
 - Ustawa z dnia 17 grudnia 2021 r. o ochotniczych strażach pożarnych (OSP) — Dz.U. 2025 poz. 244 t.j. (obwieszczenie Marszałka Sejmu 21.02.2025, akt pierwotny Dz.U. 2021 poz. 2490; VER: isap.sejm.gov.pl WDU20250000244)
 
 Uwaga architektoniczna: trzy akty w jednym module — analogicznie do mod-ustawa-ABW-AW-CBA-sluzby-specjalne.md (wzorzec już przyjęty w DR-13 dla klastra domenowego). Ustawa o PSP i ustawa o ochronie przeciwpożarowej to DWA ODRĘBNE akty tego samego dnia (24.08.1991) — nie mylić numerów Dz.U.
@@ -16,13 +27,13 @@ Nie cytuj literalnego brzmienia przepisu bez aktualnego sprawdzenia źródła. P
 - przepisy przejściowe,
 - właściwy organ i tryb zaskarżenia.
 
-Dz.U. 2025 poz. 1366 (zakwaterowanie funkcjonariuszy Policji/SG/PSP/ABW/AW/SKW/SWW/SOP) zmienia równolegle ustawę o PSP — weryfikuj w ELI (RZĄD 1) przed cytowaniem przepisów o zakwaterowaniu.
+Zakwaterowanie strażaków (rozdz. 8 „Zakwaterowanie strażaków Państwowej Straży Pożarnej”, art. 74–82a) w brzmieniu nadanym ustawą Dz.U. 2025 poz. 1366 (art. 4, z mocą od 1.07.2025): prawo do zakwaterowania od przyjęcia do służby do zwolnienia, w formach z art. 74 ust. 2 (przydział lokalu mieszkalnego, przydział kwatery tymczasowej, miejsce w internacie albo kwatera internatowa, świadczenie mieszkaniowe); dodane art. 74a–74c, 80a–80c, 81a, 82a; uchylone art. 77–81 i 83–84. Strażak, który otrzymał lokal albo kwaterę przed tą ustawą: przepisy przejściowe ustawy 2025/1366 (art. 12 i n.), nie t.j. — czytaj je w ELI DU/2025/1366. Inne zmiany w t.j. 2026/1473: art. 93 ust. 1 pkt 8 i art. 97g — świadczenie teleinformatyczne (Dz.U. 2026 poz. 252, od 3.04.2026); art. 37r ust. 3 i art. 37u ust. 1 (Dz.U. 2026 poz. 646, od 1.06.2026); art. 106 ust. 1a–1f — umowa i zwrot kosztów nauki strażaka (Dz.U. 2026 poz. 821, od 23.06.2026).
 
 ## 2. Zakres spraw
 - status prawny i zadania PSP (formacja zawodowa, umundurowana) vs OSP (stowarzyszenie w rozumieniu Prawa o stowarzyszeniach, Dz.U. 2020 poz. 2261)
 - krajowy system ratowniczo-gaśniczy (KSRG) — organizacja, dysponowanie siłami
 - obowiązki właściciela/zarządcy/użytkownika budynku, obiektu, terenu w zakresie ochrony przeciwpożarowej (art. 3-4 ustawy o ochronie przeciwpożarowej)
-- służba w PSP: nabór, korpusy i stopnie, prawa i obowiązki strażaków, uposażenie, mieszkania służbowe
+- służba w PSP: nabór, korpusy i stopnie, prawa i obowiązki strażaków, uposażenie, zakwaterowanie (rozdz. 8, art. 74–82a po zm. 2025/1366), zwrot kosztów nauki (art. 106 ust. 1a–1f)
 - odpowiedzialność dyscyplinarna strażaków PSP (rozdz. 11 ustawy o PSP, art. 115-124n)
 - świadczenia dla strażaków ratowników OSP (rozdz. 3 ustawy o OSP, art. 12-31) — ekwiwalent, świadczenie ratownicze, odszkodowania/renty za wypadki
 - finansowanie PSP (rozdz. 2a ustawy o PSP) i OSP (rozdz. 4 ustawy o OSP)
@@ -140,22 +151,24 @@ Oceń:
 
 ## 12. Quality gate
 Przed odpowiedzią lub pismem zastosuj:
-- shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md,
+- prawo-polskie-v2/krajowe/shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md,
 - shared/ISAP-AUDIT-PROTOCOL.md,
 - shared/TEMPORAL-LAW-CHECK.md,
 - shared/LEGAL-QUALITY-GATE.md,
 - shared/RISK-ASSESSMENT.md, jeżeli istnieje,
-- shared/FORMAL-CHECK.md, jeżeli powstaje pismo,
-- shared/ORZECZENIA-HIERARCHIA.md §4.2 (PSP — dyscyplinarka) / §4.3 (OSP — status stowarzyszeniowy) przed powołaniem właściwości sądu.
+- prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md, jeżeli powstaje pismo,
+- prawo-polskie-v2/krajowe/shared/ORZECZENIA-HIERARCHIA.md §4.2 (PSP — dyscyplinarka) / §4.3 (OSP — status stowarzyszeniowy) przed powołaniem właściwości sądu.
 
 ---
 
 ## KLUCZOWE AKTY — ZWERYFIKOWANE 2026-07-07 (naprawa WARN-29)
 
 ```
-Ustawa o Państwowej Straży Pożarnej: Dz.U. 2025 poz. 1312 t.j. (ustawa z 24.08.1991,
-  obwieszczenie 15.09.2025, weszła w życie 30.09.2025) — weryfikuj dalsze zm. w ELI (RZĄD 1)
-  VER: isap.sejm.gov.pl WDU20250001312
+Ustawa o Państwowej Straży Pożarnej: Dz.U. 2026 poz. 1473 t.j. (ustawa z 24.08.1991,
+  obwieszczenie 2.10.2026, stan prawny na 23.09.2026) — weryfikuj dalsze zm. w ELI (RZĄD 1)
+  VER: ELI DU/2026/1473 (2026-11-11; porównanie z poprzednim t.j. 2025/1312 artykuł po artykule:
+  rozdz. 11 dyscyplinarny art. 115–124n bez zmian treści; zmiany: rozdz. 8 zakwaterowanie,
+  art. 37r, 37u, 67 ust. 2, 93 ust. 1 pkt 8, 97g, 105b, 105e (⏳ 1.01.2028), 106 ust. 1a–1f)
   Organy: Komendant Główny PSP -> komendant wojewódzki -> komendant powiatowy (miejski)
   Rozdz. 11 (art. 115-124n) — odpowiedzialność dyscyplinarna strażaków:
     -> przedawnienie: 1 rok od czynu / 2 lata od wszczęcia postępowania (art. 119)
@@ -173,6 +186,13 @@ Ustawa o Państwowej Straży Pożarnej: Dz.U. 2025 poz. 1312 t.j. (ustawa z 24.0
 Ustawa o ochronie przeciwpożarowej: Dz.U. 2025 poz. 188 t.j. (ustawa z 24.08.1991,
   obwieszczenie 5.02.2025) — WERYFIKUJ dalsze zmiany w ELI (RZĄD 1) przed cytowaniem
   VER: isap.sejm.gov.pl WDU20250000188
+  ⏳ Po t.j.: Dz.U. 2026 poz. 815 (od 4.07.2026) — art. 14fa ust. 3 otrzymał brzmienie:
+    „Plany ratownicze w zakresie zdarzeń z dużą liczbą poszkodowanych oraz działań ratowniczych
+    i działań pomocowych podczas katastrof, klęsk żywiołowych i zdarzeń nadzwyczajnych są
+    skorelowane z planami reagowania kryzysowego, o których mowa w art. 6j ustawy z dnia
+    26 kwietnia 2007 r. o zarządzaniu kryzysowym, oraz z planami postępowania awaryjnego,
+    o których mowa w art. 84 ust. 1 ustawy z dnia 29 listopada 2000 r. – Prawo atomowe"
+    (zm. Dz.U. 2026 poz. 815, od 4.07.2026)
   UWAGA: ten sam dzień uchwalenia (24.08.1991) co ustawa o PSP, ale ODRĘBNY akt
      i odrębny Dz.U. — nie mylić numerów.
   Art. 3-4 — obowiązki właściciela/zarządcy/użytkownika budynku, obiektu, terenu:
@@ -192,7 +212,7 @@ Ustawa o ochotniczych strażach pożarnych (OSP): Dz.U. 2025 poz. 244 t.j. (usta
   STATUS PRAWNY KLUCZOWY: OSP = stowarzyszenie w rozumieniu Prawa o stowarzyszeniach
     (Dz.U. 2020 poz. 2261) — NIE jest służbą mundurową, NIE ma państwowego reżimu
     dyscyplinarnego. Strażacy ratownicy OSP nie są w stosunku służbowym.
-    (patrz shared/ORZECZENIA-HIERARCHIA.md §4.3)
+    (patrz prawo-polskie-v2/krajowe/shared/ORZECZENIA-HIERARCHIA.md §4.3)
   Art. 7 — gmina obowiązana zawrzeć umowę ze wszystkimi OSP na jej terenie
   Art. 5-6 — komendant powiatowy (miejski) prowadzi ewidencję sił/środków OSP;
     komendant wojewódzki zapewnia wsparcie
@@ -208,9 +228,13 @@ Ustawa o ochotniczych strażach pożarnych (OSP): Dz.U. 2025 poz. 244 t.j. (usta
   Młodzieżowe/dziecięce drużyny pożarnicze (art. 4) — osoby do 18 lat za zgodą opiekuna
 
 Powiązane akty do weryfikacji przy konkretnej sprawie (NIE w tym module — osobne akty):
-  -> Ustawa o ochronie ludności i obronie cywilnej (Dz.U. 2024 poz. 1907 ze zm.) — OSP jako
+  -> Ustawa o ochronie ludności i obronie cywilnej (Dz.U. 2024 poz. 1907 ze zm.: Dz.U. 2025 poz. 1705
+     (⏳ od 1.01.2027); 2026 poz. 646, 815 (od 4.07.2026 — art. 27, m.in. art. 5 ust. 2: podmioty
+     ochrony ludności współpracują „stosownie do swoich możliwości, kompetencji, obszaru działania
+     oraz zakresu działania ujętego w planach zarządzania kryzysowego, o których mowa w art. 3 pkt 16
+     ustawy z dnia 26 kwietnia 2007 r. o zarządzaniu kryzysowym, i planach ciągłości działania")) — OSP jako
      podmioty ochrony ludności (patrz mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna)
-  -> Ustawa o zakwaterowaniu funkcjonariuszy (Dz.U. 2025 poz. 1366) — zmienia równolegle PSP
+  -> Ustawa o zakwaterowaniu funkcjonariuszy (Dz.U. 2025 poz. 1366) — zmiany PSP w t.j. 2026/1473; przepisy przejściowe (art. 12 i n.) poza t.j.
   -> Kodeks wykroczeń art. 82 i n. (wykroczenia przeciwpożarowe) — DR-03
   -> Prawo budowlane — sankcje techniczno-budowlane — DR-09
   -> Ustawa z 2014 r. o świadczeniach odszkodowawczych w razie wypadku/choroby związanej

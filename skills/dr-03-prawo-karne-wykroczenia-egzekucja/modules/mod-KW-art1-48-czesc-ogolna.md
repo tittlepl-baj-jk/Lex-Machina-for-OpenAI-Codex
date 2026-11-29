@@ -1,5 +1,10 @@
 # mod-KW-art1-48-czesc-ogolna
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
+**Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 **Wersja:** 1.0 | **Dodano:** 2026-08-14 | **Rola w systemie:** wypełnia
 NAJPILNIEJSZĄ pozostałą po F-67 lukę pokrycia Kodeksu wykroczeń — część
 ogólna (art. 1–48) była CAŁKOWICIE nieobecna jako osobny, systematyczny
@@ -21,7 +26,7 @@ z 7.11.2025 — dalsze zmiany art. 24 i powiązanego KPSW art. 96).
 ✅ VER: isap.sejm.gov.pl (WDU20250000734, WDU20250001814), api.sejm.gov.pl,
 infor.pl, prawo.pl, dziennikustaw.gov.pl — 2026-08-14 (F-67)
 
-**Zasada:** `view shared/PRAWO-HARDGATE.md` przed każdym
+**Zasada:** `view prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` przed każdym
 przepisem z tego modułu — zwłaszcza kwoty grzywien i terminy, które
 bywają nowelizowane.
 
@@ -403,7 +408,7 @@ wyraźnie odstępuje od reguł ogólnych KW.
 ## 9. QUALITY GATE
 
 Przed odpowiedzią lub pismem zastosuj:
-- `shared/PRAWO-HARDGATE.md` — zwłaszcza przy kwotach grzywien (art. 24,
+- `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` — zwłaszcza przy kwotach grzywien (art. 24,
   intensywnie nowelizowany) i terminach przedawnienia (art. 45)
 - `shared/ISAP-AUDIT-PROTOCOL.md`
 - `shared/TEMPORAL-LAW-CHECK.md` — obowiązkowy przy art. 2 (lex mitior)

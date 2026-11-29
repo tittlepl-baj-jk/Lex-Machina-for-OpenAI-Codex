@@ -1,5 +1,10 @@
 # mod-KPK-podstawy-odwolawcze-przeslanki-zarzuty-biegli
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 **Status:** ✅ NOWY 2026-08-15, naprawa F-66 (audyt zewnętrzny + raport pokrycia KPK) — priorytet 1 z 3 wskazanych w F-66 (podstawy odwoławcze, przesłanki procesowe, biegli). Priorytet 2 (przedstawienie zarzutów, art. 313) dołączony jako czwarty blok tego samego modułu.
 ✅ ROZSZERZONE 2026-08-15 (druga sesja tego samego dnia): dodano pełny katalog art. 439 §1 pkt 3-11 + §2-3, art. 439a, oraz dokładne (verbatim) brzmienie art. 440 — poprzednio częściowo opracowane/oznaczone jako niezweryfikowane.
 ✅ ROZSZERZONE 2026-08-15 (trzecia sesja tego samego dnia): dodano sekcję 5 — Dział X, Rozdział 52, art. 485-499 (postępowanie w sprawach z oskarżenia prywatnego), pierwotnie wskazane jako NAJWYŻSZY priorytet z pozostałych otwartych punktów F-66. UWAGA: nazwa pliku NIE została zmieniona mimo rozszerzenia zakresu poza pierwotny tytuł — zawartość modułu jest szersza niż sugeruje nazwa; patrz spis treści (sekcje 1-5) dla pełnego zakresu.
@@ -387,7 +392,7 @@ Zgodnie z art. 61 Konstytucji RP — obywatel ma prawo do informacji o działaln
 
 ### Art. 426 — Zaskarżanie orzeczeń wydanych w postępowaniu odwoławczym
 **§1 (zasada, częściowo dotknięta wyrokiem TK):** Od orzeczeń sądu odwoławczego oraz od orzeczeń wydanych przez Sąd Najwyższy NIE przysługuje środek odwoławczy (zasada dwuinstancyjności — brak trzeciej instancji zwykłej). ⚠️ Fragment §1 w zakresie zaskarżenia orzeczenia o kosztach procesu zasądzonych PO RAZ PIERWSZY przez sąd odwoławczy — uznany za NIEZGODNY z Konstytucją wyrokiem TK, utracił moc z dniem 04.12.2015 r. (Dz.U. 2011 poz. 934 — sygnatura publikacji wyroku TK, ⚠️ [NIEWERYFIKOWANE bezpośrednio] do potwierdzenia przed cytowaniem).
-**§2:** Od postanowienia wydanego NA SKUTEK ZAŻALENIA o zastosowaniu tymczasowego aresztowania (w tym zastrzeżenia z art. 257 §2), a także od postanowienia sądu odwoławczego o: przeprowadzeniu obserwacji, zastosowaniu środka zapobiegawczego, nałożeniu kary porządkowej, zawieszeniu postępowania, kosztach procesu (gdy orzekano PO RAZ PIERWSZY w II instancji) — przysługuje ZAŻALENIE do INNEGO RÓWNORZĘDNEGO składu sądu odwoławczego (tzw. zażalenie poziome — powiązanie z modułem `shared/ZAZALENIE-ADRESAT-GATE.md`, F-13 w rejestrze audytu). Nowelizacja z 7.07.2022 r. rozszerzyła zakres §2 o możliwość zażalenia na zastrzeżenie z art. 257 §2 (⚠️ [NIEWERYFIKOWANE bezpośrednio] data i treść nowelizacji z opracowania pośredniego).
+**§2:** Od postanowienia wydanego NA SKUTEK ZAŻALENIA o zastosowaniu tymczasowego aresztowania (w tym zastrzeżenia z art. 257 §2), a także od postanowienia sądu odwoławczego o: przeprowadzeniu obserwacji, zastosowaniu środka zapobiegawczego, nałożeniu kary porządkowej, zawieszeniu postępowania, kosztach procesu (gdy orzekano PO RAZ PIERWSZY w II instancji) — przysługuje ZAŻALENIE do INNEGO RÓWNORZĘDNEGO składu sądu odwoławczego (tzw. zażalenie poziome — powiązanie z modułem `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md`, F-13 w rejestrze audytu). Nowelizacja z 7.07.2022 r. rozszerzyła zakres §2 o możliwość zażalenia na zastrzeżenie z art. 257 §2 (⚠️ [NIEWERYFIKOWANE bezpośrednio] data i treść nowelizacji z opracowania pośredniego).
 
 ### Art. 427 — Elementy środka odwoławczego, prekluzja dowodowa
 **§1:** Odwołujący się POWINIEN WSKAZAĆ zaskarżone rozstrzygnięcie lub ustalenie, a także PODAĆ, CZEGO SIĘ DOMAGA.
@@ -469,3 +474,23 @@ Zgodnie z pierwotnym zakresem F-66, następujące elementy NIE zostały opracowa
 **NAPRAWIONE / RZĄD 1:** art. 156 §1-6, art. 437 §1-2, art. 498 oraz art. 575 §1-2 mają zweryfikowane aktualne brzmienie w t.j. Dz.U. 2026 poz. 490; pięć nowelizacji po t.j. nie dotyka tych jednostek.
 
 Aktualizacja rejestru F-66 (WARN-OTWARTE.md) i AUDIT-JOURNAL.md nastąpi po zakończeniu pełnego łańcucha dostawy (Reguła 6/7 HARDGATE-AUDYT), zgodnie z instrukcją audytu.
+
+## Środki odwoławcze w praktyce — apelacja i zażalenie karne (dodano 2026-11-19)
+
+> Praktyka ze źródeł (2026-11-19): każda reguła ma źródło (Pn). Orzeczenia przytoczone przez źródła wtórne oznaczone `[ORZ-DO-WERYFIKACJI]` — przed powołaniem `weryfikator-orzeczen`. Tezy źródeł starszych niż t.j. sprawdzone z t.j.; rozbieżność = KOREKTA.
+
+### SO-4 — Apelacja i zażalenie w sprawach karnych
+
+- **Treść (art. 427):** wskazanie zaskarżonego rozstrzygnięcia lub ustalenia i czego się domaga (§ 1); od oskarżyciela publicznego, obrońcy, pełnomocnika — także zarzuty i uzasadnienie (§ 2); nowe fakty i dowody, jeżeli nie mogły być powołane w I instancji (§ 3).
+- **Zakaz zarzutu nieprzeprowadzenia dowodu z urzędu (art. 427 § 3a)** — wyjątek: okoliczność istotna dla tego, czy popełniono czyn zabroniony, czy jest przestępstwem i jakim, warunków art. 64/65 KK albo pobytu w zakładzie psychiatrycznym (art. 93g KK). **KOREKTA źródła P8 (2015):** opisywane tam art. 427 § 4–5 są w t.j. 2026/490 uchylone, a art. 167 brzmi obecnie „Dowody przeprowadza się na wniosek stron albo z urzędu”; zakazy „aktywności sądu” z P8 nie obowiązują w tej postaci — stosuj § 3a.
+- **Zarzuty dowodowe dopuszczalne (P8, aktualne co do typu uchybienia):** nierozpoznanie albo niezasadne oddalenie wniosku dowodowego (art. 170 § 1), uchybienia w sposobie przeprowadzenia dowodu (np. porządek pytań art. 370, odczytanie zeznań art. 391–392). Zarzut naruszenia art. 168a — sprawdź brzmienie t.j.: przepis ogranicza uznawanie dowodu za niedopuszczalny (zmiana od czasu P8).
+- **Podstawy (art. 438):** pkt 1 — kwalifikacja prawna; pkt 1a — inne naruszenie prawa materialnego, chyba że orzeczenie mimo błędnej podstawy odpowiada prawu; pkt 2 — obraza przepisów postępowania, jeżeli **mogła** mieć wpływ na treść; pkt 3 — błąd w ustaleniach, jeżeli mógł mieć wpływ; pkt 4 — rażąca niewspółmierność kary/środka. Uchybienie procesowe, które nie doprowadziło do wadliwego orzeczenia, nie jest skuteczną podstawą (P8). Zarzut pkt 2 zawsze z opisem możliwego wpływu.
+- **Granice (art. 433, 434, 447):** sąd rozpoznaje w granicach zaskarżenia i — gdy zarzuty wskazano — w granicach zarzutów (art. 433 § 1); musi rozważyć wszystkie zarzuty (§ 2). Apelacja co do winy obejmuje cały wyrok, co do kary — całe rozstrzygnięcie o karze i środkach karnych (art. 447 § 1–2). Niedopuszczalny zarzut obok dopuszczalnych powinien prowadzić do jego pominięcia i rozpoznania w części (P8) — nie mieszaj zarzutów wyłączonych (art. 447 § 5: zarzuty z pkt 3–4 związane z porozumieniem z art. 343, 343a, 387; § 6: wyłącznie zarzuty do trybu art. 105, 420, 626).
+- **Kierunek:** orzeczenie na niekorzyść tylko przy środku na niekorzyść, w granicach zaskarżenia i podniesionych uchybień (art. 434 § 1); art. 440 i 455 działają niezależnie od granic. Sąd odwoławczy nie skaże uniewinnionego (art. 454 § 1) — przy apelacji oskarżyciela od uniewinnienia wniosek o uchylenie i przekazanie.
+- **Uchylenie do ponownego rozpoznania** tylko w wypadkach art. 439 § 1, art. 454 albo gdy trzeba przeprowadzić przewód na nowo w całości (art. 437 § 2); wady uzasadnienia (art. 424) nie są podstawą uchylenia (art. 455a) — zarzut „wadliwego uzasadnienia” buduj jako zarzut ustaleń lub oceny dowodów, nie samoistnie.
+- **Forma:** apelacja od wyroku sądu okręgowego nie od prokuratora — podpis adwokata, radcy prawnego albo radcy Prokuratorii (art. 446 § 1); odpisy (art. 446 § 2); profesjonalny pełnomocnik może wnieść przez portal informacyjny (art. 428 § 3).
+- **Zażalenie na postanowienie prokuratora:** `references/engines/prosecution-complaint-engine-v8.md` i `JUR:zazalenie-adresat-gate`.
+
+#### Źródła praktyki (odczyt 2026-11-19)
+
+- P8 — B. Augustyniak, D. Świecki, M. Wąsek-Wiaderek, Postępowanie odwoławcze… (KSSiP, Znowelizowany KPK w pracy prokuratora i sędziego, 2015; rozdz. I D. Świecki): https://www.kssip.gov.pl/sites/default/files/postepowanie_odwolawcze._-_srodek_-_internet.pdf

@@ -1,6 +1,6 @@
 ---
 name: dr-08-samorzad-terytorialny-prawo-lokalne
-version: "3.17"
+version: "3.31"
 description: "Samorząd terytorialny i prawo lokalne: gmina, powiat, województwo, uchwały, akty prawa miejscowego, nadzór, kompetencje JST i lokalne planowanie."
 dependencies:
   requires:
@@ -65,11 +65,11 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 - **Zakaz cytowania przepisów z pamięci — każde brzmienie weryfikuj w ELI (RZĄD 1)**
 - Prawo miejscowe i uchwały JST: pobieraj z dzienników wojewódzkich i BIP, nie z pamięci
 
-## DEFINICJE — shared/definicje/ (bezpośrednie, lazy loading per temat)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (bezpośrednie, lazy loading per temat)
 
-- `definicje/DEF-BUDOWLANE-DROGOWE.md` — opłata SPP (charakter prawny,
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-BUDOWLANE-DROGOWE.md` — opłata SPP (charakter prawny,
   zaskarżenie wyłącznie w egzekucji), obiekt liniowy, samowola budowlana
-- `definicje/DEF-PROCEDURA.md` — termin zawity (art. 33 UPEA — 7 dni,
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md` — termin zawity (art. 33 UPEA — 7 dni,
   bezwzględny dla SPP)
 
 ## ORKA-BAS — Definicje wspomagające (shared/ORKA-BAS-LEKSYKON.md)
@@ -80,7 +80,8 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-101 Strefa zamieszkania (skutki: pierwszeństwo pieszego, 20 km/h)
 - BAS-107 Droga wewnętrzna (definicja negatywna — mandat zasadniczo niedopuszczalny)
 
-## Moduły (20 łącznie — ✓ 20 OK, ☐ 0 STUB)
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
+## Moduły (21 łącznie — ✓ 21 OK, ☐ 0 STUB)
 
   [✓] OK    mod-wojewoda-administracja-rzadowa-current-state-COV
 
@@ -116,12 +117,15 @@ MODUŁY DZIEDZINOWE (prawo materialne):
   [✓] OK    mod-ustawa-dochody-JST
   [✓] OK    mod-ustawa-zarzadzanie-kryzysowe
   [✓] OK    mod-ustawa-referendum-lokalne
+  [✓] OK    mod-zwiazki-metropolitalne
+              (związek metropolitalny w woj. pomorskim Dz.U. 2026 poz. 912 — w mocy od 31.07.2026,
+               związek nieutworzony do wydania rozporządzenia RM; śląski Dz.U. 2025 poz. 186 t.j. + 2026/912 art. 81)
   [✓] OK    mod-ustawa-pracownicy-samorzadowi
   [✓] OK    mod-ustawa-komunalne-wod-kan-transport-czystosc
               (scalony: wod-kan + transport zbiorowy + czystość i porządek)
   [✓] OK    mod-ustawa-zabytki-rewitalizacja
   [✓] OK    mod-UDP-strefy-platnego-parkowania
-              (SPP/ŚSPP: opłaty art.13/13b/13f UDP Dz.U. 2025 poz. 889; opłata dodatkowa;
+              (SPP/ŚSPP: opłaty art.13/13b/13f UDP Dz.U. 2025 poz. 889 ze zm. 2026 poz. 815 (od 4.07.2026), 982 (od 21.09.2026); opłata dodatkowa;
                brak zaskarżalności wezwania do WSA — tylko zarzuty UPEA art.33;
                stawki % płacy min.; karta parkingowa; parking prywatny; zaskarżenie uchwały)
               (scalony: zabytki + rewitalizacja + cmentarze)
@@ -138,6 +142,8 @@ view dr-08-samorzad-terytorialny-prawo-lokalne/modules/[nazwa-modulu].md
 ```
 view dr-08-samorzad-terytorialny-prawo-lokalne/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-08-samorzad-terytorialny-prawo-lokalne/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 
@@ -159,7 +165,7 @@ view dr-08-samorzad-terytorialny-prawo-lokalne/MAPA-POKRYCIA.md
 - Wychodzi do: `pisma-procesowe-v3` / `analiza-sadowa-v6` / `orzeczenia-sadowe-v2`
 - Orzecznictwo: orzeczenia.nsa.gov.pl, cbosa.nsa.gov.pl
 - Prawo miejscowe: dziennikiurzedowe.gov.pl (portal zbiorczy RCL — RZĄD 1), BIP właściwego urzędu jako źródło POMOCNICZE.
-  ⛔ Ścieżka odczytu aktu lokalnego: `shared/PRAWO-HARDGATE.md` → ŚCIEŻKA B-L
+  ⛔ Ścieżka odczytu aktu lokalnego: `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` → ŚCIEŻKA B-L
   (akty prawa miejscowego nie mają ELI ani tekstu jednolitego; adresu serwisu
   wojewódzkiego NIE buduj z szablonu). Korekta 2026-09-01g, F-154 — wcześniej
   wskazywano tu adres `dzienniki.gov.pl`.

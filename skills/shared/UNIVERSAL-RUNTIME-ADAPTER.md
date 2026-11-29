@@ -4,7 +4,8 @@
 > metodologii, HARD GATE, routingu dziedzinowego ani bramek jakości. Ujednolica
 > wyłącznie sposób rozumienia operacji zależnych od hosta.
 >
-> **Wersja:** 1.1 (2026-09-27, `shared` 3.85) — dodany §1A RESOLVER-SKILLI.
+> **Wersja:** 1.2 (2026-10-20) — §3: kontrakt `query_context` zdarzenia weryfikacji.
+> 1.1 (2026-09-27, `shared` 3.85) — dodany §1A RESOLVER-SKILLI.
 
 ## 1. Zasoby i ścieżki
 
@@ -79,6 +80,15 @@ skilla i listą sprawdzonych lokalizacji.
 **R-5 — skill wołany bez routera.** Zanim wykona pierwszy `view shared/...`, stosuje
 R-1…R-4 do `shared`. Router robi to w PATH-SELFTEST i wypisuje wynik w KROKU 3A.
 
+## 1B. KLUCZE JURYSDYKCJI `JUR:`
+
+Odwołanie `view JUR:<klucz>` (np. `JUR:terminy-procesowe`) wskazuje treść prawa krajowego,
+nie plik. Rozwiązanie: otwórz manifest aktywnej jurysdykcji — dla prawa polskiego
+`prawo-polskie-v2/JURYSDYKCJA.md` — znajdź wiersz klucza i wczytaj moduł z kolumny „Moduł”
+(adresem logicznym jak w §1). Aplikacja Lex Machina robi to sama (`read_legal_resource`
+z `path=JUR:<klucz>`). Klucz bez wiersza albo brak modułu → `⛔ TRYB ZDEGRADOWANY — klucz
+jurysdykcji nierozwiązany`; nie zastępuj go pamięcią modelu.
+
 ## 2. Operacje semantyczne
 
 Nazwy odziedziczone z wcześniejszych runtime są semantyką, nie wymaganiem API:
@@ -103,6 +113,11 @@ lub równoważnego artefaktu. Brak takiej funkcji nie znosi bramek jakości.
   wolno podawać z pamięci, jeżeli istniejąca instrukcja wymaga świeżej weryfikacji.
 - Gdy host nie ma dostępu do wymaganej weryfikacji, zastosuj status przewidziany
   przez bramkę i poinformuj użytkownika; nie udawaj wykonania fetch/search.
+- **Zdarzenie weryfikacji** (log dla `tools/walidator_cytowan.py`): `query_context` niesie
+  numer jednostki i skrót aktu tak jak w piśmie, nie tylko ELI/URL.
+  `{"tool": "isap_tekst", "url": "https://api.sejm.gov.pl/eli/acts/DU/2026/795/text.pdf", "query_context": "art. 415 k.c."}`
+  Bez skrótu walidator odrzuca poprawnie zweryfikowany przepis (fałszywy FAIL); sam rozpoznaje
+  tylko ELI aktów bazowych kodeksów, nie ELI tekstu jednolitego.
 
 ## 4. Pliki użytkownika
 
@@ -121,6 +136,8 @@ lub równoważnego artefaktu. Brak takiej funkcji nie znosi bramek jakości.
 - Akta sprawy, tajemnica zawodowa i dane osobowe nie mogą zostać wysłane do
   zewnętrznej usługi tylko dlatego, że historyczny widget zawierał endpoint API.
 - Domyślny fallback anonimizacji: lokalny/deterministyczny, bez transmisji danych.
+- Kontrola: `python3 shared/tools/check_widget_no_ai_egress.py` (kod 1 = endpoint
+  dostawcy AI w `*.html`/`*.js`/`*.jsx`/`*.mjs`).
 
 ## 6. UI i artefakty
 

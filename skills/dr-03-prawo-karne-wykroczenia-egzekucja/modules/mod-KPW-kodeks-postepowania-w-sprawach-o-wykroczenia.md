@@ -1,15 +1,20 @@
 # KPW — Kodeks postępowania w sprawach o wykroczenia
 
-**Stan weryfikacji:** 2026-08-28  
-**Tekst jednolity:** Dz.U. 2025 poz. 860  
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
+**Akt:** KPW — t.j. Dz.U. 2026 poz. 1336 (zm. 2020/2320 [OD 2029-10-01: 2020/2320] — art. 38 (doręczenia elektroniczne)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
+**Stan weryfikacji:** 2026-10-17  
+**Tekst jednolity:** Dz.U. 2026 poz. 1336 (obejmuje Dz.U. 2025 poz. 1178, 1661, 1814, 1818, 1872 i 2026 poz. 473; stan prawny na 27.09.2026; brak zmian po t.j. — ELI 2026-10-17)  
 **Źródło kanoniczne:** ELI/ISAP  
 **Status pokrycia:** B+/COV — wszystkie działy mają mapę operacyjną; przed użyciem jednostki obowiązuje fresh gate.
 
 ## 1. Bramka źródłowa
 
-ELI/PDF tekstu jednolitego: `https://eli.gov.pl/api/acts/DU/2025/860/text/T/D20250860L.pdf`
+ELI/PDF tekstu jednolitego: `https://eli.gov.pl/api/acts/DU/2026/1336/text/T/D20261336L.pdf`
 
-Obwieszczenie Marszałka Sejmu z 13.06.2025 r. ogłasza jednolity tekst KPW. Przed cytowaniem artykułu sprawdź późniejsze zmiany oraz aktualne przepisy KPK, do których KPW odsyła.
+Obwieszczenie Marszałka Sejmu z 2.10.2026 r. (ogłoszone 15.10.2026) ogłasza jednolity tekst KPW; poprzedni t.j. Dz.U. 2025 poz. 860 — wyłącznie dla stanu sprzed 27.09.2026. Przed cytowaniem artykułu sprawdź późniejsze zmiany oraz aktualne przepisy KPK, do których KPW odsyła.
 
 **Zasada kluczowa z art. 1 § 2:** KPK stosuje się w postępowaniu wykroczeniowym tylko wtedy, gdy KPW wyraźnie tak stanowi. Nie przenoś procedury karnej automatycznie.
 
@@ -76,7 +81,7 @@ Przy przeszukaniu wykonaj dodatkowy gate KPK, ponieważ KPW odsyła do określon
 
 ## 8. Dział VI — środki przymusu
 
-Dział obejmuje m.in. zatrzymanie. Art. 45 określa przesłanki zatrzymania osoby ujętej na gorącym uczynku lub bezpośrednio potem. Art. 46 reguluje obowiązek poinformowania zatrzymanego o przyczynach i prawach oraz sporządzenie protokołu.
+Dział obejmuje m.in. zatrzymanie. Art. 45 określa przesłanki zatrzymania osoby ujętej na gorącym uczynku lub bezpośrednio potem. Od 29.01.2026 prawo zatrzymania mają Policja i Straż Graniczna (art. 45 § 1 w brzm. art. 5 pkt 1 ustawy Dz.U. 2025 poz. 1872). Art. 46 reguluje obowiązek poinformowania zatrzymanego o przyczynach i prawach oraz sporządzenie protokołu.
 
 Przy każdym zatrzymaniu ustal:
 - konkretną ustawową przesłankę;
@@ -104,6 +109,11 @@ KPW przewiduje m.in. postępowanie przyspieszone oraz inne szczególne tryby, w 
 Art. 89 nakazuje w postępowaniu przyspieszonym stosować przepisy postępowania zwyczajnego, jeżeli przepisy szczególne nie stanowią inaczej.
 
 **Gate:** nie wybieraj trybu przyspieszonego tylko dlatego, że czyn został ujawniony na gorącym uczynku. Sprawdź aktualne przesłanki z art. 90 i dalszych.
+
+Art. 90 § 2a (brzmienie od 2.01.2026, art. 3 pkt 1 ustawy Dz.U. 2025 poz. 1818): postępowanie przyspieszone stosuje się także wobec sprawców wykroczeń z art. 51 § 2a oraz art. 66b KW.
+
+Mandat — zmiany 2026: art. 96 § 1ag (od 2.01.2026) — za art. 51 § 2 lub § 2a KW grzywna mandatowa 1000 zł; art. 96 § 1e (od 29.01.2026) — za art. 52aa § 1 KW do 5000 zł; art. 98 § 6 (od 29.01.2026) — na wniosek pokrzywdzonego zawiadamia się go o prawomocnym mandacie i prawie dostępu do informacji będących podstawą ukarania.
+✅ [VER: ELI DU/2025/1818 text.pdf (art. 3) i DU/2025/1872 text.pdf (art. 5), RZĄD 1, 2026-10-20]
 
 ## 12. Dział X — środki odwoławcze
 
@@ -147,7 +157,7 @@ Przed sformułowaniem roszczenia ustal podstawę, prawomocność rozstrzygnięci
 
 ## 16. Quality gate
 
-- [ ] aktualny t.j. Dz.U. 2025 poz. 860 sprawdzony w ELI/ISAP;
+- [ ] aktualny t.j. Dz.U. 2026 poz. 1336 sprawdzony w ELI/ISAP;
 - [ ] późniejsze zmiany sprawdzone przed cytowaniem;
 - [ ] nie zastosowano KPK bez wyraźnego odesłania KPW;
 - [ ] etap czynności wyjaśniających odróżniono od postępowania sądowego;
@@ -158,4 +168,4 @@ Przed sformułowaniem roszczenia ustal podstawę, prawomocność rozstrzygnięci
 
 ## 17. Źródło urzędowe
 
-- ELI — KPW, Dz.U. 2025 poz. 860: `https://eli.gov.pl/api/acts/DU/2025/860/text/T/D20250860L.pdf`
+- ELI — KPW, Dz.U. 2026 poz. 1336: `https://eli.gov.pl/api/acts/DU/2026/1336/text/T/D20261336L.pdf`

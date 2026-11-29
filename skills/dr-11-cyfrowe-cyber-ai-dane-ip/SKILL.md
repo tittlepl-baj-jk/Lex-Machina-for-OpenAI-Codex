@@ -1,6 +1,6 @@
 ---
 name: dr-11-cyfrowe-cyber-ai-dane-ip
-version: "3.23"
+version: "3.42"
 description: "Prawo cyfrowe, cyber, AI, dane i IP: RODO, KSC/NIS2, AI Act, usługi cyfrowe, prywatność, cyberbezpieczeństwo, prawo autorskie i własność intelektualna."
 dependencies:
   requires:
@@ -42,7 +42,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 Kluczowe daty na 2026-06-05:
 - ✅ AI Act art. 5 zakazy + AI Literacy: obowiązują od 02.02.2025
 - ✅ AI Act GPAI: obowiązuje od 02.08.2025
-- ⏳ AI Act systemy wysokiego ryzyka (Aneks III): od 02.08.2026
+- ⏳ AI Act systemy wysokiego ryzyka: zał. III od 02.12.2027, zał. I od 02.08.2028 (art. 113 po zmianie rozp. (UE) 2026/1744) ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27]
 - ✅ KSC nowelizacja NIS2: Dz.U. 2026 poz. 252, w życie 03.04.2026
 - ✅ DORA: obowiązuje od 17.01.2025
 - ✅ MiCA: w pełni od 30.12.2024
@@ -82,15 +82,16 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   przetwarzanie, naruszenie ochrony danych)
 - BAS-W25 Uzasadniony interes administratora (art. 6 ust. 1 lit. f RODO —
   test 3-etapowy LIA, decyzje UODO i NSA III OSK 2700/22)
-- BAS-W36 ⚠️⚠️ TERMIN 02.08.2026: AI Act (rozp. UE 2024/1689) — system AI
+- BAS-W36 ⚠️ TERMIN 02.12.2027 (zał. III; przesunięty z 02.08.2026 rozp. (UE) 2026/1744): AI Act (rozp. UE 2024/1689) — system AI
   wysokiego ryzyka (art. 6 + Annex III). Pełny harmonogram wejścia w życie
-  (02.2025/08.2025/08.2026/08.2027), obowiązki dostawcy i użytkownika,
+  (02.2025/08.2025/08.2026 pozostałe przepisy/12.2027 zał. III/08.2028 zał. I), obowiązki dostawcy i użytkownika,
   FRIA vs DPIA (kumulacja z RODO), status polskiej ustawy wdrożeniowej
   (Komisja Rozwoju i Bezpieczeństwa AI — projekt, brak uchwalenia 06.2026)
 
-## DEFINICJE — shared/definicje/ (nieobecne — adnotacja audytowa 2026-06-14)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (nieobecne — adnotacja audytowa 2026-06-14)
 
-Ta dziedzina nie ma dedykowanego pliku w `shared/definicje/`. Cyfrowe, cyberbezpieczeństwo, AI, dane, IP — definicje RODO (art. 4), AI Act i KSC/NIS2 są obszerne i sektorowe; pokryte wprost w modułach mod-RODO-GDPR-2016-679, mod-AI-Act, mod-KSC-NIS2 (każdy z własną sekcją definicji ustawowych). Żaden plik shared/definicje/ nie obejmuje tej dziedziny bez duplikacji treści modułowej.
+Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Cyfrowe, cyberbezpieczeństwo, AI, dane, IP — definicje RODO (art. 4), AI Act i KSC/NIS2 są obszerne i sektorowe; pokryte wprost w modułach mod-RODO-GDPR-2016-679, mod-AI-Act, mod-KSC-NIS2 (każdy z własną sekcją definicji ustawowych). Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny bez duplikacji treści modułowej.
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
 ## Moduły (22 łącznie — ✓ 21 OK, ☐ 1 STUB [certyfikacja])
 
 ```
@@ -135,7 +136,8 @@ CYBERBEZPIECZEŃSTWO I TELEKOMUNIKACJA:
                podmioty kluczowe/ważne, samoidentyfikacja, CSIRT sektorowe,
                kary do 10 mln EUR / 7 mln EUR; termin obowiązków: 03.04.2027)
   [✓] OK    mod-PrTelekom-poczta-UKE
-              (Prawo komunikacji elektronicznej Dz.U. 2024 poz. 1220; UKE; poczta)
+              (Prawo komunikacji elektronicznej Dz.U. 2024 poz. 1221 (ELI 2026-10-09; brak t.j.;
+               zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026 — uchyla art. 42), 1296); UKE; poczta)
   [☐] STUB  mod-ustawa-certyfikacja-cyberbezpieczenstwa
               (nowa ustawa Dz.U. 2025 poz. 1017 z 25.06.2025 — krajowy system certyfikacji;
                STUB — wymaga rozbudowy po wejściu przepisów w pełni w życie)
@@ -173,7 +175,7 @@ USŁUGI CYFROWE I ELEKTRONICZNE:
   [✓] OK    mod-ustawa-uslugi-elektroniczne
               (usługi drogą elektroniczną Dz.U. 2024 poz. 1513 — częściowo deaktywowana przez DSA)
   [✓] OK    mod-ustawa-informatyzacja-podmiotow-publicznych
-              (informatyzacja: Dz.U. 2025 poz. 1703 t.j.; e-Doręczenia; KSeF)
+              (informatyzacja: Dz.U. 2026 poz. 1241 t.j.; e-Doręczenia; KSeF)
   [✓] OK    mod-ustawa-podpis-elektroniczny
               (podpis elektroniczny: eIDAS 1.0 Rozp. 910/2014 + UZIE Dz.U. 2016 poz. 1579)
   [✓] OK    mod-ustawa-otwarte-dane
@@ -181,6 +183,16 @@ USŁUGI CYFROWE I ELEKTRONICZNE:
 ```
 
 ---
+
+## ⛔ Pułapki (sprawdź zawsze, gdy pytanie ich dotyczy)
+
+- **Deepfake (AI Act art. 3 pkt 60):** dwa warunki łącznie — treść przypomina istniejącą osobę/przedmiot/miejsce/
+  zdarzenie **i** odbiorca mógłby ją uznać za autentyczną (test obiektywny, bez wymogu zamiaru); obowiązek ujawnienia
+  art. 50 ust. 4; zawsze wskaż wytyczne KE do art. 50 jako soft law (art. 96 ust. 1 lit. d). Szczegóły:
+  `modules/mod-AI-Act-framework.md`.
+- **„Przenosi na wszelkie pola eksploatacji”:** nie spełnia art. 41 ust. 2 PA, ale konkluzja **warunkowa** — zakres
+  może wynikać z wykładni umowy (art. 65 § 2 KC); art. 41 ust. 4 to nie „nieważność”. Szczegóły:
+  `modules/mod-PrAut-wlasnosc-intelektualna-IP.md`.
 
 ## Jak wywołać
 
@@ -193,6 +205,8 @@ view dr-11-cyfrowe-cyber-ai-dane-ip/modules/[nazwa-modulu].md
 ```
 view dr-11-cyfrowe-cyber-ai-dane-ip/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-11-cyfrowe-cyber-ai-dane-ip/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

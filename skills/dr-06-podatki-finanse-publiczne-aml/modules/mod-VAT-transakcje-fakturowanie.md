@@ -1,5 +1,9 @@
 # Moduł — VAT: nieodpłatne przekazania, zbycie przedsiębiorstwa/ZCP, miejsce dostawy i transakcje łańcuchowe, organy władzy publicznej, odwrotne obciążenie krajowe, fakturowanie, procedury szczególne
 
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
+**Akt:** PCC (ustawa o podatku od czynności cywilnoprawnych) — t.j. Dz.U. 2026 poz. 191 (zm. po t.j.: 2026/1354 od 2026-11-03 — art. 1, 9, 17).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 > ⚠️ TEN moduł jest CZĘŚCIĄ RODZINY plików VAT, PODZIELONEJ
 > 2026-08-12 (NOTA-4, audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł
 > źródłowy miał 3652 linie). Moduł MACIERZYSTY (z aktualnym stanem
@@ -96,7 +100,7 @@ towarów na cele osobiste, świadczenia dla pracowników)
     odpłatne (wtedy reżim odpłatności + ewentualnie art. 32)?
 
 ✅ [VER: lexlege.pl — pełny tekst art. 7 i art. 8 ustawy o VAT,
-   Dz.U. 2025 poz. 775 t.j., stan prawny na 12.08.2026; pobrane 2026-08-12]
+   Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) t.j., stan prawny na 12.08.2026; pobrane 2026-08-12]
 ⚠️ [ZALECANA WERYFIKACJA RZĄD 1]
 ```
 
@@ -180,7 +184,7 @@ pokrycia VAT)
   otwarte okresy korekty 5/10-letniej
 
 ✅ [VER: lexlege.pl / arslege.pl / przepisy.gofin.pl — zgodne brzmienie
-   art. 6, Dz.U. 2025 poz. 775 t.j.; wykładnia „transakcji zbycia"
+   art. 6, Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j.; wykładnia „transakcji zbycia"
    potwierdzona w 4 interpretacjach indywidualnych KIS (2025–2026),
    2026-08-12]
 ✅ [VER 2026-08-21 (F-18): art. 2 pkt 27e w pełni zweryfikowany — patrz
@@ -323,7 +327,7 @@ istnienia DR-08)
   module]
 
 ✅ [VER: lexlege.pl oraz przepisy.gofin.pl — zgodne, dosłowne brzmienie
-   art. 15 ust. 6, Dz.U. 2025 poz. 775 t.j., 2026-08-12]
+   art. 15 ust. 6, Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j., 2026-08-12]
 ⚠️ [ZALECANA WERYFIKACJA RZĄD 1]
 ```
 
@@ -545,7 +549,7 @@ i korekty w kontekście art. 29a, bez podstaw fakturowania jako takich
    ust. 3, ust. 5 pkt 3; art. 106i ust. 1-3, 6-8; art. 106j ust. 1-3;
    art. 106k ust. 1-3 — zgodnie w 4 źródłach (przepisy.gofin.pl,
    ksiegowosc.infor.pl, sip.lex.pl, poradnikprzedsiebiorcy.pl),
-   Dz.U. 2025 poz. 775 t.j., 2026-08-12]
+   Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263) t.j., 2026-08-12]
 ⚠️ [ZALECANA WERYFIKACJA w ELI (RZĄD 1) — część źródeł to wersje archiwalne
    artykułów; przy powoływaniu w piśmie sprawdź brzmienie NA DATĘ
    CZYNNOŚCI, zwłaszcza dla przepisów zmienianych pakietem KSeF]

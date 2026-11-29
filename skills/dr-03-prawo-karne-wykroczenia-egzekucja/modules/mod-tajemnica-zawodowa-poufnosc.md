@@ -1,5 +1,9 @@
 # Moduł — Naruszenie tajemnicy zawodowej (art. 266 KK) i kategorie poufności
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 **Status:** moduł NOWY — utworzony 2026-07-15 (część 4/6 sesji naprawczej).
 Art. 266 KK (naruszenie tajemnicy zawodowej jako PRZESTĘPSTWO) był
 CAŁKOWICIE NIEOBECNY w dr-03 przed tą naprawą — istniały jedynie
@@ -95,7 +99,7 @@ ODPOWIEDZIALNOŚĆ PODMIOTU ZBIOROWEGO: jeśli sprawcą był ktoś działający
 | Kategoria tajemnicy | Podstawa prawna | Gdzie w systemie | Sankcja karna |
 |---|---|---|---|
 | Tajemnica zawodowa/służbowa (ogólna, każdy zawód/funkcja) | art. 266 KK | **ten moduł** | grzywna/ogr. wolności/PW do 2 lat (§1) lub 3 lat (§2, funkcjonariusz) |
-| Tajemnica przedsiębiorstwa (know-how, dane handlowe) | art. 23 UZNK + ustawa o ochronie tajemnicy przedsiębiorstwa | analizator-umow-v1/references/zakaz-konkurencji.md; dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md | grzywna/ogr. wolności/PW do 2 lat, wymaga "poważnej szkody" (§1) lub nie (§2) |
+| Tajemnica przedsiębiorstwa (know-how, dane handlowe) | art. 23 UZNK + ustawa o ochronie tajemnicy przedsiębiorstwa | prawo-polskie-v2/krajowe/analizator-umow-v1/references/zakaz-konkurencji.md; dr-11-cyfrowe-cyber-ai-dane-ip/modules/mod-ustawa-prawo-wlasnosci-przemyslowej.md | grzywna/ogr. wolności/PW do 2 lat, wymaga "poważnej szkody" (§1) lub nie (§2) |
 | Tajemnica adwokacka | ustawa Prawo o adwokaturze | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-adwokatura.md | brak odrębnej sankcji karnej — naruszenie = odpowiedzialność dyscyplinarna + możliwy zbieg z art. 266 KK |
 | Tajemnica radcy prawnego | ustawa o radcach prawnych | dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-ustawa-radcowie-prawni.md | jw. |
 | Tajemnica lekarska | ustawa o zawodach lekarza i lekarza dentysty | dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-zawod-lekarza.md | jw. + możliwa odpowiedzialność zawodowa przed OSL/NSL |
@@ -113,7 +117,7 @@ ODPOWIEDZIALNOŚĆ PODMIOTU ZBIOROWEGO: jeśli sprawcą był ktoś działający
 |---|---|
 | Hacking / naruszenie tajemnicy korespondencji (art. 267-269c KK) | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md BLOK G |
 | Odpowiedzialność karna spółek | dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-ustawa-odpowiedzialnosc-podmiotow-zbiorowych.md |
-| Zakaz konkurencji, klauzule poufności w umowach | analizator-umow-v1/references/zakaz-konkurencji.md |
+| Zakaz konkurencji, klauzule poufności w umowach | prawo-polskie-v2/krajowe/analizator-umow-v1/references/zakaz-konkurencji.md |
 | Informacje niejawne (wyższe klauzule) | dr-13 |
 
 ## Weryfikacja online

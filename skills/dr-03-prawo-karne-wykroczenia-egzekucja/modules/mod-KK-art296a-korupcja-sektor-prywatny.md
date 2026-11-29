@@ -1,5 +1,8 @@
 # Korupcja w sektorze prywatnym (art. 296a KK) v1.0.0 (dodany 2026-07-16)
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 > ⛔ Do 2026-07-16 — ZERO wystąpień w całym systemie skilli. Ten moduł
 > tworzy pokrycie od podstaw.
 > ⚠️ Zweryfikowane 2026-07-16 — do potwierdzenia na isap.sejm.gov.pl.
@@ -59,7 +62,7 @@ ustawodawca celowo wyłączył z tej eskalacji) dotyczy mienia/szkody:
 > 5 mln zł  → art. 306b §1 → 3-20 lat (ZBRODNIA)
 > 10 mln zł → art. 306b §2 → 5-25 lat (ZBRODNIA)
 ```
-Potwierdzone w 6+ źródłach (arslege.pl [t.j. Dz.U. 2025 poz. 383], kairp.pl,
+Potwierdzone w 6+ źródłach (arslege.pl [t.j. Dz.U. 2025 poz. 383 (obecny t.j. Dz.U. 2026 poz. 1342)], kairp.pl,
 adwokatdulniak.pl, kancelarierp.pl, chmielniak.com.pl,
 russellbedford.pl) — wejście w życie 1.10.2023. Zob. też
 `mod-KK-art296-naduzycie-zaufania.md` DRZEWO N.1 dla pełnego opisu

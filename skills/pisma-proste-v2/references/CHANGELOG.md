@@ -1,5 +1,17 @@
 # CHANGELOG — pisma-proste-v2
 
+- 2.35 (2026-11-20): F-242: nagłówek i styl obowiązkowe w każdym piśmie (sygnatura, nadawca z akt lub papieru firmowego, bez ⬛ na dane z akt, styl kancelaryjny, papier firmowy z numeracją stron)
+- 2.34 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md)
+- 2.33 (2026-10-17c, AUDYT-2026-10-17c): Sąd właściwy: pismo do sądu bez sądu w aktach — DR-12 mod-wlasciwosc-miejscowa-sadow-powszechnych; sąd i adres tylko z court_for_address albo z tabeli aktu.
+- 2.32 (2026-10-16a, AUDYT-2026-10-16a): KROK 8 — pismo lub regulamin ponad ok. 10 stron według `shared/MOD-DLUGIE-PISMO.md` (plan, części [CZĘŚĆ k/N], ciągła numeracja, podpis w ostatniej części); jeden plik z całości po HYBRID-VAL.
+- 2.31 (2026-10-14a, AUDYT-2026-10-14a): nowe schematy SPO (reklamacja: niezgodność towaru z umową wg u.p.k. art. 7a, 43a–43g, rękojmia KC art. 556–568, gwarancja art. 577; warianty R, O, P; wiersze SPO, SPO-R, SPO-N) i SPR (odstąpienie od umowy / „zerwanie umowy”: u.p.k. art. 27–38, KC art. 491, 492, 494, 395, 635, 636, 644, 656; warianty K, W, Z, D) — przepisy z ELI 2026-10-15, u.p.k. t.j. Dz.U. 2026 poz. 1244. Schemat SPN — wypowiedzenie umowy (najem lokalu mieszkalnego i użytkowego, dzierżawa, zlecenie, usługi, agencja, pożyczka, rachunek bankowy, ubezpieczenie, licencja autorska, udział w spółce cywilnej, energia i gaz, telekomunikacja, umowa bezterminowa ciągła; odstąpienie od dzieła, przechowanie i użyczenie wskazane jako inne oświadczenia); warianty P, W-L (art. 11 u.o.p.l.), U (uprzedzenie o zaległości), N (art. 682 KC); obliczanie terminu od doręczenia (art. 61 KC). Przepisy odczytane w ELI 2026-10-14: KC t.j. Dz.U. 2026 poz. 795, u.o.p.l. t.j. Dz.U. 2023 poz. 725. Dotąd „napisz wypowiedzenie umowy najmu” trafiało do analizator-umow-v1 (pipeline umowy), bo żaden schemat pism prostych nie obejmował wypowiedzenia.
+
+- 2.30 (2026-10-13b, AUDYT-2026-10-13b): M7-eskalacja — w aplikacji Lex Machina z wybranym skillem pisma-proste-v2 komunikat eskalacji kończy pytanie o przełączenie zamiast „Kontynuuję z użyciem pisma-procesowe-v3.” (wątek nie może sam wczytać pipeline'u pisma procesowego; przełącza aplikacja). Bez zmian w kryteriach eskalacji.
+
+- 2.29 (2026-10-11a, AUDYT-2026-10-11a, zgł. #109): KROK 9d wczytuje `shared/FORMAT-CYTOWANIA.md`. SPH: ⛔ „art. 102 §1” u.k.s.c. → „art. 102 ust. 1” (ustawa ma ustępy; ELI DU/2025/1228, 2026-10-11), zapis „(Dz. U. z [rok] r. poz. [nr])”. SPF-SPG: metryka t.j. DU/2025/1228 oznaczona jako metryka, zapis do pisma z ELI wg reguły.
+
+- 2.28 (2026-10-08): KROK 9c — dodane wywołanie `shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE` przed wygenerowaniem pliku (znaczniki weryfikacji i tabela śladu poza dokumentem). Dotąd reguła docierała do pism prostych tylko przez ogólny wyzwalacz w shared; pisma-procesowe-v3 odwołuje się do niej w W3-WERYFIKACJA.
+
 - 2.27 (2026-10-04n, AUDYT-2026-10-04n): Historia zmian SKILL.md i modułów przeniesiona z plików roboczych do `references/HISTORIA-ZMIAN-PLIKOW.md` (plik historyczny, niewczytywany przez model). Treść robocza bez zmian.
 
 - 2.26 (2026-10-04m, AUDYT-2026-10-04m): Sekcja „CHANGELOG” w SKILL.md oznaczona `<!-- lex:wykonuje-aplikacja: HISTORIA -->` (metadane pomijane w prompcie aplikacji). Treść bez zmian. Pełny opis: `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, AUDYT-2026-10-04m.

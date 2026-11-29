@@ -1,6 +1,14 @@
-import pytest
+"""Testy cbosa_parser.py (stdlib, bez pytest). Uruchomienie z dowolnego katalogu:
+    python3 -m unittest discover -s orzeczenia-sadowe-v2/tests
+Funkcje test_* są zbierane do jednego unittest.TestCase (load_tests na końcu pliku)."""
+import re
+import sys
+import unittest
+from pathlib import Path
 
-from cbosa_parser import (
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+
+from cbosa_parser import (  # noqa: E402
     FetchedHtml,
     VerificationStatus,
     collect_search_doc_ids,
@@ -72,25 +80,15 @@ def test_duplicate_links_same_document_are_fetched_once():
     assert r.status == VerificationStatus.FOUND
     assert calls == ["AAAAAAAAAA"]
 
-@pytest.mark.parametrize("returned",[
-    "III FSK 100/24",
-    "II FSK 100/23",
-    "II FSK 101/24",
-    "II OSK 100/24",
-    "II SA/Wa 100/24",
-])
-def test_near_matches_are_rejected(returned):
-    r=verify_search_results(search(1,[("AAAAAAAAAA","one")]),"II FSK 100/24",lambda _:doc(returned))
-    assert r.status == VerificationStatus.NOT_FOUND
-    assert normalize_case_number(returned) in r.rejected_case_numbers
+def test_near_matches_are_rejected():
+    for returned in ("III FSK 100/24", "II FSK 100/23", "II FSK 101/24", "II OSK 100/24", "II SA/Wa 100/24"):
+        r=verify_search_results(search(1,[("AAAAAAAAAA","one")]),"II FSK 100/24",lambda _, ret=returned:doc(ret))
+        assert r.status == VerificationStatus.NOT_FOUND, returned
+        assert normalize_case_number(returned) in r.rejected_case_numbers, returned
 
-@pytest.mark.parametrize("variant",[
-    "ii fsk 100/24",
-    "II   FSK   100/24",
-    "II F.S.K. 100 / 24",
-])
-def test_cosmetic_case_number_variants_match(variant):
-    assert normalize_case_number(variant) == "II FSK 100/24"
+def test_cosmetic_case_number_variants_match():
+    for variant in ("ii fsk 100/24", "II   FSK   100/24", "II F.S.K. 100 / 24"):
+        assert normalize_case_number(variant) == "II FSK 100/24", variant
 
 def test_two_distinct_docs_same_exact_case_are_ambiguous():
     s=search(2,[("AAAAAAAAAA","one"),("BBBBBBBBBB","two")])
@@ -143,6 +141,18 @@ def test_repeated_pagination_fails_closed():
     r=collect_search_doc_ids(first,lambda page:repeated)
     assert r.status == VerificationStatus.OUT_OF_SCOPE
 
+def test_extra_doc_links_beyond_counter_are_candidates_not_drift():
+    # Strona wyników niesie linki /doc/ spoza trafień (orzeczenia powiązane, nawigacja),
+    # więc unikalnych ID bywa więcej niż licznik N. To dodatkowi kandydaci, nie drift:
+    # exact-match + fail-closed odczyt dokumentu decydują. Wcześniej fałszywe OUT_OF_SCOPE.
+    s = search(1, [("AAAAAAAAAA", "hit"), ("BBBBBBBBBB", "powiazane")])
+    r = verify_search_results(
+        s, "II FSK 100/24",
+        lambda doc_id: doc() if doc_id == "AAAAAAAAAA" else doc("III FSK 100/24"),
+    )
+    assert r.status == VerificationStatus.FOUND
+    assert r.judgment is not None and r.judgment.case_number == "II FSK 100/24"
+
 def test_pagination_collects_unique_docs():
     first=search(11,[(f"A{i:09}","x") for i in range(10)])
     second=search(11,[("B000000000","last")])
@@ -163,6 +173,35 @@ def test_content_length_mismatch_fails_closed():
     assert r.status == VerificationStatus.OUT_OF_SCOPE
 
 
+def test_missing_sad_and_data_are_best_effort_not_out_of_scope():
+    # zgł. 2026-10-07: karta bez pól "Sąd"/"Data orzeczenia" (inny układ) dawała fałszywe
+    # OUT_OF_SCOPE mimo realnego orzeczenia. Sentencja + sygnatura + zamknięty HTML wystarczą.
+    html = doc()
+    html = html.replace(
+        '<tr><td class="lista-label">Sąd</td><td class="info-list-value">Naczelny Sąd Administracyjny</td></tr>', ""
+    ).replace(
+        '<tr><td class="lista-label">Data orzeczenia</td><td class="info-list-value">2026-01-10</td></tr>', ""
+    )
+    d = parse_cbosa_document(html, "AAAAAAAAAA")
+    assert d.case_number == "II FSK 100/24"
+    assert d.court is None
+    assert d.judgment_date is None
+    assert set(d.missing_metadata) == {"Sąd", "Data orzeczenia"}
+    assert "Oddala skargę kasacyjną" in (d.operative_part or "")
+    r = verify_search_results(search(1, [("AAAAAAAAAA", "one")]), "II FSK 100/24", lambda _: html)
+    assert r.status == VerificationStatus.FOUND
+
+
+def test_missing_sentencja_still_fails_closed():
+    html = doc().replace('<div class="lista-label">Sentencja</div>', '<div class="lista-label">Inne</div>')
+    try:
+        parse_cbosa_document(html, "AAAAAAAAAA")
+    except ValueError as exc:
+        assert re.search("brak Sentencji", str(exc)), exc
+    else:
+        raise AssertionError("brak Sentencji: oczekiwano ValueError")
+
+
 def test_value_cell_with_nested_table_keeps_judgment_date():
     # CBOSA: date and finality in a table nested in the value cell.
     html = doc().replace(
@@ -174,3 +213,41 @@ def test_value_cell_with_nested_table_keeps_judgment_date():
     parsed = parse_cbosa_document(html, "AAAAAAAAAA")
     assert parsed.judgment_date == "2026-01-10"
     assert parsed.court == "Naczelny Sąd Administracyjny"
+
+
+# Live CBOSA layouts reported in PR #84 (geek111): nested label cells and the "related" section.
+NESTED_LABEL_DOC = (
+    "<html><head><TITLE>III OSK 1959/22 - Wyrok NSA z 2023-11-29</TITLE></head><body>"
+    '<table><tr><td class="info-list-label"><table><tr><td class="lista-label">Data orzeczenia</td></tr></table></td>'
+    '<td class="info-list-value"><table><tr><td>2023-11-29</td><td>orzeczenie prawomocne</td></tr></table></td></tr>'
+    '<tr><td class="info-list-label"><table><tr><td class="lista-label">Sąd</td></tr></table></td>'
+    '<td class="info-list-value">Naczelny Sąd Administracyjny</td></tr></table>'
+    '<div class="lista-label">Sentencja</div><span class="info-list-value-uzasadnienie"><p>Oddala skargę kasacyjną.</p></span>'
+    "</body></html>"
+)
+
+
+def test_nested_label_cell_keeps_court_and_date():
+    parsed = parse_cbosa_document(NESTED_LABEL_DOC, "2E1C5318E4")
+    assert parsed.case_number == "III OSK 1959/22"
+    assert parsed.court == "Naczelny Sąd Administracyjny"
+    assert parsed.judgment_date == "2023-11-29"
+
+
+def test_related_section_is_not_a_search_result():
+    html = ('<html><body><div>Znaleziono 1 orzeczeń</div><a href="/doc/AAAAAAAAAA">x</a>'
+            '<span class="powiazane"><span><a href="/doc/BBBBBBBBBB">y</a></span></span>'
+            '<a href="/doc/CCCCCCCCCC">z</a></body></html>')
+    assert extract_doc_ids(html) == ["AAAAAAAAAA", "CCCCCCCCCC"]
+
+
+def load_tests(loader, tests, pattern):
+    suite = unittest.TestSuite()
+    for name, fn in sorted(globals().items()):
+        if name.startswith("test_") and callable(fn):
+            suite.addTest(unittest.FunctionTestCase(fn, description=name))
+    return suite
+
+
+if __name__ == "__main__":
+    unittest.main()

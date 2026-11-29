@@ -1,6 +1,6 @@
 ---
 name: dr-05-prawo-administracyjne-sadowoadministracyjne
-version: "3.32"
+version: "3.45"
 description: "Prawo administracyjne i sądowoadministracyjne: KPA, PPSA, decyzje, bezczynność, WSA/NSA, egzekucja administracyjna, cudzoziemcy i postępowania urzędowe."
 dependencies:
   requires:
@@ -38,7 +38,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
 
 > Procedura szczegółowa (warstwa strukturalna SAOS/MCP, kontrakt sygnatur,
-> gradient weryfikacji cytatu): `view shared/PRAWO-HARDGATE.md` — wczytaj
+> gradient weryfikacji cytatu): `view prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` — wczytaj
 > PRZED pierwszym przepisem w każdej odpowiedzi. Integruje się z
 > `shared/ISAP-AUDIT-PROTOCOL.md`.
 
@@ -68,16 +68,16 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 - Wyjątek: wydzielone rozdziały jednej ustawy mogą mieć osobny moduł (z adnotacją)
 - Ten sam akt NIE może pokrywać dwóch różnych DR-skills
 - **Zakaz cytowania przepisów z pamięci modelu podczas sesji — każde brzmienie weryfikuj w ELI (RZĄD 1)**
-- Źródło podstawowe: ELI (RZĄD 1); ISAP — adres dla człowieka; LEX/Legalis, potem ArsLege — gdy aktu nie da się pobrać z RZĘDU 1 (awaria serwera, timeout, blokada) (kanon E-1…E-5: `shared/HIERARCHIA-ZRODEL.md`)
+- Źródło podstawowe: ELI (RZĄD 1); ISAP — adres dla człowieka; LEX/Legalis, potem ArsLege — gdy aktu nie da się pobrać z RZĘDU 1 (awaria serwera, timeout, blokada) (kanon E-1…E-5: `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md`)
 
-## DEFINICJE — shared/definicje/ (bezpośrednie, lazy loading per temat)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (bezpośrednie, lazy loading per temat)
 
-- `definicje/DEF-ADMINISTRACYJNE.md` — decyzja administracyjna: definicja
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-ADMINISTRACYJNE.md` — decyzja administracyjna: definicja
   + wykonalność (scalone E.3+H.5.1)
-- `definicje/DEF-PROCEDURA.md` — termin zawity vs przedawnienie vs instrukcyjny
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md` — termin zawity vs przedawnienie vs instrukcyjny
   (KPA art. 35 instrukcyjny, art. 128 zawity)
 
-- `definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE, PLIK GŁÓWNY:
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE, PLIK GŁÓWNY:
   interes prawny vs interes faktyczny (art. 28 KPA — definicja strony
   postępowania, NSA II GSK 163/06, granica sporna przy immisjach/COVID)
 
@@ -92,6 +92,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W21 Informacja przetworzona (UDIP art. 3 — "szczególna istotność")
 - BAS-W29 Pełnomocnik z urzędu — prawo do sądu (art. 117 KPC)
 
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
 ## Moduły (23 łącznie — ✓ 23 OK, ☐ 0 STUB)
 
   [✓] OK    mod-KPA-current-state-COV
@@ -269,6 +270,13 @@ DR-05 zawiera RÓWNIEŻ akty szczegółowe prawa administracyjnego
 materialnego i procesowego (pozostałe moduły powyżej).
 ```
 
+## ⛔ Pułapki (sprawdź zawsze, gdy pytanie ich dotyczy)
+
+- **„Ostateczność czy prawomocność?” przy decyzji zaskarżalnej do WSA (np. zezwolenie ministra):** odpowiedź —
+  **prawomocność** (art. 16 § 3 KPA: po upływie terminu do skargi albo po prawomocnym wyroku), ostateczność to etap
+  wcześniejszy; skarga bez wniosku o ponowne rozpatrzenie — art. 52 § 3 PPSA; „klauzula prawomocności” to instytucja
+  KPC. Szczegóły: `modules/mod-KPA-decyzja-i-odwolanie.md`.
+
 ## Jak wywołać
 
 ```
@@ -280,6 +288,8 @@ view dr-05-prawo-administracyjne-sadowoadministracyjne/modules/[nazwa-modulu].md
 ```
 view dr-05-prawo-administracyjne-sadowoadministracyjne/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-05-prawo-administracyjne-sadowoadministracyjne/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

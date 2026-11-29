@@ -1,11 +1,14 @@
 # mod-KP-konflikt-interesow-rodzina-nepotyzm
 
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³d, 94³, 94³ᵃ: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 **Wersja:** 1.0 | **Dodano:** 2026-07-18
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "konflikt
 interesów — rodzina, pracownik, konflikt jako aspekt konfliktu
 interesów". Dotąd system miał konflikt interesów opracowany WYŁĄCZNIE
 z perspektywy PROCESOWEJ (wyłączenie sędziego, świadka, pełnomocnika —
-`shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md`) — BRAK było
+`prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md`) — BRAK było
 perspektywy PRACOWNICZEJ/ZARZĄDCZEJ (zatrudnianie/awansowanie rodziny,
 relacje przełożony-podwładny).
 
@@ -183,7 +186,7 @@ zależy od tego, KTO ponosi ryzyko decyzji kadrowej:
 
 ## 7. INTEGRACJA Z SYSTEMEM
 
-- **`shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md`** — konflikt
+- **`prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md`** — konflikt
   interesów z perspektywy PROCESOWEJ (sędzia, świadek, pełnomocnik) —
   TEN moduł dostarcza perspektywę PRACOWNICZĄ/ZARZĄDCZĄ, komplementarną,
   nie duplikującą.

@@ -1,5 +1,13 @@
 # mod-CQ-wodne-gospodarka-sciekowa.md — Prawo wodne, Wody Polskie i gospodarka ściekowa
 
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
+**Akt:** UCPG (ustawa o utrzymaniu czystości i porządku w gminach) — t.j. Dz.U. 2025 poz. 733 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 3, 4c, 4ca).
+**Akt:** PrWod (Prawo wodne) — t.j. Dz.U. 2026 poz. 1335 (zm. po t.j.: 2026/1358 od 2026-11-03 — art. 16, 44, 45, 46, 46a, 47, 240, 344, 345, 346, 347).
+**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18).
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
 ## 1. Akty i źródła do weryfikacji
@@ -24,7 +32,7 @@ praktycznych w gospodarce ściekowej)
 
 ```
 PODSTAWA: art. 5 ust. 1 pkt 2 ustawy z 13.09.1996 o utrzymaniu
-  czystości i porządku w gminach (t.j. Dz.U. 2025 poz. 733) — "ucpg"
+  czystości i porządku w gminach (t.j. Dz.U. 2025 poz. 733; zm. 2026/912 od 2026-07-31 — tytuł rozdz. 2, art. 3 ust. 4, art. 4ca: związek metropolitalny pomorski) — "ucpg"
 
 ZASADA: właściciel nieruchomości ma OBOWIĄZEK przyłączenia do
   ISTNIEJĄCEJ sieci kanalizacyjnej, JEŻELI sieć jest DOSTĘPNA —
@@ -294,12 +302,12 @@ Oceń:
 ## 12. Quality gate
 Przed odpowiedzią lub pismem zastosuj:
 
-- `shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
+- `prawo-polskie-v2/krajowe/shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md`,
 - `shared/ISAP-AUDIT-PROTOCOL.md`,
 - `shared/TEMPORAL-LAW-CHECK.md`,
 - `shared/LEGAL-QUALITY-GATE.md`,
 - `shared/RISK-ASSESSMENT.md`, jeżeli istnieje,
-- `shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.
+- `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md`, jeżeli powstaje pismo.
 
 ---
 
@@ -324,8 +332,8 @@ Przed odpowiedzią lub pismem zastosuj:
 ## WERYFIKACJA Dz.U.
 
 ```
-Prawo wodne: Dz.U. 2024 poz. 1773 t.j. ze zm.
-  Metrum kontrolne: Dz.U. 2025 poz. 960 — weryfikuj w ELI (RZĄD 1) czy jest nowszy t.j.
+Prawo wodne: Dz.U. 2026 poz. 1335 t.j. (obwieszczenie 17.09.2026, ogł. 14.10.2026) ✅ [VER] RZĄD 1 2026-10-15 (ELI); brak zmian po t.j. do 2026-10-15; ⚡ po t.j.: **Dz.U. 2026 poz. 1358** (ustawa z 4.09.2026 o zmianie ustawy – Prawo wodne, ogł. 19.10.2026, w mocy 3.11.2026; tekst odczytany ✅ [VER: ELI DU/2026/1358 text.pdf, RZĄD 1, 2026-10-20] — zmienia WYŁĄCZNIE przepisy o kąpieliskach (wdrożenie dyr. 2006/7/WE): art. 16 pkt 15a, 23, 50c (definicje: duża liczba kąpiących się, klasyfikacja wody w kąpielisku, stały zakaz kąpieli), art. 44 ust. 4, art. 45 ust. 2, nowy art. 46a, art. 47 ust. 2 pkt 5, art. 240 ust. 3 pkt 14a, art. 344 ust. 5 pkt 9–10 (sinice, makroalgi), art. 345 ust. 1–2 (harmonogram próbek), art. 346 ust. 1, 6, 7, 9, art. 347 ust. 2a i 3; ⛔ gospodarki ściekowej i opłat nie dotyczy — żaden moduł korpusu nie obejmuje kąpielisk) ✅ [VER] RZĄD 1 2026-10-20 (metadane ELI DU/2026/1358, `Akty zmieniające` DU/2017/1566); t.j. obejmuje 2025/1535, 2026/445, 605, 815 (od 4.07.2026 — art. 18: art. 240 ust. 3 pkt 24), 1033 oraz 2026/1156 (w tekście jako brzmienie od 1.01.2027) (⛔ KOREKTA: było „2024 poz. 1773” — t.j. ustawy o minimalnym wynagrodzeniu)
+  Metrum kontrolne: Dz.U. 2026 poz. 1335 — weryfikuj w ELI (RZĄD 1) czy jest nowszy t.j. (poprzedni t.j. 2025/960)
   ✅ VER: isap.sejm.gov.pl 2026-06-05
   → Źródło: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241773
 Wody Polskie: https://wody.gov.pl

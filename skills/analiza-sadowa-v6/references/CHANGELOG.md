@@ -1,5 +1,12 @@
 # CHANGELOG — analiza-sadowa-v6
 
+- 6.20 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md)
+- 6.19 (2026-11-06, porównanie aplikacja/czat — wezwanie do zapłaty kar umownych): lista PP-1…PP-8 dla każdego pisma strony przeciwnej (fakty, konstrukcja instytucji, rachunek sankcji, weryfikacja przepisów powołanych przez przeciwnika, właściwość i tryb, nadawca w KRS, CAL-GATE podstawy umownej, orzecznictwo SN i sądów powszechnych bez zatrzymania na captcha); wynik w tabeli „Zarzuty wobec pisma”.
+- 6.18 (2026-11-03): KROK 0 SD-GATE-0: wzmianka o dokumencie bez pliku -> SD-GATE-0-INFO i REJESTR BRAK-DOK (shared/CP-GATE.md §3B), bez STOP; lokalna kopia bramki przeslaniala modul wspolny.
+- 6.17 (2026-10-15b, AUDYT-2026-10-15b): Przejście II krok 8 — przesłanka związku przyczynowego (szkoda, krzywda, skutek, przestępstwo skutkowe) badana krokowo przez `shared/MOD-GRAF-PRZYCZYNOWY.md` (dowód mechanizmu, csqn, post hoc, przerwanie, alternatywy MET-ACH); linia ZWIĄZEK PRZYCZYNOWY w macierzy fakt-norma; pytanie w PUNKCIE STOP. Kolejność dat ≠ związek.
+
+- 6.16 (2026-10-10b, AUDYT-2026-10-10b): Ścieżki katalogu wyjściowego neutralne względem hosta; sekwencja wyszukiwania orzeczeń zgodna z Fazą 1-0.
+
 - 6.15 (2026-10-05j, AUDYT-2026-10-05j): Etap KOLEJNA-TURA: Przejście III, Przejście IV, format raportu końcowego i sekwencja po raporcie (każde przejście to osobna wiadomość) dołączane od drugiej tury wątku. Treść bez zmian.
 
 - 6.14 (2026-10-05h, AUDYT-2026-10-05h): TRYB B: `assets/widget-analiza.html` (10 zakładek, wartości tekst/lista/tabela/podsekcje); W6: szablon raportu sytuacyjnego zamiast kodu. Warianty z kodem w sekcjach WIDGET-DANE.

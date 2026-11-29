@@ -21,7 +21,7 @@ Sprawiedliwości** o t.j. **rozporządzenia** — przypisane ustawie
 o działaniach antyterrorystycznych; skorygowane na `Dz.U. 2025 poz. 194`)
 oraz **DWA realne błędy** i 17 zgłoszeń wynikających ze skrótu nazwy.
 
-Drugi błąd: `dr-08/.../mod-ustawa-zarzadzanie-kryzysowe.md` podawał
+Drugi błąd: `dr-08-samorzad-terytorialny-prawo-lokalne/modules/mod-ustawa-zarzadzanie-kryzysowe.md` podawał
 `Dz.U. 2024 poz. 1194` jako t.j. ustawy o zarządzaniu kryzysowym — to
 obwieszczenie o t.j. ustawy o **dozorze technicznym**. Skorygowane na
 `Dz.U. 2026 poz. 574`, z ostrzeżeniem o nowelizacji Dz.U. 2026 poz. 815.
@@ -48,11 +48,12 @@ w rejestrze operacyjnym unieważnia alias i sygnał wraca — celowo.
 | Dz.U. 2025 poz. 843 | Ustawa o ryczałcie od przychodów | jw. | 2026-09-10c, RZĄD 1 |
 | Dz.U. 2026 poz. 670 | Ustawa o OOŚ / oceny środowiskowe | ustawa o udostępnianiu informacji o środowisku i jego ochronie, udziale społeczeństwa… | 2026-09-10c, RZĄD 1 |
 | Dz.U. 2023 poz. 1587 | Ustawa o odpadach / gospodarka komunalna | ustawa o odpadach | 2026-09-10c, RZĄD 1 |
+| Dz.U. 2026 poz. 1328 | Ustawa o odpadach / gospodarka komunalna | ustawa o odpadach (nowy t.j. z 1.09.2026, zastępuje 2023/1587) | 2026-10-15c, RZĄD 1 |
 | Dz.U. 2026 poz. 1195 | Ustawa o zwolnieniach grupowych | ustawa o szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników | 2026-09-16c, RZĄD 1 (t.j. z 4.09.2026; poprzedni t.j. 2025 poz. 570 — wygasły; wiersz naprawiony — podmiana numeru z 10r wkleiła adnotację do komórki numeru i rozbiła kontrakt T15) |
 | Dz.U. 2023 poz. 1725 | Ustawa o skardze na przewlekłość postępowania | ustawa o skardze na naruszenie prawa strony do rozpoznania sprawy bez nieuzasadnionej zwłoki | 2026-09-10c, RZĄD 1 |
 | Dz.U. 2023 poz. 1725 | Ustawa o skargach na przewlekłość | jw. | 2026-09-10c, RZĄD 1 |
 | Dz.U. 2026 poz. 522 | ⭐⭐ Ustawa o rachunkowości z 29.09.1994 | ustawa o rachunkowości | 2026-09-10c, RZĄD 1 |
-| Dz.U. 2025 poz. 198 | Ustawa o polityce rozwoju | ustawa o zasadach prowadzenia polityki rozwoju | 2026-09-10c, RZĄD 1 |
+| Dz.U. 2026 poz. 1366 | Ustawa o polityce rozwoju | ustawa o zasadach prowadzenia polityki rozwoju | 2026-11-11, RZĄD 1 (t.j.; poprzednio 2025 poz. 198) |
 | Dz.U. 2025 poz. 1461 | Ustawa o świadczeniach zdrowotnych | ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych | 2026-09-10c, RZĄD 1 |
 | Dz.U. 2026 poz. 37 | Ustawa o zawodzie lekarza | ustawa o zawodach lekarza i lekarza dentysty | 2026-09-10c, RZĄD 1 |
 | Dz.U. 2024 poz. 1725 | Ustawa o podpisie elektronicznym i eIDAS | ustawa o usługach zaufania oraz identyfikacji elektronicznej | 2026-09-10c, RZĄD 1 |
@@ -69,7 +70,9 @@ w rejestrze operacyjnym unieważnia alias i sygnał wraca — celowo.
 | Dz.U. 2026 poz. 191 | Ustawa o PCC | ustawa o podatku od czynności cywilnoprawnych | 2026-09-16d, RZĄD 1 (T31) |
 | Dz.U. 2024 poz. 1292 | Ustawa o ochronie zabytków | ustawa o ochronie zabytków i opiece nad zabytkami | 2026-09-16d, RZĄD 1 (T31) |
 | Dz.U. 2025 poz. 1208 | Ustawa o świadczeniach rodzinnych | ustawa o świadczeniach rodzinnych (wiersz złożony z „Za życiem") | 2026-09-16d, RZĄD 1 (T31) |
+| Dz.U. 2026 poz. 1240 | Ustawa o świadczeniach rodzinnych | ustawa o świadczeniach rodzinnych (wiersz złożony z „Za życiem"; nowy t.j. z 1.09.2026) | 2026-10-09, RZĄD 1 (T31) |
 | Dz.U. 2023 poz. 1587 | Ustawa o odpadach | ustawa o odpadach (wiersz złożony z gospodarką komunalną) | 2026-09-16d, RZĄD 1 (T31) |
+| Dz.U. 2026 poz. 1328 | Ustawa o odpadach | ustawa o odpadach (wiersz złożony z gospodarką komunalną; nowy t.j. z 1.09.2026) | 2026-10-15c, RZĄD 1 (T31) |
 
 ---
 

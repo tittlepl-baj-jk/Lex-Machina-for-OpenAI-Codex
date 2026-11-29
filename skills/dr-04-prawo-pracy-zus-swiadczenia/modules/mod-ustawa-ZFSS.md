@@ -1,5 +1,9 @@
 # Moduł — Zakładowy Fundusz Świadczeń Socjalnych (ZFŚS)
 
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³d, 94³, 94³ᵃ: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
+**Akt:** UZFSS (ustawa o zakładowym funduszu świadczeń socjalnych) — t.j. Dz.U. 2024 poz. 288 (zm. 2026/25; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 
 ## Akt prawny
@@ -52,7 +56,7 @@ JEŚLI NIE działa zakładowa organizacja związkowa:
     po tej nowelizacji (ujednolicenie reprezentacji załogi)
 
 Pełna checklist redakcyjna regulaminu ZFŚS po tej zmianie →
-analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md, sekcja J21.5
+prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J21-rodo-archiwizacja-regulaminy.md, sekcja J21.5
 ```
 
 ## Odpis podstawowy (WERYFIKUJ AKTUALNIE!)

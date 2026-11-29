@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.45"
+version: "3.65"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -63,11 +63,11 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 - Wyjątek: wydzielone rozdziały jednej ustawy mogą mieć osobny moduł (z adnotacją)
 - Ten sam akt NIE może pokrywać dwóch różnych DR-skills
 - **Zakaz cytowania przepisów z pamięci modelu podczas sesji — każde brzmienie weryfikuj w ELI (RZĄD 1)**
-- Źródło podstawowe: ELI (RZĄD 1); ISAP — adres dla człowieka; LEX/Legalis, potem ArsLege — gdy aktu nie da się pobrać z RZĘDU 1 (awaria serwera, timeout, blokada) (kanon E-1…E-5: `shared/HIERARCHIA-ZRODEL.md`)
+- Źródło podstawowe: ELI (RZĄD 1); ISAP — adres dla człowieka; LEX/Legalis, potem ArsLege — gdy aktu nie da się pobrać z RZĘDU 1 (awaria serwera, timeout, blokada) (kanon E-1…E-5: `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md`)
 
-## DEFINICJE — shared/definicje/ (bezpośrednie, lazy loading per temat)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (bezpośrednie, lazy loading per temat)
 
-- `definicje/DEF-PRACA.md` — pracownik/pracodawca (A.4), mobbing (definicja
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md` — pracownik/pracodawca (A.4), mobbing (definicja
   ustawowa + linia SN + alert nowelizacji 2026), dyskryminacja, forma umowy,
   nieobecności, urlopy, wypadek przy pracy, zasiłki ZUS, niealimentacja
   — PLIK GŁÓWNY dla tej dziedziny (313 linii, scalony z BAS-W20)
@@ -92,17 +92,18 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W15 Choroba zawodowa — 2 przesłanki (art. 235¹ KP + wykaz RM)
 - BAS-W16 Godziny ponadwymiarowe nauczycieli (Karta Nauczyciela art. 35)
 - BAS-W20 Mobbing — granice (art. 94³ KP — 5 przesłanek, "ofiara rozsądna")
-- BAS-W36 ⚠️⚠️ TERMIN 02.08.2026: AI Act — system AI wysokiego ryzyka (Annex III
+- BAS-W36 ⚠️ TERMIN 02.12.2027 (zał. III, przesunięty z 02.08.2026 rozp. (UE) 2026/1744): AI Act — system AI wysokiego ryzyka (Annex III
   pkt 4) — rekrutacja, ocena kandydatów, decyzje o awansie/zwolnieniu,
   monitorowanie wydajności pracowników przez AI. Obowiązki: FRIA, nadzór
   ludzki, zgodność z prawem pracy. Pracownik: prawo do informacji o logice
   AI + interwencji ludzkiej (art. 22 RODO)
 - BAS-W28 Nadużycie prawa w stosunkach pracy (art. 8 KP)
 - BAS-004/102/124/131-134 Niepełnosprawność — świadczenia, PFRON, świadczenie
-  wspierające (→ mod-niepelnosprawnosc-intelektualna-gluchota.md,
-  mod-niewidomy-prawa-prawne.md, mod-prawa-obywatelskie-srodki-karne.md)
+  wspierające (→ prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md,
+  prawo-polskie-v2/krajowe/shared/mod-niewidomy-prawa-prawne.md, prawo-polskie-v2/krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md)
 
-## Moduły (43 łącznie — ✓ 43 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
+## Moduły (44 łącznie — ✓ 44 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
 
   [✓] OK    mod-KP-current-state-COV
   [✓] OK    mod-SUS-current-state-COV
@@ -163,6 +164,8 @@ AUDIT-JOURNAL.md`.
                wypadki przy pracy, zasiłek pogrzebowy, terminy z art. 24,
                zakaz legalizacji dokumentów art. 23, przepisy przejściowe
                art. 28; NIE jest to koordynacja unijna ani mały ruch graniczny)
+  [✓] NOWY  mod-umowa-PL-Japonia-zabezpieczenie-spoleczne
+              (Tokio 15.04.2026; ratyfikacja Dz.U. 2026 poz. 1326; ⛔ NIE obowiązuje do wejścia w życie z art. 31 i ogłoszenia w Dz.U.)
   [✓] NOWY  mod-ustawa-karta-nauczyciela-pracownicze
               (dodany 2026-07-27, domyka F-19 z WARN-OTWARTE.md: brak
                treści pracowniczej Karty Nauczyciela — wynagrodzenie
@@ -194,7 +197,7 @@ AUDIT-JOURNAL.md`.
                do sygnalistów [DR-15] i BHP [luka odnotowana])
               (wydzielony z ANEKS A: kwalifikacja mobbing/dyskryminacja/
                molestowanie, tabela roszczeń, strategia dowodowa; definicja
-               i linia SN → shared/definicje/DEF-PRACA.md; projekt UD183/
+               i linia SN → prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md; projekt UD183/
                RM 17.02.2026 SCALONY z dwóch wcześniej rozbieżnych wpisów)
   [✓] NOWY  mod-wypadek-przy-pracy-choroba-zawodowa
               (2026-07-21: dodano obowiązek zawiadomienia PIP i
@@ -204,7 +207,7 @@ AUDIT-JOURNAL.md`.
                Odpowiedź na pytanie użytkownika o zgłoszenia do PIP)
               (wydzielony z ANEKS B: intake wypadkowy, świadczenia ZUS,
                terminy, ścieżka sporna; definicja 4-elementowa →
-               shared/definicje/DEF-PRACA.md H.1.4)
+               prawo-polskie-v2/krajowe/shared/definicje/DEF-PRACA.md H.1.4)
   [✓] NOWY  mod-KP-praca-zdalna
               (wydzielony z ANEKS C: obowiązki BHP, praca zdalna okazjonalna;
                wykładnia MRiPS → BAS-W03)
@@ -217,7 +220,7 @@ AUDIT-JOURNAL.md`.
   [✓] NOWY  mod-KP-dzial-VIII-rodzicielstwo
               (dodany 2026-08-13 — naprawa F-27: KP Dział VIII, art.
                176-189¹. Urlop macierzyński [180, 20 tyg. + warianty],
-               rodzicielski [182¹, 41/43 tyg., 9 tyg. nieprzenoszalnych
+               rodzicielski [182¹ᵃ (182¹ uchylony), 41/43 tyg., 9 tyg. nieprzenoszalnych
                per rodzic — reforma 2023], ojcowski [2 tyg., termin do
                12 mies. dziecka], wychowawczy [186, do 36 mies. +
                dodatkowy dla dziecka z niepełnosprawnością, ochrona
@@ -344,6 +347,8 @@ view dr-04-prawo-pracy-zus-swiadczenia/modules/[nazwa-modulu].md
 ```
 view dr-04-prawo-pracy-zus-swiadczenia/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-04-prawo-pracy-zus-swiadczenia/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

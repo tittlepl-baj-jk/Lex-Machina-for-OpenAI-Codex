@@ -1,6 +1,6 @@
 ---
 name: dr-16-pisma-strategia-dowody-orzecznictwo
-version: "3.12"
+version: "3.16"
 description: "Pisma, strategia, dowody i orzecznictwo: routing narzędzi procesowych, analiza dowodowa, research orzeczeń, kalkulatory i wsparcie budowy strategii sprawy."
 dependencies:
   requires:
@@ -74,16 +74,16 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 
 ---
 
-## DEFINICJE — shared/definicje/ (bezpośrednie, lazy loading per temat)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (bezpośrednie, lazy loading per temat)
 
-- `definicje/DEF-ODPOWIEDZIALNOSC-SZKODA.md` — szkoda/damnum emergens/lucrum
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-ODPOWIEDZIALNOSC-SZKODA.md` — szkoda/damnum emergens/lucrum
   cessans — precyzja żądania pozwu; ⚠️ NOWE: siła wyższa + rebus sic stantibus
   (art. 357¹ KC) — przy pismach dot. niewykonania zobowiązań w nadzwyczajnych
   okolicznościach (wojna, inflacja, embargo)
-- `definicje/DEF-PROCEDURA.md` — termin zawity vs przedawnienie vs instrukcyjny
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md` — termin zawity vs przedawnienie vs instrukcyjny
   — KRYTYCZNE dla każdego pisma z terminem
 
-- `definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE: interes
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE: interes
   prawny/faktyczny (strategia legitymacji procesowej), wyłączenie sędziego/
   biegłego, ocena wiarygodności świadka z interesem własnym, czynność prawna
   ukryta/pozorna (art. 83 KC) — przy zarzutach pozorności w pismach
@@ -99,6 +99,7 @@ Przy redagowaniu pism rozważ doładowanie (`view`) definicji:
 - BAS-W33/W34 Kara umowna i odsetki — precyzja żądań pozwu
 - BAS-W35 Nakaz zapłaty: terminologia "sprzeciw" vs "zarzuty"
 
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
 ## Moduły (11 łącznie — ✓ 11 OK, ☐ 0 STUB; 1 przeniesiony do shared/)
 
 ```
@@ -108,9 +109,9 @@ KPC — PROCEDURY SZCZEGÓLNE I NARZĘDZIA PROCESOWE:
 > (Dz.U. 2026 poz. 468 ze zm. — art. 258–305 KPC; typologia świadków, 10 technik
 > procesowych, cross-examination, impeachment, sekwencje pytań; KPK art. 171,
 > 272, 391; KPC art. 259, 261 — WYMAGA WERYFIKACJI RZĄD 1) był bajt-w-bajt
-> kanoniczna warstwa KPC jest w `shared/PRZESLUCHANIE-SWIADKOW-KPC.md`; router zawiera wyłącznie bridge, nie kopię prawa materialnego
+> kanoniczna warstwa KPC jest w `prawo-polskie-v2/krajowe/shared/PRZESLUCHANIE-SWIADKOW-KPC.md`; router zawiera wyłącznie bridge, nie kopię prawa materialnego
 > (wykryte przez `ci_check_shared.py`). Scalony pod jedną kanoniczną lokalizacją:
-> `view shared/PRZESLUCHANIE-SWIADKOW-KPC.md`. Dla zaawansowanej
+> `view prawo-polskie-v2/krajowe/shared/PRZESLUCHANIE-SWIADKOW-KPC.md`. Dla zaawansowanej
 > strategii przesłuchania (przygotowanie pytań, kontrprzesłuchanie, scoring
 > dowodowy) → osobny skill `przesluchanie-swiadkow-v2-min90`, różny zakres.
 > Pełny opis: `audyt-systemu-v4/references/CHECKLIST-DEDUP.md` NOTA-13.
@@ -160,7 +161,7 @@ PRAWO MATERIALNE I USTROJOWE — ZASTOSOWANIE PROCESOWE:
                ochrona źródeł, dobra osobiste, KRRiT)
 
   [✓] OK    mod-ustawa-archiwa-dokumentacja
-              (Ustawa o narodowym zasobie archiwalnym i archiwach — Dz.U. 2020 poz. 164 ze zm.;
+              (Ustawa o narodowym zasobie archiwalnym i archiwach — Dz.U. 2026 poz. 1519 t.j.;
                KPA; ustawa o dostępie do informacji publicznej; RODO;
                retencja akt, udostępnienie dokumentacji, brakowanie,
                archiwizacja elektroniczna, akta osobowe, dowodzenie dokumentem archiwalnym)

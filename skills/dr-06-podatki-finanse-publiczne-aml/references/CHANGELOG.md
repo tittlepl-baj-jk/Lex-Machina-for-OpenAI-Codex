@@ -1,5 +1,36 @@
 # CHANGELOG — dr-06-podatki-finanse-publiczne-aml
 
+- 3.99.22 (2026-11-15): DR-02: testy prawa upadłościowego (okno znacznika poziomu A); odesłania do KATALOG-TJ w DR; mapy_tj zachowuje katalog w przebiegu dziennym; check_procedowane zarejestrowany
+- 3.99.21 (2026-11-15): Pełny katalog obowiązujących t.j. (2 664 akty z ELI) w KATALOG-TJ dziedzin i prawo-polskie-v2: dziedzina z nagłówka modułu, podstawy prawnej aktu wykonawczego albo tytułu; monitoring projektów ustaw (PROJEKTY-W-TOKU), lista zmian od ostatniej aktualizacji systemu (ZMIANY-OD-AKTUALIZACJI, STAN-AKTUALIZACJI.json)
+- 3.99.20 (2026-11-14): Konwencja t.j.: KATALOG-TJ.md w DR-01…15 i prawo-polskie-v2 (akty z nagłówków modułów), MAPA-AKTOW tylko routing z sufiksem t.j., scripts/mapy_tj.py w dziennym workflow ELI
+- 3.99.19 (2026-11-14): Mapy aktów w jednej konwencji t.j.: MAPA-AKTOW DR-01…15 uzupełnione o 105 aktów z nagłówków modułów (sekcja RAG bez wpływu na routing), sufiks t.j. w tabelach routingu, LEGAL-REGISTRY: 247 tekstów jednolitych systemu; scripts/mapy_tj.py w dziennym workflow ELI
+- 3.99.18 (2026-11-14): DR-06: wskazania z kwalifikatorem (OP, VAT, PIT, CIT, PCC, akcyza, KAS, AML); akcyza 2026 — podstawa art. 165a; PCC próg 3000 zł od 3.11.2026; W-4 dla 2026/1102, 1270, 1347, 1354, 1446
+- 3.99.17 (2026-11-14): Bazy urzędów i sądów dyscyplinarnych w orzeczenia-sadowe-v2; KAS na t.j. 2026/1492 (poprawki art. 63, 77, 82-83 UKAS); DR-02: Prawo przedsiębiorców, zastaw rejestrowy (2025/1792 i 2026/1073 jeszcze nie obowiązują)
+- 3.99.16 (2026-11-13): mod-VAT-WIS: opłata — art. 42e (art. 42d uchylony); mod-podatki-sektorowe: reglamentacja → mod-wekslowe-kontrola-przedsiebiorcy-koncesje (ELI 2026-11-13)
+- 3.99.15 (2026-11-13): t.j. (ELI 2026-11-13): KAS Dz.U. 2026 poz. 1492 (zastępuje 2025/1131; obejmuje 2026/1281), Prawo przedsiębiorców Dz.U. 2026 poz. 1484 — MAPA-AKTOW, SKILL, mod-KAS, mod-limit-platnosci-gotowkowych
+- 3.99.14 (2026-11-11, ELI 2026-11-11): MAPA-AKTOW: CIT — zmiany po t.j. 2026/554 wg ELI: 2026/779, 912 (art. 17 ust. 1 pkt 4g), 846, 1287, 1371; ⏳ 2026/1123 od 1.01.2028.
+- 3.99.13 (2026-11-11, ELI 2026-11-11): UFP — t.j. Dz.U. 2026 poz. 1447 (zastępuje 2025/1483; obejmuje 2021/2054 z 2025/1844, 2025/1846, 2026/426, 635, 680, 912); mod-UFP: art. 243 ust. 3 pkt 1a (wyłączenie wykupu papierów wartościowych z limitu); MAPA-AKTOW.
+- 3.99.12 (2026-11-07): Martwa ścieżka shared/PRAWO-HARDGATE.md w mod-VAT poprawiona na prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md (inspekcja dr-*)
+- 3.99.11 (2026-11-06): migracja prawa polskiego E3: ścieżki odwołań do modułów przeniesionych z shared i skilli wykonawczych do prawo-polskie-v2/krajowe/ (treść bez zmian)
+- 3.99.10 (2026-11-04, AUDYT-2026-11-04): MAPA-AKTOW: KAS — zm. Dz.U. 2026 poz. 1281 art. 9 (art. 118, 122 ust. 4, 123 — kontrola operacyjna), w mocy 31.10.2026. 2026/1287 (w mocy 1.11.2026) i 2026/1354 art. 3 (PCC, w mocy 3.11.2026) — wpisy już z datami, bez zmian treści.
+- 3.99.9 (2026-10-31, AUDYT-2026-10-31): Opłata skarbowa — nowy t.j. Dz.U. 2026 poz. 1395 (ELI RZĄD 1; obejmuje 2025/1795, 1847, 2026/846, 875, 912, 1206): mod-ustawa-oplata-skarbowa (art. 9 ust. 2a–2c — zwrot bez decyzji w 2 mies. od 1.10.2026 z przepisem przejściowym; ⏳ art. 1 ust. 3 od 1.01.2027), MAPA-AKTOW, SKILL.md.
+- 3.99.8 (2026-10-20, LEXAGENTO-P2): MAPA-AKTOW: PIT - odpłatne zbycie mieszkania/nieruchomości (wcześniej dobierało VAT/akcyzę)
+- 3.99.7 (2026-10-20, LEXAGENTO-P1): MAPA-POKRYCIA: pełna ścieżka modułu KKS
+- 3.99.6 (2026-10-20, AUDYT-2026-10-20g): SKILL.md: znacznik `lex:wykonuje-aplikacja: REJESTR-MODULOW` nad rejestrem modułów — w trybie mechanicznym aplikacja podaje modelowi indeks nazw (moduły aktów dobiera z MAPA-AKTOW), w AUTO rejestr w całości
+- 3.99.5 (2026-10-20, AUDYT-2026-10-20f): MAPA-AKTOW: pełne nazwy aktów w etykietach — „Ustawa o podatku od czynności cywilnoprawnych (PCC)”, u.p.o.l. — opłata miejscowa / uzdrowiskowa / targowa; resolver aplikacji rozpoznaje akt z pytania (wcześniej brak modułu dla „podatku od czynności cywilnoprawnych” i „opłaty miejscowej”)
+- 3.99.4 (2026-10-20, AUDYT-2026-10-20d): KOREKTA part-01 VAT: rozp. 2023/2670 — 13 nowelizacji (było 9; brakowało 2026/418, 771, 1095, 1288), § 11b i § 11c (8% paliwa 3.10–31.12.2026); link ustawy o VAT na t.j. 2026/1263. DU/2026/1354 odczytana: PCC art. 9 pkt 6 — próg 3000 zł od 3.11.2026 (mod-PCC), nowa sekcja 6a opłata miejscowa/uzdrowiskowa od 1.01.2027 (mod-podatek-nieruchomosci-i-lokalne), PIT art. 14 ust. 2 pkt 10 lit. a; MAPA-AKTOW
+- 3.99.3 (2026-10-20, AUDYT-2026-10-20c): DU/2026/1287 (podatek od nadzwyczajnych zysków ze zbycia paliw ciekłych) — część F mod-podatki-sektorowe, wiersze PIT (art. 52zu) i CIT (art. 38zb); DU/2026/1354 (u.p.o.l., PIT, PCC od 1.01.2027 / 3.11.2026) z metadanych — tekst w ELI nieopublikowany.
+
+- 3.99.2 (2026-10-20, AUDYT-2026-10-20b): MAPA-AKTOW: PIT — DU/2026/1347 art. 2 (art. 14 ust. 2 pkt 14 lit. b uchylona) od 1.12.2026; DU/2026/1354 od 1.01.2027 odnotowana, treść nie badana.
+
+- 3.99.1 (2026-10-15c, AUDYT-2026-10-15c): ⛔ KOREKTA: zmiana VAT z Dz.U. 2026 poz. 507 (art. 6 — art. 96 ust. 3e–3f) wchodzi w życie 1.11.2028 (art. 31 pkt 4), nie 14.10.2026 — MAPA-AKTOW, part-01 VAT, mod-VAT-kursy-walut, mod-VAT-platnicy, mod-VAT-import, mod-VAT-rejestracja (metryka t.j. 2026/1263, nie „po t.j.”), BAZA-AKTOW-OKOLOPODATKOWYCH. ELI 2026-10-15.
+
+- 3.99 (2026-10-09g, AUDYT-2026-10-09g): VAT: nowa nowelizacja po t.j. 2026/1263 — Dz.U. 2026 poz. 1270 (od 1.12.2026/1.01.2027, dalsze etapy do 1.07.2028) w MAPA-AKTOW i 10 modułach VAT. ELI 2026-10-09.
+
+- 3.98 (2026-10-09f, AUDYT-2026-10-09f): Doradztwo podatkowe: t.j. Dz.U. 2026 poz. 1274 w module i SKILL.md (było wygasłe 2021/2117); BAZA-AKTOW-OKOLOPODATKOWYCH: VAT t.j. 2026/1263 (było wygasłe 2025/775); odesłanie do `shared/SAMORZADY-ZAWODOWE-DOKUMENTY.md` (KIDP). ELI 2026-10-09.
+
+- 3.97 (2026-10-09, AUDYT-2026-10-09): VAT — t.j. Dz.U. 2026 poz. 1263 (stan 26.08.2026; obejmuje 2025/894, 896, 1203, 1541, 1811, 2026/846) ⛔ zawiera 2026/507 w vacatio legis do 14.10.2026; doradztwo podatkowe — t.j. Dz.U. 2026 poz. 1274 ⛔ zawiera 2026/176 (od 18.02.2027). Zapisy odczytu ze starego t.j. VAT zachowane z adnotacją „obecny t.j.” (ELI 2026-10-09).
+
 - 3.96 (2026-10-05l, AUDYT-2026-10-05l): mod-CIT-podatek-dochodowy-prawne: linia „Hasła spraw”. Treść prawna bez zmian.
 
 - 3.95 (2026-10-04n, AUDYT-2026-10-04n): Historia zmian SKILL.md i modułów przeniesiona z plików roboczych do `references/HISTORIA-ZMIAN-PLIKOW.md` (plik historyczny, niewczytywany przez model). Treść robocza bez zmian.

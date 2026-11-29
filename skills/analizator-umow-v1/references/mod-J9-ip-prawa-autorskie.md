@@ -93,7 +93,24 @@ REKOMENDACJA (gotowe brzmienie):
   e) [pola specyficzne dla danego utworu].
   Przeniesienie obejmuje wyłączne prawo zezwalania na wykonywanie zależnego prawa
   autorskiego (opracowania) — zob. §[Y]."
-```
+
+NOWE POLA EKSPLOATACJI — ZOBOWIĄZANIE, NIE PRZENIESIENIE (dodane 2026-11-27)
+  Atrybucja (Apache 2.0): zasada z commercial-legal-pl v0.8 (baza-klauzul/08), opracowanie własne.
+  Brzmienia (t.j. Dz.U. 2025 poz. 24, bez zmian art. 41 i 45 w nowelizacjach 2026/1296
+  i 2026/1477) ✅ [VER: https://api.sejm.gov.pl/eli/acts/DU/2025/24/text.pdf, 2026-11-27]:
+  art. 41 ust. 2 — umowa obejmuje pola „wyraźnie w nich wymienione”;
+  art. 41 ust. 4 — umowa może dotyczyć tylko pól „znanych w chwili jej zawarcia”;
+  art. 45 — „Jeżeli umowa nie stanowi inaczej”, twórcy przysługuje odrębne wynagrodzenie
+  za korzystanie z utworu na każdym odrębnym polu eksploatacji.
+  → Klauzula „przenosi także na polach, które powstaną w przyszłości” jest bezskuteczna
+    co do pól nieznanych (ust. 4). Skuteczna konstrukcja: ZOBOWIĄZANIE twórcy do
+    zawarcia umowy przenoszącej na nowe pole, gdy powstanie (z terminem, formą pisemną
+    pod rygorem nieważności — art. 53: umowa o przeniesienie autorskich praw majątkowych
+    wymaga formy pisemnej pod rygorem nieważności)
+    i z ustalonym wynagrodzeniem albo wyraźnym zastrzeżeniem, że wynagrodzenie
+    podstawowe obejmuje także to pole (art. 45 „jeżeli umowa nie stanowi inaczej”).
+  → Brak zastrzeżenia o wynagrodzeniu = ryzyko roszczenia o odrębne wynagrodzenie
+    za każde pole (art. 45).
 
 **IP-2 — Brak praw zależnych i prawa do modyfikacji (HIGH RISK)**
 ```
@@ -292,8 +309,8 @@ ustawa Prawo własności przemysłowej (p.w.p.) — weryfikuj w ELI (RZĄD 1), r
 | Sytuacja | Wczytaj dodatkowo |
 |---|---|
 | Oprogramowanie / kod / SaaS | `mod-J6-it-konsorcjum.md` (SD-1, art. 74–75) |
-| IP w umowie B2B / podwykonawczej | `b2b-podwykonawcze.md` (Pułapka 2 IP) |
-| IP wytworzone przez pracownika | `umowy-o-prace.md` (art. 12 PrAut — utwór pracowniczy, weryfikuj) |
+| IP w umowie B2B / podwykonawczej | `JUR:umowy-b2b-podwykonawcze` (Pułapka 2 IP) |
+| IP wytworzone przez pracownika | `JUR:umowy-umowy-o-prace` (art. 12 PrAut — utwór pracowniczy, weryfikuj) |
 | Kwantyfikacja ryzyka roszczeń IP w PLN | `mod-shared-ryzyko-kwant.md` |
 | Negocjacja zakresu pól / wynagrodzenia | `mod-shared-neg-strategia.md` + `mod-shared-alt-drafts.md` |
 | Klauzula IP niejasna / "wszelkie prawa" | `mod-shared-wykladnia.md` |
@@ -302,4 +319,4 @@ ustawa Prawo własności przemysłowej (p.w.p.) — weryfikuj w ELI (RZĄD 1), r
 
 *Moduł J9 / analizator-umow-v1 · IP nie-software (art. 41–68 PrAut) · dla software → J6*
 *HARD GATE: każdy art. PrAut weryfikuj w ELI (RZĄD 1) (uwzględnij nowelizację 26.07.2024)*
-*← Powrót do routingu: `view references/mod-J0-routing.md`*
+*← Powrót do routingu: `view JUR:umowy-j0-routing`*

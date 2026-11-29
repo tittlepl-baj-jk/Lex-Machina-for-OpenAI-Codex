@@ -1,6 +1,6 @@
 ---
 name: orzeczenia-sadowe-v2
-version: "2.24"
+version: "2.34"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_code_execution, optional_document_and_interactive_ui"
@@ -50,6 +50,7 @@ wyszukiwaniem orzeczeń, wskaźnikiem pokrycia przesłanek i systemem alertów.
 5. **Wyszukaj orzeczenia** — portale priorytetowe i sieć lokalna, 5 kroków (Faza 1, 1-L);
    gdy cel to dopasowanie DOSŁOWNEJ tezy/uzasadnienia — najpierw pełnotekstowo (Faza 1-T)
 6. **Wyszukaj kierunek przeciwny** — test równoważny pod kątem linii przeciwnej (Faza 1-D)
+   ⛔ Przed prezentacją każdego trafienia: zgodność z pytaniem i treść tylko z pobranego dokumentu (Faza 1-Z)
 7. **Skategoryzuj z alertami** — taksonomia 8 kategorii + BILANS (Faza 2)
 8. **Zweryfikuj aktualność linii** — jednolitość, zmiany prawa (Faza 3)
 9. **Zrealizuj PLAN MINIMUM** — 5 wspierających + 5 linii przeciwnej z przesłankami rozstrzygnięcia dla każdego (Zasada 11)
@@ -120,7 +121,7 @@ Zakaz nie wygasa po żadnej liczbie wiadomości. Nawet gdy model "jest pewny" �
 Jeśli nie możesz zweryfikować: „Nie odnalazłem tego źródła online. Nie powołuję."
 Przed cytowaniem wykonaj procedurę V-SYG z modułu SYGNATURY:
 ```
-view shared/SYGNATURY.md
+view JUR:sygnatury-repertoria
 → Wykonaj V-SYG-1 przez V-SYG-4
 → Dopiero po wyniku OK: cytuj z linkiem źródłowym
 ```
@@ -164,7 +165,7 @@ znalezionej na stronie internetowej (komentarz, artykuł, interpretacja
 urzędowa, glosa).**
 
 ⚠️ AKTUALIZACJA 2026-07-15: ten sam mechanizm wdrożono także CENTRALNIE do
-`shared/PRAWO-HARDGATE.md` (KROK 5A/5B, wersja 2.1) — jako HARD GATE
+`JUR:weryfikacja-przepisow-kanon` (KROK 5A/5B, wersja 2.1) — jako HARD GATE
 aktywny w całym systemie, nie tylko w tym module. Treść poniżej pozostaje
 jako szczegółowa specyfikacja robocza dla tego skilla; w razie rozbieżności
 rozstrzyga PRAWO-HARDGATE jako źródło nadrzędne.
@@ -235,7 +236,7 @@ ten sam standard — komentarz prawniczy, interpretacja urzędowa, glosa):
   (jeśli brak kotwicy: "..., sekcja »Kary za naruszenie«, akapit 3 od góry")
 
 **Zasada 2C — Weryfikacja ROLI cytowanego fragmentu (dodano 2026-08-14,
-na żądanie użytkownika — CENTRALNIE w `shared/PRAWO-HARDGATE.md`, sekcja
+na żądanie użytkownika — CENTRALNIE w `JUR:weryfikacja-przepisow-kanon`, sekcja
 "KROK DODATKOWY — WERYFIKACJA ROLI CYTOWANEGO FRAGMENTU").** Zasady 2/2A/
 2B wyżej potwierdzają, że cytat ISTNIEJE i jest DOKŁADNY — ale NIE mówią,
 czyją wypowiedź w uzasadnieniu cytujesz. Uzasadnienie typowo zawiera trzy
@@ -246,7 +247,7 @@ następuje"). TYLKO [1] i [2] nadają się do powołania jako stanowisko
 sądu. PRZED cytowaniem na poparcie tezy pisma — ustal warstwę wprost z
 treści źródłowej (web_fetch), nie z samego wyrwanego zdania. Pełna
 specyfikacja i sygnały tekstowe do rozpoznania warstwy [3]:
-`shared/PRAWO-HARDGATE.md`, sekcja jw. — w razie rozbieżności rozstrzyga
+`JUR:weryfikacja-przepisow-kanon`, sekcja jw. — w razie rozbieżności rozstrzyga
 PRAWO-HARDGATE jako źródło nadrzędne (ten sam wzorzec co Zasada 2B).
 
 **Zasada 3 — Limit cytatu: maksymalnie 30 słów.**
@@ -298,7 +299,7 @@ jak potwierdzenie w wyszukiwarce głównej.
 
 Kiedy sięgać po OTK ZU zamiast/obok głównej wyszukiwarki:
 - Gdy znasz orientacyjną treść tezy, ale nie masz jeszcze sygnatury —
-  wyszukiwarka Google z frazą `site:otkzu.trybunal.gov.pl` + fraza tezy
+  `web_search` (wyszukiwarka hosta; w Lex Machina DuckDuckGo/Brave) z frazą `site:otkzu.trybunal.gov.pl` + fraza tezy
   bywa skuteczniejsza niż formularz TK (który wymaga zwykle sygnatury/hasła).
 - Gdy potrzebujesz PEŁNEGO tekstu uzasadnienia (nie tylko sentencji) do
   cytowania w piśmie — OTK ZU publikuje kompletne orzeczenie w PDF.
@@ -341,7 +342,7 @@ Tier 4 (zagraniczne): patrz sekcja „Jurysdykcje zagraniczne"
 
 ⛔ **Nota o dwóch skalach (dodane 2026-09-13, F-185).** „Tier" w tym skillu mierzy
 **dopuszczalność jako źródła potwierdzenia sygnatury w piśmie procesowym**;
-„RZĄD" w `shared/HIERARCHIA-ZRODEL.md` mierzy **moc źródła co do treści**.
+„RZĄD" w `JUR:hierarchia-zrodel` mierzy **moc źródła co do treści**.
 Od 2026-10-06 SAOS = Tier 3 i RZĄD 3 (agregator akademicki) — jedna ranga; najpierw
 baza urzędowa sądu właściwego dla repertorium, SAOS zastępczo przy jej awarii.
 
@@ -350,14 +351,15 @@ Pomiar z 2026-09-13 wykazał niedostępność CBOSA w tamtym środowisku, ale ni
 przenosić tego statusu na kolejną sesję bez świeżej próby. Dla każdego kanału
 stosuj aktualny pomiar z `shared/DOSTEP-MASZYNOWY-API.md` oraz poniższe reguły:
 - `orzeczenia.ms.gov.pl` — GET po sygnaturze, patrz Faza 1-S;
-- `sn.pl` — `snproxy` JSON; dobór nagłówków zgodnie ze świeżym pomiarem runtime;
+- `sn.pl` — `snproxy` JSON, neutralny UA; przy 403 WAF/captcha nie obchodź ochrony —
+  Faza 1-0 D (sesja użytkownika, SAOS sprzed 2017, plik);
 - `orzeczenia.nsa.gov.pl` (CBOSA) — **najpierw fresh probe**. Jeżeli portal zwraca
   właściwy HTML, wczytaj `references/CBOSA-ADAPTER.md` i użyj deterministycznego
   kontraktu `POST /cbo/search → /cbo/find?p=N → /doc/{ID}`; przy hoście z
   wykonaniem kodu użyj `tools/cbosa_parser.py`. Adapter filtruje CAŁY zbiór po
   exact-match i zwraca `FOUND / NOT_FOUND / AMBIGUOUS / OUT_OF_SCOPE`.
   Jeżeli bezpośredni kanał CBOSA nie działa — wróć do kanonicznego
-  `shared/SYGNATURY.md`, V-SYG-0.5 RETRIEVAL/SNAPSHOT. Wymuś POST-CHECK HOSTA
+  `JUR:sygnatury-repertoria`, V-SYG-0.5 RETRIEVAL/SNAPSHOT. Wymuś POST-CHECK HOSTA
   i exact-match. Jeśli host retrieval przekazuje oficjalny `/doc/{ID}`, zachowaj
   jego faktyczny `content_scope` (metryka+sentencja; czasem uzasadnienie) do
   researchu i analizy. Provenance pozostaje `CRAWLED_OR_INDEXED`; brak
@@ -365,6 +367,10 @@ stosuj aktualny pomiar z `shared/DOSTEP-MASZYNOWY-API.md` oraz poniższe reguły
 - `trybunal.gov.pl` / `ipo` oraz `orzeczenia.uzp.gov.pl` — stosuj ich aktualny
   kontrakt z `shared/DOSTEP-MASZYNOWY-API.md`; brak deterministycznego filtra
   po sygnaturze nie uprawnia do zgadywania.
+- decyzje i stanowiska organów (KNF, UKE, RIO, KRRiT, URE, UODO, RPO, Rzecznik
+  Finansowy, ZUS) oraz sądy dyscyplinarne (OIRP, ORA, WSD, NIL) —
+  `view references/BAZY-URZEDOW-I-DYSCYPLINARNE.md` (adresy, kanał bez sesji
+  użytkownika, postępowanie przy blokadzie).
 
 Orzeczenia TSUE i ETPC mają status równoważny z Tier 1 dla materii objętej prawem UE
 lub Konwencją. Kategoria 5 (UE/TSUE) obejmuje teraz również orzeczenia ETPC.
@@ -497,6 +503,34 @@ pomiń profil, wyszukiwanie prowadź bez preferowanego kierunku i pomiń Fazę 1
 
 ## Faza 1 — Wyszukiwanie
 
+### Faza 1-0 — Kolejność odkrywania (discovery) — wybierz ścieżkę PRZED zapytaniem
+
+⛔ Odkrycie ≠ weryfikacja. Każda ścieżka kończy się w bazie urzędowej (Faza 1-S,
+V-SYG); reguły statusów bez zmian: NSA/WSA z CBOSA bez odczytu direct = 🟨 snapshot,
+nigdy awansowany; brak trafienia w CBOSA = `OUT_OF_SCOPE`.
+
+**Dlaczego tak — zmierzony zasięg SAOS** (`shared/KONEKTORY-REKOMENDOWANE.md`,
+`shared/DOSTEP-MASZYNOWY-API.md` §3): sądy powszechne bieżąco, SN do 2016, TK do
+2015, KIO do 2018, NSA/WSA — brak. SAOS nie znajdzie nowszych orzeczeń SN/TK/KIO
+ani żadnych NSA/WSA.
+
+| Sytuacja | Ścieżka |
+|---|---|
+| **A. Sygnatura znana** | od razu baza urzędowa po repertorium (`JUR:sygnatury-repertoria`, ROUTING BAZ; Faza 1-S). Bez `web_search`, bez SAOS. |
+| **B. Temat, orzeczenia nowsze** (SN po 2016, TK po 2015, KIO po 2018 albo dowolne z ostatnich ~2–3 lat) | **równolegle:** (1) `web_search` ogólny — szuka sygnatur w źródłach wtórnych (komunikaty prasowe sądów, serwisy prawnicze, artykuły kancelarii); (2) wyszukiwarki pełnotekstowe urzędowe: formularz `sn.pl` (pole treści), CBOSA (`wszystkieSlowa`), `orzeczenia.uzp.gov.pl`, TK. |
+| **C. Temat, orzeczenia starsze albo sądy powszechne** | SAOS (Faza 1-T.1) + `web_search`; SAOS także jako **cytator** (późniejsze orzeczenia powołujące sygnaturę: `saos_cytator` / `saos_cite_check`). |
+| **D. `sn.pl` zablokowany** (403 WAF / captcha) | `web_search` po tropy + SAOS **tylko dla orzeczeń sprzed 2017**. Brak trafienia ≠ nieistnienie orzeczenia (`OUT_OF_SCOPE`). Użytkownik może przejść weryfikację `sn.pl` we własnej przeglądarce (aplikacja Lex Machina: okno weryfikacji `sn.pl`) albo dostarczyć plik. ⛔ Bez podmiany UA i obchodzenia WAF (`shared/DOSTEP-MASZYNOWY-API.md` §0–§1). |
+
+⛔ **Zapytanie `web_search` (ścieżki B i D) = abstrakcyjna fraza prawna.** Zakaz
+danych sprawy i danych osobowych (nazwisk, firm, adresów, dat i kwot ze sprawy,
+sygnatury akt własnej sprawy). Przykład: ✅ `uchwała SN zachowek darowizna
+doliczenie` — ⛔ `Kowalski zachowek darowizna 2019 Kraków`.
+
+⛔ **Źródło wtórne = wyłącznie trop.** Z artykułu/komunikatu bierzesz TYLKO
+sygnaturę (i ew. datę/sąd do zawężenia). Tezę i cytat bierzesz z tekstu
+urzędowego po weryfikacji (Faza 1-S → 1-T.3, Zasada 2A). Nie powołuj źródła
+wtórnego jako źródła orzeczenia (Zasada 4).
+
 ### Portale krajowe i UE (Tier 1–3)
 
 Kolejność priorytetu dla spraw polskich:
@@ -506,22 +540,25 @@ Kolejność priorytetu dla spraw polskich:
 4. trybunal.gov.pl/orzeczenia — TK
 5. curia.europa.eu — TSUE (dla materii objętej prawem UE)
 6. hudoc.echr.coe.int — ETPC (dla materii objętej Konwencją)
-7. saos.org.pl — Agregator (backup — tylko gdy brak wyniku w 1–6)
+7. saos.org.pl — Agregator (discovery dla orzeczeń starszych/sądów powszechnych i cytator — Faza 1-0 C/D; weryfikacja zastępcza tylko przy awarii bazy urzędowej)
 
-Jedno trafienie w portalach 1–6 = orzeczenie zweryfikowane.
+Jedno trafienie w portalach 1–2 i 4–6 = orzeczenie zweryfikowane. NSA/WSA (3, CBOSA) =
+🟨 snapshot bez awansu do ✅; brak trafienia w CBOSA = `OUT_OF_SCOPE`.
 Brak trafienia w 1–6 + trafienie tylko w innych źródłach → status „Źródło niepotwierdzone w portalu sądowym".
 
-Strategia: fraza + przepis → instytucja prawna → zagadnienie ogólne → SAOS.
+Strategia: fraza + przepis → instytucja prawna → zagadnienie ogólne; źródło
+tropów wg Faza 1-0 (SAOS tylko w zasięgu: ścieżki C/D).
 Gdy celem jest odnalezienie KONKRETNEJ tezy (dosłownego sformułowania z uzasadnienia),
 a nie tylko orzeczeń „w temacie" — nie zaczynaj od web_search (przeszukuje zaindeksowane
-strony, nie treść uzasadnień) — zacznij od Fazy 1-T (SAOS API + CBOSA pełnotekstowo).
+strony, nie treść uzasadnień) — zacznij od Fazy 1-T (pełnotekstowo: `sn.pl`/CBOSA dla
+orzeczeń nowszych, SAOS API dla starszych i sądów powszechnych — Faza 1-0).
 
 ### Sądy szczególne i dyscyplinarne służb mundurowych
 
 Sądy wojskowe, postępowania dyscyplinarne Policji/PSP i status OSP NIE
 mieszczą się w Tier 1–3 powyżej wprost — mają odrębny status weryfikowalności
 (część niepubliczna/brak portalu, część routowana przez CBOSA/sn.pl jak
-zwykle). Pełna procedura: `shared/ORZECZENIA-HIERARCHIA.md` §4 — wczytaj
+zwykle). Pełna procedura: `JUR:orzecznictwo-hierarchia` §4 — wczytaj
 PRZED odpowiedzią dotyczącą orzeczenia/sygnatury z tych obszarów.
 
 ### Portale zagraniczne (Tier 4)
@@ -550,11 +587,11 @@ Dla Tier 4:
 > sygnatury podanej przez użytkownika.
 
 ```
-view shared/SYGNATURY.md
+view JUR:sygnatury-repertoria
 view shared/DOSTEP-MASZYNOWY-API.md §3
 ```
 
-Skrót operacyjny; kanoniczny kontrakt statusów pozostaje w `shared/SYGNATURY.md`:
+Skrót operacyjny; kanoniczny kontrakt statusów pozostaje w `JUR:sygnatury-repertoria`:
 
 1. **Normalizuj** — pojedyncze spacje, bez kropek w repertorium, spacje wokół
    `/` nieistotne. Nie uzupełniaj brakującej izby, repertorium, numeru ani
@@ -573,7 +610,7 @@ Skrót operacyjny; kanoniczny kontrakt statusów pozostaje w `shared/SYGNATURY.m
      → tools/cbosa_parser.py (gdy host ma wykonanie kodu)
      ```
      Gdy direct CBOSA jest niedostępna → zastosuj V-SYG-0.5 z
-     `shared/SYGNATURY.md`.
+     `JUR:sygnatury-repertoria`.
 3. **Okno pokrycia** — zero trafień można zamienić na `NOT_FOUND` wyłącznie
    w źródle, którego pokrycie obejmuje badany sąd/okres i gdy wynik został
    pobrany kompletnie. Poza pokryciem lub przy awarii → `OUT_OF_SCOPE`.
@@ -656,9 +693,10 @@ Procedura:
 3. To jest ETAP WYSZUKANIA KANDYDATÓW, nie weryfikacji — saos.org.pl nadal pełni
    wyłącznie rolę wsparcia (Zasada 5) → przejdź do 1-T.3 przed powołaniem sygnatury.
 ```
-⚠️ SAOS to projekt akademicki (ICM UW) — pokrycie nie jest wyczerpujące, a baza bywa
-opóźniona względem najnowszych orzeczeń. Traktuj trafienie jako trop, nie jako
-potwierdzenie.
+⚠️ SAOS to projekt akademicki (ICM UW) — pokrycie nie jest wyczerpujące. Zasięg
+zmierzony: sądy powszechne bieżąco, SN do 2016, TK do 2015, KIO do 2018, NSA/WSA brak
+(Faza 1-0) — dla nowszych SN/TK/KIO i dla NSA/WSA nie używaj SAOS do wyszukiwania.
+Traktuj trafienie jako trop, nie jako potwierdzenie.
 
 ### 1-T.2 — CBOSA (NSA/WSA) — formularz HTML + pełny tekst
 
@@ -717,11 +755,11 @@ Jeżeli potrzebujesz konkretnej tezy, odczytaj pełne `/doc/{ID}` kandydatów i
 wykonaj gradient TREŚĆ/FRAGMENT na realnym uzasadnieniu.
 
 ⚠️ **RZĄD źródła:** CBOSA jest źródłem **RZĘDU 2A** zgodnie z
-`shared/HIERARCHIA-ZRODEL.md`; adapter/parser jest wyłącznie kanałem transportowym
+`JUR:hierarchia-zrodel`; adapter/parser jest wyłącznie kanałem transportowym
 i nie ma własnego RZĘDU.
 
 ⚠️ Dostępność jest środowiskowa. Przed użyciem wykonaj fresh probe. Jeżeli direct
-CBOSA jest niedostępna, zastosuj V-SYG-0.5 z `shared/SYGNATURY.md`. Retrieval może
+CBOSA jest niedostępna, zastosuj V-SYG-0.5 z `JUR:sygnatury-repertoria`. Retrieval może
 przekazać metrykę, sentencję, a czasem uzasadnienie; wykorzystaj faktycznie odczytaną
 treść badawczo z `access_mode=CRAWLED_OR_INDEXED`, ale nie promuj jej do ✅ [VER].
 
@@ -755,10 +793,10 @@ sygnatury" stosuj analogicznie wszędzie tam, gdzie portal na to pozwala:
   pełnotekstowe, część wyłącznie po sygnaturze/dacie — sprawdź formularz danego
   portalu przed założeniem, że pole istnieje,
 - `trybunal.gov.pl` — wyszukiwarka TK obejmuje treść uzasadnień; dla pełnego
-  tekstu urzędowego i wyszukiwania po frazie via Google (`site:` operator)
+  tekstu urzędowego i wyszukiwania po frazie przez `web_search` (operator `site:`)
   patrz też `otkzu.trybunal.gov.pl` (Zasada 5B — równoważne źródło, ten sam organ).
 Brak pola pełnotekstowego w danym portalu → wróć do strategii Fazy 1 (fraza → przepis
-→ instytucja → SAOS jako uzupełnienie).
+→ instytucja; SAOS jako uzupełnienie tylko w zasięgu — Faza 1-0).
 
 ---
 
@@ -936,25 +974,94 @@ kierunki, kategoryzuj wyłącznie wg Fazy 2 (Kat. 3A/3B linia większościowa/mn
 
 ---
 
+## Faza 1-Z — Kontrola zgodności trafienia z pytaniem (przed prezentacją)
+
+⛔ Klasa błędu (2026-10-13, aplikacja 0.1.27): prawdziwa sygnatura WSA
+(II SAB/Po 175/26, bezczynność w udostępnieniu informacji publicznej) podana
+jako orzeczenie o halucynacjach AI pełnomocnika — treść dopisana z pytania,
+nie z pobranego dokumentu.
+
+Przed przedstawieniem każdego orzeczenia jako trafienia:
+
+1. **Tożsamość z pobranego tekstu** — sąd, sygnatura, data, forma i
+   przedmiot sprawy odczytane z dokumentu w tej sesji. Sama zgodność sygnatury
+   z rekordem nie potwierdza tematu.
+2. **Treść tylko z dokumentu** — opis orzeczenia (czego dotyczy, co sąd uznał)
+   wyłącznie z odczytanej metryki, sentencji lub uzasadnienia. Pojęcie z
+   pytania, którego nie ma w tekście, nie trafia do opisu.
+3. **Każde kryterium pytania osobno** — np. „AI”, „pełnomocnik zawodowy”,
+   „sąd inny niż SN”. Orzeczenie spełniające część kryteriów opisz jako
+   częściowe z nazwaniem brakującego; niespełniające — nie jest trafieniem.
+4. **Brak trafień** = wprost: „nie znalazłem orzeczenia spełniającego te
+   kryteria” + co sprawdzono (`OUT_OF_SCOPE`, nie dowód braku orzeczenia).
+   Ponowna prośba użytkownika o „inny wyrok” nie uzasadnia dopasowania
+   zastępczego.
+5. **Bez zapowiedzi zamiast wyniku** — „szukam teraz…”, „przeszukuję…” bez
+   wyniku w tej samej odpowiedzi jest zakazane: wykonaj wyszukiwanie narzędziami
+   i podaj wynik albo brak trafień.
+6. **Pytanie „co zawiodło”** — odpowiadaj z faktów: rejestr aplikacji przy
+   poprzedniej odpowiedzi (`[Rejestr aplikacji dla tej odpowiedzi: …]`) i
+   faktycznie wykonane wywołania. Bez domysłów („prawdopodobnie”); czego nie
+   widać w rejestrze, nazwij jako nieustalone.
+
+Aplikacja Lex Machina sprawdza punkt 2 mechanicznie
+(`CASE_CONTENT_GROUNDING`: pojęcia z pytania przypisane orzeczeniu i cytaty
+podane jako słowa sądu muszą występować w tekście pobranym w tej turze;
+rozjazd = runda korekty, potem ostrzeżenie przy odpowiedzi) oraz znaczeniowo
+(`CASE_SEMANTIC_CHECK`: podpięty model w osobnym kontekście ocenia, czy
+orzeczenie, interpretacja, inne orzeczenie z sygnaturą (TK, KIO, TSUE, UODO,
+ETPC) lub zweryfikowany przepis dotyczy pytania i czy opis w odpowiedzi wynika
+z tekstu; ocena musi cytować dokument dosłownie, aplikacja sprawdza cytat).
+7. **Stanowisko organu, nie strony** — teza przypisana orzeczeniu lub
+   interpretacji musi pochodzić z rozstrzygnięcia, tezy albo oceny właściwego
+   organu (sąd, Dyrektor KIS, KIO, TK, UODO). Zarzut skargi lub apelacji,
+   wniosek, stanowisko wnioskodawcy w interpretacji, argument rządu,
+   prokuratora czy uczestnika i zdanie odrębne nie są stanowiskiem organu.
+   W interpretacji indywidualnej najpierw wynik oceny („stanowisko
+   wnioskodawcy jest prawidłowe/nieprawidłowe”), potem uzasadnienie organu.
+8. **Określenie sprawy przed tekstem** — przedmiot sprawy z metryki („w
+   przedmiocie…”, hasła tematyczne, temat interpretacji) porównaj z pytaniem
+   przed lekturą uzasadnienia; wyraźnie inny przedmiot = nie jest trafieniem.
+   Przy liście kandydatów najpierw odsiej po przedmiocie, pełny tekst czytaj
+   tylko dla pozostałych.
+
+Aplikacja dodatkowo: oznacza role fragmentów (ROZSTRZYGNIĘCIE, TEZA, OCENA
+ORGANU ORZEKAJĄCEGO, STANOWISKO STRONY, ZDANIE ODRĘBNE) i przypina
+[OKREŚLENIE SPRAWY] na początku tekstu dla kontrolera; poprawia odpowiedź tylko
+przy temacie NO_MATCH lub twierdzeniu nie w pełni wspartym; sprawdza sąd
+przypisany sygnaturze (`CASE_COURT_ATTRIBUTION`: np. sygnatura NSA podana
+jako wyrok SN).
+To kontrola następcza — punkty 1–4, 7 i 8 wykonujesz sam przed oddaniem odpowiedzi.
+
+---
+
 ## Faza 1-F — Fallback (niedostępność narzędzi)
 
 Wykonaj gdy web_search lub web_fetch zwrócą błąd, timeout lub są niedostępne:
 
 ```
 FALLBACK F-1: web_search niedostępny
-→ Poinformuj użytkownika: „Wyszukiwanie online chwilowo niedostępne.
-  Nie mogę zweryfikować orzeczeń online. Nie podam sygnatur bez weryfikacji."
+→ Poinformuj użytkownika: „Wyszukiwanie w internecie chwilowo niedostępne —
+  brak tropów z sieci." Rejestry urzędowe (verify_case_reference, search_case_law,
+  CBOSA, portal sądu) działają dalej: sygnatury podane przez użytkownika lub
+  z akt weryfikuj normalnie. Nie podam sygnatur bez weryfikacji."
 → Zaoferuj: opis instytucji prawnej i przesłanek bez powołania konkretnych sygnatur
-→ Zalecenie: sprawdź orzeczenia samodzielnie na sn.pl, orzeczenia.ms.gov.pl, saos.org.pl
+→ Zalecenie: sprawdź orzeczenia samodzielnie na sn.pl, orzeczenia.ms.gov.pl,
+  orzeczenia.nsa.gov.pl; saos.org.pl tylko w zasięgu (SP; SN do 2016, TK do 2015, KIO do 2018)
 
 FALLBACK F-2: web_fetch na portalu sądowym zwraca błąd (portal niedostępny)
 → Przejdź do następnego portalu w hierarchii
 → Po wyczerpaniu wszystkich portali Tier 1–3: status „Brak potwierdzenia URL"
 → NIE powołuj bez potwierdzonego URL
 
-FALLBACK F-3: wyniki wyszukiwania istnieją, ale URL prowadzi do płatnej bazy (LEX, Legalis)
-→ Zapisz: „Dostęp płatny — nie cytuję."
-→ Szukaj tego samego orzeczenia w saos.org.pl
+FALLBACK F-3: wyniki wyszukiwania prowadzą do płatnej bazy (LEX, Legalis) lub serwisu wtórnego
+→ Zapisz: „Dostęp płatny — nie cytuję." (serwis wtórny: „źródło wtórne — nie cytuję")
+→ Nie lekceważ wyniku: weź z tytułu i fragmentu tropy — sygnaturę i datę orzeczenia,
+  oznaczenie nowelizacji (Dz.U. rok, poz.), datę wejścia w życie — i sprawdź każdy
+  według gradacji źródeł: sygnatura → baza urzędowa (Faza 1-0 A; SAOS tylko w zasięgu),
+  nowelizacja i data → ELI / Dz.U. (verify_legal_reference z datą zdarzenia).
+→ Trop niepotwierdzony urzędowo zostaje ⚠️ [NIEWERYFIKOWANE]; teza i cytat wyłącznie
+  ze zweryfikowanego tekstu urzędowego.
 
 FALLBACK F-4: luka pokrycia przesłanek < 40% po wyczerpaniu wyszukiwania
 → Alert luki: „Brak orzeczeń potwierdzających [przesłanka X]"
@@ -1107,7 +1214,8 @@ Skill wykrywa poziom automatycznie. Użytkownik może wpisać „tryb prawnik" /
 |----------|-----------|
 | Portal Tier 1–3 niedostępny | Przejdź do następnego w kolejności |
 | Wszystkie portale Tier 1–3 niedostępne | Wykonaj FALLBACK F-1 |
-| Brak wyników | Rozszerz frazę lub użyj SAOS, rozważ Fazę 1-L (sieć lokalna) |
+| Brak wyników | Rozszerz frazę; SAOS tylko w zasięgu (Faza 1-0 C); rozważ Fazę 1-L (sieć lokalna) |
+| `sn.pl` 403 WAF / captcha | Faza 1-0 D: `web_search` po tropy, SAOS tylko sprzed 2017, sesja użytkownika albo plik; brak trafienia = `OUT_OF_SCOPE` |
 | Portal lokalny (SA/SO/SR) sądu nieznany lub niedostępny | web_search nazwy sądu → zweryfikuj URL przez web_fetch; brak potwierdzenia → traktuj jak F-2 |
 | Sprzeczne orzeczenia | Kat. 3A + Kat. 3B — nigdy nie ukrywaj |
 | Liczna linia przeciwna do oczekiwanego rozstrzygnięcia | Wykonaj Fazę 1-D → oblicz BILANS (Faza 2) → alert 🔴/🟡 w Raporcie (Zasada 10) |
@@ -1132,7 +1240,7 @@ Skill wykrywa poziom automatycznie. Użytkownik może wpisać „tryb prawnik" /
 Gdy wynik tego skilla trafia do pisma-procesowe-v3, analizator-umow-v1 lub innych konsumentów:
 
 ```
-view shared/ORZECZENIA-OUTPUT-SCHEMA.md
+view references/ORZECZENIA-OUTPUT-SCHEMA.md
 → Format rekordu ORZ-REKORD (pola OBL + OPT)
 → Instrukcje per consumer (pisma-procesowe-v3 W3.2, analizator-umow-v1, analiza-sadowa-v6)
 → Reguły integralności (brak URL = ⛔, Kat. 6A priorytet, zakaz ukrywania Kat. 3B)
@@ -1148,15 +1256,15 @@ kategorię, tezę (≤30 słów), aktualność linii. Brak któregokolwiek = rek
 Jeżeli wynik tego skilla ma służyć do pisma, strategii procesowej, oceny ryzyka albo decyzji terminowej, wczytaj właściwe moduły shared:
 
 ```text
-view shared/SYGNATURY.md           ← ZAWSZE przed cytowaniem sygnatury
-view shared/TRYBY-PROCESOWE.md
+view JUR:sygnatury-repertoria           ← ZAWSZE przed cytowaniem sygnatury
+view JUR:tryby-procesowe
 view shared/RISK-ASSESSMENT.md
-view shared/TERM-CALC.md
+view JUR:liczenie-terminow
 view shared/DOWODY-METODOLOGIA.md
-view shared/PREKLUZJA-DOWODOWA.md
+view JUR:prekluzja-dowodowa
 view shared/STRATEGIA-PROCESOWA.md
 view shared/QUALITY-CHECK.md
-view shared/ORZECZENIA-HIERARCHIA.md
+view JUR:orzecznictwo-hierarchia
 ```
 
 Nie dubluj logiki shared w lokalnych plikach. Lokalne moduły mogą tylko doprecyzować analizę dziedzinową.

@@ -1,11 +1,16 @@
 # Cyberprzestępczość — Szczegółowy Framework
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 ## TERMINY — SPRAWDŹ JAKO PIERWSZE
 ```
 Przedawnienie karalności (art. 101 KK) — zależne od zagrożenia:
-  Do 3 lat (np. naruszenie tajemnicy korespondencji art. 267 §1): 5 lat
-  Do 5 lat: 10 lat
-  Powyżej 5 lat (art. 269a — sabotaż systemów): 15 lat
+  Zagrożenie do 3 lat (np. art. 267 §1 — do 2 lat): 5 lat (art. 101 §1 pkt 4)
+  Powyżej 3 do 5 lat (np. art. 269a, 269b §1 — 3 mies.–5 lat): 10 lat (pkt 3)
+  Powyżej 5 lat: 15 lat (pkt 2a); zbrodnia: 20 lat (pkt 2)
+  Po wszczęciu postępowania: +10 lat (art. 101 §1) albo +5 lat (art. 102 §1)
 Zawiadomienie o przestępstwie:    brak terminu zawitego (ale jak najszybciej)
 Zabezpieczenie dowodów cyfrowych: NATYCHMIAST — dane mogą być usunięte w godzinach
 Pozew cywilny (dobra osobiste):   art. 4421 KC — 3 lata od dowiedzenia się o szkodzie (delikt); art. 118 KC — 6 lat (ogólny termin; ⛔ art. 117 § 1 mówi tylko, ŻE roszczenia majątkowe się przedawniają — korekta 2026-09-16f)
@@ -32,17 +37,19 @@ Pozew cywilny (dobra osobiste):   art. 4421 KC — 3 lata od dowiedzenia się o 
 | Czyn | Przepis | Zagrożenie | Tryb ścigania |
 |---|---|---|---|
 | Nielegalny dostęp do systemu | art. 267 §1 KK | do 2 lat | na wniosek |
-| Podsłuch / przechwyt danych | art. 267 §3 KK | do 3 lat | na wniosek |
-| Naruszenie integralności danych | art. 268 KK | do 2 lat (§1) / do 3 lat (§2 — znaczna szkoda) | na wniosek gdy os. bliska (art. 268 §3 KK) |
-| Sabotaż systemów informatycznych | art. 268a KK | do 3 (§1) / do 5 lat (§2) | na wniosek gdy os. bliska (art. 268a §3 KK) |
-| Zakłócenie pracy systemu (DDoS) | art. 269a KK | do 5 lat | z urzędu |
-| Wytwarzanie/obrót narzędziami hakerskimi | art. 269b KK | do 2 lat | z urzędu |
+| Podsłuch / przechwyt danych | art. 267 §3 KK | grzywna, ogr. wolności albo do 2 lat (jak §1) | na wniosek (§5) |
+| Naruszenie integralności zapisu informacji | art. 268 KK | grzywna, ogr. wolności albo do 2 lat (§1); do 3 lat — zapis na informatycznym nośniku (§2); 3 m–5 lat — znaczna szkoda majątkowa (§3) | na wniosek (§4) |
+| Naruszenie integralności danych informatycznych | art. 268a KK | do 3 lat (§1); 3 m–5 lat — znaczna szkoda majątkowa (§2) | na wniosek (§3) |
+| Zakłócenie pracy systemu (DDoS) | art. 269a KK | 3 m–5 lat | z urzędu |
+| Wytwarzanie/obrót narzędziami hakerskimi (katalog: art. 165 §1 pkt 4, 267 §1–3, 268a, 269, 269a, 270 §1, 270a §1) | art. 269b §1 KK | 3 m–5 lat; §1a — działanie wyłącznie w celu zabezpieczenia systemu | z urzędu |
 | Oszustwo komputerowe (phishing tylko wtedy, gdy spełnia znamiona przepisu) | art. 287 KK | 3 miesiące–5 lat (§ 1); wypadek mniejszej wagi: grzywna, ograniczenie wolności albo do roku (§ 2) | na wniosek, gdy czyn popełniono na szkodę osoby najbliższej (art. 287 § 3 KK) |
 | Kradzież tożsamości / podszywanie się | art. 190a §2 KK | 6 m–8 lat | na wniosek |
 | Stalking online | art. 190a §1 KK | 6 m–8 lat | na wniosek |
 | Groźby przez internet | art. 190 §1 KK | do 3 lat | na wniosek |
-| Zniesławienie online | art. 212 §2 KK | do 2 lat lub grzywna | prywatnoskargowy |
+| Zniesławienie online | art. 212 §2 KK | grzywna, ogr. wolności albo do roku | prywatnoskargowy (§4) |
 | Naruszenie wizerunku (intymne) | art. 191a KK | 3 m–5 lat | na wniosek |
+
+⛔ KOREKTA 2026-10-20 (art. 267 §3, 268, 268a, 269a, 269b, 212 §2): zagrożenia i tryby z t.j. KK Dz.U. 2026 poz. 1342 ✅ [VER: ELI DU/2026/1342 text.pdf, RZĄD 1, 2026-10-20]; art. 269b §1 w brzmieniu Dz.U. 2026 poz. 902 obejmuje art. 267 §1–3 (wcześniej tylko §3).
 
 ⚠️ WERYFIKUJ TRYB ŚCIGANIA przed udzieleniem porady — od trybu zależy czy Policja działa sama.
 
@@ -84,7 +91,8 @@ B. PLATFORMA / PORTAL:
 C. CYWILNE ŻĄDANIE IDENTYFIKACJI / ZABEZPIECZENIA DANYCH:
    → Nie powołuj automatycznie art. 159 dawnego Prawa telekomunikacyjnego.
      Dz.U. 2024 poz. 1221 to pierwotne ogłoszenie Prawa komunikacji
-     elektronicznej (PKE), a nie tekst jednolity Prawa telekomunikacyjnego.
+     elektronicznej (PKE), a nie tekst jednolity Prawa telekomunikacyjnego;
+     PKE nie ma t.j., zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026), 1296.
    → Przed żądaniem ustal aktualną podstawę w PKE, RODO/DSA, prawie
      procesowym oraz status adresata (operator/platforma). Zakres tajemnicy
      komunikowania i dopuszczalność ujawnienia zależą od rodzaju danych,
@@ -162,9 +170,9 @@ REKOMENDACJA: □ Zawiadomienie karne  □ Pozew cywilny  □ Zgłoszenie platfo
 | Kwalifikacja karno-materialna | `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md` |
 | Orzecznictwo SN / SA | `orzeczenia-sadowe-v2` |
 
-*KK: Dz.U. 2025 poz. 383 t.j. | Rozdział XXXIII — Przestępstwa przeciwko ochronie informacji*
+*KK: Dz.U. 2026 poz. 1342 t.j. | Rozdział XXXIII — Przestępstwa przeciwko ochronie informacji*
 *Prawo komunikacji elektronicznej: Dz.U. 2024 poz. 1221 (akt pierwotny,
-nie t.j.) — weryfikuj w ELI/ISAP wraz z późniejszymi zmianami*
+nie t.j.); zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026), 1296 — weryfikuj w ELI/ISAP*
 *DSA (Rozp. UE 2022/2065): stosowany od 17.02.2024 dla wszystkich platform*
 *e-Evidence (Rozp. UE 2023/1543): wdrożenie transgraniczne — weryfikuj stan w EUR-LEX*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*

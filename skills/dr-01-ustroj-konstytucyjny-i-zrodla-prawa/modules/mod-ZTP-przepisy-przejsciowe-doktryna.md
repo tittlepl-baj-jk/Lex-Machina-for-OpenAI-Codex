@@ -1,5 +1,8 @@
 # MOD-ZTP — Zasady Techniki Prawodawczej: Przepisy Przejściowe (warstwa doktrynalna)
 
+**Akt:** ZTP (rozporządzenie w sprawie „Zasad techniki prawodawczej”) — t.j. Dz.U. 2026 poz. 300 (obejmuje 2026/100; § 29a–29c przepisy epizodyczne, § 30–35 przejściowe i dostosowujące).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — nie dotyczy art. 4).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
 **Wersja:** 1.0 | **Dodano:** 2026-07-17
 **Rola w systemie:** ten moduł dostarcza WARSTWĘ DOKTRYNALNĄ I KONSTYTUCYJNĄ prawa
 międzyczasowego (dlaczego ustawodawca wybrał daną technikę, jaka jest jej podstawa
@@ -12,7 +15,7 @@ prawna i konstytucyjna, jak ją zakwalifikować w argumentacji).
 > Ten moduł (MOD-ZTP) odpowiada na PÓŹNIEJSZE pytanie: **jaką technikę zastosował
 > ustawodawca i czy jest ona zgodna z Konstytucją** — komplementarnie, nie zamiennie.
 
-**Zasada:** `view shared/PRAWO-HARDGATE.md` przed każdym przepisem z tego modułu.
+**Zasada:** `view prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` przed każdym przepisem z tego modułu.
 
 ---
 
@@ -188,7 +191,7 @@ KROK 5 — Brak przepisu przejściowego, brak kwalifikacji do KROK 2-4 →
 
 ⚠️ Pozycje książkowe/komentarzowe zweryfikuj co do aktualnego wydania przed
 powołaniem w piśmie procesowym (RZĄD 2B — duże wydawnictwa prawnicze) —
-zgodnie z `shared/HIERARCHIA-ZRODEL.md`.
+zgodnie z `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md`.
 
 ---
 

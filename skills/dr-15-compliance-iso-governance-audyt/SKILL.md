@@ -1,6 +1,6 @@
 ---
 name: dr-15-compliance-iso-governance-audyt
-version: "3.17"
+version: "3.27"
 description: "Compliance, governance i audyt: systemy zgodności, sygnaliści, AML instytucjonalny, zarządzanie ryzykiem, kontrole, ISO i audyt organizacyjno-prawny."
 dependencies:
   requires:
@@ -82,13 +82,14 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   kontekst związany z pracą, kanały zgłoszeń, odwrócony ciężar dowodu)
 - BAS-W25 Uzasadniony interes administratora RODO (LIA — istotne dla compliance danych)
 
-## DEFINICJE — shared/definicje/ (bezpośrednie, lazy loading per temat)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (bezpośrednie, lazy loading per temat)
 
-- `definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` (sekcja 6 — RZECZYWISTY
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` (sekcja 6 — RZECZYWISTY
   BENEFICJENT / UBO) — "strona ukryta" w strukturach własnościowych,
   figurant/słup, zlecenie powiernicze (art. 734 i n. KC), Centralny Rejestr
   Beneficjentów Rzeczywistych (CRBR), ustawa AML art. 2 ust. 2 pkt 1)
   — kluczowe dla due diligence AML i compliance KYC
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
 ## Moduły (10 łącznie — ✓ 10 OK, ☐ 0 STUB)
 
 ```
@@ -121,7 +122,7 @@ PRAWO KRAJOWE — COMPLIANCE I NADZÓR:
 
   [✓] OK    mod-ustawa-nauczyciele-uczelnie
               (Karta Nauczyciela — Dz.U. 2023 poz. 984 ze zm.;
-               Prawo o szkolnictwie wyższym i nauce — Dz.U. 2024 poz. 1571 ze zm.;
+               Prawo o szkolnictwie wyższym i nauce — Dz.U. 2026 poz. 1362 t.j.;
                dyscyplinarka nauczyciela/akademika, ocena pracy, awans,
                odpowiedzialność dyscyplinarna uczelni, dostosowania niepełnosprawności)
 
@@ -175,6 +176,8 @@ view dr-15-compliance-iso-governance-audyt/modules/[nazwa-modulu].md
 ```
 view dr-15-compliance-iso-governance-audyt/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-15-compliance-iso-governance-audyt/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

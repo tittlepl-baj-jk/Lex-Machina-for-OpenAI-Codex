@@ -1,7 +1,12 @@
 # mod-UPEA-egzekucja-administracyjna
 
+**Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** UPEA (ustawa o postępowaniu egzekucyjnym w administracji) — t.j. Dz.U. 2026 poz. 1311 (stan 2026-08-31; zm. 2026/1003 od 2026-10-28 — art. 17).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
+
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
-**Źródło weryfikacji:** UPEA — Dz.U. 2026 poz. 268 t.j. | KPA — Dz.U. 2025 poz. 1691 | PPSA — Dz.U. 2026 poz. 143
+**Źródło weryfikacji:** UPEA — Dz.U. 2026 poz. 1311 t.j. (ogł. 9.10.2026; obejmuje zm. 2026/516, 739 i 1003; art. 17 § 1a w dwóch brzmieniach — dotychczasowym do 27.10.2026 i nadanym art. 116 ustawy 2026/1003 od 28.10.2026 (odnośniki 13–14 t.j.); brak zmian po t.j. (ELI 2026-10-12, obwieszczenie odczytane)) | KPA — Dz.U. 2025 poz. 1691 | PPSA — Dz.U. 2026 poz. 143
 **Data weryfikacji online:** 2026-06-05
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
@@ -20,7 +25,7 @@ Egzekucja administracyjna (UPEA) — obowiązki z aktów administracyjnych
     POŚREDNICTWEM organu, który wydał postanowienie, art. 17 i art. 34 §3
     UPEA — WYJĄTEK: zażalenie na oszacowanie przez poborcę skarbowego
     rozpoznaje SAM organ egzekucyjny) → skarga do WSA. Zweryfikowano
-    online 2026-07-25 — patrz `shared/ZAZALENIE-ADRESAT-GATE.md`.
+    online 2026-07-25 — patrz `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md`.
 
 Egzekucja komornicza (KPC) — obowiązki z wyroków i nakazów sądowych
   → DR-02 → mod-KPC-egzekucja-windykacja
@@ -37,7 +42,7 @@ Tytuł wykonawczy administracyjny, upomnienie, zarzuty w postępowaniu egzekucyj
 
 | Akt | Dz.U. |
 |---|---|
-| Ustawa o postępowaniu egzekucyjnym w administracji (UPEA) | Dz.U. 2026 poz. 268 t.j. |
+| Ustawa o postępowaniu egzekucyjnym w administracji (UPEA) | Dz.U. 2026 poz. 1311 t.j. (ogł. 9.10.2026; obejmuje zm. 2026/516, 739 i 1003; art. 17 § 1a w dwóch brzmieniach — dotychczasowym do 27.10.2026 i nadanym art. 116 ustawy 2026/1003 od 28.10.2026 (odnośniki 13–14 t.j.); brak zmian po t.j. (ELI 2026-10-12, obwieszczenie odczytane)) |
 | KPA | Dz.U. 2025 poz. 1691 t.j. |
 | PPSA | Dz.U. 2026 poz. 143 t.j. |
 
@@ -104,8 +109,9 @@ SKARGA DO WSA na postanowienie ostateczne
 
 ```
 ⛔ NAPRAWIONE 2026-09-12h / odtworzone 2026-09-16 (F-189). ✅ [VER] RZĄD 1 2026-09-16
-— UPEA `Dz.U. 2026 poz. 268`; nowelizacje po t.j. poz. 516 i 739 zmieniają art. 3a
-(i przepisy o sprzedaży), NIE art. 15, 33, 54, 80.
+— UPEA `Dz.U. 2026 poz. 1311` t.j. (ogł. 9.10.2026; obejmuje zm. 516 i 739, które zmieniały art. 3a
+i przepisy o sprzedaży, NIE art. 15, 33, 54, 80, oraz zm. 2026/1003 — tylko art. 17 § 1a, nowe brzmienie
+od 28.10.2026, w t.j. obok dotychczasowego; brak zmian po t.j., ELI 2026-10-12).
 Zarzut w sprawie egzekucji (art. 33 § 5 UPEA) — wnosi się NIE PÓŹNIEJ NIŻ:
   1) 30 dni od wyegzekwowania w całości obowiązku, kosztów upomnienia
      i kosztów egzekucyjnych;
@@ -116,7 +122,7 @@ Zarzut w sprawie egzekucji (art. 33 § 5 UPEA) — wnosi się NIE PÓŹNIEJ NIŻ
   i obowiązek nie został wykonany — zarzut jest dopuszczalny.
   ⛔ Dawna adnotacja „POTWIERDZONE, Rząd 2B" przy regule „7 dni od TW"
   była błędna: dla terminów zawitych weryfikację domyka wyłącznie RZĄD 1.
-Zażalenie na postanowienie:               7 dni od doręczenia postanowienia (adresat: patrz sekcja wyżej i `shared/ZAZALENIE-ADRESAT-GATE.md` — NIE zakładaj domyślnie sądu)
+Zażalenie na postanowienie:               7 dni od doręczenia postanowienia (adresat: patrz sekcja wyżej i `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` — NIE zakładaj domyślnie sądu)
 Skarga na czynność egzekucyjną:           7 dni od doręczenia zobowiązanemu odpisu dokumentu
                                           stanowiącego podstawę czynności; do organu egzekucyjnego,
                                           który jej dokonał (art. 54 § 3 UPEA)
@@ -155,7 +161,7 @@ UWAGA: Zarzuty NIE służą do ponownego badania zasadności decyzji źródłowe
 | Środek | Organ egzekucyjny | Uwagi |
 |---|---|---|
 | Zajęcie wynagrodzenia za pracę | Naczelnik US | Kwoty wolne: weryfikuj UPEA w ELI (RZĄD 1) |
-| Zajęcie rachunku bankowego (art. 80 § 1–2 UPEA) | Naczelnik US | Kwota wolna — NIE w UPEA: art. 54 ust. 1 Prawa bankowego (`Dz.U. 2026 poz. 38`) — 75 % minimalnego wynagrodzenia miesięcznie (formuła, kwota zmienia się co roku — `shared/oplaty/04-wartosci-powtarzalne-kotwice.md` 4f) |
+| Zajęcie rachunku bankowego (art. 80 § 1–2 UPEA) | Naczelnik US | Kwota wolna — NIE w UPEA: art. 54 ust. 1 Prawa bankowego (`Dz.U. 2026 poz. 38`) — 75 % minimalnego wynagrodzenia miesięcznie (formuła, kwota zmienia się co roku — `prawo-polskie-v2/krajowe/shared/oplaty/04-wartosci-powtarzalne-kotwice.md` 4f) |
 | Zajęcie wierzytelności pieniężnej | Naczelnik US | |
 | Zajęcie ruchomości | Naczelnik US | Spis i oszacowanie |
 | Zajęcie nieruchomości | Naczelnik US | Wpis do KW, licytacja |
@@ -258,7 +264,7 @@ Zarzut kosztów:
 ```
 web_search: "egzekucja administracyjna zarzuty art 33 UPEA NSA orzecznictwo 2025 2026"
 web_search: "tytuł wykonawczy brak doręczenia upomnienia egzekucja wadliwość NSA"
-web_search: "UPEA Dz.U. 2026 poz. 268 isap.sejm.gov.pl tekst jednolity"
+web_search: "UPEA Dz.U. 2026 poz. 1311 isap.sejm.gov.pl tekst jednolity"
 ```
 
 ---
@@ -269,7 +275,7 @@ web_search: "UPEA Dz.U. 2026 poz. 268 isap.sejm.gov.pl tekst jednolity"
 - [ ] Upomnienie i tytuł wykonawczy doręczone prawidłowo?
 - [ ] Termin końcowy zarzutu (art. 33 § 5) nie upłynął? Skarga na czynność — 7 dni z art. 54 § 3?
 - [ ] Właściwy organ egzekucyjny wskazany?
-- [ ] Aktualny t.j. UPEA (Dz.U. 2026 poz. 268) zweryfikowany?
+- [ ] Aktualny t.j. UPEA (Dz.U. 2026 poz. 1311) zweryfikowany; przy art. 17 § 1a brzmienie właściwe dla daty (zmiana od 28.10.2026)?
 - [ ] Tryb (zarzuty vs KPA vs WSA) prawidłowo dobrany?
 
 ---

@@ -1,5 +1,15 @@
 # mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny
 
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
+**Akt:** PIT (ustawa o podatku dochodowym od osób fizycznych) — t.j. Dz.U. 2026 poz. 592 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 24a; 2026/1079 od 2026-09-10 — art. 21; 2026/846 od 2026-10-01 — art. 25b, 30f, 31d; 2026/1287 od 2026-11-01 — art. 52zt, 52zu; 2026/1371 od 2026-11-05 — art. 14, 22p, 23q, 23zf; 2026/1347 [OD 2026-12-01: 2026/1347] — art. 14; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 2, 45ba, 45c, 45cd, 45ce, 45cf; 2026/1354 [OD 2027-01-01: 2026/1354] — art. 14; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 21, 22).
+**Akt:** CIT (ustawa o podatku dochodowym od osób prawnych) — t.j. Dz.U. 2026 poz. 554 (zm. po t.j.: 2026/779 od 2026-07-01 — art. 9, 38ab; 2026/912 od 2026-07-31 — art. 17; 2026/846 od 2026-10-01 — art. 24a, 24aa, 24m; 2026/1287 od 2026-11-01 — art. 38za, 38zb; 2026/1371 od 2026-11-05 — art. 11e, 11t, 12, 15d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 15).
+**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
+**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 2, 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
+**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 **Wersja:** 1.2 | **Dodano:** 2026-07-19 | **Rozbudowano:** 2026-08-13
 (Etap 1: cukrowy + sprzedaż detaliczna), 2026-08-13 (Etap 3: gry +
 tonażowy)
@@ -558,6 +568,36 @@ ORGAN WŁAŚCIWY (właściwość miejscowa, potwierdzona wprost w
 
 ---
 
+## CZĘŚĆ F — PODATEK OD NADZWYCZAJNYCH ZYSKÓW ZE ZBYCIA PALIW CIEKŁYCH (2026–2027)
+
+Ustawa z 18.09.2026 o podatku od nadzwyczajnych zysków osiągniętych w okresie od marca 2026 r.
+do marca 2027 r. ze zbycia paliw ciekłych — **Dz.U. 2026 poz. 1287**, ogł. 1.10.2026, w mocy
+**1.11.2026** (art. 11 — od 2.10.2026) ✅ [VER: ELI DU/2026/1287 text.pdf + metadane, RZĄD 1, 2026-10-20].
+
+```
+PODATNIK (art. 5): podmiot prowadzący w RP (sam lub przez inny podmiot) działalność w zakresie
+  wytwarzania paliw ciekłych (przerób ropy) albo obrotu paliwami ciekłymi z zagranicą na
+  podstawie koncesji. Paliwa ciekłe — art. 2 ust. 1 pkt 4 ustawy o systemie monitorowania
+  jakości paliw, bez olejów opałowych (art. 2 pkt 2).
+PRZEDMIOT (art. 6): przychody ze zbycia paliw ciekłych.
+ROK PODATKOWY (art. 4): 1.03.2026 – 31.03.2027 (jednorazowy).
+PODSTAWA (art. 7): nadwyżka przychodów faktycznych ponad przychody hipotetyczne
+  = koszty faktyczne ÷ (1 − marża referencyjna); marża referencyjna = średnia marża
+  sprzedaży paliw w 2025 r. + 20%, nie mniej niż 2,00% (2,00% także dla podatników bez
+  takiej działalności w 2025 r.).
+STAWKA (art. 8): 60% podstawy; podatnik niewytwarzający paliw (tylko obrót z zagranicą):
+  podatek nie wyższy niż 50% dochodu z działalności (PIT) / ze źródeł innych niż zyski
+  kapitałowe (CIT) / zysku netto, przypadającego proporcjonalnie na rok podatkowy.
+ZALICZKI (art. 9): miesięczne, narastająco, do 25. dnia następnego miesiąca; pierwsza
+  za 1.03–31.10.2026 (płatna do 25.11.2026). Zeznanie i dopłata: do 31.12.2027.
+  Nadpłata: zwrot w 3 mies. od zeznania (2 mies. od wniosku z korektą).
+KUP: podatek NIE jest kosztem uzyskania przychodów — art. 52zu PIT, art. 38zb CIT.
+AKCYZA (art. 11): MF może rozporządzeniem obniżać stawki akcyzy na paliwa (art. 89 ust. 1
+  pkt 2, 6, 8 u.p.a.) do końca roku podatkowego (31.03.2027).
+```
+
+---
+
 ## CHECKLIST ZBIORCZY — KIEDY SPRAWDZIĆ KTÓRY PODATEK SEKTOROWY
 
 ```
@@ -566,7 +606,7 @@ ORGAN WŁAŚCIWY (właściwość miejscowa, potwierdzona wprost w
 □ Klient prowadzi/planuje działalność HAZARDOWĄ (kasyno, zakłady
   wzajemne, automaty, loterie) → sprawdź RÓWNOLEGLE podatek od gier
   (stawki 2,5%-50% zależnie od typu, Część B) ORAZ wymóg koncesji
-  (mod-KSH-spolki-handlowe.md sekcja 1b) ORAZ ewentualne kary
+  (`mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md` (DR-02) cz. C) ORAZ ewentualne kary
   pieniężne za działalność bez zezwolenia
 □ Klient jest ARMATOREM MORSKIM (statki >100 GT) → rozważ opcjonalny
   podatek tonażowy (stawka 19%, Część C) jako alternatywę dla CIT —
@@ -585,7 +625,7 @@ ORGAN WŁAŚCIWY (właściwość miejscowa, potwierdzona wprost w
 
 ## INTEGRACJA Z SYSTEMEM
 
-- **`mod-KSH-spolki-handlowe.md`** (DR-02) sekcja 1b — reglamentacja
+- `mod-wekslowe-kontrola-przedsiebiorcy-koncesje.md` (DR-02) cz. C — reglamentacja
   działalności (koncesja dla hazardu) — bezpośrednie powiązanie z
   Częścią B tego modułu.
 - **`mod-CIT-podatek-dochodowy-prawne.md`** — podatek tonażowy jako

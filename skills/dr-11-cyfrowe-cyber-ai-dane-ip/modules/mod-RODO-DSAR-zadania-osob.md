@@ -1,5 +1,9 @@
 # Moduł [BC] — DSAR / Żądania podmiotów danych (art. 12, 15–22 RODO)
 
+**Akt:** UODO (ustawa o ochronie danych osobowych) — t.j. Dz.U. 2019 poz. 1781 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 104; 2026/548 od 2026-07-23 — art. 34; 2026/1003 od 2026-10-28 — art. 59, 59a).
+**Akt:** PrPras (Prawo prasowe) — t.j. Dz.U. 2018 poz. 1914.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 **Hasła spraw:** żądanie dostępu do danych, kopia danych osobowych, usunięcie danych osobowych, nie usuwa danych, prawo do bycia zapomnianym, sprostowanie danych osobowych, sprzeciw wobec przetwarzania, przenoszenie danych, ograniczenie przetwarzania, DSAR
 
 > **Dodano:** 2026-07-05 (AUDYT-2026-07-05a) — wypełnienie luki operacyjnej RODO.
@@ -8,11 +12,11 @@
 > z deterministycznym liczeniem terminu. Komplementarny do mod-RODO-szczegolowy
 > (katalog praw) — tu: procedura i zegar, nie wykład prawa.
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 ---
 WSPÓLNE ZASADY DLA MODUŁU:
-- przed cytowaniem przepisu zastosuj `shared/PRAWO-HARDGATE.md` (RODO → EUR-Lex/CELLAR: CELEX 32016R0679);
-- terminy licz wg sekcji "ZEGAR" poniżej + metodologia `shared/TERM-CALC.md`;
+- przed cytowaniem przepisu zastosuj `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` (RODO → EUR-Lex/CELLAR: CELEX 32016R0679);
+- terminy licz wg sekcji "ZEGAR" poniżej + metodologia `prawo-polskie-v2/krajowe/shared/TERM-CALC.md`;
 - moduł składa DRAFT odpowiedzi i rejestr — decyzję o realizacji/odmowie, usunięcie/eksport
   danych i wysyłkę wykonuje administrator (akty nieodwracalne = zawsze człowiek).
 ---
@@ -45,7 +49,7 @@ deadline_3m  = data_wpływu + 3 miesiące (przedłużenie: +2 miesiące, art. 12
    nie jest już dostępne.
 
 Do odpowiedzi i rejestru wpisuj obie daty w ISO (YYYY-MM-DD).
-Ostatni dzień wolny od pracy → weryfikuj wg shared/TERM-CALC.md (art. 3 ust. 4
+Ostatni dzień wolny od pracy → weryfikuj wg prawo-polskie-v2/krajowe/shared/TERM-CALC.md (art. 3 ust. 4
 rozp. 1182/71: upływ następnego dnia roboczego).
 ```
 

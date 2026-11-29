@@ -1,5 +1,8 @@
 # Kwalifikator karnomaterialny — część 5: wolność, przestępstwa seksualne
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 > Część modułu `mod-KK-kwalifikator-karnomaterialny.md` (podział 2026-08-20,
 > naprawa F-78 — plik źródłowy przekroczył 2000 linii). Pełny indeks i
 > zasady użycia: zobacz plik nadrzędny w katalogu `modules/`. To NIE jest
@@ -51,7 +54,7 @@ START: Jaki był charakter działania sprawcy?
 │       ✅ [VER: lexlege.pl/kk/art-190a + arslege.pl/stalking +
 │          standardyprawa.pl/akt/1/art/307, odczyt 2026-08-25]
 │       OBRONA: brak powtarzalności / brak skutku / uzasadniony cel
-│       Plik referencyjny: shared/STALKING-NEKANIE.md
+│       Plik referencyjny: prawo-polskie-v2/krajowe/shared/STALKING-NEKANIE.md
 │
 ├─ ZMUSZANIE do działania / zaniechania / znoszenia
 │   └─ → ART. 191 §1 KK — ZMUSZANIE
@@ -199,7 +202,7 @@ Przesłuchanie małoletniego pokrzywdzonego/świadka: tryb szczególny (nagranie
   udział psychologa, jednorazowość przesłuchania) — patrz shared/PRZESLUCHANIE-
   SWIADKOW-KPC.md i moduły dot. ochrony małoletnich w postępowaniu.
 Osoba niepełnosprawna intelektualnie jako ofiara: patrz
-  shared/mod-niepelnosprawnosc-intelektualna-gluchota.md — ocena zdolności
+  prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md — ocena zdolności
   do złożenia zeznań, wiarygodności, potrzeby biegłego.
 ```
 

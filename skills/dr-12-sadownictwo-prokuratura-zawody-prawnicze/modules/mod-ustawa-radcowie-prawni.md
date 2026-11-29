@@ -1,5 +1,12 @@
 # Ustawa o radcach prawnych — moduł bieżący
 
+**Akt:** PrAdw (Prawo o adwokaturze) — t.j. Dz.U. 2024 poz. 1564 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 4, 37d; 2026/370 od 2026-04-03 — art. 66, 78a; 2026/846 od 2026-10-01 — art. 6; 2026/1290 od 2026-10-17 — art. 1, 1a, 3, 4, 4b, 4c, 4ca, 7, 8a, 10, 11, 12, 16a, 16b, 16c, 16d, 16e, 37a, 40, 42).
+**Akt:** URP (ustawa o radcach prawnych) — t.j. Dz.U. 2024 poz. 499 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 6, 2211; 2026/370 od 2026-04-03 — art. 25, 362; 2026/846 od 2026-10-01 — art. 3).
+**Akt:** KPC (Kodeks postępowania cywilnego) — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 460, 461, 465, 476, 631, 632, 3982, 4771b, 4771c, 4771d, 4777a, 7555, 7556; 2026/830 od 2026-07-08 — art. 4; 2026/1003 od 2026-10-28 — zakres: tekst nowelizacji w ELI; 2026/1046 od 2026-11-05 — art. 1, 2, 47, 94, 461, 477; 2026/1296 od 2026-11-06 — art. 17).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607y, 607ya, 607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 **Stan weryfikacji:** 2026-08-28  
 **Tekst jednolity bazowy:** Dz.U. 2024 poz. 499  
 **Stan obowiązujący:** tekst bazowy + późniejsze zmiany, w tym **Dz.U. 2026 poz. 731**, obowiązujący od 18.06.2026.  
@@ -41,7 +48,7 @@ Radca prawny świadczy pomoc prawną w formach dopuszczonych ustawą. Przy anali
 
 ## 4. Nowelizacja obowiązująca — Dz.U. 2026 poz. 731
 
-Ustawa z 15.05.2026 r. o zmianie ustawy o radcach prawnych weszła w życie **18.06.2026** i jest częścią bieżącego stanu prawnego.
+Ustawa z 15.05.2026 r. o zmianie ustawy o radcach prawnych (ogł. 3.06.2026) weszła w życie **18.06.2026** i jest częścią bieżącego stanu prawnego.
 
 Nowelizacja obejmuje m.in.:
 - reguły przetwarzania i retencji danych osobowych przez organy samorządu;
@@ -51,6 +58,9 @@ Nowelizacja obejmuje m.in.:
 - zmianę katalogu podmiotów uprawnionych do kasacji od prawomocnego orzeczenia Wyższego Sądu Dyscyplinarnego;
 - odpowiedzialność dyscyplinarną związaną z obowiązkiem ubezpieczeniowym;
 - nowy rozdział 6a i art. 74² penalizujący nieuprawnione posługiwanie się tytułem „radca prawny” lub oznaczeniem kancelarii.
+- **art. 12 ust. 1** (ust. 2 uchylony): „Radca prawny podczas wykonywania czynności zawodowych lub w związku z ich wykonywaniem korzysta z ochrony przysługującej funkcjonariuszowi publicznemu na zasadach określonych w ustawie z dnia 6 czerwca 1997 r. – Kodeks karny” ✅ [VER] RZĄD 1 2026-10-09 (ELI DU/2026/731 text.pdf). Ustawa nie zmienia KK (art. 115 § 13): radca korzysta z ochrony, nie jest funkcjonariuszem publicznym. Kwalifikacja czynu przeciwko radcy → DR-03 `mod-KK-art222-226-ochrona-funkcjonariusza`. Analogiczna ochrona adwokata od 17.10.2026 (Dz.U. 2026 poz. 1290) → `mod-ustawa-adwokatura.md` sekcja 8a;
+- **art. 12a** — strój urzędowy radcy prawnego (toga z żabotem i wypustką koloru ciemnoniebieskiego; rozporządzenie MS);
+- **art. 8a** — ochrona oznaczeń „kancelaria radcy prawnego” i „kancelaria radców prawnych”.
 
 **HARD GATE:** gdy sprawa dotyczy zdarzenia sprzed 18.06.2026, sprawdź przepisy przejściowe nowelizacji; w szczególności ustawa zawiera osobne reguły dla części spraw dyscyplinarnych i danych.
 

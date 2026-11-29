@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.37"
+version: "5.58"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -63,6 +63,11 @@ Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Metodolog
 > musi w nim dosłownie występować, inaczej `[CYTAT NIEZWERYFIKOWANY]`) — przy każdym
 > cytacie; WD-3 (każdy obszar kontroli jawnie zamknięty) — przed prezentacją wyniku.
 > ⛔ Treść reguł NIE jest tu kopiowana (F-115, F-200) — obecność wywołania pilnuje T35.
+
+> **Tempo i braki (2026-11-03):** pipeline działa w TRYBIE PIPELINE-SZYBKIM —
+> CP informacyjne w jednej odpowiedzi, STOP tylko na CP decyzyjnych
+> (`shared/CP-GATE.md` §3C). Brak dokumentu = BRAK-DOK: adnotacja w raporcie
+> i w pliku, jedno pytanie, bez blokady (`shared/CP-GATE.md` §3B).
 
 ## ⛔⛔⛔ HARD GATE MRG — MANDATORY-REREAD-GATE ⛔⛔⛔
 
@@ -145,12 +150,15 @@ KROK C — ST-FINAL (OBOWIĄZKOWY i BLOKUJĄCY przed KAŻDYM present_files pisma
 ⛔ INFORMACJA WARUNKOWA (sedno bramki):
   Policz kroki WYMAGANE, których status ≠ ✅ WYKONANY i ≠ — N/A
   (tj. wszystkie ⚠️ POMINIĘTY oraz ○ OCZEKUJE).
+  Krok ZAMKNIĘTY Z BRAKAMI (BRAK-DOK, shared/CP-GATE.md §3B) = wykonany;
+  nie liczy się tu, nie blokuje zapisu DRAFT. REJESTR BRAK-DOK idzie do
+  UWAG REDAKCYJNYCH pliku i do raportu końcowego.
 
   • Jeśli liczba = 0:
        STATUS PISMA = ✅ FINAL — GOTOWE DO ZŁOŻENIA.
        Dozwolone present_files bez dalszych pytań.
        Tryb PRAWNIK/kancelaria lub żądanie użytkownika → po present_files:
-       `view shared/MOD-AUDIT-BUNDLE.md` (paczka audytowa AI Act art. 12 —
+       `view modules/MOD-AUDIT-BUNDLE.md` (paczka audytowa AI Act art. 12 —
        deliverable dla audytora, nigdy dla sądu ani kontrahenta).
 
   • Jeśli liczba ≥ 1  →  WARUNEK SPEŁNIONY → URUCHOM INFORMACJĘ WARUNKOWĄ:
@@ -361,7 +369,15 @@ Pismo proste = spełnia WSZYSTKIE trzy warunki:
    doręczenie przez komornika (art. 139¹ KPC), sprzeciw od orzeczenia referendarza
    (art. 398²² KPC).
 
-→ TAK na wszystkie 3: zaproponuj `pisma-proste-v2` i zapytaj użytkownika.
+→ TAK na wszystkie 3: nie pisz pisma; zaproponuj `pisma-proste-v2` tym komunikatem i zapytaj użytkownika:
+
+```
+REDUKCJA DO pisma-proste-v2
+Przyczyna: [rodzaj pisma z katalogu; jedno żądanie; jedna podstawa prawna]
+Czy przełączyć na pisma-proste-v2?
+```
+
+W aplikacji Lex Machina wątek z wybranym skillem przełącza aplikacja po zgodzie użytkownika.
 → NIE na którykolwiek: przejdź do Testu C i kontynuuj model trzech wiadomości.
 
 ### Test C — Intake (dane minimalne)
@@ -407,6 +423,15 @@ OPŁATA:         orientacyjna [kwota ⚠️ — weryfikacja w W3]
 TERMIN ZAWITY:  [data lub "brak" — weryfikacja w W3]
 ```
 
+> ⛔ Dopuszczalność przed meritum: view shared/MOD-DOPUSZCZALNOSC-GATE.md (D1–D8: środek,
+> zaskarżalność, tryb, legitymacja, właściwość, termin — przy nieznanej dacie doręczenia scenariusze,
+> zakres i prawomocność, forma). FATAL = status DRAFT/BLOCKED z przyczyną, stop przed W1.2.
+> Wniosek do organu o podjęcie działania (RPO, PG, RPD, rzecznicy): view shared/MOD-WNIOSEK-INSTYTUCJONALNY.md
+> (I-1–I-6 i niezależna ocena przed pismem). Pismo dotyczące dziecka: view shared/MOD-DOBRO-DZIECKA.md.
+> Zakres i statusy: view shared/MOD-SLOWNIK-STATUSOW.md — przy kilku postępowaniach w materiale ZAKRES IN_SCOPE /
+> OUT_OF_SCOPE (§4) przed W1.2; ustalenia W3 jako rekordy teza → źródło → akapit (§6); status pliku DRAFT_UNVERIFIED /
+> DRAFT_REVIEWABLE / READY_FOR_HUMAN_REVIEW (§5), READY tylko po FILE CHECK PASS (HYBRID-VALIDATION F3.0).
+
 ### W1.2 — Teza centralna
 
 Jedno zdanie:
@@ -433,7 +458,8 @@ Przed zbudowaniem mapy przesłanka → dowód wykonaj weryfikację twierdzeń st
 > ```
 > view references/engines/pleading-engine-v8.md          (każde pismo złożone — matryca roszczenia)
 > view references/engines/theory-of-case-engine.md      (≥2 roszczenia / apelacja)
-> view references/engines/appellate-engine-v8.md        (⛔ obowiązkowy przy apelacji)
+> view references/engines/appellate-engine-v8.md        (⛔ obowiązkowy przy apelacji, zażaleniu i odwołaniu)
+> + moduły DR (PL): DR-02 mod-KPC-prawomocnosc-granice-apelacji, DR-03 mod-KPK-podstawy-odwolawcze-przeslanki-zarzuty-biegli, DR-04 mod-SUS-ZUS-ubezpieczenia-spoleczne, DR-05 mod-KPA-decyzja-i-odwolanie — sekcje „w praktyce” (⛔ obowiązkowe przy apelacji, zażaleniu i odwołaniu: wybór środka, terminy, praktyka zarzutów)
 > view references/engines/rebuttal-drafting-engine-v9.md (riposta / odpowiedź)
 > view references/engines/prosecution-complaint-engine-v8.md (⛔ obowiązkowy: zażalenie do prokuratury)
 > view references/engines/opponent-pleading-attack-engine-v9.md (analiza pisma przeciwnika)
@@ -448,7 +474,7 @@ Przed zbudowaniem mapy przesłanka → dowód wykonaj weryfikację twierdzeń st
 
 ```
 KROK ET: Eliminacja tez i weryfikacja przepisów
-  view shared/MOD-ELIMINACJA-TEZ.md
+  view modules/MOD-ELIMINACJA-TEZ.md
 
   Per każde żądanie z petitum:
   → ET-Q1: Czy istnieje przepis który to żądanie PRZEWIDUJE? (ELI — RZĄD 1)
@@ -463,6 +489,22 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
   ⚠️ EWENTUALNE  → wchodzą jako "ewentualnie" + CV-ALT
   ⛔ WYELIMINOWANE → NIE wchodzą do petitum ani uzasadnienia
 ```
+
+### W1.2c-SW — INWENTARZ ZEZNAŃ ŚWIADKA (⛔ OBOWIĄZKOWE przy SW-DETECT-HARD, F-240)
+
+> Wyzwalacz: pismo podważa / ocenia zeznania świadka albo akta mają ≥2 protokoły jego zeznań.
+> `view shared/MOD-ATAK-NA-SWIADKA.md` → FAZA 0–1A (SW-P1…SW-P6, SW-INW) PRZED CP-1b.
+> Tabela SW-INW w odpowiedzi W1; po każdej zmianie pisma (także PEER-APPLY) `inwentarz_zeznan.py --pismo`.
+> Niewykonane = W1-SW-INW ✗ w ST-FINAL, nie „skrótowo”.
+
+### W1.2c-PT — PISMO W TOKU SPRAWY PO ROZPRAWIE (⛔ OBOWIĄZKOWE, F-241)
+
+> Wyzwalacz: pismo w związku z przebiegiem rozprawy (zeznania, nowy dowód, stanowisko co do dowodu).
+> `view modules/MOD-PISMO-W-TOKU.md` → PT-1 forma (art. 205³ § 5: zwrot pisma przygotowawczego bez
+> zarządzenia; wniosek dowodowy art. 235¹), PT-2 zakres = teza dowodowa sądu + roszczenie,
+> PT-3 styl kancelaryjny, objętość według sprawy, papier firmowy z numeracją stron,
+> PT-4 czysty tekst dla sądu, PT-5 kontrola w W3.
+> Razem z `shared/MOD-ATAK-NA-SWIADKA.md` SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4.
 
 ### W1.2c-PRE — KARTY DOWODOWE I ŁAŃCUCHY (gdy ≥2 dokumenty dostarczone)
 
@@ -521,12 +563,15 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
 
   Rozgałęzienie:
     ⬛ FSL-D-LUKA 🔴 → ⛔ STOP: zadaj PYTANIA FSL-D; czekaj na decyzję a/b/c/d
+                       (BRAK-DOK już zgłoszony przez użytkownika = d), bez STOP)
     ⬛ FSL-D-LUKA 🟠 → kontynuuj, ale w piśmie: żądanie ewentualne + UWAGI REDAKCYJNE
     ⬛ FSL-D-LUKA 🟡 → notacja w raporcie; nie blokuje
     brak luk 🔴/🟠 → przejdź do KROK KD (karty dowodowe)
 
   ⛔ ZAKAZ-FSL-D: NIE przystępuj do KROK KD ani KROK ŁD ani KROK MT
      dopóki FSL-D-REPORT nie jest wyświetlony i luki 🔴 nie są rozwiązane.
+     Luka „rozwiązana” = także decyzja d) lub BRAK-DOK (shared/CP-GATE.md §3B):
+     CP-FSL-D = ZAMKNIĘTY Z BRAKAMI, praca idzie dalej.
      Naruszenie = błąd krytyczny pipeline — równoważny pominięciu CLAIM-VALIDATION.
 ```
 
@@ -544,6 +589,15 @@ KROK ŁD: Zbuduj łańcuchy dowodowe z kart
   → BRAMKA EQG (ŁB-5): wyklucz ogniwa szkodliwe
   → Scoring ★-★★★★★ per teza główna
   → OUTPUT łańcucha ŁD-XX → wejście do W1.3
+
+KROK PRZ: Związek przyczynowy (⛔ OBOWIĄZKOWE, gdy teza ma przesłankę związku przyczynowego:
+  szkoda, krzywda, rozstrój zdrowia, skutek, odszkodowanie, zadośćuczynienie)
+  view shared/MOD-GRAF-PRZYCZYNOWY.md
+  → Per połączenie fakt F-nn → skutek: dowód mechanizmu (nie sama kolejność dat), csqn,
+    flaga post hoc, przerwanie związku, wyjaśnienia alternatywne (w tym wersja przeciwnika
+    jako OSLABIA/PRZERYWA); oś czasu sprawy (chronologia) jako materiał
+  → Wynik USTALONY → przesłanka do W1.3 z dowodem połączenia;
+    NIEWYKAZANY → W1.5 jako ⬛ BRAK KRYTYCZNY lub ISTOTNY; WYKLUCZONY → teza do eliminacji
 
 KROK MT: Macierz Dowód × Teza (⛔ OBOWIĄZKOWE gdy ≥2 dowody i ≥2 tezy)
   view shared/MOD-MACIERZ-DOWOD-TEZA.md
@@ -582,6 +636,7 @@ KROK MT: Macierz Dowód × Teza (⛔ OBOWIĄZKOWE gdy ≥2 dowody i ≥2 tezy)
 ⛔ Generator pisma nie pyta "jakie dowody mam?"
    Pyta: "jakie FAKTY F-nn prowadzą do TEZY T-X i w jakim łańcuchu?"
 ⛔ ZAKAZ: sekcja "Na dowód" bez powiązania z F-nn z rejestru.
+⛔ ZAKAZ: przesłanka związku przyczynowego oparta na samej kolejności dat (bez KROKU PRZ).
 ⛔ ZAKAZ: W1.3 bez gotowych łańcuchów ŁD-XX dla tez głównych.
 ⛔ ZAKAZ: W1.3 bez gotowej macierzy D×T (gdy ≥2 dowody i ≥2 tezy).
 ⛔ ZAKAZ: wnioski dowodowe jako lista en bloc — każdy wniosek wskazuje tezę Tn.
@@ -625,7 +680,7 @@ Jeśli warunek aktywacji NIE jest spełniony — pomiń ten krok, przejdź do W1
 <!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
 ## ⛔⛔⛔ PRE-W2-VERIFICATION-GATE — BRAMKA OBOWIĄZKOWA PRZED W2 ⛔⛔⛔
 
-> **Wywołaj:** `view shared/PRE-W2-VERIFICATION-GATE.md`
+> **Wywołaj:** `view JUR:pre-w2-verification-gate`
 >
 > ⛔ HARD GATE — BEZWZGLĘDNY. Wykonaj PO zatwierdzeniu W1 przez użytkownika,
 > PRZED W2.1. NIE można pominąć. NIE ma wyjątków (nawet "prosta sprawa",
@@ -678,11 +733,17 @@ Jeśli warunek aktywacji NIE jest spełniony — pomiń ten krok, przejdź do W1
 
 ```
 view pisma-procesowe-v3/modules/MOD-SZABLONY.md   (zawsze)
+view shared/MOD-DLUGIE-PISMO.md                   (pismo ponad ok. 10 stron: === CIĄG DALSZY ===;
+                                                                     W3 na długim projekcie: tylko ZMIANA SEKCJI)
 view pisma-procesowe-v3/modules/MOD-DOWODY.md     (gdy są dowody)
 view pisma-procesowe-v3/modules/MOD-OBAL.md       (gdy riposta/odpowiedź)
-view pisma-procesowe-v3/modules/MOD-OPLATY.md     (gdy pismo wszczynające)
+view JUR:pisma-oplaty     (gdy pismo wszczynające)
 view pisma-procesowe-v3/modules/MOD-ADMIN.md      (gdy sprawa adm./KPA/WSA)
-view shared/ZAZALENIE-ADRESAT-GATE.md             (⛔ OBOWIĄZKOWE gdy pismo to
+view dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-wlasciwosc-miejscowa-sadow-powszechnych.md
+                                                  (⛔ OBOWIĄZKOWE dla pisma do sądu bez sądu w aktach:
+                                                                     sąd i adres tylko z court_for_address albo
+                                                                     z bloku SĄD SPRAWY; nigdy z pamięci)
+view JUR:zazalenie-adresat-gate             (⛔ OBOWIĄZKOWE gdy pismo to
                                                                      zażalenie/odwołanie/sprzeciw/
                                                                      zarzuty/skarga — ustal adresata
                                                                      PRZED redakcją nagłówka pisma,
@@ -692,7 +753,7 @@ view shared/MOD-TIMING.md                         (gdy timing złożenia jest is
                                                                      pierwsza rozprawa <14 dni /
                                                                      wniosek dowodowy grożący prekluzją /
                                                                      korzystne postanowienie do utrwalenia)
-view shared/MOD-DOKTRYNA.md                       (gdy uzasadnienie powołuje
+view modules/MOD-DOKTRYNA.md                       (gdy uzasadnienie powołuje
                                                                      komentarze lub literaturę —
                                                                      hierarchia: orzeczenie > doktryna)
 ⛔ UWAGA: MOD-MACIERZ-DOWOD-TEZA (KROK MT) wykonany już w W1.2c.
@@ -701,7 +762,7 @@ view shared/MOD-DOKTRYNA.md                       (gdy uzasadnienie powołuje
           • dowody [W] powołuj RAZ z listą tez, nie per teza oddzielnie
           • tabela D×T z MT4 wchodzi do treści pisma jako sekcja widoczna dla sądu
           • MT5-MANDATE-ALL-EVIDENCE: sprawdź N_pismo ≥ 0.7 × N_macierzy po redakcji W2
-view shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md
+view JUR:identyfikacja-strony-umowy
                                                                     (⛔ OBOWIĄZKOWE gdy: rozbieżne
                                                                      identyfikatory stron w dokumentach
                                                                      (różne KRS/NIP/nazwa); błędny PESEL;
@@ -709,28 +770,28 @@ view shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md
                                                                      ISU-1→ISU-5 przed W1.3;
                                                                      ⛔ gdy PESEL w aktach i znana data
                                                                      ur. lub płeć — wykonaj ISU-PESEL P1→P6)
-view pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
+view JUR:pisma-pracodawca-rzeczywisty
                                                                     (⛔ OBOWIĄZKOWE gdy: w materiale
                                                                      widoczne są ≥2 podmioty / różne KRS
                                                                      na umowach / zmiana nazwy pracodawcy /
                                                                      argument o tożsamości pracodawcy —
                                                                      wykonaj NAJPIERW ISU, potem PR1→PR4)
-view shared/MOD-BUDOWA-ARGUMENTU.md               (⛔ OBOWIĄZKOWE — zawsze przed W2.2:
+view modules/MOD-BUDOWA-ARGUMENTU.md               (⛔ OBOWIĄZKOWE — zawsze przed W2.2:
                                                                      schemat 7-elementowy każdego bloku,
                                                                      klasyfikacja A/B/C/D, kolejność tez,
                                                                      zamknięcie furtki, wniosek cząstkowy)
-view shared/MOD-KOSZT-ODPOWIEDZI.md               (⛔ OBOWIĄZKOWE — zawsze przed W2.2:
+view modules/MOD-KOSZT-ODPOWIEDZI.md               (⛔ OBOWIĄZKOWE — zawsze przed W2.2:
                                                                      szablon KO-2 dla twierdzeń o dokumentach
                                                                      pozwanego, numerowanie KO-4, audit KO-3
                                                                      uruchamiany po W2 przed AUDYT-KOŃCOWY)
-view shared/MOD-SKUTEK-PROCESOWY.md               (⛔ OBOWIĄZKOWE — zawsze przed W2.2:
+view modules/MOD-SKUTEK-PROCESOWY.md               (⛔ OBOWIĄZKOWE — zawsze przed W2.2:
                                                                      SP-1: blok skutku po każdej podstawie
                                                                      prawnej; SP-3: 4 pytania kontrolne;
                                                                      SP-5: pozycja w schemacie 7-el.)
-view shared/MOD-MIKROPODSUMOWANIA.md               (⛔ OBOWIĄZKOWE — zawsze przed W2.2:
+view modules/MOD-MIKROPODSUMOWANIA.md               (⛔ OBOWIĄZKOWE — zawsze przed W2.2:
                                                                      MK-1: 3-4 zdania po każdym rozdziale;
                                                                      MK-2: zasady redakcji; BLOKADA gdy brak)
-view shared/MOD-STRESS-TEST.md                     (⛔ OBOWIĄZKOWE — po W2, przed W3:
+view modules/MOD-STRESS-TEST.md                     (⛔ OBOWIĄZKOWE — po W2, przed W3:
                                                                      ST-1: symulacja odpowiedzi pełnomocnika;
                                                                      ST-2: raport do wyświetlenia;
                                                                      ST-3: fix dla argumentów 🔴;
@@ -820,7 +881,7 @@ view shared/STRATEGIA-PROCESOWA.md                (⛔ OBOWIĄZKOWE — zawsze p
 > NIE → powtórz wywołanie zanim W3.1.
 >
 > Szczegóły procedury P1–P4, formaty raportu POD-1/2/3/S1/S2, ZAKAZ-7:
-> `view pisma-procesowe-v3/references/W3-PODMIOT-GATE.md`
+> `view JUR:pisma-w3-podmiot-gate`
 
 ### W3.1–W3.7 + Finalizacja
 

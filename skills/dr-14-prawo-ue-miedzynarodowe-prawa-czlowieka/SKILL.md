@@ -1,6 +1,6 @@
 ---
 name: dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka
-version: "3.12"
+version: "3.23"
 description: "Prawo UE, międzynarodowe i prawa człowieka: prawo pierwotne i wtórne UE, TSUE, EKPC/ETPC, traktaty, kolizje jurysdykcji i standardy praw człowieka."
 dependencies:
   requires:
@@ -103,12 +103,13 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-113 Płeć społeczno-kulturowa / gender (brak definicji legalnej w PL;
   Konwencja stambulska CETS 210 art. 3 lit. c)
-- mod-niewidomy-prawa-prawne.md — Konwencja ONZ o prawach osób niepełnosprawnych
+- prawo-polskie-v2/krajowe/shared/mod-niewidomy-prawa-prawne.md — Konwencja ONZ o prawach osób niepełnosprawnych
   art. 13 (dostosowania proceduralne — skuteczny dostęp do wymiaru sprawiedliwości)
 
-## DEFINICJE — shared/definicje/ (nieobecne — adnotacja audytowa 2026-06-14)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (nieobecne — adnotacja audytowa 2026-06-14)
 
-Ta dziedzina nie ma dedykowanego pliku w `shared/definicje/`. Prawo UE, międzynarodowe, prawa człowieka — definicje TFUE/TUE/KPP/EKPC mają charakter pierwotny (prawo traktatowe) i są pokryte wprost w modułach dziedzinowych (mod-KPP-karta-praw-podstawowych-UE, mod-EKPC-ETPC-prawa-czlowieka). Żaden plik shared/definicje/ nie obejmuje tej dziedziny.
+Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Prawo UE, międzynarodowe, prawa człowieka — definicje TFUE/TUE/KPP/EKPC mają charakter pierwotny (prawo traktatowe) i są pokryte wprost w modułach dziedzinowych (mod-KPP-karta-praw-podstawowych-UE, mod-EKPC-ETPC-prawa-czlowieka). Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
 ## Moduły (12 łącznie — ✓ 12 OK, ☐ 0 STUB)
 
 ```
@@ -159,7 +160,7 @@ PRAWA CZŁOWIEKA — ONZ:
 
 NATO I UMOWY OBRONNE:
   [✓] OK    mod-NATO-umowy-miedzynarodowe
-              (Traktat Waszyngtoński Dz.U. 1999 nr 87 poz. 970;
+              (Traktat Waszyngtoński Dz.U. 2000 poz. 970;
                SOFA Dz.U. 2000 nr 21 poz. 257;
                art. 5 — klauzula wzajemnej obrony; jurysdykcja nad obcymi żołnierzami;
                art. 42 TUE — wspólna obrona UE; zgoda Sejmu art. 117 Konstytucji)
@@ -179,7 +180,8 @@ INWESTYCJE TRANSGRANICZNE:
                warstwy kontroli: Mechanizm 1+2 ustawy o kontroli
                inwestycji + sankcje UE + compliance łańcucha dostaw)
               (utworzony 2026-07-15; DWA reżimy: A) kontrola FDI — ustawa
-               o kontroli niektórych inwestycji Dz.U. 2026 poz. 47 t.j.,
+               o kontroli niektórych inwestycji Dz.U. 2026 poz. 47 t.j.
+               (⏳ po t.j.: Dz.U. 2026 poz. 815, od 4.07.2026),
                mechanizm podstawowy + art. 12a-12k uczyniony bezterminowym
                nowelizacją 2025.973; rama UE rozp. 2019/452; B) ochrona
                traktatowa BIT/ISDS — Achmea C-284/16, Komstroy C-741/19,
@@ -246,6 +248,8 @@ view dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/modules/[nazwa-modulu].md
 ```
 view dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

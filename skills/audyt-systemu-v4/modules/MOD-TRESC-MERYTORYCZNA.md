@@ -45,7 +45,8 @@ wskazanego aktu/modułu.
 Dla każdej zmiany wykrytej w FAZA 3 (nowy t.j. / WSZEDŁ / nowszy akt w 3C):
 
 ```bash
-grep -rl "<nazwa aktu lub skrót>" dr-*/modules/*.md dr-*/MAPA-AKTOW.md
+ROOT="${LEX_MACHINA_SKILLS_ROOT:?ustaw korzeń korpusu skilli}"
+grep -l "<nazwa aktu lub skrót>" "$ROOT"/dr-*/modules/*.md "$ROOT"/dr-*/MAPA-AKTOW.md
 ```
 
 Skorzystaj z kolumny `Moduł` w `MAPA-AKTOW.md` danej dziedziny (jeśli
@@ -110,7 +111,7 @@ dotyczy tej nowelizacji).
 6. Gdy wynikiem nie jest korekta fragmentu, lecz BRAK modułu dla aktu albo luka
    rozdziałowa — nie dopisuj treści ad hoc: `view shared/MOD-GENERATOR-AKTU.md`
    (G-1…G-8, budowa od spisu treści aktu); strukturę gotowego modułu wyznacza
-   `shared/MODULE-STANDARD-POLISH-LAW.md` (powiązane AUDYT-2026-10-04c).
+   `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` (powiązane AUDYT-2026-10-04c).
 
 ---
 

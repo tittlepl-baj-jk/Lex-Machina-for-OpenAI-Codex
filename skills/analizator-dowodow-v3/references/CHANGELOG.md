@@ -1,5 +1,10 @@
 # CHANGELOG — analizator-dowodow-v3
 
+- 5.16.26 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md)
+- 5.16.25 (2026-11-06, migracja prawa polskiego E2 — pilot): `modules/MD5-terminy.md` — tabela terminów i reguły liczenia zastąpione odesłaniem `JUR:terminy-procesowe` (moduł PL: `shared/terminy.md`); w skillu zostaje metoda (format wyniku, ostrzeżenia). 14 wierszy sprawdzonych testem równoważności T50 — każdy ma odpowiednik w module.
+- 5.16.24 (2026-11-03): SD-GATE-0: brak wgranego dowodu -> SD-GATE-0-INFO, status BRAK-DOK w mapie pokrycia (shared/CP-GATE.md §3B), bez STOP przed KROK 1.
+- 5.16.23 (2026-10-10b, AUDYT-2026-10-10b): widget-kreator: auto-fill lokalny, bez wysyłania treści rozmowy do api.anthropic.com; MD-NARR: katalog wyjściowy hosta zamiast /mnt/user-data.
+
 - 5.16.22 (2026-10-05o, AUDYT-2026-10-05o): dashboard: escapowanie danych, wartości domyślne pól, zakładka roszczeń od startu (F-232)
 
 - 5.16.21 (2026-10-05h, AUDYT-2026-10-05h): Dashboard (KROK 4) zasilany danymi: jeden obiekt LEX_DATA po komentarzu `lex:dane`, bez przykładowych danych sprawy w szablonie; zakładki Osoby, Nazewnictwo, Kwestie sporne i Lapsusy renderowane przy starcie (wcześniej puste). Kreator przez `show_widget(path)`. BLOK I i wariant z kodem oznaczone WIDGET-DANE.

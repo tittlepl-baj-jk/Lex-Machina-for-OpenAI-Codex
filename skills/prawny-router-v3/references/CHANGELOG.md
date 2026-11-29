@@ -1,5 +1,24 @@
 # CHANGELOG — prawny-router-v3
 
+- 3.81 (2026-11-24): Oznaczenia lex:wykonuje-aplikacja: bramka anonimizera (ANONIMIZER), detekcja trybu (TRYB), renderowanie widgetow (WIDGET-HOST); tresc bez zmian dla czatu
+- 3.80 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
+- 3.79 (2026-11-13): UP-5: kanał prawa UE = eurlex_tekst / Cellar REST (Accept xhtml, pol); eur-lex.europa.eu w kanale kodu daje HTTP 202 i 0 B (pomiar 2026-11-13) — usunięto sprzeczne zdanie „curl działa dla eur-lex”.
+- 3.78 (2026-11-09): UP-5 — rodzina prawa nordyckiego: shared/RODZINA-PRAWA-NORDYCKIE.md (NR-1…NR-6), wpis w PROFIL-LEKKI (wyzwalacz: jurysdykcja DK, FI, IS, NO, SE, FO).
+- 3.77 (2026-11-08, rodzina prawa jako kategoria jurysdykcji): UP-5 — sprawa w systemie common law albo w dziedzinie systemu mieszanego opartej na common law wczytuje shared/RODZINA-PRAWA-COMMON-LAW.md (CL-1…CL-7). CN-GATE i REM-GATE bez zmian; odwołanie dopisane w istniejącej linii UP-5 i w eskalacji (korpus bez nowych linii, T17).
+- 3.76 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md); korpus SKILL.md 506 → 500 linii (T17: trzy zbędne separatory `---` przed nagłówkami, blok `view` w jednej linii; reguły bez zmian)
+- 3.75 (2026-11-06, zgłoszenie użytkownika — porozumienie rozwiązujące jako załącznik do wezwania): routing [1] — dostarczony dokument z kategorii [1] przy innym PRIMARY uruchamia `analizator-umow-v1` jako SECONDARY obowiązkowo, co najmniej w zakresie CAL-GATE (analizator 1.52).
+- 3.74 (2026-10-31, BENCHMARK-02): KONKLUZJA-GATE (benchmark 02: P04, P13, P09/P10): pierwsze zdanie odpowiada wprost — pytanie zamknięte → „Tak”/„Nie”/„Tak, ale…”; „zależy” tylko z wariantem typowym; konkluzja warunkowa nazwana, gdy rozstrzyga wykładnia; skutek prawny tylko w brzmieniu przepisu. Blok KROK 3A i opis bramek po treści, przed zastrzeżeniem (P01, A8). SKILL.md + references/SELF-CHECK.md; reguły dopisane, żadna nie usunięta.
+- 3.73 (2026-10-20, LEXAGENTO-P1): PROFIL-LEKKI: pełna ścieżka modułu kwalifikatora karnomaterialnego (skrót dr-03/.../ nie działał poza lex-runtime)
+- 3.72 (2026-10-20, AUDYT-2026-10-20a): „KROK 2 — ROUTING [1]–[11]” i „POKRYCIE DZIEDZINOWE” oznaczone `<!-- lex:wykonuje-aplikacja: ROUTING -->`. Aplikacja zastępuje je odnośnikiem tylko w trybie mechanicznym (skill wykonawczy wybrał użytkownik, dziedzinę wskazała aplikacja); w trybie automatycznym model dostaje je w całości. Rdzeń R-1…R-5, bramki KROK 5–6, reguły nadrzędne i SELF-CHECK bez zmian. Treść bez zmian.
+
+- 3.71 (2026-10-10b, AUDYT-2026-10-10b): Opis: router przy sprawach prawnych, nie przy wzmiankach prawnych w pracy nad kodem; preferencje użytkownika w zakresie sprawy prawnej; PROFIL-LEKKI 1.3 z kosztami zmierzonymi (rdzeń ≈103 kB ≈28 tys. tokenów, typowa sprawa ≈221 kB ≈55-60 tys.); HARD-GATES-ORZECZNICTWO i ZRODLA-AKTOW-FALLBACK bez obchodzenia WAF.
+
+- 3.70 (2026-10-09f, AUDYT-2026-10-09f): KANCELARIA-WORKFLOW, SOCIAL-SECURITY-LAW-STANDARD, DISCIPLINARY-PROCEEDINGS-STANDARD, JUDICIARY-LEGAL-STANDARD przeniesione z `shared/` do `references/` (jedyny konsument).
+
+- 3.69 (2026-10-09e, AUDYT-2026-10-09e): KROK 2 [5] ORZECZNICTWO: „wyszukaj/znajdź/podaj wyrok”, „orzeczenie Sądu Najwyższego”, „zweryfikowany wyrok”, „orzecznictwo” (wcześniej „wyszukaj wyroku … SN” trafiało do [2] analiza-sadowa-v6 przez samo słowo „wyrok”); [2]: „przeanalizuj/oceń wyrok, orzeczenie, postanowienie”, „analiza wyroku/postanowienia” — wyrok sądu apelacyjnego to nie apelacja [3]. Nazwa sądu wskazuje źródło, nie dziedzinę.
+
+- 3.68 (2026-10-09): KROK 2: [1] tylko gdy umowa jest przedmiotem pracy (analiza, napisanie, negocjacje, podpisanie, klauzule); umowa jako tło sporu → [10]. [6] faktury jako dowód, nie opowieść o niezapłaconej fakturze. [8] przy przygotowaniu przesłuchania świadka lub biegłego; biegły w opowieści i biegły rewident → [10].
+
 - 3.67 (2026-10-06): HARD-GATES-ORZECZNICTWO: karta SN; SAOS RZĄD 3 tylko zastępczo
 
 - 3.66 (2026-10-05m, AUDYT-2026-10-05m): KROK 2: [3] odwołanie do KIO, skarga do WSA; [6] jako dowód / czy to dowód / moc dowodowa.

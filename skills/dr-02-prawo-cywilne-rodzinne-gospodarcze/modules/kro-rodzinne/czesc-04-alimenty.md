@@ -1,5 +1,8 @@
 # KRO — część 4: alimenty (wszystkie kategorie)
 
+**Akt:** KRO — t.j. Dz.U. 2026 poz. 236 (po t.j. bez zmian).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
+
 > Część modułu `mod-KRO-rodzinne.md` (podział 2026-08-20, naprawa F-78 —
 > plik źródłowy przekroczył 1600 linii). Pełny indeks i zasady użycia:
 > zobacz plik nadrzędny w katalogu `modules/`. To NIE jest samodzielny
@@ -13,7 +16,7 @@
 ### ⛔ WYSOKOŚĆ ALIMENTÓW — art. 135 KRO (odczyt treści, ✅ [VER] RZĄD 1 2026-09-10u)
 
 Akt: KRO t.j. **Dz.U. 2026 poz. 236**. Obliczenia prowadzi
-`shared/TABELE-OPLAT.md` — tam też opłaty i WPS.
+`prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md` — tam też opłaty i WPS.
 
 > **§ 1.** Zakres świadczeń alimentacyjnych zależy od **usprawiedliwionych
 > potrzeb uprawnionego** oraz od **zarobkowych i majątkowych możliwości
@@ -69,7 +72,7 @@ NIEZALEŻNIE OD WPS** — § 4 ust. 1 pkt 9 obu taks (adwokackiej
 `Dz.U. 2026 poz. 215`, radcowskiej `Dz.U. 2026 poz. 118`), ✅ [VER] RZĄD 1
 2026-09-10v z odczytu treści. Tabela stawek od WPS (§ 2) **nie ma tu
 zastosowania** — policzenie z niej zawyża koszty blisko czterokrotnie.
-Pozostałe stawki rodzinne i pełne tabele: `shared/TABELE-OPLAT.md`.
+Pozostałe stawki rodzinne i pełne tabele: `prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md`.
 
 ### Zmiana / uchylenie (art. 138 KRO)
 ```

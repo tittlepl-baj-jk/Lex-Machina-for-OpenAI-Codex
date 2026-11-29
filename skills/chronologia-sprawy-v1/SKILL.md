@@ -1,6 +1,6 @@
 ---
 name: chronologia-sprawy-v1
-version: "1.17"
+version: "1.19"
 type: executive-chronologia
 status: production
 compatibility: "live_web_lookup, file_read, optional_interactive_ui"
@@ -36,7 +36,7 @@ Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Nie zmien
 > ⛔ HARD GATE — ZAKAZ CYTOWANIA PRAWA I ORZECZEŃ Z PAMIĘCI
 > Chronologia może zawierać terminy ustawowe, daty wejścia w życie aktów, terminy zawite.
 > Przed podaniem jakiegokolwiek przepisu lub sygnatury:
-> `view shared/PRAWO-HARDGATE.md`
+> `view JUR:weryfikacja-przepisow-kanon`
 
 > ⛔ **[WEJŚCIE-DOKUMENTU] — bramka materiału wejściowego (F-200; odtworzone 2026-09-27d, F-207).**
 > Gdy w tej turze użytkownik dostarczył dokument, akta, korespondencję lub wklejony tekst:
@@ -123,8 +123,19 @@ KROK A2 — Inwentaryzacja dokumentów (DOK-01, DOK-02, …)
 KROK A3 — Identyfikuj WĄTKI PRAWNE (W1, W2, …)
 KROK A4 — Przeprowadź FAZĘ EKSTRAKCJI (patrz niżej) per dokument
 KROK A5 — Wczytaj references/sprzecznosci-dat.md → sprawdź kolizje → buduj INDEKS SPRZECZNOŚCI
+KROK A5a — ZALEŻNOŚCI PRZYCZYNOWE (⛔ obowiązkowy, gdy: ≥2 wątki ze wspólnymi węzłami
+           LUB sprawa dotyczy szkody, krzywdy, skutku, odpowiedzialności LUB pytanie
+           „co z czego wynika / czy X spowodowało Y / czy da się wykluczyć związek”):
+           view shared/MOD-GRAF-PRZYCZYNOWY.md → TRYB C KROK C1–C2 i C5 (bez widgetu,
+           chyba że użytkownik go chce) → każde połączenie osobno: dowód mechanizmu,
+           csqn, flaga post hoc, przerwanie związku, wyjaśnienia alternatywne
+           (wersja przeciwnika jako OSLABIA/PRZERYWA). Wynik: związek USTALONY /
+           WYKLUCZONY / NIEWYKAZANY. Kolejność dat ≠ przyczyna.
+           Gdy warunek nie zachodzi: w raporcie jedna linia
+           „ZALEŻNOŚCI PRZYCZYNOWE: nie dotyczy — [powód]”.
 KROK A6 — Wygeneruj raport chronologiczny (FORMAT RAPORTU niżej):
            osobna oś per wątek + widok zbiorczy + fakty bezsporne + indeks sprzeczności
+           + zależności przyczynowe (A5a)
 KROK A7 — Zaproponuj widget jeśli ≥5 zdarzeń lub ≥2 wątki lub użytkownik potrzebuje eksportu
 ```
 
@@ -246,7 +257,7 @@ wniosków raportu, nie po niej.
 rozstrzyga, tylko oznacza `⚠️ sprzeczność` i przekazuje dalej.
 
 ⛔ Moduł shared **nie jest źródłem prawa**. Jego tablice CHWIL OCENY wskazują,
-gdzie patrzeć; `shared/PRAWO-HARDGATE.md` obowiązuje bez zmian.
+gdzie patrzeć; `JUR:weryfikacja-przepisow-kanon` obowiązuje bez zmian.
 
 ---
 
@@ -559,6 +570,12 @@ DOK-02: …
 ### FAKTY BEZSPORNE
 ✓✓ [lista zdarzeń klasy BEZSPORNE — do prezentacji w piśmie bez dowodzenia]
 
+### ZALEŻNOŚCI PRZYCZYNOWE (KROK A5a)
+Z-001 → Z-004: [połączenie] | Dowód mechanizmu: [DOK, str.] | csqn: [TAK/NIE + uzasadnienie]
+        | Post hoc: [ryzyko + czym wykluczone] | Przerwanie: [brak / zdarzenie Z-nnn]
+        | Alternatywy: [wyjaśnienie / wersja przeciwnika] → USTALONY / WYKLUCZONY / NIEWYKAZANY
+[albo: ZALEŻNOŚCI PRZYCZYNOWE: nie dotyczy — powód]
+
 ### INDEKS SPRZECZNOŚCI
 
 Rejestr obejmuje WSZYSTKIE wykryte rozbieżności — zarówno dotyczące dat,
@@ -848,11 +865,11 @@ Plik `assets/ChronologiaSprawy.jsx` to dokumentacja struktury — nie kopiuj go.
 Jeżeli wynik tego skilla ma służyć do pisma, strategii procesowej, oceny ryzyka albo decyzji terminowej, wczytaj właściwe moduły shared:
 
 ```text
-view shared/TRYBY-PROCESOWE.md
+view JUR:tryby-procesowe
 view shared/RISK-ASSESSMENT.md
-view shared/TERM-CALC.md
+view JUR:liczenie-terminow
 view shared/DOWODY-METODOLOGIA.md
-view shared/PREKLUZJA-DOWODOWA.md
+view JUR:prekluzja-dowodowa
 view shared/STRATEGIA-PROCESOWA.md
 view shared/QUALITY-CHECK.md
 ```

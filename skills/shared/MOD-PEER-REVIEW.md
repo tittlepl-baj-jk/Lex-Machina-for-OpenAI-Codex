@@ -1,6 +1,6 @@
 # MOD-PEER-REVIEW — weryfikacja krzyżowa pisma przed złożeniem
 
-> Wersja: 1.0.0 | Typ: moduł jakości | shared/
+> Wersja: 1.2.0 (2026-11-19, F-240: §6 PEER-APPLY) | Typ: moduł jakości | shared/
 > Wywoływany z: pisma-procesowe-v3 (W3, krok W3.7 — po HYBRID-VALIDATION)
 > Opcjonalny: TAK — aktywuj gdy pismo ma status GOTOWE DO ZŁOŻENIA i dotyczy
 >             sprawy o wartości powyżej progu istotności lub wysokiego ryzyka
@@ -18,8 +18,19 @@ Moduł symuluje "drugiego adwokata" — niezależny przegląd pisma z perspektyw
 - sędziego (co wzbudzi wątpliwości sądu?),
 - klienta (czy pismo realizuje jego interes, nie tylko formalne żądania?).
 
-Silnik jest single-agent — peer review realizowany jest przez wywołanie
-`analiza-sadowa-v6` w trybie weryfikacji krzyżowej na gotowym piśmie z W3.
+Niezależność to izolacja techniczna, nie polecenie „bądź bezstronny” (LEGAL GAUNTLET v3, II.4): nowy kontekst,
+brak historii autora, na wejściu tylko pismo (bez CZĘŚCI ROBOCZEJ), akta i sprawdzone przepisy. Trzy tryby:
+
+| Środowisko | Jak | Izolacja |
+|---|---|---|
+| Claude Code | subagent `shared:recenzent-niezalezny` (`shared/agents/recenzent-niezalezny.md`), tylko plik pisma i akta (zgł. #110) | BLIND |
+| Aplikacja Lex Machina (modele w chmurze, sprawa z aktami) | narzędzie `independent_review`: osobne wywołanie modelu bez historii; akta czyta aplikacja (każdy dokument, także materiał przeciwnika); test znacznika autora | BLIND albo NON_BLIND (wynik narzędzia) |
+| Pozostałe (claude.ai, API, Codex, model lokalny) | `analiza-sadowa-v6` w trybie weryfikacji krzyżowej w tym samym kontekście co autor | NON_BLIND |
+
+**NON_BLIND** = wewnętrzny red team, nie niezależna ocena. Napisz to w raporcie wprost; nie przedstawiaj wyniku jako
+opinii niezależnego recenzenta. Do recenzenta nie przekazuj: własnych ocen, listy mocnych tez, wyników wcześniejszego
+przeglądu ani oczekiwanego werdyktu. Druga runda = nowe wywołanie (nowy subagent / nowe `independent_review`),
+nigdy pytanie w starej sesji; najwyżej 2 rundy i tylko po materialnej zmianie pisma.
 
 ---
 
@@ -55,6 +66,8 @@ PR-A3: Czy pismo zawiera przyznanie niekorzystne (choćby ukryte)?
         → "Choć pracownik spóźniał się, to..." = przyznanie spóźnień
 PR-A4: Czy jest zdanie, które — wyrwane z kontekstu — szkodzi klientowi?
 PR-A5: Czy jest argument, który można obrócić przeciwko stronie składającej?
+PR-A6: Czy pismo powtarza wersję przeciwnika (pełne cytaty zarzutów wobec klienta), zamiast uciąć
+        cytat przed zarzutem? (MOD-ATAK-NA-SWIADKA SW-CYT, F-241)
 
 Format: lista ATAK-[nr]: [cytat lub opis] → [jak zaatakować]
 ```
@@ -71,6 +84,8 @@ PR-B3: Czy każde twierdzenie ma dowód wprost wskazany w piśmie?
 PR-B4: Czy pismo jest dłuższe niż potrzeba? Gdzie można skrócić?
         → użyj MOD-KONCENTRACJA do weryfikacji limitu stron
 PR-B5: Czy język jest procesowy, czy publicystyczny?
+PR-B6: Czy forma pisma pozwala je przyjąć (pismo przygotowawcze bez zarządzenia = zwrot) i czy
+        każdy akapit służy tezie dowodowej sądu? (MOD-PISMO-W-TOKU PT-1/PT-2, F-241)
 
 Format: lista UWAGA-SĄDU-[nr]: [kwestia] → [rekomendacja]
 ```
@@ -113,6 +128,7 @@ RAPORT MOD-PEER-REVIEW
 ═══════════════════════════════════════════════════════════
 Pismo:      [typ] | Sprawa: [sygn./opis] | Data: [data]
 Weryfikacja: pisma-procesowe-v3 W3.7
+Izolacja:   [BLIND — tryb: subagent / independent_review | NON_BLIND — powód]
 ═══════════════════════════════════════════════════════════
 
 ROLA 1 — Adwokat diabła:
@@ -156,6 +172,30 @@ W3.7 MOD-PEER-REVIEW (gdy warunek aktywacji spełniony)
   → Wyświetl RAPORT MOD-PEER-REVIEW
   → Wynik PEER-OK lub PEER-UWAGI → generuj .docx
   → Wynik PEER-STOP → powróć do W2 z listą korekt
+  → Po każdej korekcie materialnej (fakt, kwota, data, żądanie, podstawa prawna):
+    kontrola regresji (nowy fakt? inny ciężar dowodu? sprzeczność z wcześniejszym pismem? termin?),
+    ponowne W3.5 HYBRID-VALIDATION i nowa runda W3.7 w nowym kontekście.
+    Korekta czysto redakcyjna (literówka) — bez nowej rundy.
   ↓
-W3.8 (po PEER-OK) → .docx → present_files
+W3.7a PEER-APPLY (F-240) — przed wprowadzeniem uwag recenzenta
+  ↓
+W3.8 (po PEER-OK / PEER-UWAGI) → .docx → present_files
+```
+
+## 6. PEER-APPLY — wprowadzanie uwag recenzenta (F-240)
+
+```
+Uwaga recenzenta to hipoteza, nie polecenie. Przed usunięciem lub osłabieniem twierdzenia:
+PA-1 Przeczytaj źródło twierdzenia w CAŁOŚCI we WSZYSTKICH protokołach / dokumentach
+     (recenzent mógł widzieć tylko cytowany fragment). Kotwica w innym protokole
+     (SW-P6) = uwaga odrzucona albo twierdzenie przeformułowane, nie usunięte.
+PA-2 Kierunek twierdzenia sprawdź wobec DOSŁOWNEJ tezy dowodowej / żądania, nie wobec
+     parafrazy recenzenta.
+PA-3 Twierdzenie, które użytkownik wskazał lub o które prosił, oraz wypowiedź KORZ z SW-INW:
+     usunięcie tylko po pytaniu użytkownika.
+PA-4 Raport dla użytkownika: tabela | uwaga | decyzja (WPROWADZONA / ODRZUCONA / ZMIENIONA) |
+     co usunięto z pisma | powód. Ciche usunięcie treści = błąd.
+PA-5 Po zmianach: SW-INW z --pismo ponownie (MOD-ATAK-NA-SWIADKA FAZA 1A).
+Luka źródłowa F-240: uwaga „sprzeczność słaba” przyjęta bez odczytu drugiego protokołu,
+w którym świadek ocenił współpracę z okresu, którego później „nie pamiętał”.
 ```

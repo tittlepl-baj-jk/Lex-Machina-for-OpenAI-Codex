@@ -1,5 +1,12 @@
 # Moduł [N] — Prawo Karne
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
+**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (po t.j. bez zmian, ELI 2026-11-14).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 **Zakres:** Przestępstwa (KK) — podział na kategorie, postępowanie karne (KPK)
 — etapy, obrona w postępowaniu przygotowawczym i sądowym, prawa zatrzymanego,
 warunkowe umorzenie (art. 66–68 KK), mediacja karna (art. 23a KPK), dozór
@@ -25,7 +32,7 @@ kuratora, zakaz prowadzenia pojazdów, przestępstwa przeciwko mieniu, zdrowiu.
    Porozumienie z pokrzywdzonym → podstawa warunkowego umorzenia lub
    nadzwyczajnego złagodzenia kary.
 
-5. **PRZEDAWNIENIE KARALNOŚCI (art. 101 KK) — Dz.U. 2025 poz. 383:**
+5. **PRZEDAWNIENIE KARALNOŚCI (art. 101 KK) — Dz.U. 2026 poz. 1342:**
 
    | Kategoria (art. 101 §1) | Termin |
    |---|---|
@@ -40,9 +47,9 @@ kuratora, zakaz prowadzenia pojazdów, przestępstwa przeciwko mieniu, zdrowiu.
 
 ## KLUCZOWE AKTY PRAWNE
 
-- KK → ELI (RZĄD 1) (Dz.U. 2025 poz. 383) — **weryfikuj online przed cytowaniem**
+- KK → ELI (RZĄD 1) (Dz.U. 2026 poz. 1342) — **weryfikuj online przed cytowaniem**
 - KPK → isap.sejm.gov.pl (Dz.U. 2026 poz. 490)
-- KKW → isap.sejm.gov.pl (Dz.U. 2025 poz. 911)
+- KKW → isap.sejm.gov.pl (Dz.U. 2026 poz. 1307 t.j.)
 
 ---
 
@@ -131,8 +138,8 @@ obsługiwane przez skille wykonawcze (lazy loading — wczytaj wg potrzeby spraw
 
 ```
 view shared/STRATEGIA-PROCESOWA.md
-view shared/TERM-CALC.md
-view shared/TRYBY-PROCESOWE.md
+view prawo-polskie-v2/krajowe/shared/TERM-CALC.md
+view prawo-polskie-v2/krajowe/shared/TRYBY-PROCESOWE.md
 ```
 
 Pełna analiza etapowa (dochodzenie/śledztwo → akt oskarżenia → rozprawa → wyrok →
@@ -160,7 +167,7 @@ skill `analiza-sadowa-v6`.
 
 ## ANEKS: PRZESTĘPSTWA GOSPODARCZE I ALIMENTY
 
-> Weryfikuj przed każdym powołaniem: KK Dz.U. 2025 poz. 383 ze zm.
+> Weryfikuj przed każdym powołaniem: KK Dz.U. 2026 poz. 1342 ze zm.
 
 ### Przestępstwa gospodarcze — kluczowe typy (Rozdział XXXVI KK)
 

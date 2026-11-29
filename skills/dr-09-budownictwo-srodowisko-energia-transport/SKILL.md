@@ -1,6 +1,6 @@
 ---
 name: dr-09-budownictwo-srodowisko-energia-transport
-version: "3.45"
+version: "3.68"
 description: "Budownictwo, środowisko, energia i transport: prawo budowlane, planowanie, odpady, ochrona środowiska, energetyka, drogi i regulacje transportowe."
 dependencies:
   requires:
@@ -70,9 +70,9 @@ tekst sprzed 6 miesięcy może być już nieaktualny. Zawsze pobieraj aktualny t
 
 ---
 
-## DEFINICJE — shared/definicje/ (bezpośrednie, lazy loading per temat)
+## DEFINICJE — prawo-polskie-v2/krajowe/shared/definicje/ (bezpośrednie, lazy loading per temat)
 
-- `definicje/DEF-BUDOWLANE-DROGOWE.md` — obiekt liniowy (kable w kanalizacji
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-BUDOWLANE-DROGOWE.md` — obiekt liniowy (kable w kanalizacji
   ≠ obiekt budowlany), samowola budowlana, decyzja WZ, definicje ministerialne
   prawa budowlanego (H.2) — PLIK GŁÓWNY dla tej dziedziny
 
@@ -90,7 +90,8 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W10 Obiekt liniowy (art. 3 pkt 3a PrBud — kable w kanalizacji ≠ obiekt!)
 - BAS-W14 ⚠️ Reforma upol 2025 — nowe definicje budynek/budowla (dot. też DR-06)
 
-## Moduły (36 łącznie — ✓ 36 OK, ☐ 0 STUB)
+<!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
+## Moduły (39 łącznie — ✓ 39 OK, ☐ 0 STUB)
 
 ```
 BUDOWNICTWO:
@@ -301,7 +302,8 @@ BUDOWNICTWO:
                Główny i zarządy okręgowe POZA tym limitem — Łowczy Krajowy
                z nominacji MINISTRA, nie z wyboru [art. 32a]; ⭐ art. 32b —
                PZŁ jako podmiot ochrony ludności [ustawa z 5.12.2024,
-               Dz.U. 2024 poz. 1907, w życie 1.01.2025 — akt już w systemie:
+               Dz.U. 2024 poz. 1907, w życie 1.01.2025, zm. m.in. Dz.U. 2026
+               poz. 815 (od 4.07.2026) — akt już w systemie:
                dr-01/dr-08/dr-13, NIE luka rejestrowa]; koła łowieckie —
                ⭐⭐ art. 33 ust. 2a-2d ODPOWIEDZIALNOŚĆ PZŁ za odszkodowania
                koła [subsydiarna przy likwidacji, SOLIDARNA przy uchybieniu
@@ -452,7 +454,7 @@ BUDOWNICTWO:
                zwierzynę [odesłanie do art. 15 Rozdz. 3]; ⭐⭐ art. 22a —
                dwuetapowa sankcja [wezwanie → decyzja o zakazie na SZTYWNE
                3 lata]; art. 22b — odesłanie do Prawa przedsiębiorców,
-               ⭐ ROZSTRZYGNIĘTA aktualna metryka **Dz.U. 2025 poz. 1480**
+               ⭐ ROZSTRZYGNIĘTA metryka **Dz.U. 2025 poz. 1480** (od 10.11.2026 t.j. **Dz.U. 2026 poz. 1484**, ELI)
                [potwierdzona bezpośrednio w ISAP i dziennikustaw.gov.pl]
                wobec rozbieżnych starszych metryk cytowanych przez różne
                źródła Rządu 2B. 5 punktów ⚠️ NIEWERYFIKOWANE, w tym możliwa
@@ -521,6 +523,12 @@ TRANSPORT:
                drogi publ., specustawa drogowa ZRID, elektromobilność, drony, pasażerowie)
   [✓] OK    mod-ustawa-prawo-gazowe
               (Prawo energetyczne — część gazowa, URE, TGE, odbiorca wrażliwy)
+  [✓] NOWY  mod-ustawa-Krajowy-Zasob-Nieruchomosci
+              (KZN: zasób, przekazywanie nieruchomości, Komisja Rozjemcza, organy, najem i SIM/TBS; t.j. Dz.U. 2026 poz. 1299)
+  [✓] NOWY  mod-ustawa-obszary-morskie-administracja-morska
+              (obszary morskie, pozwolenia na sztuczne wyspy/MFW i kable, plan zagospodarowania obszarów morskich, administracja morska, kary do 1 000 000 SDR; t.j. Dz.U. 2026 poz. 1305)
+  [✓] NOWY  mod-umowa-przewozu-CMR-konwencje-przewozowe
+              (umowa przewozu i odpowiedzialność przewoźnika: KC art. 774–793, Prawo przewozowe t.j. Dz.U. 2024 poz. 1262, CMR Dz.U. 1962 poz. 238 z Protokołami 1978 i e-CMR 2008, Konwencja montrealska Dz.U. 2007 poz. 235, system warszawski, COTIF/CIM, konwencja o konosamentach; ELI 2026-11-09)
 ```
 
 ---
@@ -536,6 +544,8 @@ view dr-09-budownictwo-srodowisko-energia-transport/modules/[nazwa-modulu].md
 ```
 view dr-09-budownictwo-srodowisko-energia-transport/MAPA-AKTOW.md
 ```
+
+Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-09-budownictwo-srodowisko-energia-transport/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 
@@ -553,7 +563,7 @@ view dr-09-budownictwo-srodowisko-energia-transport/MAPA-POKRYCIA.md
 - Wchodzi z: `prawo-polskie-v2` → `ROUTING-MAP.md` → ten skill
 - Planowanie przestrzenne (MPZP, WZ) → też `dr-08` → `mod-MPZP-WZ-planowanie-przestrzenne`
   ⛔ Brzmienie samego planu/uchwały bierz z publikatora: `dziennikiurzedowe.gov.pl`
-  (RZĄD 1) wg ŚCIEŻKI B-L w `shared/PRAWO-HARDGATE.md`. MPZP, plan ogólny i WZ
+  (RZĄD 1) wg ŚCIEŻKI B-L w `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`. MPZP, plan ogólny i WZ
   opierają się na aktach prawa miejscowego, których NIE MA w ISAP ani w API ELI
   (dodane 2026-09-01g, F-154).
 - Podatek od nieruchomości (reforma 2025) → `dr-06`

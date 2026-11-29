@@ -10,6 +10,12 @@
 
 ### W3.1 — Weryfikacja przepisów (ISAP)
 
+**W Claude Code** (dostępny subagent `shared:weryfikator-isap`, narzędzie Agent): deleguj ⚠️Pn w paczkach po 1–4 akty, kilka
+instancji równolegle (zgł. #110). Zlecenie: lista powołań z datą zdarzenia i tezą + ścieżki
+`JUR:weryfikacja-przepisow-kanon`, tego pliku i `JUR:format-cytowania`. Do głównego kontekstu wraca tylko tabela
+(t.j., zmiany po t.j., brzmienie dosłowne, zapis do pisma, URL) — wpisz ją jako raport bloku P.
+**Gdzie indziej** (claude.ai, API, Codex, aplikacja Lex Machina) albo gdy subagent niedostępny: kroki poniżej, bez zmian.
+
 Dla każdego ⚠️Pn z listy W2.3:
 
 ```
@@ -17,11 +23,13 @@ Dla każdego ⚠️Pn z listy W2.3:
   KROK 2: Potwierdź: tytuł aktu, numer Dz.U., data tekstu jednolitego
   KROK 3: Odczytaj brzmienie artykułu ze źródła — nie parafrazuj z pamięci
   KROK 4: Sprawdź: czy artykuł nie był nowelizowany po dacie zdarzenia?
-  KROK 5: Zapisz: "art. [X] [ustawa] (Dz.U. [rok] poz. [nr] t.j.)" + URL
+  KROK 5: Zapisz zapis do pisma wg JUR:format-cytowania:
+          "art. [X] ustawy z dnia [...] r. o [...] (Dz. U. z [rok] r. poz. [nr])"
+          URL i metryka ELI → tylko raport bloku P (część robocza), nie treść pisma
 
-FORMAT RAPORTU bloku P:
-  ✅ P1: art. [X] [ustawa] (Dz.U. [rok] poz. [nr]) — URL: [...]
-  ✅ P2: art. [X] [ustawa] (Dz.U. [rok] poz. [nr]) — URL: [...]
+FORMAT RAPORTU bloku P (część robocza):
+  ✅ P1: zapis do pisma: art. [X] [ustawa] (Dz. U. z [rok] r. poz. [nr]) — ELI: DU/[rok]/[nr] — URL: [...]
+  ✅ P2: zapis do pisma: art. [X] [ustawa] (Dz. U. z [rok] r. poz. [nr]) — ELI: DU/[rok]/[nr] — URL: [...]
   ⛔ P3: [opis] — BRAK DOSTĘPU / NIE ZNALEZIONO
           → pozostaw ⚠️ w piśmie z adnotacją [WYMAGA RĘCZNEJ WERYFIKACJI]
 ```
@@ -37,21 +45,30 @@ FORMAT RAPORTU bloku P:
 > rozszerzono o obowiązkową weryfikację DOKŁADNEJ DATY (nie tylko sygnatury
 > i tezy) — dotąd tylko domyślnie zakładana, teraz jawna.
 
+**W Claude Code** (dostępny subagent `shared:weryfikator-orzeczen`, narzędzie Agent): deleguj ⚠️On w paczkach po 3–5 sygnatur, równolegle.
+Zlecenie: sygnatura, data i teza z projektu, teza pisma + ścieżki tego pliku i `JUR:sygnatury-repertoria`.
+Wraca tabela FOUND/NOT_FOUND/AMBIGUOUS/OUT_OF_SCOPE z dokładną datą, tezą ze źródła i ZAKRESEM.
+**Gdzie indziej** (claude.ai, API, Codex, aplikacja Lex Machina) albo gdy subagent niedostępny: kroki poniżej, bez zmian.
+
 Dla każdego ⚠️On z listy W2.3:
 
 ```
-  KROK 1: kanał strukturalny NAJPIERW (PRAWO-HARDGATE POZIOM A/B):
-           web_fetch → saos.org.pl/api/search/judgments?... lub MCP: saos_search z `sygnatura` / cbosa_sprawdz_sygnature (Lex Machina — shared/MCP-INTEGRACJA.md; konektory obce: verify_signature),
+  KROK 1: kanał strukturalny NAJPIERW (PRAWO-HARDGATE POZIOM A/B) — sygnatura znana →
+           od razu baza urzędowa po repertorium (orzeczenia-sadowe-v2 Faza 1-0 A; JUR:sygnatury-repertoria ROUTING BAZ):
+           MCP: sn_sprawdz_sygnature / cbosa_sprawdz_sygnature / kio_sprawdz_sygnature, portal SP (Lex Machina —
+           shared/MCP-INTEGRACJA.md; konektory obce: verify_signature);
+           SAOS (saos_search z `sygnatura` / API caseNumber) tylko zastępczo i w zasięgu
+           (SP bieżąco, SN do 2016, TK do 2015, KIO do 2018; bez NSA/WSA),
            fallback: web_search → "[opis orzeczenia] sygnatura site:orzeczenia.ms.gov.pl"
            lub: web_search → "[opis orzeczenia] sygnatura site:sn.pl"
            Klasyfikuj wynik wg kontraktu FOUND/NOT_FOUND/AMBIGUOUS/OUT_OF_SCOPE
-           (shared/SYGNATURY.md) — patrz również V-SYG w orzeczenia-sadowe-v2.
+           (JUR:sygnatury-repertoria) — patrz również V-SYG w orzeczenia-sadowe-v2.
   KROK 2: web_fetch → URL z wyników → potwierdź TRZY elementy niezależnie:
            (a) sygnaturę, (b) DATĘ WYDANIA orzeczenia — dokładną, dzień-miesiąc-rok,
            porównaną znak-po-znak z datą podaną w projekcie pisma (nie samym rokiem
            z sygnatury), (c) tezę/sentencję.
            ⛔ Rozbieżność na (b) — nawet przy zgodnej sygnaturze — traktuj jak
-           NOT_FOUND dla tej pary sygnatura+data (K-SYG-2, SYGNATURY.md) i USUŃ
+           NOT_FOUND dla tej pary sygnatura+data (K-SYG-2, JUR:sygnatury-repertoria) i USUŃ
            datę z pisma albo skoryguj na rzeczywistą, ze wskazaniem źródła.
   KROK 3: Odczytaj tezę ze źródła — nie parafrazuj z pamięci
 
@@ -141,7 +158,7 @@ BLOK C — styl procesowy (oceny moralne, ogólne negacje, precyzja wniosków)
          → view shared/QUALITY-CHECK.md (kontrola redakcyjna + logiczna)
          → QUALITY-CHECK §5: view shared/MOD-INTRO.md (executive summary)
 BLOK D — terminy i prekluzja
-         view shared/TERM-CALC.md (zawsze gdy termin zawity lub
+         view JUR:liczenie-terminow (zawsze gdy termin zawity lub
          środek zaskarżenia lub przedawnienie)
 BLOK E — logika prawna (przepis + fakt + dowód dla każdego roszczenia)
          view shared/ROSZCZENIA.md (gdy ≥2 roszczenia lub żądanie ewentualne)
@@ -154,7 +171,7 @@ BLOK H — zgodność z materiałem źródłowym (zakaz fabrykowania faktów)
 BLOK I — skrzyżowanie pismo ↔ dostarczone dowody
          view shared/DOWODY-METODOLOGIA.md (gdy ≥3 dowody lub
          dowód pośredni/ryzykowny)
-         view shared/PREKLUZJA-DOWODOWA.md (gdy pismo w toku
+         view JUR:prekluzja-dowodowa (gdy pismo w toku
          postępowania lub sprawa gospodarcza)
          view shared/EXPERT-OPINION-AUDIT.md (gdy w aktach jest
          opinia biegłego lub pismo kwestionuje biegłego)
@@ -166,9 +183,9 @@ BLOK J — weryfikacja statusu prawnego aktów (FSL/LSL) — nowość v2.0:
 
 Moduły proceduralne shared (wczytaj zawsze przed blokami):
 ```text
-view shared/TRYBY-PROCESOWE.md
-view shared/FORMAL-CHECK.md
-view shared/BRAKI-FORMALNE.md
+view JUR:tryby-procesowe
+view JUR:wymogi-formalne-pism
+view JUR:braki-formalne
 view shared/WARUNKI-SKUTECZNOSCI.md
 view shared/RISK-ASSESSMENT.md
 view shared/QUALITY-CHECK.md
@@ -178,14 +195,14 @@ Moduły jakości prawnej (zawsze po BLOK E):
 ```text
 view shared/LEGAL-QUALITY-GATE.md   (bramka: PASS/PASS-WITH-WARNING/FAIL
                                                        — blokuje .docx gdy FAIL)
-view shared/ORZECZENIA-HIERARCHIA.md (gdy pismo powołuje orzecznictwo)
+view JUR:orzecznictwo-hierarchia (gdy pismo powołuje orzecznictwo)
 ```
 
 Moduły warunkowe (triggery obowiązkowe — NIE "zależnie od sprawy"):
 ```text
-view shared/TERM-CALC.md            → ZAWSZE gdy: termin zawity / środek
+view JUR:liczenie-terminow            → ZAWSZE gdy: termin zawity / środek
                                                         zaskarżenia / przedawnienie roszczenia
-view shared/PREKLUZJA-DOWODOWA.md   → ZAWSZE gdy: pismo po pierwszym /
+view JUR:prekluzja-dowodowa   → ZAWSZE gdy: pismo po pierwszym /
                                                         sprawa gospodarcza / twierdzenia nowe
 view shared/DOWODY-METODOLOGIA.md   → ZAWSZE gdy: ≥3 dowody w sprawie /
                                                         dowód pośredni lub kontekstowy
@@ -215,7 +232,9 @@ FAZA 3: licznik ⬛ + docx gdy kompletne
 
 ### W3.6 — Pismo finalne
 
-Po zamknięciu wszystkich ⚠️ — wydaj wersję finalną:
+Po zamknięciu wszystkich ⚠️ — wydaj wersję finalną. Zapis powołań w treści: `JUR:format-cytowania`
+(F1–F9; gdy jest narzędzie: `walidator_cytowan.py --document PISMO --format`, kod 3 = popraw). Raport W3,
+metryki ELI i URL-e idą pod nagłówek `CZĘŚĆ ROBOCZA` albo do osobnego pliku, nigdy do treści pisma.
 
 ```
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -225,6 +244,7 @@ PRZEPISY:   ✅ [n] zweryfikowane | ⛔ [n] brak dostępu
 ORZECZENIA: ✅ [n] zweryfikowane | ⛔ [n] nie znaleziono
 WALIDACJA:  [GOTOWE DO ZŁOŻENIA / WYMAGA POPRAWEK / BLOKADA]
 POLA ⬛:    [n] do uzupełnienia
+ZAPIS F1–F9: [0 naruszeń / lista kodów]
 
 STATUS PISMA: [GOTOWE / PROJEKT — uzupełnij przed złożeniem]
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -274,12 +294,27 @@ Aktywuj gdy CHOĆBY JEDNO jest prawdą:
   □ użytkownik użył zwrotu "peer review" / "adwokat diabła" / "sprawdź jeszcze raz"
 
 Jeśli aktywny:
+W Claude Code (subagent shared:recenzent-niezalezny): przekaż WYŁĄCZNIE ścieżkę pliku pisma
+  i ścieżki akt — bez rozumowania autora, bez list W2/W3, bez raportu W3 (zgł. #110).
+  Wynik subagenta (tabela ATAK/UWAGA-SĄDU/INTERES-KLIENTA/SPÓJNOŚĆ + PEER-OK/UWAGI/STOP)
+  zastępuje 4 role poniżej. Izolacja: BLIND.
+⛔ Uwagi recenzenta wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-5, F-240):
+  przed usunięciem twierdzenia — odczyt źródła we wszystkich protokołach, kierunek wobec
+  dosłownej tezy, zgoda użytkownika dla treści przez niego wskazanej, tabela decyzji dla
+  użytkownika, inwentarz SW-INW z --pismo po zmianach.
+W aplikacji Lex Machina (narzędzie independent_review dostępne): wywołaj je z samym tekstem
+  pisma (bez CZĘŚCI ROBOCZEJ, bez ocen i listy mocnych tez); akta dobiera aplikacja.
+  Wynik zastępuje 4 role poniżej; zapisz izolację z wyniku (BLIND / NON_BLIND).
+Gdzie indziej albo bez subagenta i narzędzia: 4 role jak niżej, izolacja NON_BLIND —
+  w raporcie „przegląd własny (red team), nie niezależna ocena” (MOD-PEER-REVIEW §1).
 view shared/MOD-PEER-REVIEW.md
 
 Wykonaj 4 role: Adwokat diabła (ATAK-n), Sędzia (UWAGA-SĄDU-n),
 Klient (INTERES-KLIENTA-n), Audyt spójności (SPÓJNOŚĆ-n).
 Wynik: PEER-OK / PEER-UWAGI / PEER-STOP.
 PEER-STOP = ⛔ BLOKADA .docx — wykonaj wskazaną korektę, powtórz ocenę.
+Powtórna ocena = nowy kontekst (nowy subagent / nowe independent_review), najwyżej 2 rundy,
+  tylko po zmianie materialnej; po niej ponów W3.5 HYBRID-VALIDATION (kontrola regresji).
 ```
 
 **Krok 2 — POST-VALIDATION (zawsze):**

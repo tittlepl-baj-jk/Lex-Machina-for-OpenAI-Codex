@@ -1,8 +1,14 @@
 # Moduł — VAT: Wiążąca Informacja Stawkowa (WIS) — pełny tryb, moc wiążąca i ochronna, ważność, zmiana i wygaśnięcie (Dział VIII rozdz. 1a, art. 42a–42i)
 
-> **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2025 poz. 775**.
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
+**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+> **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
 >
-> ⛔ **HARD GATE — `shared/PRAWO-HARDGATE.md`.** Opłaty, terminy i zakres
+> ⛔ **HARD GATE — `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`.** Opłaty, terminy i zakres
 > ochrony były wielokrotnie nowelizowane (m.in. SLIM VAT 3) — zweryfikuj
 > w ISAP i na `podatki.gov.pl` przed doradzaniem klientowi.
 >
@@ -86,7 +92,7 @@
 ⛔ OPŁATA: reżim opłat od wniosku o WIS był nowelizowany (SLIM VAT 3
   m.in. w zakresie opłaty podstawowej). ⛔ NIE podawaj kwoty z pamięci
   ani z tego modułu — sprawdź aktualny stan na podatki.gov.pl
-  i w art. 42d/42e ISAP.
+  i w art. 42e (opłata za badania/analizy; art. 42d uchylony) w ELI.
 ```
 
 ---
@@ -216,7 +222,7 @@
 ## ŹRÓDŁA WERYFIKACJI (zweryfikowane online 2026-08-12)
 
 ```
-RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (Dział VIII rozdz. 1a,
+RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) (Dział VIII rozdz. 1a,
   art. 42a-42i)
 RZĄD 1/2 — podatki.gov.pl (serwis MF, „Najważniejsze informacje o wniosku"):
   5-letni okres ważności, forma elektroniczna wniosku

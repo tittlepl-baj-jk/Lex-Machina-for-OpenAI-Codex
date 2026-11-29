@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.202"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.272"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -21,23 +21,16 @@ references:
   - references/F-113-PREFLIGHT-2026-08-26.md
   - references/HISTORIA-ZMIAN-PLIKOW.md
   - references/CHANGELOG.md
-  - references/F-104-lista-robocza-roczniki-starsze.md
-  - references/F-136-zakres-DzU-2022-2600.md
   - references/F-171-pomiar-domen-2026-09-09.md
   - references/F-152-pomiar-domen-2026-09-04.md
   - references/PORTALE-ORZECZNICZE-API.md
   - references/WARN-OTWARTE.md
-  - references/SPROSTOWANIE-LM-2026-08-23.md
   - references/CHECKLIST-DEDUP.md
   - references/mapa_dzu_2026-10-04.md
-  - references/mapa_dzu_2026-09-22.md
-  - references/mapa_dzu_2026-09-10.md
-  - references/mapa_dzu_2026-09-09.md
   - references/mapa_dzu_2026-08-28.md
-  - references/mapa_dzu_2026-08-26.md
-  - references/mapa_dzu_2026-07-15.md
   - references/ALIASY-NAZW-AKTOW.md
   - references/SKRYPTY-RECZNE.md
+  - references/METODYKA-MODULY-DR.md
   - references/PROTOKOL-WYKONAWCZY-F113.md
   - references/PLAN-TESTU-BRAMEK-F113.md
   - references/REGRESSION-TEST-PLAN.md
@@ -46,21 +39,18 @@ references:
   - references/SCHEDULED-TASK-COWORK.md
   - references/PAMIEC-TRWALA-ROUTER.md
   - references/FORMAT-RAPORTU-ROZNIC.md
-  - references/mapa_dzu_2026-07-04.md
-  - references/mapa_dzu_2026-07-02.md
   - references/F-108-lista-MS-egzamin-2026.md
-  - references/F-108-verification-2026-08-28.md
   - references/COWORK-HARMONOGRAM-NATYWNY.md
-  - references/F-104-lista-robocza-mapa-dzu.md
   - references/raporty-pokrycia-2026-08-13/
   - references/PLAN-POMIARU-BRAMEK-UNIWERSALNY.md
   - references/REJESTR-BRAMEK-POMIAR.json
   - references/REJESTR-KORPUSU-POMIAROWEGO.md
+  - references/migracja-jurysdykcji/PLAN-I-MAPA.md
+  - references/migracja-jurysdykcji/E2-MD5-terminy.tsv
 scripts:
   - scripts/check_wartosci_prawne.py
   - scripts/check_oplaty_mapa.py
   - scripts/check_utrata_tresci.py
-  - scripts/check_wydanie.py
   - scripts/check_archiwa_repo.py
   - scripts/check_wejscie_dokumentu.py
   - scripts/check_eli_extract.py
@@ -70,14 +60,22 @@ scripts:
   - scripts/check_graf_przyczynowy.py
   - scripts/check_mapy_aktow.py
   - scripts/test_mac_ce_litery.py
+  - scripts/test_konstytucja_tekst_czysty.py
   - scripts/napraw_tekst_dzu.py
   - scripts/check_osiagalnosc_shared.py
+  - scripts/check_testy_skilli.py
+  - scripts/test_mutacje_zestawu.py
   - scripts/check_sieroty.py
+  - scripts/_lex_common.py
   - scripts/check_limit_plikow.py
   - scripts/check_tabele_satelickie.py
   - scripts/check_podmiana_aktu.py
+  - scripts/check_jurysdykcja.py
+  - scripts/check_gauntlet_akceptacja.py
+  - scripts/mapa_jurysdykcji.py
   - scripts/check_widmowe_pokrycie.py
   - scripts/weryfikator_sygnatur.py
+  - scripts/test_konstytucja_tekst_czysty.py
   - scripts/test_pokrycie_orkiestratora.py
   - scripts/test_module_registration.py
   - scripts/test_module_count.py
@@ -98,6 +96,9 @@ scripts:
   - scripts/check_coverage_coherence.py
   - scripts/sync_dzu_eli.py
   - scripts/audit_tj_inventory.py
+  - scripts/check_uchylone.py
+  - scripts/check_nowelizacje.py
+  - scripts/check_procedowane.py
   - scripts/audit_amendment_scope.py
   - scripts/check_status_podstaw.py
   - scripts/check_wyjatek_gate_eli.py
@@ -176,7 +177,7 @@ Po zakończeniu audytu: **obowiązkowa aktualizacja plików references**.
 
 > ⚙️ **ZASADA 13 (2026-07-17, STAŁA — nie precedens):** Ponowna weryfikacja
 > oznaczeń/skrótów prawnych + wytrwałość wyszukiwania + oznaczanie przy
-> każdym użyciu. Pełna treść i uzasadnienie: `shared/PRAWO-HARDGATE.md`
+> każdym użyciu. Pełna treść i uzasadnienie: `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`
 > wersja 2.4. Skrót operacyjny na potrzeby audytu:
 > 1. Każde niepotwierdzone źródłowo oznaczenie/skrót prawny, gdy pojawia
 >    się PONOWNIE w dalszej części rozmowy jako podstawa wniosku, wymaga
@@ -201,14 +202,14 @@ Po zakończeniu audytu: **obowiązkowa aktualizacja plików references**.
 
 > ⚙️ **ZASADA 14 (2026-07-26, STAŁA — nie precedens):** Gradacja źródeł
 > przy weryfikacji merytorycznej (FAZA 3E) — obowiązkowe stosowanie
-> `shared/HIERARCHIA-ZRODEL.md` (Rząd 1/2A/2B/3), nie tylko przy
+> `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md` (Rząd 1/2A/2B/3), nie tylko przy
 > podawaniu linków użytkownikowi, ale RÓWNIEŻ jako metodologia SAMEJ
 > weryfikacji przy audycie. Ustalone po dwóch transzach FAZA 3E
 > (AUDYT-2026-07-26h/i), na wyraźne polecenie użytkownika.
 >
 > **Procedura, w kolejności:**
 > 1. **Rząd 1 — ELI, próba pierwsza, zawsze (kanon E-1…E-5,
->    `shared/HIERARCHIA-ZRODEL.md`, od audytu 6.125).** Brzmienie i stan
+>    `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md`, od audytu 6.125).** Brzmienie i stan
 >    aktu z `api.sejm.gov.pl/eli` kanałem kodu (`text.pdf` t.j.,
 >    `/references` dla zmian), host bez kanału kodu — B-1 → B-2 na
 >    `eli.gov.pl`. ISAP (`isap.sejm.gov.pl`) wyłącznie jako link dla
@@ -217,7 +218,7 @@ Po zakończeniu audytu: **obowiązkowa aktualizacja plików references**.
 >    i ISAP (akt niepobieralny z RZĘDU 1 — awaria, timeout, blokada; wynik
 >    zapisany): LEX/Legalis, potem lexlege.pl,
 >    arslege.pl, prawo.pl i analogiczne z rejestru
->    `HIERARCHIA-ZRODEL.md`/`PORTALE-BRANZOWE-RZAD-2B.md`. Traktuj jako
+>    `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md`/`prawo-polskie-v2/krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md`. Traktuj jako
 >    wiarygodne dla BRZMIENIA przepisu, ale NIGDY nie zaznaczaj wyniku
 >    jako ✅ [VER] tak jakby to był Rząd 1 — użyj oznaczenia zgodnego z
 >    `shared/WERYFIKACJA-SLAD.md` odpowiedniego dla źródła Rządu 2.
@@ -290,13 +291,29 @@ Po zakończeniu audytu: **obowiązkowa aktualizacja plików references**.
 Przed jakimkolwiek działaniem wczytaj:
 
 ```
-view audyt-systemu-v4/references/AUDIT-JOURNAL.md
+ODCZYT DZIENNIKA (wyłącznie potrzebny fragment — procedura niżej)
 view audyt-systemu-v4/references/WARN-OTWARTE.md
 view audyt-systemu-v4/references/CHECKLIST-DEDUP.md
 USTAL AKTUALNA_MAPA_DZU: wylistuj references/mapa_dzu_YYYY-MM-DD.md,
 wybierz plik z najpóźniejszą datą w nazwie i sprawdź, że da się go odczytać
 view AKTUALNA_MAPA_DZU
 ```
+
+⛔ **Nie wczytuj całego `AUDIT-JOURNAL.md`** (ok. 71 tys. linii, ok. 4 MB) — ani
+w FAZIE 0, ani w 7A. Odczytuj tylko potrzebny fragment:
+
+```bash
+J=audyt-systemu-v4/references/AUDIT-JOURNAL.md
+# najnowszy wpis = najwyższy identyfikator AUDYT-…, nie ostatnia pozycja w pliku
+N=$(grep -n '^## AUDYT-[0-9]' "$J" | LC_ALL=C sort -t' ' -k2,2 | tail -1 | cut -d: -f1)
+# odczyt najnowszego wpisu: od linii N do nagłówka następnego wpisu
+sed -n "${N},$((N+120))p" "$J" | awk 'NR>1 && /^## /{exit} {print}'
+# szablon wpisu (tylko przy pisaniu, FAZA 6/7A)
+S=$(grep -n '^## SZABLON NOWEGO WPISU' "$J" | cut -d: -f1); sed -n "${S},$((S+38))p" "$J"
+```
+
+Wcześniejsze wpisy czytaj tylko wtedy, gdy zadanie ich wymaga (np. `grep -n
+'AUDYT-2026-08-15h' "$J"` → odczyt zakresu linii tego wpisu).
 
 ⛔ Nie wpisuj na stałe daty bieżącej mapy w procedurze. Każda nowa generacja
 zmienia nazwę pliku; brak dynamicznego wyboru powodował odwołania do usuniętej
@@ -330,33 +347,34 @@ Gdy użytkownik podał konkretny tryb lub zakres → pomiń widget, przejdź bez
 
 ---
 
-## FAZA 0C — WYKRYCIE PRACY W COWORK I ZADANIE CYKLICZNE (POZYCJA 11)
+## FAZA 0C — ZADANIE CYKLICZNE W COWORK (POZYCJA 11, TYLKO NA ŻĄDANIE)
 
-*(dodane 2026-08-15o — odtworzenie mechanizmu opisanego przez użytkownika jako
-istniejący wcześniej i utworzony z poziomu czatu w Cowork za jego akceptacją.)*
+*(dodane 2026-08-15o; od 2026-10-10 wyłącznie na wyraźne żądanie użytkownika.)*
 
-Sprawdź **na końcu sesji audytowej** (nie na początku — propozycja ma się
-opierać na świeżym wyniku), czy zachodzą łącznie:
+⛔ **Nigdy nie proponuj zadania cyklicznego automatycznie** — ani na końcu
+audytu, ani po wykryciu Cowork. FAZĘ 0C uruchamia wyłącznie: wybór pozycji 11
+menu (`widgets/WIDGET-MENU.md`, id `harmonogram`) albo jednoznaczna prośba
+użytkownika o utworzenie zadania.
 
-1. sesja toczy się w **Cowork**;
+Po takim żądaniu sprawdź łącznie:
+
+1. sesja toczy się w **Cowork** (poza Cowork: poinformuj jednym zdaniem, nie twórz);
 2. użytkownik **nie ma jeszcze** zadania cyklicznego „Cotygodniowa weryfikacja
    ISAP" w harmonogramie Cowork.
 
 ⛔ **Warunku 2 NIE zgaduj** — Claude nie widzi listy zadań harmonogramu. Bez
 jednoznacznego potwierdzenia w kontekście: zapytaj jednym zdaniem.
 
-Jeśli oba spełnione → zaproponuj utworzenie zadania i po akceptacji utwórz je
-**dosłownie** wg `references/SCHEDULED-TASK-COWORK.md` (§ 2A Description,
-§ 2B prompt — treść kanoniczna, bez parafrazy). Blok map pokrycia (§ 3 tamże)
-dołączaj do promptu wyłącznie po **zamknięciu flagi F-83**; dopóki otwarta —
-pomiń i odnotuj. Wynik (utworzono / odmowa / już istniało) zapisz w
-AUDIT-JOURNAL.md jednym zdaniem.
+Jeśli oba spełnione → utwórz zadanie **dosłownie** wg
+`references/SCHEDULED-TASK-COWORK.md` (§ 2A Description, § 2B prompt — treść
+kanoniczna, bez parafrazy). Blok map pokrycia (§ 3 tamże) dołączaj do promptu
+wyłącznie po **zamknięciu flagi F-83**; dopóki otwarta — pomiń i odnotuj.
+Wynik (utworzono / odmowa / już istniało) zapisz w AUDIT-JOURNAL.md jednym zdaniem.
 
 Wariant natywny (harmonogram wbudowany w Cowork, bez infrastruktury developera): `references/COWORK-HARMONOGRAM-NATYWNY.md` (do 6.146 plik bez odwołania z treści).
 
-W trybie graficznym ta sama funkcja jest **pozycją 11** menu
-(`widgets/WIDGET-MENU.md`, id `harmonogram`) i może być wybrana samodzielnie
-albo razem z pozycjami audytowymi.
+Pozycja 11 może być wybrana samodzielnie albo razem z pozycjami audytowymi
+(wtedy zadanie tworzy się po audycie).
 
 ---
 
@@ -379,7 +397,9 @@ stanowiłoby obchodzenie zabezpieczenia. Wynik stały: `ZAPIS: NIEOBSŁUGIWANE W
 ## FAZA 0E — INSTALACJA SERWERÓW MCP (POZYCJA 14; wybór serwerów i klucz CEIDG od 6.152)
 
 Po wyborze pozycji 14 menu („Instalacja serwerów MCP”, plakietka 🖥️ *działa w Claude Desktop*)
-albo poleceniu „zainstaluj serwery MCP”. Narzędzie: `mcp-servers/instaluj_serwery_mcp.py` (ten skill).
+albo poleceniu „zainstaluj serwery MCP”. Narzędzie: `<konektory>/instaluj_serwery_mcp.py`, gdzie `<konektory>` to
+pole `konektory` manifestu aktywnej jurysdykcji (`JURYSDYKCJA.md`; prawo polskie: `prawo-polskie-v2/mcp-servers`).
+Serwery należą do pakietu kraju — inna jurysdykcja instaluje swoje.
 Przebieg ma **trzy tury**: (1) lista wyboru → (2) instalacja wybranych + prośba o klucz CEIDG, jeśli
 wybrano CEIDG → (3) sam klucz w kolejnej wiadomości → uzupełnienie. Tura 3 jest opcjonalna.
 
@@ -387,7 +407,7 @@ wybrano CEIDG → (3) sam klucz w kolejnej wiadomości → uzupełnienie. Tura 3
 wynikiem jest plik rozszerzenia do zainstalowania w Desktopie. Nie obiecuj działania w przeglądarce.
 
 **0. LISTA WYBORU (tura 1) — zanim cokolwiek zbudujesz.** Jedynym źródłem listy jest
-`python mcp-servers/instaluj_serwery_mcp.py --lista` (stan 6.202: 16 serwerów w 3 grupach, numeracja
+`python <konektory>/instaluj_serwery_mcp.py --lista` (stan 6.202: 16 serwerów w 3 grupach, numeracja
 stała); nie przepisuj jej z pamięci. Zapytaj jednym zdaniem, które serwery zainstalować:
    - host z przyciskami wyboru (np. `ask_user_input_v0`, limit 3 pytania × 4 opcje): **jedno pytanie
      multi_select na poziomie GRUP** z `--lista` — „Akty prawne i orzecznictwo”, „Rejestry podmiotów
@@ -402,7 +422,7 @@ stała); nie przepisuj jej z pamięci. Zapytaj jednym zdaniem, które serwery za
    o dostęp i zarejestruj się”, logowanie Profilem Zaufanym; token JWT = klucz API).
    Po wysłaniu pytania zakończ turę.
 
-1. **Ścieżka pomiarem, nie domysłem (tura 2).** `python mcp-servers/instaluj_serwery_mcp.py --diagnoza`.
+1. **Ścieżka pomiarem, nie domysłem (tura 2).** `python <konektory>/instaluj_serwery_mcp.py --diagnoza`.
    `WYBÓR` = numery/nazwy z tury 1 (argument `--serwery` przyjmuje jedne i drugie).
    - **kod 0 — „ŚCIEŻKA: --scal-desktop”** (komputer z Claude Desktop: Claude Code, terminal lokalny).
      Jednym zdaniem uprzedź, że skrypt dopisze wybrane serwery `lex-*` do `claude_desktop_config.json`
@@ -414,7 +434,7 @@ stała); nie przepisuj jej z pamięci. Zapytaj jednym zdaniem, które serwery za
      Instrukcja: Claude Desktop → Ustawienia → Rozszerzenia → zainstaluj z pliku.
      ⛔ Przy kodzie 3 NIGDY nie uruchamiaj `--scal-desktop` i nie raportuj „zainstalowano”.
    - **Bez wykonania kodu:** podaj polecenie do uruchomienia u siebie
-     (`python <katalog skilla>/mcp-servers/instaluj_serwery_mcp.py --scal-desktop --serwery WYBÓR`)
+     (`python <katalog skilli>/<konektory>/instaluj_serwery_mcp.py --scal-desktop --serwery WYBÓR`)
      — bez fikcyjnego raportu wykonania (adapter hosta, zasada 5).
    - **Wybrano CEIDG, a klucza jeszcze nie ma** → na końcu odpowiedzi DOKŁADNIE ta treść w sensie:
      „Klucz CEIDG uzyskasz tu: https://dane.biznes.gov.pl/pl/portal/034872. Gdy go dostaniesz, **wklej
@@ -453,7 +473,7 @@ stała); nie przepisuj jej z pamięci. Zapytaj jednym zdaniem, które serwery za
 ## FAZA 1 — INWENTARYZACJA SYSTEMU
 
 ```bash
-find "$LEX_MACHINA_SKILLS_ROOT" -not -path "*/archive/*" | sort
+find "${LEX_MACHINA_SKILLS_ROOT:?}" -not -path "*/archive/*" | sort
 ```
 
 Jeżeli host nie udostępnia zmiennej, najpierw rozwiąż semantyczny katalog
@@ -473,7 +493,7 @@ Wykryj: nowe skille, usunięte skille, zmienione rozmiary.
 Dla każdego SKILL.md sprawdź, czy wszystkie `view`/`load` odwołania wskazują na istniejące pliki:
 
 ```bash
-grep -r "view " "$LEX_MACHINA_SKILLS_ROOT" --include="*.md" | grep -v archive
+grep -r "view " "${LEX_MACHINA_SKILLS_ROOT:?}" --include="*.md" | grep -v archive
 ```
 
 Każda ścieżka nieistniejąca = błąd **CRIT**.
@@ -484,7 +504,7 @@ Sprawdź, czy żaden skill nie odwołuje się do usuniętej wersji innego skilla
 
 ```bash
 grep -r "przewodnik-prawny-v1\|analiza-sadowa-v5\|pisma-procesowe-v2" \
-  "$LEX_MACHINA_SKILLS_ROOT" --include="*.md" | grep -v archive
+  "${LEX_MACHINA_SKILLS_ROOT:?}" --include="*.md" | grep -v archive
 ```
 
 Dodaj tu wzorce wg historii napraw z `references/CHANGELOG.md` i `references/CHECKLIST-DEDUP.md`.
@@ -504,7 +524,7 @@ view audyt-systemu-v4/modules/MOD-DESCRIPTION.md
 Kontrola automatyczna (test **T14**, zalecana zamiast ręcznego liczenia):
 
 ```bash
-python3 audyt-systemu-v4/scripts/check_description.py "$LEX_MACHINA_SKILLS_ROOT"
+python3 audyt-systemu-v4/scripts/check_description.py "${LEX_MACHINA_SKILLS_ROOT:?}"
 ```
 
 **Brak pola / pole puste = CRIT** (F-130). Długość >200 = **CRIT**,
@@ -639,7 +659,8 @@ Dla każdego aktu z tabeli MONITORING wykonaj:
 |---|---|---|---|---|---|
 | Prawo budowlane art. 1 pkt 1 lit. a i c, pkt 3 *(przykład formatu — historyczny; w mocy od 20.09.2026, źródło zmiany: 2025/1847, nie t.j. 2026/524 — F-195)* | Dz.U. 2025 poz. 1847 | 20.09.2026 | — (przepis nowy) | dr-09/mod-PrBud-* | ✅ WSZEDŁ |
 | Ordynacja podatkowa (część przepisów z Dz.U. 2025 poz. 1235) | Dz.U. 2026 poz. 622 | ~4 mies. od ogłoszenia | — (nowelizacja OP) | dr-06/mod-OP-* | ⏳ OCZEKUJE |
-| Obrona cywilna zm. | Dz.U. 2026 poz. 646 | vacatio legis — weryfikuj | Dz.U. 2024 poz. 1907 (część) | dr-13/mod-ustawa-zarzadzanie-kryzysowe-* | ⏳ OCZEKUJE |
+| Obrona cywilna zm. | Dz.U. 2026 poz. 646 | 29.05.2026 (ELI 2026-10-12) | Dz.U. 2024 poz. 1907 (część) | dr-13/mod-ustawa-zarzadzanie-kryzysowe-* | ✅ WSZEDŁ |
+| Zarządzanie kryzysowe zm. (+ obrona cywilna art. 27, obrona Ojczyzny art. 23) | Dz.U. 2026 poz. 815 | 4.07.2026 (art. 73: 14 dni od ogłoszenia 19.06.2026) | Dz.U. 2026 poz. 574 t.j. (uchyla art. 5–6d, dodaje rozdz. 2–16); Dz.U. 2024 poz. 1907 (art. 5, 15, 38, 40, 44) | dr-01/mod-stany-nadzwyczajne-*, dr-08/mod-ustawa-zarzadzanie-kryzysowe, dr-13/mod-ustawa-zarzadzanie-kryzysowe-*, dr-13/mod-ustawa-obrona-ojczyzny-* | ✅ WSZEDŁ |
 
 **Reguły statusów MONITORING:**
 
@@ -710,7 +731,7 @@ Skrót procedury:
 5. CRIT-TREŚĆ → napraw treść modułu w tej samej sesji (str_replace na kopii), z adnotacją źródła i datą weryfikacji.
 
 > ⚙️ Przy KROKU 2/3 stosuj ZASADĘ 14 (gradacja źródeł, patrz sekcja
-> ZASADY KRYTYCZNE pkt 12 i `shared/HIERARCHIA-ZRODEL.md`) — Rząd 1
+> ZASADY KRYTYCZNE pkt 12 i `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md`) — Rząd 1
 > pierwsza próba, Rząd 2B główne potwierdzenie gdy Rząd 1 niedostępny
 > wprost, Rząd 3 wyłącznie jako dodatkowe potwierdzenie zbieżności.
 
@@ -730,7 +751,7 @@ dla skilli proceduralnych).
 ### 4A — Zakaz cytowania z pamięci
 
 ```bash
-grep -r "Dz\.U\. [0-9]\{4\} poz\." "$LEX_MACHINA_SKILLS_ROOT" \
+grep -r "Dz\.U\. [0-9]\{4\} poz\." "${LEX_MACHINA_SKILLS_ROOT:?}" \
   --include="*.md" | grep -v "isap\|weryfikuj\|MAPA\|mapa_dzu\|references\|archive" | head -30
 ```
 
@@ -739,7 +760,7 @@ Hardkodowane Dz.U. bez kontekstu weryfikacji = **WARN**.
 ### 4B — PRAWO-HARDGATE obecny
 
 ```bash
-grep -r "PRAWO-HARDGATE" "$LEX_MACHINA_SKILLS_ROOT" \
+grep -r "PRAWO-HARDGATE" "${LEX_MACHINA_SKILLS_ROOT:?}" \
   --include="*.md" | grep -v archive | head -10
 ```
 
@@ -799,33 +820,45 @@ Po zakończeniu audytu **ZAWSZE** zaktualizuj pliki references (7A obowiązkowo,
 > pliku (ok. w. 18383). Kolejność wpisów w pliku jest dziś mieszana (24 przejścia
 > rosnące i 24 malejące na 698 wpisów) — nie jest ani chronologiczna, ani odwrotna.
 >
-> **Reguła kanoniczna od 2026-08-15p: NOWE WPISY DOPISUJE SIĘ NA KOŃCU PLIKU.**
-> Uzasadnienie: (a) tak faktycznie działa praktyka ostatnich kilkunastu sesji —
-> zmiana konwencji wstecz wymagałaby przenoszenia setek wpisów; (b) plik ma
-> ~40 tys. linii, a wstawianie na początku przez `str_replace` w tak dużym pliku
-> to udokumentowane ryzyko incydentu REGUŁY 5 (kasowanie sąsiedniego markera);
-> (c) dopisanie na końcu jest operacją bezkolizyjną.
+> **Reguła z 2026-08-15p (nakazywała dopisywanie na KOŃCU PLIKU) — zastąpiona
+> praktyką od 2026-10-04h.** Od wpisu AUDYT-2026-10-04h kolejne wpisy tworzą na
+> końcu pliku blok w kolejności **od najnowszego** (10-10a, 10-09h, 10-09g, …,
+> 10-04h); stan zmierzony 2026-10-10.
 >
 > **Stopki NIE reanimujemy jako pola do ręcznej aktualizacji** — była martwa
 > przez ponad dwa miesiące, co dowodzi, że nikt jej nie utrzymuje. Datę ostatniego
-> audytu odczytuje się z **tytułu ostatniego wpisu**, który jest samoaktualizujący.
-> Istniejącą stopkę w połowie pliku pozostawiono jako artefakt historyczny
-> z adnotacją.
+> audytu odczytuje się z **najwyższego identyfikatora wpisu** (nie z pozycji
+> w pliku). Istniejącą stopkę w połowie pliku pozostawiono jako artefakt
+> historyczny z adnotacją.
 >
-> ⚠️ **Historyczny wariant (nieaktualny, zachowany dla zrozumienia starych wpisów):**
-> wpisy sprzed sierpnia 2026 były wstawiane na początku listy.
+> ⚠️ **Historyczne warianty (nieaktualne, zachowane dla zrozumienia starych wpisów):**
+> wpisy sprzed sierpnia 2026 były wstawiane na początku listy; od 2026-08-15p do
+> 2026-10-04g — na końcu pliku.
+
+**Reguła kanoniczna (od 2026-10-04h):** nowy wpis `## AUDYT-YYYY-MM-DD[litera]`
+wstaw **bezpośrednio PRZED dotychczas najnowszym wpisem** (najwyższy identyfikator;
+dziś pierwszy wpis bloku malejącego przy końcu pliku), bez separatora `---`.
+Litera po dacie rozróżnia kilka sesji tego samego dnia (a, b, c…). Nie oglądaj
+całego pliku — wystarczą numery linii:
 
 ```bash
-view audyt-systemu-v4/references/AUDIT-JOURNAL.md
+J=audyt-systemu-v4/references/AUDIT-JOURNAL.md
+grep -n "^## AUDYT-$(date +%Y-%m-%d)" "$J"                     # wolna litera
+N=$(grep -n '^## AUDYT-[0-9]' "$J" | LC_ALL=C sort -t' ' -k2,2 | tail -1 | cut -d: -f1)
+sed -n "${N},$((N+15))p" "$J"                                  # kontrola miejsca
+# nowy_wpis.md: treść wpisu zakończona jedną pustą linią
+python3 - "$J" nowy_wpis.md "$N" <<'PY'
+import sys
+j, w, n = sys.argv[1], sys.argv[2], int(sys.argv[3])
+linie = open(j, encoding="utf-8").read().split("\n")
+nowe = open(w, encoding="utf-8").read().rstrip("\n").split("\n") + [""]
+assert linie[n - 1].startswith("## AUDYT-"), "linia N nie jest nagłówkiem wpisu"
+open(j, "w", encoding="utf-8").write("\n".join(linie[:n - 1] + nowe + linie[n - 1:]))
+PY
+grep -n '^## AUDYT-[0-9]' "$J" | LC_ALL=C sort -t' ' -k2,2 | tail -2   # nowy wpis = najwyższy
 ```
-
-Następnie dopisz wpis `## AUDYT-YYYY-MM-DD[litera]` **na końcu pliku**, poprzedzony
-separatorem `---`. Litera po dacie rozróżnia kilka sesji tego samego dnia (a, b, c…);
-przed użyciem sprawdź, która litera jest wolna:
-```bash
-grep -n "^## AUDYT-$(date +%Y-%m-%d)" references/AUDIT-JOURNAL.md
-```
-⛔ Nie wstawiaj wpisu na początku pliku ani w środku — patrz korekta wyżej.
+⛔ Nie wstawiaj wpisu na początku pliku, w środku ani za ostatnim wpisem bloku
+malejącego. Nie używaj `str_replace` na całym pliku (ryzyko REGUŁY 5).
 
 ### 7B — Aktualizacja mapa_dzu_YYYY-MM-DD.md
 
@@ -1105,7 +1138,7 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
 
 12. ⛔ **ZASADA GRADACJI ŹRÓDEŁ PRZY WERYFIKACJI (dodana 2026-07-26,
     ZASADA 14 w nagłówku pliku, tu jako pozycja 12 listy operacyjnej) —
-    FAZA 3E stosuje `shared/HIERARCHIA-ZRODEL.md` jako metodologię, nie
+    FAZA 3E stosuje `prawo-polskie-v2/krajowe/shared/HIERARCHIA-ZRODEL.md` jako metodologię, nie
     tylko jako zasadę oznaczania linków.**
 
     Kolejność: kanon E-1…E-5 — Rząd 1 ELI (próba zawsze pierwsza; ISAP
@@ -1145,7 +1178,7 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
     systemu ujawniającym pliki >1000 linii POZA katalogami `modules/`):**
     - **OBJĘTE:** wszystkie pliki `modules/mod-*.md` w DR-01…DR-16 oraz
       pliki merytoryczne w `shared/` opisujące jeden akt/jedną dziedzinę
-      (precedens: `ORKA-BAS-LEKSYKON.md`, `PORTALE-BRANZOWE-RZAD-2B.md`
+      (precedens: `ORKA-BAS-LEKSYKON.md`, `prawo-polskie-v2/krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md`
       już figurują w F-78).
     - **DO ROZSTRZYGNIĘCIA (nie egzekwować bez decyzji użytkownika):**
       pliki `SKILL.md` skilli-orchestratorów (`przesluchanie-swiadkow-v2-min90`
@@ -1211,13 +1244,13 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
     pól:
 
     ```
-    (1) STATUS  — wg rejestru statusów w shared/PRAWO-HARDGATE.md:
+    (1) STATUS  — wg rejestru statusów w prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md:
         ✅ [VER: źródło, data]        — potwierdzone w Rzędzie 1
         🟨 [KOTWICA-URZĘDOWA]         — potwierdzone kotwicą urzędową
         ⚠️ [NIEWERYFIKOWANE — HIPOTEZA] — NIEpotwierdzone; wolno zgłosić
                                          WYŁĄCZNIE z tym oznaczeniem
         (F-116 ANULOWANA — brak osobnej karty statusów, rejestr jest
-        i pozostaje w shared/PRAWO-HARDGATE.md)
+        i pozostaje w prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md)
     (2) IDENTYFIKATOR ŹRÓDŁA — plik + numer linii, albo numer Dz.U. +
         artykuł, albo URL z datą odczytu. „Widziałem gdzieś w systemie"
         NIE jest identyfikatorem.
@@ -1265,6 +1298,7 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
 > `dist/lex-mcp.mjs`, manifest rozszerzenia MCPB, instalator, skrypt budowy, README) — łącznie **192 pliki** (6.144: +`mcp-servers/LICENSE`). Drzewo niżej nie
 > rozpisuje `mcp-servers/` — opis w `mcp-servers/README.md`. Licznik w pierwszej linii drzewa jest
 > historyczny (stan 2026-09-09b).
+> ⚡ **2026-11-06:** migracja prawa polskiego E0–E2: +`scripts/mapa_jurysdykcji.py` (inwentarz `--inwentarz`, plan per skill `--plan`, mapa kategorii; raport `references/migracja-jurysdykcji/PLAN-I-MAPA.md`), +`scripts/check_jurysdykcja.py` (T50: klucze `JUR:` i równoważność wierszy z `references/migracja-jurysdykcji/E2-MD5-terminy.tsv`).
 > ⚡ **2026-10-04e:** +`scripts/check_mapy_aktow.py` (T45) — **189 plików**.
 > ⚡ **2026-10-04d:** +`scripts/check_osiagalnosc_shared.py` (T44) — **188 plików**.
 > ⚡ **2026-10-04b:** usunięte 40 reliktów (30 `mcp-servers/*-example/*`, 2 `.pyc`, 6 `references/` z 6.146, raporty pokrycia KPK/KRO), dodany `scripts/check_sieroty.py` (T43) — **187 plików**.
@@ -1294,7 +1328,7 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 │   │                                             2 skrypty .sh, README.md — pełna lista w YAML
 │   └── …                                         `scripts:`
 └── references/                                 ← 44 pliki (31 w katalogu głównym + 13 w podfolderze)
-    ├── AUDIT-JOURNAL.md                        ← dziennik audytów, ~44 tys. linii, 2,6 MB
+    ├── AUDIT-JOURNAL.md                        ← dziennik audytów (kilka MB; nie wczytywać w całości — FAZA 0)
     ├── WARN-OTWARTE.md                         ← rejestr żywy otwartych flag (ZASADA 10)
     ├── CHANGELOG.md                            ← historia wersji orkiestratora (F-78)
     ├── CHECKLIST-DEDUP.md                      ← mapa pojęć → lokalizacje kanoniczne
@@ -1302,25 +1336,16 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
     ├── PORTALE-ORZECZNICZE-API.md              ← dostęp maszynowy do orzecznictwa/interpretacji
     ├── F-171-pomiar-domen-2026-09-09.md        ← surowy wynik T25 (52 sondy), 4 regresje — F-171
     ├── F-152-pomiar-domen-2026-09-04.md        ← surowy wynik T25 (40 sond), dowód zamknięcia F-152
-    ├── F-136-zakres-DzU-2022-2600.md           ← 116/116 dyspozycji nowelizacji KK i pomiar korpusu
     ├── SYNC-DZU-AUTOMATYCZNY.md                ← + HARMONOGRAM-CRON.md, FORMAT-RAPORTU-ROZNIC.md
     ├── SCHEDULED-TASK-COWORK.md                ← POZYCJA 11 menu (FAZA 0C)
     ├── PAMIEC-TRWALA-ROUTER.md                 ← POZYCJA 13 menu (FAZA 0D)
-    ├── SPROSTOWANIE-LM-2026-08-23.md           ← dokument dla autora raportów TEST1-3
     ├── F-108-lista-MS-egzamin-2026.md          ← benchmark F-108 (52 akty MS; 52/52 B+/COV, 0 FULL)
-    ├── F-108-verification-2026-08-28.md         ← raport źródłowy re-audytu F-108
-    ├── F-104-lista-robocza-mapa-dzu.md         ← lista robocza F-104, rocznik 2026
-    ├── F-104-lista-robocza-roczniki-starsze.md ← lista robocza F-104, roczniki 2013-2025 (F-124)
     ├── mapa_dzu_2026-10-04.md                  ← mapa Dz.U. AKTUALNA (AUDYT-2026-10-04, 2026/1161)
-    ├── mapa_dzu_2026-09-22.md                  ← generacja poprzednia (F-193)
-    ├── mapa_dzu_2026-09-10.md                  ← generacja poprzednia (F-148a)
-    ├── mapa_dzu_2026-09-09.md                  ← generacja poprzednia (F-172)
-    ├── mapa_dzu_2026-08-28.md                  ← POPRZEDNIA generacja
-    ├── mapa_dzu_2026-08-26.md                  ← POPRZEDNIA generacja
-    ├── mapa_dzu_2026-07-15 / 07-04 / 07-02.md  ← POPRZEDNIE generacje, cytowane w dzienniku (06-14 usunięta w 6.146)
+    ├── mapa_dzu_2026-08-28.md                  ← generacja poprzednia; dane test_f108_consistency.py
+    │                                             (starsze generacje usunięte w 6.208 — historia w Git)
     └── raporty-pokrycia-2026-08-13/            ← 12 raportów + indeks = 13 plików
 ```
 
 ---
 
-*Wersja: 6.202 | Ostatnia aktualizacja: 2026-10-06 (AUDYT-2026-10-06m). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.272 | Ostatnia aktualizacja: 2026-11-27 (commercial-legal-pl v0.8 (Apache 2.0, opracowanie ). Stopkę aktualizuj razem z polem `version`.*

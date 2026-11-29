@@ -1,11 +1,20 @@
 # Moduł [AZ] — Postępowania dyscyplinarne zawodów zaufania publicznego
 
-**Standard jakości:** stosuj `shared/MODULE-STANDARD-POLISH-LAW.md` oraz `shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
+**Akt:** USP (Prawo o ustroju sądów powszechnych) — t.j. Dz.U. 2024 poz. 334 (zm. po t.j.: 2024/1907 od 2025-01-01 — art. 49; 2025/526 od 2025-05-07 — art. 77; 2025/820 od 2025-07-25 — art. 16; 2025/1609 od 2025-12-09 — art. 1, 2, 22a; 2025/1172 od 2026-03-01 — art. 20, 53e, 157b; 2025/1178 od 2026-03-01 — art. 41, 53e; 2026/370 od 2026-04-03 — art. 147, 149, 155, 155a, 155ca, 155cb, 155d, 155e; 2026/26 [OD 2027-01-01: 2026/26] — art. 70, 94, 94b, 94d; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 94).
+**Akt:** PrAdw (Prawo o adwokaturze) — t.j. Dz.U. 2024 poz. 1564 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 4, 37d; 2026/370 od 2026-04-03 — art. 66, 78a; 2026/846 od 2026-10-01 — art. 6; 2026/1290 od 2026-10-17 — art. 1, 1a, 3, 4, 4b, 4c, 4ca, 7, 8a, 10, 11, 12, 16a, 16b, 16c, 16d, 16e, 37a, 40, 42).
+**Akt:** URP (ustawa o radcach prawnych) — t.j. Dz.U. 2024 poz. 499 (zm. po t.j.: 2025/1172 od 2026-03-01 — art. 6, 2211; 2026/370 od 2026-04-03 — art. 25, 362; 2026/731 od 2026-06-18 — art. 1, 5a, 5b, 5c, 5d, 8, 8a, 12, 12a, 22, 28, 35, 37, 45, 52, 52a, 60, 60a, 62, 64; 2026/846 od 2026-10-01 — art. 3).
+**Akt:** PrNot (Prawo o notariacie) — t.j. Dz.U. 2026 poz. 614 (zm. po t.j.: 2026/1099 [OD 2026-11-19: 2026/1099] — art. 2, 92a).
+**Akt:** UKS (ustawa o komornikach sądowych) — t.j. Dz.U. 2026 poz. 881.
+**Akt:** URzP (ustawa o rzecznikach patentowych) — t.j. Dz.U. 2026 poz. 778 (zm. po t.j.: 2026/846 od 2026-10-01 — art. 14).
+**Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
+**Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 ---
 WSPÓLNE ZASADY DLA MODUŁU:
 - przed cytowaniem przepisu zastosuj `shared/ISAP-AUDIT-PROTOCOL.md`;
-- metryki aktów sprawdzaj w `shared/ISAP-METRYKI-AKTOW.md`;
-- jeżeli sprawa jest procesowa, uruchom `shared/FORMAL-CHECK.md`, `shared/WARUNKI-SKUTECZNOSCI.md`, `shared/TERM-CALC.md`, `shared/RISK-ASSESSMENT.md`;
+- metryki aktów sprawdzaj w `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md`;
+- jeżeli sprawa jest procesowa, uruchom `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md`, `shared/WARUNKI-SKUTECZNOSCI.md`, `prawo-polskie-v2/krajowe/shared/TERM-CALC.md`, `shared/RISK-ASSESSMENT.md`;
 - nie mieszaj trybów: KPA, Ordynacja podatkowa, KAS, PPSA i egzekucja administracyjna mają odrębne rygory.
 ---
 
@@ -17,6 +26,10 @@ WSPÓLNE ZASADY DLA MODUŁU:
 2. Oddziel odpowiedzialność dyscyplinarną od cywilnej, karnej i administracyjnej.
 3. W zawiadomieniu kluczowe są: konkretny czyn, data, dowód, norma etyczna, skutek.
 4. Sprawdź przedawnienie dyscyplinarne i status pokrzywdzonego/pokrzywdzonej.
+5. Ustawa zawodowa przed KPK: pojęcia i terminy zdefiniowane w ustawie zawodowej mają pierwszeństwo; KPK stosuje się odpowiednio tylko w sprawach nieuregulowanych. Przykład adwokatury (ELI DU/2024/1564, odczyt 2026-11-15): pokrzywdzony — art. 93 ust. 4 PoA, nie art. 49 § 1 KPK; odesłanie — art. 95n pkt 1 PoA. Najpierw `isap_tekst` ustawy zawodowej z frazą (np. „Pokrzywdzonym jest”), potem KPK.
+6. Odmowa wszczęcia / umorzenie przez rzecznika: odczytaj w ELI przepis ustawy zawodowej o środku i sądzie (adwokaci: art. 91 ust. 2 PoA, po DU/2026/1290 ust. 2 pkt 2) oraz przepis o terminie odwołania od postanowień kończących (adwokaci: art. 88a ust. 4 PoA) obok art. 460 KPK. Gdy pouczenie podaje inny termin niż ustawa zawodowa: oba warianty + art. 16 § 1 KPK; koniec terminu z dniem tygodnia (art. 123 § 3 KPK).
+7. Dokument wymieniony w aktach, którego w aktach nie ma (np. pismo wskazane w zawiadomieniu jako załącznik): nie opisuj jego treści; zapisz „wymieniony w [plik], treść nieznana” i wnieś o jego dołączenie.
+8. Orzeczenia SN w sprawach dyscyplinarnych adwokatów (SDI, DSI): rejestr wsd.adwokatura.pl publikuje także wyroki SN z tezami. Gdy sn.pl wymaga weryfikacji (captcha), to źródło zastępcze; status 🟨 z adnotacją „rejestr WSD”, do potwierdzenia na sn.pl.
 
 ## KLUCZOWE AKTY PRAWNE — ISAP
 
@@ -69,7 +82,7 @@ Matryca dowodowa: fakt → dowód → ciężar dowodu → luka
   ↓
 Dobór pisma/środka: wniosek / odwołanie / zażalenie / skarga / pozew / zawiadomienie
   ↓
-Walidacja formalna: shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
+Walidacja formalna: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
   ↓
 Ocena ryzyka: shared/RISK-ASSESSMENT.md + shared/QUALITY-CHECK.md
   ↓
@@ -144,10 +157,10 @@ Przed końcową odpowiedzią sprawdź:
 □ Czy podano ryzyka przeciwnika/organu?
 □ Czy wskazano słabe punkty klienta?
 □ Czy każdy przepis i Dz.U. ma kontrolę ISAP albo oznaczenie braku weryfikacji?
-□ Czy użyto shared/MODULE-STANDARD-POLISH-LAW.md?
+□ Czy użyto prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md?
 ```
 
-## Orzecznictwo dyscyplinarne — instancje i bazy (⚙️ spięte z shared/PRAWO-HARDGATE.md)
+## Orzecznictwo dyscyplinarne — instancje i bazy (⚙️ spięte z prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md)
 
 **Stan zweryfikowany online (nie z pamięci) — 2026-07-06, zaktualizowany po
 dodatkowej weryfikacji miast/instancji zwykłych (I instancja izbowa):**
@@ -179,16 +192,16 @@ dodatkowej weryfikacji miast/instancji zwykłych (I instancja izbowa):**
 |---|---|---|
 | Gdańsk | ✅ VER — własna, dedykowana podstrona z archiwum 2014–2025, orzeczenia pojedynczo w PDF (sygn., np. „D 9/22") | `oirp.gda.pl/izba/orzeczenia-okregowego-sadu-dyscyplinarnego/` |
 | Wrocław | ✅ VER — własna podstrona, repertorium od 2012 r. do chwili obecnej, z uzasadnieniami | `oirp.wroclaw.pl/akty-prawne/orzeczenia-postanowienia-osd` |
-| Lublin | ✅ VER — pełne archiwum od 2013 r., publikowane w BIP (najlepsza praktyka wg niezależnego badania z 2019 r.) | `bip.oirp.lublin.pl` |
-| Warszawa | ✅ VER — publikowane NIE na stronie własnej OIRP, lecz w czasopiśmie izby | `temidium.pl/orzeczenia_dyscyplinarne-10` |
+| Lublin | ✅ VER 2026-11-14 — archiwum na stronie izby: pojedyncze PDF (ok. 320, zanonimizowane; data orzeczenia często zastąpiona „(…)”), sygnatury „OS n/rr” (postanowienia) i „D n/rr”; dawny adres w BIP (`bip.oirp.lublin.pl`) nie jest już miejscem publikacji | `oirp.lu/o-izbie/okregowy-sad-dyscyplinarny/orzeczenia-okregowego-sadu-dyscyplinarnego/` |
+| Warszawa | ✅ VER 2026-11-14 — publikowane na stronie izby jako artykuły „Temidium” (lista z podziałem na strony, ok. 67 stron), np. orzeczenie z 2.06.2020, sygn. D 210/19; dawny adres `temidium.pl/orzeczenia_dyscyplinarne-10` nieaktualny | `oirpwarszawa.pl/dla-radcow-prawnych/odpowiedzialnosc-dyscyplinarna/okregowy-sad-dyscyplinarny-oirp-w-warszawie-2/orzeczenia-dyscyplinarne/` (pozycje: `oirpwarszawa.pl/temidium/artykul/...`) |
 | Szczecin | ✅ VER — własna dedykowana podstrona, zanonimizowane orzeczenia i postanowienia OSD | `oirp.szczecin.pl/izba/orzeczenia-postanowienia-sadu-dyscyplinarnego/` |
-| Katowice | ✅ VER (⚠️ ZMIANA od 2019 r.!) — własna dedykowana podstrona istnieje DZIŚ; badanie z 2019 r. wskazywało tę izbę jako w ogóle nieodpowiadającą na wnioski o informację publiczną. Traktować jako potwierdzony PRZYKŁAD POPRAWY na przestrzeni lat — dobra ilustracja, że stan z 2019 r. nie jest już aktualny dla wszystkich izb | `oirp.katowice.pl/orzeczenia-sadu-dyscyplinarnego/orzeczenia-sadu-dyscyplinarnego.html` |
+| Katowice | ✅ VER 2026-11-14 — strony lat z PDF orzeczeń (`/add/vrecord/...pdf`), ale **tylko 2017–2018**; nowszych orzeczeń izba nie publikuje (badanie z 2019 r. wskazywało izbę jako nieodpowiadającą na wnioski) | `oirp.katowice.pl/orzeczenia-sadu-dyscyplinarnego/orzeczenia-sadu-dyscyplinarnego.html` (lata: `.../2017-orzeczenia-sadu-dyscyplinarnego.html`) |
 | Kraków | 🔴 POTWIERDZONE DEFINITYWNIE (bezpośredni fetch treści, nie tylko strony menu) — BIP izby publikuje WYŁĄCZNIE zbiorcze statystyki liczbowe postępowań (liczba spraw, rodzaje rozstrzygnięć) w blokach wieloletnich: 2005-2009, 2010-2014, 2015-2017, 2018-2020. Zero treści orzeczeń, zero sygnatur, zero uzasadnień. Dodatkowo: **ostatnia aktualizacja statystyk to 2021 r. (dane do 2020)** — same statystyki są już nieaktualne o ok. 5 lat | `oirp.krakow.bip-e.pl/rpk/odpowiedzialnosc-dyscyp/zestawienie-postepowan` — potwierdzone: TYLKO statystyki, BRAK treści orzeczeń, dane nieaktualne od 2021 |
 | Białystok | ⚠️ KOREKTA (2026-07-16, po dokładniejszym sprawdzeniu) — poprzednia kategoria 🟡 była ZA MOCNA: opis anonimizacji z badania 2019 r. dotyczy prawdopodobnie SKANÓW przesłanych badaczowi prywatnie w odpowiedzi na wniosek o informację publiczną ("czternaście OSD przesłało żądane skany LUB wskazało miejsce publikacji" — z kontekstu nie wynika które z dwóch dotyczyło Białegostoku), NIE potwierdzonej publicznej strony z archiwum. BIP izby (`oirp.bialystok.pl/izba/bip/`) zawiera dane organizacyjne, ale BRAK znalezionego archiwum treści orzeczeń. Dodatkowo: niezależne źródło dziennikarskie (Stowarzyszenie Polskich Mediów, 2021) opisuje krytycznie funkcjonowanie nadzoru dyscyplinarnego w tej izbie, w tym konkretny przypadek — wyrok OSD Białystok z czerwca 2016 r. uchylony przez SN w maju 2017 r. za rażące naruszenie procedury (brak przeprowadzenia jakichkolwiek dowodów na rozprawie) — wartościowy precedens merytoryczny, niezależnie od kwestii publikacji | `oirp.bialystok.pl/izba/bip/` (dane organizacyjne, BRAK potwierdzonego archiwum orzeczeń) |
 | Olsztyn | ⚠️ KOREKTA (2026-07-16) — jak wyżej dla Białegostoku: opis anonimizacji z 2019 r. NIE jest pewnym dowodem publicznej strony internetowej z archiwum, mogły to być skany przesłane prywatnie. Brak potwierdzonego adresu w tej sesji | do ustalenia dokładny URL w kolejnym audycie |
 | Zielona Góra | ⚠️ NIEPOTWIERDZONE — stara strona (`zielonagora.oirp.pl/page/...`) zwraca dziś 404, izba przeniosła się na nowy adres z działającą stroną składu OSD, ale bez znalezionego archiwum treści orzeczeń | `zielonagora.oirp.pl/organy-izby/` (skład potwierdzony, archiwum orzeczeń niepotwierdzone; stara ścieżka nieaktualna) |
 | Kielce | ✅ VER — pełne archiwum od 2007 do 2025, z uczciwą adnotacją "OSD nie wydała żadnego orzeczenia" dla lat 2008 i 2009 zamiast milczenia | `oirpkielce.pl/o-izbie/odpowiedzialnosc-dyscyplinarna/orzeczenia-osd` |
-| Rzeszów | ✅ VER — publikacja NIE jako osobne archiwum, lecz jako pojedyncze aktualności/pliki z sygnaturą w treści (potwierdzony przykład: „OSD 3/21", plik binarny pod adresem poniżej) — format mniej wygodny do przeszukiwania niż Gdańsk/Wrocław, ale orzeczenia SĄ publicznie dostępne | `oirp.rzeszow.pl/item.php?id=1182` (przykład) — brak jednego zbiorczego archiwum, orzeczenia rozproszone w aktualnościach |
+| Rzeszów | ✅ VER 2026-11-14 — strony lat (`/radcowie/odpowiedzialnosc-dyscyplinarna/RRRR`, od 2016) z plikami `item.php?id=N` (PDF-skany, sygn. „OSD n rr”) | `oirp.rzeszow.pl/radcowie/odpowiedzialnosc-dyscyplinarna` |
 | Łódź, Poznań | ❌ POTWIERDZONE NEGATYWNIE (pełny fetch całej struktury menu, nie tylko snippetu) — obie strony mają wyłącznie stronę składu OSD/BIP, bez jakiegokolwiek linku do archiwum orzeczeń w całym drzewie menu | Łódź: `oirplodz.pl/o-nas/struktura-oirp/`; Poznań: `poznan.oirp.pl/o-izbie/organy/` + BIP — sprawdzone kompletnie, brak archiwum |
 | Bydgoszcz, Wałbrzych | ❌/🟠 ZWERYFIKOWANE DOKŁADNIEJ (2026-07-16, siódma tura) — Wałbrzych: pełne menu główne sprawdzone, BRAK linku do archiwum orzeczeń na stronie głównej; JEST jednak osobny BIP (`oirpwalbrzych.ibip.wroc.pl`), który mógłby zawierać archiwum, ale **ten BIP blokuje automatyczny dostęp (ROBOTS_DISALLOWED)** — TRZECI już w tej sesji, realny przypadek treści potencjalnie istniejącej, ale niedostępnej dla narzędzi web_fetch (po Toruniu i wcześniejszych sądach powszechnych z CAPTCHA). Bydgoszcz: sprawdzona strona główna i "Organy Izby" — tylko skład OSD, brak archiwum, brak zmiany względem 2019 r. | Wałbrzych: `oirpwalbrzych.ibip.wroc.pl` — 🟠 zablokowane dla automatycznego dostępu, wymaga ręcznego sprawdzenia przez człowieka w przeglądarce; Bydgoszcz: `oirp.bydgoszcz.pl/o-izbie/organy-izby/` — ❌ brak archiwum |
 | Toruń | 🟠 ZNALEZIONE, ALE TECHNICZNIE NIEDOSTĘPNE (rzeczywisty przypadek analogiczny do problemu "zablokowane dla crawlerów" omawianego wcześniej w tej sesji) — na stronie widoczny jest wprost link "Orzeczenia OSD", ale strona korzysta z WordPress Download Manager (JS), więc zwykły fetch nie dociera do listy plików — wymaga renderowania przeglądarki, nie samego pobrania HTML. To dowód, że orzeczenia PRAWDOPODOBNIE istnieją, ale nie da się tego potwierdzić narzędziami web_search/web_fetch | `torun.oirp.pl/o-izbie/organy/okregowy-sad-dyscyplinarny/` — sekcja "Orzeczenia OSD" istnieje, treść niedostępna przez prosty fetch |
@@ -198,6 +211,7 @@ dodatkowej weryfikacji miast/instancji zwykłych (I instancja izbowa):**
 | Lekarz | Okręgowy Sąd Lekarski (OSL) | Naczelny Sąd Lekarski (NSL) → kasacja SN | `nil.org.pl/orzeczenia` — portal NIL uruchomiony 2024 (OSL+NSL, zanonimizowane); kasacje SN skompilowane pod `nil.org.pl/izba/naczelny-rzecznik-odpowiedzialnosci-zawodowej/dokumenty/orzeczenia-sadu-najwyzszego` (sygn. SDI / II ZK) |
 | **Sędzia / asesor sądowy** *(NOWA POZYCJA — dot. też dr-01, USP)* | **Sąd Dyscyplinarny przy Sądzie Apelacyjnym** (art. 110 USP) — osobny w każdej apelacji: Lublin (`lublin.sa.gov.pl`), Poznań, Warszawa, Gdańsk, Rzeszów, Katowice i in. | Sąd Najwyższy, Izba Odpowiedzialności Zawodowej (dawniej Izba Dyscyplinarna) | Strony poszczególnych SA opisują skład/kompetencję sądu dyscyplinarnego, ale BEZ potwierdzonego archiwum treści orzeczeń; jawne są za to KOMUNIKATY o wszczętych postępowaniach na `rzecznik.gov.pl` (Rzecznik Dyscyplinarny Sędziów Sądów Powszechnych) — to NIE są pełne orzeczenia, tylko zawiadomienia o wszczęciu/zarzutach; kasacja → **sn.pl** |
 | Notariusz | Sąd Dyscyplinarny Izby Notarialnej | Wyższy Sąd Dyscyplinarny przy Krajowej Radzie Notarialnej (korporacyjny, NIE sąd apelacyjny) → kasacja SN | Brak potwierdzonego scentralizowanego publicznego portalu; orzeczenia uznane za informację publiczną na żądanie (WSA, sygn. II SA/Wa 1455/13), ale bez stałej bazy online; kasacja → **sn.pl** (sygn. SDI, np. "SDI 74/17") |
+| Psycholog (od 19.05.2028) | Regionalny sąd dyscyplinarny regionalnej izby psychologów (ustawa z 23.01.2026 r. o zawodzie psychologa oraz samorządzie zawodowym psychologów, Dz.U. 2026 poz. 187 — art. 2 pkt 7: sąd dyscyplinarny = Krajowy Sąd Dyscyplinarny i regionalny sąd dyscyplinarny; art. 91: skład trzyosobowy) | Odwołanie do Krajowego Sądu Dyscyplinarnego (art. 103) → kasacja do SN (art. 107; uprawnieni: strony, minister właściwy do spraw pracy, Prezes Krajowej Rady — art. 109) | Brak — samorząd dopiero powstaje; ustawa w zasadniczej części wchodzi w życie po 2 latach i 3 miesiącach od ogłoszenia, tj. 19.05.2028 (art. 161; ogłoszenie 18.02.2026), wcześniej tylko art. 139 i 151–159 (14 dni), art. 145 (12 miesięcy). Postępowanie jawne (art. 90), ogłoszenie orzeczenia jawne (art. 99); obowiązku publikacji orzeczeń w internecie ustawa nie przewiduje. Zweryfikowano w ELI 2026-11-15. Treść zawodowa: DR-10 `mod-ustawa-psycholog-zawod`. |
 | Komornik sądowy | Komisja Dyscyplinarna przy KRK | Sąd apelacyjny (JEDYNY zawód z tej listy, gdzie II instancja to sąd powszechny) | Brak potwierdzonego portalu KRK; pojedyncze orzeczenia bywają zaindeksowane w **saos.org.pl** (potwierdzony przykład); II instancja → **orzeczenia.ms.gov.pl** |
 | Rzecznik patentowy | Sąd Dyscyplinarny PIRP | Odwoławczy Sąd Dyscyplinarny PIRP (korporacyjny) → kasacja SN | Brak potwierdzonego portalu PIRP; kasacja → **sn.pl** |
 
@@ -217,17 +231,19 @@ niezawodnej procedurze weryfikacji sygnatury wg PRAWO-HARDGATE KROK 0–5.
 
 | Potrzeba | Moduł współdzielony / skill |
 |---|---|
-| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `shared/ISAP-METRYKI-AKTOW.md` |
+| aktualność prawa | `shared/ISAP-AUDIT-PROTOCOL.md` + `prawo-polskie-v2/krajowe/shared/ISAP-METRYKI-AKTOW.md` |
 | stan prawny w czasie | `shared/TEMPORAL-LAW-CHECK.md` |
-| braki formalne | `shared/BRAKI-FORMALNE.md` |
+| braki formalne | `prawo-polskie-v2/krajowe/shared/BRAKI-FORMALNE.md` |
 | warunki skuteczności | `shared/WARUNKI-SKUTECZNOSCI.md` |
 | dowody | `shared/DOWODY-METODOLOGIA.md` + `analizator-dowodow-v3` |
 | ryzyka | `shared/RISK-ASSESSMENT.md` |
-| **weryfikacja orzeczeń dyscyplinarnych** | `shared/PRAWO-HARDGATE.md` (sekcja "zawody zaufania publicznego — odpowiedzialność dyscyplinarna") + `orzeczenia-sadowe-v2` |
+| **weryfikacja orzeczeń dyscyplinarnych** | `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` (sekcja "zawody zaufania publicznego — odpowiedzialność dyscyplinarna") + `orzeczenia-sadowe-v2` |
 | pisma | `pisma-procesowe-v3` albo `pisma-proste-v2` |
 | analiza sądowa | `analiza-sadowa-v6` |
 
 ---
+
+**Dokumenty samorządu zawodowego** (uchwały, kodeks etyki, regulaminy, rejestr członków): `view prawo-polskie-v2/krajowe/shared/SAMORZADY-ZAWODOWE-DOKUMENTY.md` — sekcja 2 (zawody prawnicze), 3–4 (pozostałe); RZĄD 1 tylko z oficjalnego portalu samorządu.
 
 ## STATUS KANCELARSKI
 

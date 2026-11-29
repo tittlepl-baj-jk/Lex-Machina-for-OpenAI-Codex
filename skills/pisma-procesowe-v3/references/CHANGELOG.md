@@ -1,5 +1,32 @@
 # CHANGELOG — pisma-procesowe-v3
 
+- 5.58 (2026-11-20): F-242: nagłówek i styl obowiązkowe w każdym piśmie (sygnatura, nadawca z akt lub papieru firmowego, bez ⬛ na dane z akt, styl kancelaryjny, papier firmowy z numeracją stron)
+- 5.57 (2026-11-20): F-241: pismo w toku sprawy (MOD-PISMO-W-TOKU: forma art. 205³ § 5 / 235¹ k.p.c., zakres = teza dowodowa, styl kancelaryjny i papier firmowy z numeracją stron, czysty tekst); MOD-ATAK-NA-SWIADKA 1.3.0 (SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4); PR-A6/PR-B6
+- 5.56 (2026-11-19): Środki odwoławcze: appellate-engine-v8 z praktyką zarzutów ze źródeł i listą kontrolną; odesłania do sekcji „w praktyce” DR-02 (apelacja i zażalenie KPC), DR-03 (KPK), DR-04 (odwołanie ZUS), DR-05 (KPA) — SKILL.md, MOD-ROUTE, MODULY-MAPA
+- 5.55 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
+- 5.54 (2026-11-11, LEGAL GAUNTLET v3 E7): W1.1: zakres IN_SCOPE / OUT_OF_SCOPE przy kilku postępowaniach w materiale, ustalenia W3 jako rekordy teza → źródło → akapit, READY tylko po FILE CHECK PASS (shared/MOD-SLOWNIK-STATUSOW.md, HYBRID-VALIDATION F3.0).
+- 5.53 (2026-11-11, LEGAL GAUNTLET v3 E5): W1.1: wniosek do organu → MOD-WNIOSEK-INSTYTUCJONALNY; pismo dotyczące dziecka → MOD-DOBRO-DZIECKA.
+- 5.52 (2026-11-10, LEGAL GAUNTLET v3 E3): W1.1: bramka MOD-DOPUSZCZALNOSC-GATE przed tezą centralną; FATAL = DRAFT/BLOCKED, stop przed W1.2.
+- 5.51 (2026-11-10, LEGAL GAUNTLET v3 E1): W3.7: recenzja niezależna w aplikacji narzędziem independent_review (sam tekst pisma, akta dobiera aplikacja), izolacja BLIND/NON_BLIND w raporcie; tryb single-agent oznaczany jako przegląd własny; powtórna ocena w nowym kontekście, najwyżej 2 rundy, po zmianie materialnej ponowne W3.5.
+- 5.50 (2026-11-06): migracja prawa polskiego E3: moduły prawa krajowego tego skilla i shared przeniesione do prawo-polskie-v2/krajowe/; odwołania jako klucze `JUR:` (manifest jurysdykcji prawo-polskie-v2/JURYSDYKCJA.md)
+- 5.49 (2026-11-03): SELF-CHECK-PISMA: SD-GATE-0 zgodnie z CP-GATE §3B (SD-GATE-0-INFO + REJESTR BRAK-DOK), bez STOP; lista kontrolna przeczyla AUTOMAT-STANOW 5.48.
+- 5.48 (2026-11-03, BRAK-DOK + PIPELINE-SZYBKI): brak dokumentu (nie wgrany, „uzupełnię później”, pozycja rejestru aplikacji bez treści) = adnotacja i REJESTR BRAK-DOK w raporcie i w pliku DRAFT, jedno pytanie, bez blokady FSL-D/SD-VER/.docx (`shared/CP-GATE.md` §3B). Pipeline: CP informacyjne wykonywane w jednej odpowiedzi, STOP tylko na CP decyzyjnych (CP-1a z T_BRAK, CP-1b, FSL-D luka krytyczna bez decyzji, CP-PD, ATAK-KRYTYCZNY, INFORMACJA WARUNKOWA) — §3C; „kontynuuj” w toku = zatwierdzenie bieżącego CP, zamknięty CP nie jest raportowany ponownie. AUTOMAT-STANOW, SKILL.md (FSL-D, ST-FINAL).
+- 5.47 (2026-10-31, AUDYT-2026-10-31): MOD-OPLATY: opłata skarbowa — t.j. Dz.U. 2026 poz. 1395 (ELI RZĄD 1).
+- 5.46 (2026-10-20, LEXAGENTO-P1): MOD-OPLATY: pełna ścieżka modułu monopole
+- 5.45 (2026-10-17c, AUDYT-2026-10-17c): Sąd właściwy: pismo do sądu bez sądu w aktach — obowiązkowo DR-12 mod-wlasciwosc-miejscowa-sadow-powszechnych; sąd i adres tylko z court_for_address albo z bloku SĄD SPRAWY.
+- 5.44 (2026-10-16a, AUDYT-2026-10-16a): W2.1 — `shared/MOD-DLUGIE-PISMO.md`: pierwszy projekt ponad ok. 10 stron kończy blok linią `=== CIĄG DALSZY ===` (dalszy ciąg w tym samym kroku); kroki W3 na długim projekcie zwracają tylko `=== ZMIANA SEKCJI: … ===`; blok bez linii końca = ucięty, wersja nie zapisana.
+- 5.43 (2026-10-15b, AUDYT-2026-10-15b): W1.2c KROK PRZ — przesłanka związku przyczynowego tezy (szkoda, krzywda, odszkodowanie, zadośćuczynienie) badana przez `shared/MOD-GRAF-PRZYCZYNOWY.md` przed W1.3; NIEWYKAZANY → W1.5 jako ⬛ BRAK; zakaz przesłanki z samej kolejności dat.
+
+- 5.42 (2026-10-13b, AUDYT-2026-10-13b): KROK 0 Test B — redukcja do `pisma-proste-v2` stałym komunikatem (REDUKCJA DO pisma-proste-v2 / Przyczyna / pytanie), bez pisma; w aplikacji Lex Machina wątek z wybranym skillem przełącza aplikacja po zgodzie użytkownika (wcześniej odpowiedź z samą propozycją była blokowana jako niepełny raport CP-1a).
+
+- 5.41 (2026-10-12a, AUDYT-2026-10-12a, uwaga do #109): wzory zapisu wg `shared/FORMAT-CYTOWANIA.md` — MOD-PRACODAWCA-RZECZYWISTY (art. 58 § 1 k.c.: pełny tytuł, `Dz. U. z RRRR r. poz. N; dalej: k.c.`, cytat dosłowny z t.j. ELI DU/2026/795 zamiast skróconego; `art. 23¹ k.p.`, `art. 25¹ § 1 k.p.`), MOD-DOKTRYNA (`art. X k.c.` + odesłanie do sekcji 1 zamiast `art. X KC (Dz.U. … poz. …)`). ⛔ Błąd merytoryczny w MOD-PRACODAWCA-RZECZYWISTY: I PK 241/13 był powołany jako poparcie nieważności (art. 58 § 1 k.c.), a SN w tej sprawie uchylił wyrok przyjmujący nieważność; „teza” była skróconym fragmentem uzasadnienia. Teraz: tylko definicja obejścia prawa, cytat dosłowny, WARN-ZAKRES, data słownie (SAOS 104820, 2026-10-12).
+
+- 5.40 (2026-10-11a, AUDYT-2026-10-11a, zgł. #109 i #110): Zapis powołań wg `shared/FORMAT-CYTOWANIA.md` w W3-WERYFIKACJA (KROK 5, raport P, W3.6 + wiersz „ZAPIS F1–F9”), MOD-PRAWO, MOD-SZABLONY, MOD-BUDOWA-ARGUMENTU, MOD-ELIMINACJA-TEZ (bez „t.j.”, „Dz. U.”, „z … r.”, k.p., § 1; URL/ELI w raporcie, nie w piśmie). W Claude Code: W3.1 → `shared:weryfikator-isap`, W3.2 → `shared:weryfikator-orzeczen`, W3.7 → `shared:recenzent-niezalezny` (tylko plik pisma i akta); poza Claude Code kroki bez zmian.
+
+- 5.39 (2026-10-10b, AUDYT-2026-10-10b): W3-WERYFIKACJA KROK 1: najpierw narzędzia urzędowe (sn_/cbosa_/kio_sprawdz_sygnature), SAOS zastępczo w zasięgu.
+
+- 5.38 (2026-10-09f, AUDYT-2026-10-09f): 8 modułów przeniesionych z `shared/` do `modules/` (jedyny konsument): MOD-AUDIT-BUNDLE, MOD-DOKTRYNA, MOD-ELIMINACJA-TEZ, MOD-BUDOWA-ARGUMENTU, MOD-KOSZT-ODPOWIEDZI, MOD-MIKROPODSUMOWANIA, MOD-SKUTEK-PROCESOWY, MOD-STRESS-TEST; `view modules/...`. MOD-ELIMINACJA-TEZ: usunięta martwa deklaracja analizator-dowodow-v3 BLOK-C (taki blok nie istnieje).
+
 - 5.37 (2026-10-06): MOD-ORZE: sn.pl wyszukiwarka-orzeczen, link = karta
 
 - 5.36 (2026-10-05k, AUDYT-2026-10-05k): Pozew SKD: warunek przy module dr-02 mod-ustawa-kredyt-konsumencki-SKD zapisany wprost („gdy sankcja kredytu darmowego”), żeby aplikacja wydawała moduł tylko w tej sprawie.

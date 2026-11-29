@@ -1,5 +1,9 @@
 # KC — część 4: aneks D — służebności i prawo rzeczowe (Księga II)
 
+**Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j., wszystkie w mocy: 2026/473, 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06 — zakres: nagłówek mod-KPC-art162-zastrzezenie-protokol; z przepisów powołanych w module zmieniony tylko art. 17 — dodany pkt 4⁶).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
+
 > Część modułu `mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md`
 > (podział 2026-08-20, naprawa F-78 — plik źródłowy przekroczył 1300
 > linii). Pełny indeks i zasady użycia: zobacz plik nadrzędny w katalogu
@@ -168,11 +172,12 @@ STOSUJE SIĘ WPROST tylko do elektryczności/gazu/wody/ciepła.**
   Megaustawy, druga, równoległa "opłata za służebność" nie ma podstawy.
 □ **Ustawa Prawo telekomunikacyjne — ⛔ UCHYLONA, ZASTĄPIONA 10.11.2024
   r.** przez **ustawę z 12.07.2024 — Prawo komunikacji elektronicznej**
-  (Dz.U. 2024 poz. 1221). Stary art. 140 Prawa telekomunikacyjnego
+  (Dz.U. 2024 poz. 1221; brak t.j.; zm.: Dz.U. 2025 poz. 637, 820, Dz.U. 2026 poz. 252, 815 (od 4.07.2026), 1296). Stary art. 140 Prawa telekomunikacyjnego
   (lex specialis regulujący dostęp węższy niż KC, TYLKO dla kabli/słupów
   telekomunikacyjnych, na podstawie umowy i za wynagrodzeniem) **NIE
   obowiązuje w tym brzmieniu/numeracji od 10.11.2024** — jego odpowiednik
-  w nowej ustawie **wymaga odczytu wprost z Dz.U. 2024 poz. 1221 (numer
+  w nowej ustawie **wymaga odczytu wprost z Dz.U. 2024 poz. 1221 ze zm. (zob. wyżej,
+  m.in. Dz.U. 2026 poz. 815, od 4.07.2026) (numer
   artykułu NIE ustalony w tej sesji)** — jeśli powołujesz się na "art.
   140 Prawa telekomunikacyjnego" w piśmie z datą po 10.11.2024, to
   odesłanie jest NIEAKTUALNE i wymaga korekty na aktualną podstawę z PKE.

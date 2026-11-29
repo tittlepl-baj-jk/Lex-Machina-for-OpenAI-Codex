@@ -1,5 +1,18 @@
 # mod-DR — Służby i czynności operacyjno-rozpoznawcze — kontrola, tajemnice, odpowiedzialność
 
+**Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
+**Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
+**Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a, 88b, 89, 90, 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 3, 14b, 14c, 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15g, 15h; 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d, 25, 28a, 71a, 72, 94, 106, 145kc, 145ke; 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** USGr (ustawa o Straży Granicznej) — t.j. Dz.U. 2026 poz. 367 (zm. po t.j.: 2026/646 od 2026-06-01 — art. 41i; 2026/821 od 2026-06-23 — art. 37b, 37c, 55, 90a; 2026/815 od 2026-07-04 — art. 10e, 23; 2026/864 od 2026-10-01 — art. 1, 20, 20a, 20c, 20e, 30, 30a, 30b, 34a, 75a, 76, 94, 106; 2026/1281 od 2026-10-31 — art. 9e; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 125b, 125e).
+**Akt:** UZW (ustawa o Żandarmerii Wojskowej i wojskowych organach porządkowych) — t.j. Dz.U. 2026 poz. 159 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 42, 51; 2026/1281 od 2026-10-31 — art. 31).
+**Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2025 poz. 34 (zm. po t.j.: 2025/179 od 2025-02-27 — art. 37; 2024/1871 od 2025-03-19 — art. 112, 174, 193; 2025/1366 od 2025-07-01 — art. 89, 152, 152a, 152b, 172, 172b, 178, 178a, 178c, 178d, 178g, 179, 182, 183, 184, 184a, 185, 186; 2025/1823 od 2025-07-01 — art. 1, 178g, 187a; 2025/718 od 2026-01-01 — art. 189; 2026/646 od 2026-06-01 — art. 98; 2026/821 od 2026-06-23 — art. 81, 119, 120, 157, 157a; 2026/815 od 2026-07-04 — art. 37, 39; 2026/1281 od 2026-10-31 — art. 42, 46, 49, 49a, 50, 53, 54; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
+**Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
+**Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607y, 607ya, 607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+
 ## Status modułu
 
 Moduł prawa polskiego klasy eksperckiej. Stosować analogicznie do modułów prawa pracy i prawa karnego: intake → akty prawne → procedura → dowody → strategia → ryzyka → orzecznictwo → checklisty → workflow.
@@ -17,6 +30,57 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 
 ## Zakres spraw
 Kontrola operacyjna, czynności niejawne, dostęp do danych, odmowa informacji, szkody wynikłe z czynności służb, skargi na funkcjonariuszy, postępowania sprawdzające, poświadczenia bezpieczeństwa, informacje niejawne i materiały zastrzeżone.
+
+## ⚡ KONTROLA OPERACYJNA — NADZÓR SĄDU I PROKURATORA OD 31.10.2026 (Dz.U. 2026 poz. 1281)
+
+✅ [VER: ELI DU/2026/1281 text.pdf — art. 1–14, RZĄD 1, 2026-11-04] Ustawa z 4.09.2026 o zmianie ustaw
+w celu wzmocnienia nadzoru sądowego nad kontrolą operacyjną; ogł. 30.09.2026, w mocy **31.10.2026** (art. 14).
+Zdarzenie przed 31.10.2026 → brzmienie dotychczasowe; kontrola zarządzona przed tą datą → art. 11 (niżej).
+
+| Służba | Przepis po zmianie | Zmieniona przez 2026/1281 |
+|---|---|---|
+| Policja | art. 19 ust. 1a, 10, 14, 14a, 15j, 17a, 20 | art. 1 |
+| Straż Graniczna | art. 9e ust. 1a, 11, 15, 15a, 16j, 18a, 19, 20, 21 (nowy) | art. 2 |
+| Żandarmeria Wojskowa | art. 31 ust. 1a, 11, 15, 15a, 16j, 18–19 | art. 4 |
+| ABW | art. 27 ust. 1a, 10, 11a, 14, 14a, 15l, 16, 16a | art. 5 |
+| CBA | art. 17 ust. 1a, 10, 14, 14a, 15j, 16–17 | art. 6 |
+| SKW / SWW | art. 31 ust. 1a, 8, 10, 13, 13a, 14j, 15, 15a | art. 7 |
+| KAS | art. 118 ust. 2, 8, 13, 13a, 16; art. 122 ust. 4; art. 123 ust. 1a, 3, 4 | art. 9 |
+| SOP | art. 42 ust. 3, art. 46 ust. 1, art. 49 ust. 2, art. 49a (nowy), art. 50, 53, 54 | art. 10 |
+| Prokuratura | art. 11 § 1 Prawa o prokuraturze (roczna informacja PG — nowe kategorie) | art. 8 |
+| Biuro Nadzoru Wewnętrznego MSWiA | ustawa 1996/491: art. 11n i 11o uchylone, art. 11p ust. 1, 7, 11 | art. 3 |
+
+Wspólny model zmian (na przykładzie Policji, art. 19 — brzmienie z art. 1 ustawy 2026/1281):
+- **wniosek:** na żądanie prokuratora lub sądu organ załącza dalsze materiały zgromadzone przed złożeniem
+  wniosku, w całości albo we wskazanym zakresie (ust. 1a zd. 2);
+- **uzasadnienie:** sąd uzasadnia postanowienia o zarządzeniu, przedłużeniu i zgodzie następczej (ust. 10 zd. 3);
+- **informacja w toku:** organ informuje **sąd oraz prokuratora** o wynikach po zakończeniu, a na ich żądanie
+  również o przebiegu kontroli w trakcie jej trwania, z materiałami (ust. 14; poprzednio — tylko prokuratora);
+- **zakończenie z urzędu:** sąd okręgowy i prokurator mogą w każdym czasie wydać postanowienie o zakończeniu
+  kontroli (przesłanki z ust. 7 pkt 3 i 5); postanowienie uzasadnia się; na postanowienie sądu zażalenie
+  przysługuje prokuratorowi i organowi; do zażalenia — odpowiednio KPK (ust. 14a);
+- **zniszczenie materiałów:** w ciągu 3 miesięcy od zarządzenia sądu, w szczególnie uzasadnionych
+  przypadkach + 3 miesiące; niezwłoczna informacja dla sądu i prokuratora (ust. 15j); informacja o zniszczeniu
+  materiałów z ust. 17 — najpóźniej w 14 dni od wykonania zarządzenia, sądowi i prokuratorowi (ust. 17a);
+- **zażalenie:** na postanowienia z ust. 1, 3, 8 i 9 — prokuratorowi i organowi, który złożył wniosek (ust. 20).
+
+Właściwy sąd i prokurator różnią się między służbami — np. SKW: Wojskowy Sąd Okręgowy w Warszawie i Pierwszy
+Zastępca PG Prokurator Krajowy (art. 31 ust. 13a); KAS i SOP: Pierwszy Zastępca PG Prokurator Krajowy, SOP — Sąd
+Okręgowy w Warszawie (art. 49a); Policja: sąd okręgowy i „właściwy prokurator” z art. 19 ust. 1 — zawsze z ustawy danej służby.
+
+Przepisy przejściowe (art. 11–13):
+- art. 11 ust. 1 — nowe brzmienie przepisów o informowaniu i niszczeniu materiałów (np. art. 19 ust. 14, 15j,
+  17a ustawy o Policji) **nie stosuje się** do kontroli zarządzonej przed 31.10.2026;
+- art. 11 ust. 2 — postanowienie o zakończeniu kontroli z urzędu (np. art. 19 ust. 14a ustawy o Policji, art. 49a
+  ustawy o SOP) **nie stosuje się** do kontroli zarządzonej przed 31.10.2026;
+- art. 12 — dotychczasowe rozporządzenia o dokumentowaniu kontroli zachowują moc do nowych, najdłużej 24
+  miesiące (SG i SOP — 12 miesięcy);
+- art. 13 — pierwsza roczna informacja MSWiA o kontroli przez SG (art. 9e ust. 21) — do 30.06.2027.
+
+Praktyka (pismo, analiza): przy zarzucie wadliwości kontroli ustal **datę zarządzenia** (art. 11) i czy sąd
+lub prokurator żądali informacji w toku albo zakończyli kontrolę — brak uzasadnienia postanowienia
+wydanego od 31.10.2026 jest naruszeniem art. 19 ust. 10 zd. 3 ustawy o Policji (odpowiednio u innych służb).
+Treść pozostałych ustępów — każdorazowo z t.j. i ELI aktu zmienianego, nie z tej tabeli.
 
 ## ⭐ DZIAŁANIA/FIRMY POD PRZYKRYCIEM ("PRZYKRYWKĄ") — dodane 2026-07-18
 

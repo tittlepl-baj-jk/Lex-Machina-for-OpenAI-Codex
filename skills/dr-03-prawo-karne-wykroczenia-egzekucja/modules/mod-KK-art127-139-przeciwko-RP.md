@@ -1,5 +1,8 @@
 # mod-KK-art127-139-przeciwko-RP
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 **Wersja:** 1.0 | **Dodano:** 2026-07-17
 **Rola w systemie:** wypełnia lukę PODNIESIONĄ DO WYSOKIEGO PRIORYTETU
 przez użytkownika w kontekście obecnej sytuacji bezpieczeństwa (wojna
@@ -231,7 +234,7 @@ KROK 6: Czy poszkodowanym jest PAŃSTWO SOJUSZNICZE (nie RP)?
 ## 8. LITERATURA I ŹRÓDŁA (zweryfikowane online 2026-07-17)
 
 - Tekst jednolity KK — ISAP/lexlege.pl/arslege.pl (art. 127-139,
-  Dz.U. 2025 poz. 383 t.j.).
+  Dz.U. 2026 poz. 1342 t.j.).
 - S. Hoc, *Szpiegostwo w znowelizowanym Kodeksie karnym* — krytyczna
   analiza reformy 2023 r., w tym kontrowersje wokół zakresu zmian.
 - F. Hoc (lub inny autor, ⚠️ imię niepotwierdzone w pełni w tej sesji),

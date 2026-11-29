@@ -9,6 +9,15 @@ to ta sama logika klasyfikacji, jaką shared/DEDUPLICATION-POLICY.md
 stosuje do modułów merytorycznych: rzeczy używane przez ≥2 skille
 produkcyjne (tu: pisma-procesowe-v3 i pisma-proste-v2) należą do shared/.
 
+## inwentarz_zeznan.py — inwentarz zeznań świadka (F-240)
+
+```bash
+python3 -I inwentarz_zeznan.py --swiadek Kowalski protokol1.txt protokol2.txt --pismo pismo.txt
+```
+Wszystkie wypowiedzi świadka (protokół, znacznik czasu, pytający, flagi NW/RELACJA/WIEDZA), pary między
+protokołami (SW-A9: niepamięć wobec wiedzy; zaprzeczenie tylko w jednej wersji), status w piśmie.
+Kod 3 = para, której żadna strona nie trafiła do pisma. Testy: `test_inwentarz_zeznan.py`.
+
 ## walidator_cytowan.py — deterministyczna weryfikacja cytowań (audyt komercyjny, punkt 1)
 
 Sprawdza, czy każde powołanie (art., §, Dz.U., sygnatura orzeczenia) w
@@ -18,7 +27,21 @@ orzeczenia.ms.gov.pl) w logu sesji.
 
 ```
 python3 walidator_cytowan.py --document pismo.docx --log sesja.json
+python3 walidator_cytowan.py --document pismo.docx --format   # zapis powołań, bez logu (zgł. #109)
+python3 walidator_cytowan.py --self-test   # przypadki zgł. #89 i #109
 ```
+
+Kontrola zapisu (`--format`, od shared 3.99.30, zgł. #109): reguła `JUR:format-cytowania`, kody F1–F9
+(`Dz.U.` bez spacji, brak „z … r.”, „t.j.”, „ze zm.”, `Dz.U.RRRR.N`, metryka/ELI/URL w treści, `KPC`, `§1` / przecinki /
+`^`, skrót przed wprowadzeniem). Sprawdzana treść kończy się na nagłówku `CZĘŚĆ ROBOCZA`. Kod wyjścia 3 = naruszenia
+(1 = brak weryfikacji ma pierwszeństwo). Ekstrakcja: skróty z kropkami i mieszane (`k.p.c.`, `u.KRS`), jednostki
+(`ust.`, `pkt`, `lit.`), indeksy górne (`398²²`; w .docx superscript), `Dz.U.RRRR.N`, `Dz. U. poz. N`, `Nr N, poz. N`;
+.docx z tabelami. Dopasowanie do logu: `KPC` = `k.p.c.`, `398²²` = `398^22`, `398²²` ≠ `398`.
+
+Dopasowanie (od shared 3.99.19, zgł. #89): domena urzędowa = host z `urlparse` równy domenie
+albo `*.domena`, tylko `https` (także w `result_urls`); zgodność = pełny identyfikator
+(Dz.U.: rok + pozycja, także ELI `DU/RRRR/POZ` i `WDU…`; sygnatura: wszystkie człony;
+artykuł: numer [+ §] [+ skrót kodeksu]), nie pojedynczy ciąg cyfr.
 
 Przykład (żywy test, oba scenariusze):
 ```
@@ -86,6 +109,8 @@ i przetestowane** (wcześniej ten README tylko je opisywał, bez kodu):
 | Skrypt | Test | Wynik |
 |---|---|---|
 | `walidator_cytowan.py` | syntetyczny .md + .docx + 2 fixture'y `przyklady/` | ✅ wszystkie 4 przypadki poprawne |
+| `walidator_cytowan.py` (3.99.30) | `test_walidator_cytowan.py`: ekstrakcja skrótów/jednostek/indeksów, warianty dziennika, `KPC` = `k.p.c.`, F1–F9, część robocza, CLI exit 3, .docx (tabela + superscript); `--self-test` | ✅ 19/19 + 32/32 |
+| `walidator_cytowan.py` (3.99.20) | `test_walidator_cytowan.py`: podciąg domeny (`msn.pl`, `sn.pl.evil…`, ścieżka), http, liczba jako całość, pełny identyfikator, sygnatura różna literą izby, ID ISAP; `--self-test` | ✅ 7/7 + 14/14; fixture'y `przyklady/` bez zmiany wyniku |
 | `extract_api_verification_log.py` | self-test: konwersacja z web_fetch + web_search + 1 wywołanie bez wyniku | ✅ 2/2 zdarzenia poprawnie wydobyte, wywołanie bez wyniku poprawnie pominięte |
 | `export_gate.py` | self-test end-to-end: 2 powołania, 1 zweryfikowane w konwersacji, 1 nie | ✅ poprawna blokada (exit 1) ze wskazaniem dokładnego powołania; test ścieżki pozytywnej (wszystko zweryfikowane, exit 0) wykonany osobno, PASS |
 
@@ -113,7 +138,7 @@ przed podłączeniem do produkcji.
 ## adapter_krs_vat.py — odczyt KRS i Białej listy VAT (F-204)
 
 Własny adapter (bez serwerów zewnętrznych, bez klucza API) dwóch rejestrów
-publicznych, wpięty w `shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md` przy
+publicznych, wpięty w `JUR:identyfikacja-strony-umowy` przy
 weryfikacji elementów E01 (NIP), E02 (nazwa rejestrowa), E03 (KRS), E05
 (adres siedziby) i przy ustalaniu sposobu reprezentacji podmiotu.
 
@@ -146,6 +171,14 @@ live-zmierzonej odpowiedzi KRS) + 2 live (`LEX_LIVE=1`), oba PASS 2026-09-26
 (KRS: FOUND; WL: ERROR z poprawną podpowiedzią WAF — test przechodzi, bo
 sprawdza POPRAWNE ROZPOZNANIE blokady, nie sukces połączenia).
 
+## check_widget_no_ai_egress.py — widgety bez wywołań dostawców AI
+
+```bash
+python3 check_widget_no_ai_egress.py --repo-root "Wersja rozwojowa rozpakowana"   # exit 1 = endpoint AI
+```
+
+Egzekwuje `UNIVERSAL-RUNTIME-ADAPTER.md` §5 dla `*.html`/`*.js`/`*.jsx`/`*.mjs`.
+
 ## Nie mylić z audyt-systemu-v4/scripts/ci_check_shared.py
 
 Ten katalog i `audyt-systemu-v4/scripts/` rozwiązują różne problemy:
@@ -160,7 +193,7 @@ w `audyt-systemu-v4/references/AUDIT-JOURNAL.md`, wpis AUDYT-2026-07-12g.
 
 Dla nowych integracji preferuj `{"session_id":"...","events":[...]}`. Event zawiera `tool`, źródło, opcjonalny `query_context` i status. Claude/Anthropic legacy pozostaje obsługiwany; obsługiwane są też generyczne tool-call/result i ukończone wpisy Responses-style. Sam call bez wyniku nie jest weryfikacją.
 
-Serwery MCP: od 3.93 w `audyt-systemu-v4/mcp-servers/` (rozpakowane; przeniesione z tego katalogu).
+Serwery MCP: od 3.93 w `prawo-polskie-v2/mcp-servers/` (rozpakowane; przeniesione z tego katalogu).
 
 ## F-206 (2026-09-26d) — przywrócenie 8 narzędzi z historii git
 
@@ -196,4 +229,4 @@ Pliki fixture `przyklady/konwersacja_api_przyklad.json`, `przyklady/przyklad_pis
 
 ## Serwery MCP
 
-Od 3.93: `audyt-systemu-v4/mcp-servers/` — instalacja: `KONEKTORY-REKOMENDOWANE.md` § GDZIE SIĘ KONFIGURUJE SERWER MCP.
+Od 3.93: `prawo-polskie-v2/mcp-servers/` — instalacja: `KONEKTORY-REKOMENDOWANE.md` § GDZIE SIĘ KONFIGURUJE SERWER MCP.

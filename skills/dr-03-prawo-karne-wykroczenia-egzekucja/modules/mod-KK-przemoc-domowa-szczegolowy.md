@@ -1,5 +1,9 @@
 # Przemoc Domowa — Szczegółowy Framework
 
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+
 ## ABSOLUTNY PRIORYTET — BEZPIECZEŃSTWO PRZED ANALIZĄ PRAWNĄ
 ```
 ⚠️ ZAWSZE sprawdź przed przystąpieniem do analizy:
@@ -34,7 +38,9 @@ NUMERY ALARMOWE — PODAJ NATYCHMIAST GDY SYTUACJA NAGŁA:
    → Nakaz opuszczenia lokalu LUB zakaz zbliżania i kontaktu
    → Obowiązuje 14 dni od wydania
    → Przedłużenie: sąd na wniosek pokrzywdzonego — przed upływem 14 dni
-   → Naruszenie: przestępstwo z art. 244 KK (do 3 lat)
+   → Naruszenie: art. 244 KK (3 mies.–5 lat) obejmuje środki ORZECZONE PRZEZ SĄD (w tym nakaz
+     okresowego opuszczenia lokalu, zakaz kontaktowania się i zbliżania); nakazu wydanego przez
+     Policję art. 244 nie wymienia — skutek naruszenia ustal w ustawie o Policji i KPK ⚠️ [NIEWERYFIKOWANE]
 
 2. NIEBIESKA KARTA (procedura NK):
    → Wszczynana przez: Policję, MOPS, szkołę, ochronę zdrowia, GKRPA
@@ -57,7 +63,7 @@ PODSTAWOWE PRZEPISY:
     §1: do 3 lat | TRYB: na wniosek (§2) — ZŁÓŻ WNIOSEK PISEMNIE
 
   Art. 190a KK — stalking / cyberstalking (często łącznie z art. 207)
-    §1/§2: **6 miesięcy – 8 lat** (Dz.U. 2025 poz. 383)
+    §1/§2: **6 miesięcy – 8 lat** (Dz.U. 2026 poz. 1342)
     §3:   targnięcie pokrzywdzonego na życie — **2–15 lat** (art. 190a §3 KK)
     TRYB: na wniosek pokrzywdzonego
 
@@ -155,7 +161,7 @@ REKOMENDACJA: □ Nakaz natychmiastowy  □ Zawiadomienie karne  □ Nakaz sądo
 | Przemoc ekonomiczna — rozdzielność | `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KRO-rodzinne.md` |
 | Orzecznictwo SN / SA | `orzeczenia-sadowe-v2` |
 
-*Art. 207 KK: Dz.U. 2025 poz. 383 t.j. | Art. 190a KK: nowelizacja od 01.10.2023*
+*Art. 207 KK: Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342) | Art. 190a KK: nowelizacja od 01.10.2023*
 *Ustawa o przeciwdziałaniu przemocy domowej (dawniej „w rodzinie"): Dz.U. 2024 poz. 1673 t.j. (✅ [VER] RZĄD 1 2026-09-16e; `2021/1249` — wygasły) — weryfikuj w isap.sejm.gov.pl*
 *KRO: Dz.U. 2026 poz. 236 t.j. | KPC: Dz.U. 2026 poz. 468 t.j.*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*
