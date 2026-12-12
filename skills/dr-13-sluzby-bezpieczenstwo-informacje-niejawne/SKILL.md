@@ -1,6 +1,6 @@
 ---
 name: dr-13-sluzby-bezpieczenstwo-informacje-niejawne
-version: "3.28"
+version: "3.32"
 description: "Służby, bezpieczeństwo i informacje niejawne: Policja, ABW/AW i inne służby, obrona, ochrona informacji niejawnych oraz publicznoprawne ramy bezpieczeństwa."
 dependencies:
   requires:
@@ -36,6 +36,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)`
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, kompetencji, kary ani terminu wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `sn_*`, `cbosa_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[SN, CBOSA]`.
 
 **Prawo służb mundurowych było wielokrotnie nowelizowane w 2024–2025.**
 Dz.U. 2025 poz. 1366 zmienia równocześnie: Policję, SG, PSP, ABW, AW, SKW, SWW, SOP.
@@ -81,7 +85,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Służby, bezpieczeństwo, informacje niejawne — pojęcia (informacja niejawna, klauzula, dostęp) zdefiniowane wprost w ustawie o ochronie informacji niejawnych i pokryte w mod-ustawa-informacje-niejawne. Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (12 łącznie — ✓ 12 OK, ☐ 0 STUB)
+## Moduły (13 łącznie — ✓ 13 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-13:** dodano `mod-ustawa-SKW-SWW.md` — zamyka F-59:
 SKW i SWW (wojskowe służby specjalne) nie miały dedykowanego pokrycia,
@@ -180,6 +184,8 @@ OCHRONA PRZECIWPOŻAROWA:
                WARN-29 zamknięty 2026-07-07 — trzy akty, jeden moduł domenowy;
                dyscyplinarka PSP rozdz. 11, status stowarzyszeniowy OSP,
                obowiązki właściciela obiektu w zakresie ppoż.)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR13
+              (przepisy wprowadzające (DR-13): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ---

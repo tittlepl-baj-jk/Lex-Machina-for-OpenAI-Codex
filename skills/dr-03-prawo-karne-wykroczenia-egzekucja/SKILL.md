@@ -1,6 +1,6 @@
 ---
 name: dr-03-prawo-karne-wykroczenia-egzekucja
-version: "3.82"
+version: "3.85"
 description: "Prawo karne, wykroczenia i egzekucja: KK, KPK, KKW, KW, KPW, KKS, kwalifikacja karnomaterialna, tryby ścigania i wykonanie orzeczeń."
 dependencies:
   requires:
@@ -66,6 +66,10 @@ najpierw indeks, potem WYŁĄCZNIE właściwy plik części wg tabeli. Ścieżka
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
 
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `sp_*`, `sn_*`, `saos_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[SP, SN]`.
+
 
 > ⛔ **SELF-CHECK ANTY-FASADA — obowiązkowy przed wysłaniem odpowiedzi/pisma**
 > (podłączone 2026-08-24, flaga F-115 P3 — zamknięcie zakresu 16 skilli DR):
@@ -121,7 +125,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   prawo-polskie-v2/krajowe/shared/mod-niepelnosprawnosc-intelektualna-gluchota.md)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (71 łącznie — ✓ 71 OK, ☐ 0 STUB; 1 przeniesiony do shared/)
+## Moduły (72 łącznie — ✓ 72 OK, ☐ 0 STUB; 1 przeniesiony do shared/)
 
   [✓] OK    mod-KK-current-state-COV
   [✓] OK    mod-KKW-current-state-COV
@@ -519,6 +523,8 @@ AUDIT-JOURNAL.md`.
                poplecznictwo są już dobrze pokryte — bez duplikacji)
               (odpowiedzialność karna spółek — dopisany do listy 2026-07-15, plik
                istniał wcześniej)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR03
+              (przepisy wprowadzające (DR-03): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 > **Przeniesiony do shared/ (2026-07-12):** `mod-KK-stalking-szczegolowy` był

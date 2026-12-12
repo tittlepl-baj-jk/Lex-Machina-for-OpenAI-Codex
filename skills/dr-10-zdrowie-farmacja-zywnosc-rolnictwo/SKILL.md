@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.65"
+version: "3.69"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -36,6 +36,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)`
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, kary, stawki refundacyjnej, dopłaty ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `cbosa_*`, `sp_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[NIL, CBOSA]`.
 
 **Prawo farmaceutyczne i medyczne jest nowelizowane kilka razy rocznie.**
 Prawo farmaceutyczne: nowelizacje Dz.U. 2025 poz. 924, 1416, 1537 po t.j. Dz.U. 2026 poz. 612.
@@ -81,7 +85,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zdrowie, farmacja, żywność, rolnictwo — pojęcia dziedzinowe (świadczenie zdrowotne, podmiot leczniczy, produkt leczniczy) zdefiniowane wprost w aktach sektorowych (ustawa o działalności leczniczej, Prawo farmaceutyczne) i pokryte w modułach DR-10. Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (32 łącznie — ✓ 32 OK, ☐ 0 STUB)
+## Moduły (36 łącznie — ✓ 36 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-13 (F-45, częściowa):** dodano formalne wpisy `[✓]`
 dla dwóch modułów niżej — istniały fizycznie od 2026-08-12 (podział
@@ -227,6 +231,14 @@ EDUKACJA I SPORT:
               (ustawa o sporcie + imprezy masowe + usługi turystyczne)
   [✓] NOWY  mod-ustawa-system-informacji-ochrona-zdrowia-SIOZ
               (SIOZ: SIM, EDM, IKP, rejestry medyczne, dostęp do danych; t.j. Dz.U. 2026 poz. 1304; zm. 2025/1705 od 1.01.2027)
+  [✓] NOWY  mod-ustawa-Krajowa-Siec-Kardiologiczna
+              (KSK Dz.U. 2025 poz. 779: trzy poziomy ośrodków, kwalifikacja przez Prezesa NFZ, koordynator, Krajowa Rada Kardiologiczna, Karta e-KOK od 2028)
+  [✓] NOWY  mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne
+              (nazwy pochodzenia i oznaczenia geograficzne Dz.U. 2023 poz. 588: rejestracja przez ministra rolnictwa, tymczasowa ochrona krajowa, kontrola zgodności, lista produktów tradycyjnych, kary)
+  [✓] NOWY  mod-ustawa-produkty-kosmetyczne
+              (produkty kosmetyczne Dz.U. 2018 poz. 2227 (rozporządzenie 1223/2009): oznakowanie po polsku, wykaz zakładów, ciężkie działania niepożądane, nadzór PIS/IH, kary)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR10
+              (przepisy wprowadzające (DR-10): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ---

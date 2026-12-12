@@ -28,6 +28,7 @@ import { z } from "zod";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { sygnal, owinSerwer, budzetWyczerpany, pozostalyBudzet, opisBleduSieci, przyczynaSieci } from "../wspolne/budzet.mjs";
+import { schematWyboru, zastosujWybor, oddzielZdanieOdrebne, sekcjeZRolami, zakresRozstrzygniecia, UWAGA_WYBORU } from "../wspolne/wybor-tekstu.mjs";
 import { promises as dnsP } from "node:dns";
 import net from "node:net";
 import tls from "node:tls";
@@ -90,9 +91,15 @@ export function extractDocIds(html) {
   }
   return out;
 }
+// Strona bez trafień nie ma licznika „Znaleziono N orzeczeń”, tylko komunikat o braku wyników: to
+// zero trafień, nie zmiana strony (test konektorów 01.11.2026: „II OSK 2629/31”, „II SA/Kr 1234/03”
+// dawały „możliwy drift HTML”). Strona wyszukiwarki rozpoznawana po formularzu kryteriów.
+const NO_HITS_RE = /Nie\s+znaleziono\s+(?:żadnych\s+)?orzecze[ńn]|Brak\s+orzecze[ńn]\s+spełniających|Nie\s+znaleziono\s+dokument[óo]w|Liczba\s+znalezionych\s+orzecze[ńn]:\s*0\b/i;
 export function extractTotal(html) {
-  const m = unescapeHtml(html).match(TOTAL_RE);
-  return m ? Number(m[1]) : null;
+  const text = unescapeHtml(html);
+  const m = text.match(TOTAL_RE);
+  if (m) return Number(m[1]);
+  return NO_HITS_RE.test(text) ? 0 : null;
 }
 export function normalizeCaseNumber(s) {
   return unescapeHtml(s ?? "").replace(/\u00a0/g, " ").trim().toUpperCase()
@@ -251,14 +258,22 @@ export function naSchemat(v) {
   const baza = { query_type: "orzeczenie", source: "cbosa", snapshot: "🟨", awans: false, retrieved_at: new Date().toISOString() };
   const poz = (d) => ({ identyfikator: d.case_number, sad: d.court, data_wyroku: d.judgment_date,
     url_zrodlowy: d.url, doc_id: d.doc_id, uzasadnienie_dostepne: d.reasoning_available,
+    // Prawomocność z karty (jak cbosa_pobierz): model poprzestający na sprawdzeniu też ją widzi (raport 29.11.2026).
+    ...(d.finality ? { prawomocnosc: `${d.finality} (wg CBOSA)` } : {}),
     sentencja: d.operative_part?.slice(0, 1500) ?? null, rola: "KANDYDAT" });
   if (v.status === "OUT_OF_SCOPE") return { status: "OUT_OF_SCOPE", ...baza, powod: v.powod,
     uwaga: "Wynik CBOSA niepotwierdzony (fail-closed). Nie wolno z niego wnioskować o istnieniu ani braku orzeczenia." };
   if (v.status === "NOT_FOUND") return { status: "OUT_OF_SCOPE", ...baza, powod: "Brak dokładnego trafienia w CBOSA.",
     odrzucone_post_checkiem: v.rejected ?? [], uwaga: "Brak dokładnego trafienia w CBOSA ≠ brak orzeczenia (NSA/WSA: OUT_OF_SCOPE). " + SNAP };
   if (v.status === "AMBIGUOUS") return { status: "AMBIGUOUS", ...baza, kandydaci: v.matches.map(poz), uwaga: SNAP };
-  return { status: "FOUND", ...baza, result: poz(v.matches[0]), confidence: "snapshot",
-    odrzucone_post_checkiem: v.rejected, uwaga: SNAP };
+  const d = v.matches[0];
+  // Wyrok WSA mógł zostać uchylony przez NSA; konektor tego nie ustala (raport 29.11.2026: IV SA/Wa 2145/22).
+  const wsa = /\bSAB?\//.test(d.case_number ?? "") && !/orzeczenie\s+prawomocne/i.test(d.finality ?? "");
+  return { status: "FOUND", ...baza, result: poz(d), confidence: "snapshot",
+    odrzucone_post_checkiem: v.rejected,
+    ...(wsa ? { ostrzezenie: "Wyrok WSA bez potwierdzonej prawomocności: konektor nie sprawdził, czy NSA go nie uchylił. " +
+      "Przed cytowaniem jako aktualnego poglądu ustal w CBOSA orzeczenie NSA w tej sprawie (skarga kasacyjna, sygnatura OSK/FSK/GSK) i jego wynik." } : {}),
+    uwaga: SNAP };
 }
 
 // ── HTTP: sesja z cookies, przekierowania ręcznie (host przypięty), kontrola transferu ───────
@@ -276,6 +291,23 @@ export async function zPonowieniem(proba, { przerwa = 1500, prob = 3, budzet = p
   }
 }
 
+// Odstęp między KAŻDYM żądaniem HTTP do CBOSA w tym procesie, także ponowieniem i stroną wyników
+// (test konektorów 01.11.2026: 17 wywołań narzędzi dało ok. 100 połączeń przez ponowienia), oraz
+// dzienny limit liczony przed wysłaniem. LEX_CBOSA_ODSTEP_MS / LEX_CBOSA_LIMIT_DZIENNY zmieniają wartości.
+let ostatnieZadanie = 0;
+let dzienLicznika = "";
+let zadanDzis = 0;
+async function odczekajNaCbosa() {
+  const dzien = new Date().toISOString().slice(0, 10);
+  if (dzien !== dzienLicznika) { dzienLicznika = dzien; zadanDzis = 0; }
+  const limit = Number(process.env.LEX_CBOSA_LIMIT_DZIENNY ?? 2000);
+  if (zadanDzis >= limit) throw new Error(`CBOSA: dzienny limit ${limit} żądań wyczerpany (ochrona źródła) — spróbuj jutro`);
+  const odstep = Number(process.env.LEX_CBOSA_ODSTEP_MS ?? 1500);
+  const czekaj = ostatnieZadanie + odstep - Date.now();
+  ostatnieZadanie = Math.max(Date.now(), ostatnieZadanie + odstep);
+  zadanDzis += 1;
+  if (czekaj > 0) await new Promise((r) => setTimeout(r, czekaj));
+}
 class Sesja {
   constructor() { this.cookies = new Map(); }
   zadanie(url, init = {}) { return zPonowieniem(() => this.jednoZadanie(url, init)); }
@@ -285,12 +317,13 @@ class Sesja {
       if (u.protocol !== "https:" || u.hostname !== HOST) throw new Error(`Odmowa: host spoza CBOSA (${u.host})`);
       const headers = { "User-Agent": process.env.LEX_CBOSA_USER_AGENT || "lex-machina-cbosa/1.0", Accept: "text/html,application/xhtml+xml,*/*;q=0.8", "Accept-Language": "pl-PL,pl;q=0.9", ...(init.headers ?? {}) };
       if (this.cookies.size) headers.Cookie = [...this.cookies].map(([k, v]) => `${k}=${v}`).join("; ");
+      await odczekajNaCbosa();
       const r = await fetch(url, { ...init, headers, redirect: "manual", signal: sygnal(40000), lexPowtarzalne: true }); // wyszukiwarka i odczyt niczego nie zmieniają
       for (const c of r.headers.getSetCookie?.() ?? []) { const [kv] = c.split(";"); const i = kv.indexOf("="); if (i > 0) this.cookies.set(kv.slice(0, i).trim(), kv.slice(i + 1).trim()); }
       if (r.status >= 300 && r.status < 400 && r.headers.get("location")) {
         url = new URL(r.headers.get("location"), url).href; init = { method: "GET" }; continue;
       }
-      if (!r.ok) throw new Error(`CBOSA HTTP ${r.status}`);
+      if (!r.ok) throw Object.assign(new Error(`CBOSA HTTP ${r.status}`), { status: r.status });
       let buf;
       try { buf = Buffer.from(await r.arrayBuffer()); }
       catch (e) { throw new Error(opisBleduSieci(e, HOST), { cause: e }); }
@@ -330,6 +363,10 @@ const blad = (e, sygnatura) => ({ status: "ERROR", query_type: "orzeczenie", sou
   kanal_zastepczy: `CBOSA niedostępna — awaria kanału, nie wynik. Trop zastępczy (F-183a): web_search site:orzeczenia.nsa.gov.pl${sygnatura ? ` "${sygnatura}"` : ""}; wynik wyszukiwarki to trop, nie weryfikacja. Diagnoza: cbosa_diagnoza.`,
   retrieved_at: new Date().toISOString() });
 const tekst = (w) => ({ content: [{ type: "text", text: JSON.stringify(w, null, 2) }] });
+// Strona bez licznika wyników i bez komunikatu o braku trafień (blokada bez znaczników ochrony, przerwa,
+// zmiana układu) to awaria kanału, nie zero trafień (mcp-nsa 1.4.0: obca strona 200 ≠ „Brak wyników”).
+const stronaNierozpoznana = (sygnatura) => ({ ...blad(new Error("CBOSA zwróciła stronę bez licznika wyników i bez komunikatu " +
+  "o braku orzeczeń (blokada, przerwa techniczna albo zmiana układu strony) — to nie jest brak trafień."), sygnatura), snapshot: "🟨" });
 const server = owinSerwer(globalThis.__LEX_MCP_WSPOLNY ?? new McpServer({ name: "cbosa-connector", version: "1.0.0" }));
 
 server.registerTool("cbosa_sprawdz_sygnature", {
@@ -341,6 +378,7 @@ server.registerTool("cbosa_sprawdz_sygnature", {
   try {
     const s = new Sesja();
     const pierwsza = await szukaj(s, { sygnatura: sygnatura.trim() });
+    if (extractTotal(pierwsza) === null) return tekst(stronaNierozpoznana(sygnatura));
     const v = await weryfikujSygnature(pierwsza, sygnatura,
       (p) => s.zadanie(`${BASE}/cbo/find?p=${p}`), (id) => s.zadanie(`${BASE}/doc/${id}`));
     return tekst(naSchemat(v));
@@ -359,7 +397,7 @@ server.registerTool("cbosa_szukaj", {
     const s = new Sesja();
     let html = await szukaj(s, { wszystkieSlowa: fraza, odDaty: odDaty ?? "", doDaty: doDaty ?? "" });
     const total = extractTotal(html);
-    if (total === null) return tekst({ status: "OUT_OF_SCOPE", query_type: "orzeczenie", source: "cbosa", powod: "Nie rozpoznano licznika wyników — możliwy drift HTML." });
+    if (total === null) return tekst(stronaNierozpoznana());
     if ((strona ?? 1) > 1) html = await s.zadanie(`${BASE}/cbo/find?p=${strona}`);
     const ids = extractDocIds(html);
     return tekst({ status: total === 0 ? "OUT_OF_SCOPE" : "AMBIGUOUS",
@@ -370,19 +408,47 @@ server.registerTool("cbosa_szukaj", {
 
 server.registerTool("cbosa_pobierz", {
   title: "CBOSA — dokument po doc_id (fail-closed)",
-  description: "Sygnatura, sąd, data, sentencja, uzasadnienie. Niekompletny dokument = ERROR/OUT_OF_SCOPE.",
-  inputSchema: { doc_id: z.string().regex(DOC_ID_RE).describe("10 znaków, np. 099620132A") },
-}, async ({ doc_id }) => {
+  description: "Sygnatura, sąd, data, sentencja, uzasadnienie. Niekompletny dokument = ERROR/OUT_OF_SCOPE. " +
+    "Wybór: sekcja (sentencja/uzasadnienie albo uzasadnienie według autora: wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy), " +
+    "akapity '12-20', szukaj [frazy] z sąsiednimi akapitami. Wynik ma zakres_rozstrzygniecia (sentencja i jawne granice rozpoznania).",
+  inputSchema: { doc_id: z.string().regex(DOC_ID_RE).describe("10 znaków, np. 099620132A"), ...schematWyboru(z) },
+}, async ({ doc_id, ...wyb }) => {
   try {
     const d = parsujDokument(await new Sesja().zadanie(`${BASE}/doc/${doc_id.toUpperCase()}`), doc_id);
+    const sekcje = sekcjeZRolami({ sentencja: d.operative_part, ...oddzielZdanieOdrebne(d.reasoning) }, d.court);
+    const zakres_rozstrzygniecia = zakresRozstrzygniecia(d.operative_part, sekcje.uzasadnienie, d.court);
+    const calosc = [d.operative_part, d.reasoning].filter(Boolean).join("\n");
+    const w = zastosujWybor(calosc, sekcje, wyb);
+    const meta = { identyfikator: d.case_number, sad: d.court, data_wyroku: d.judgment_date, url_zrodlowy: d.url,
+      ...(d.finality ? { prawomocnosc: `${d.finality} (wg CBOSA)` } : {}) };
+    if (w?.brak_sekcji) {
+      return tekst({ status: "NOT_FOUND", query_type: "orzeczenie", source: "cbosa", snapshot: "🟨", awans: false,
+        result: { ...meta, uzasadnienie_dostepne: d.reasoning_available },
+        uwaga: `CBOSA nie ma sekcji ${w.sekcja} dla tego dokumentu (np. uzasadnienie niesporządzone). ${SNAP}` });
+    }
+    if (w) {
+      return tekst({ status: "FOUND", query_type: "orzeczenie", source: "cbosa", snapshot: "🟨", awans: false, confidence: "snapshot",
+        result: { ...meta, sekcja: w.sekcja, ...(w.wybor ?? { tresc: w.tekst }), zakres_rozstrzygniecia },
+        uwaga: `${w.wybor ? UWAGA_WYBORU + " " : ""}${SNAP}` });
+    }
     return tekst({ status: "FOUND", query_type: "orzeczenie", source: "cbosa", snapshot: "🟨", awans: false, confidence: "snapshot",
       result: { identyfikator: d.case_number, sad: d.court, data_wyroku: d.judgment_date, url_zrodlowy: d.url,
         ...(d.finality ? { prawomocnosc: `${d.finality} (wg CBOSA)` } : {}),
-        sentencja: d.operative_part, uzasadnienie: d.reasoning, uzasadnienie_dostepne: d.reasoning_available },
+        sentencja: d.operative_part, uzasadnienie: d.reasoning, uzasadnienie_dostepne: d.reasoning_available, zakres_rozstrzygniecia },
       uwaga: d.brak_metadanych ? `Karta bez pól: ${d.brak_metadanych.join(", ")} (inny układ karty) — treść odczytana. ${SNAP}` : SNAP });
   } catch (e) {
     // Dokument odczytany, ale niekompletny/zmieniony układ (fail-closed parsera) = OUT_OF_SCOPE; awaria kanału = ERROR.
-    if (/HTTP|sieci|Połączenie|TLS|DNS|limicie czasu|Niekompletny transport|Niekompletny HTML|fetch failed/i.test(String(e?.message ?? e))) return tekst({ ...blad(e), snapshot: "🟨" });
+    // Także zerwane gniazdo undici (UND_ERR_SOCKET, „other side closed”) w przyczynie błędu: test
+    // konektorów 01.11.2026 dostał tu OUT_OF_SCOPE dla 24D0465448 przy awarii sieci.
+    // Nieistniejący doc_id: CBOSA odpowiada 410 albo 404 (mcp-nsa 1.4.0, zmierzone na żywo) — to brak
+    // dokumentu o tym identyfikatorze, nie awaria kanału (NSA/WSA: brak trafień = OUT_OF_SCOPE).
+    if (e?.status === 404 || e?.status === 410) {
+      return tekst({ status: "OUT_OF_SCOPE", query_type: "orzeczenie", source: "cbosa", snapshot: "🟨",
+        powod: `CBOSA nie ma dokumentu ${doc_id.toUpperCase()} (HTTP ${e.status}). Sprawdź doc_id z wyników cbosa_szukaj albo szukaj po sygnaturze.`,
+        retrieved_at: new Date().toISOString() });
+    }
+    const opis = `${String(e?.message ?? e)} ${e?.cause?.code ?? ""} ${e?.cause?.message ?? ""}`;
+    if (/HTTP|sieci|Połączenie|TLS|DNS|limicie czasu|Niekompletny transport|Niekompletny HTML|fetch failed|UND_ERR|socket|other side closed|terminated|ECONN|ETIMEDOUT|ENOTFOUND|EAI_AGAIN/i.test(opis)) return tekst({ ...blad(e), snapshot: "🟨" });
     return tekst({ status: "OUT_OF_SCOPE", query_type: "orzeczenie", source: "cbosa", powod: String(e?.message ?? e), retrieved_at: new Date().toISOString() });
   }
 });

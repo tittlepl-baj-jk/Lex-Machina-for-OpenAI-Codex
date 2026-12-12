@@ -1,7 +1,7 @@
 # Różnice edycji Codex wobec oficjalnej wersji
 <!-- Autor: [CODEX] | Utworzony: 2026-10-26 -->
 
-Źródło: `a4bc587942c03001ee47ed660a79cb8db5397bf8`, katalog
+Źródło: `211b61797f96137701dc0941ca403771dcf4e4c6`, katalog
 `Wersja rozwojowa rozpakowana`. Integracja nie jest rozszerzeniem
 metodologii prawnej autora. Generator `scripts/build_port.py` zapisuje każdą
 adaptację w `manifest.json` -> `changes`.

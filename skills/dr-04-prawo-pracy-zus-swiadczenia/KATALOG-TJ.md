@@ -2,14 +2,15 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-04 (158)
+## Obowiązujące teksty jednolite — DR-04 (164)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
 | Akt | Tekst jednolity i zmiany po t.j. | Używają | Źródło dziedziny |
 |---|---|---|---|
-| FUS — o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych | Dz.U. 2025 poz. 1749 t.j.; zm. po t.j.: 2025/1159 od 2026-01-01, 2026/425 od 2026-04-14, 2026/26 [OD 2027-01-01: 2026/26] | mod-FUS-uzupelnienie-pokrycia-2026, mod-FUS-zasilek-pogrzebowy-renta-rodzinna-waloryzacja, mod-SUS-ZUS-ubezpieczenia-spoleczne, mod-SUS-current-state-COV, mod-SUS-dzial-2-podleganie-ubezpieczeniom, mod-SUS-uzupelnienie-pokrycia-2026, mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze, mod-emerytury-pomostowe, mod-umowa-PL-Japonia-zabezpieczenie-spoleczne, mod-umowa-PL-UA-zabezpieczenie-spoleczne | nagłówek modułu |
+| FUS — o emeryturach i rentach z Funduszu Ubezpieczeń Społecznych | Dz.U. 2026 poz. 1533 t.j. | mod-FUS-uzupelnienie-pokrycia-2026, mod-FUS-zasilek-pogrzebowy-renta-rodzinna-waloryzacja, mod-SUS-ZUS-ubezpieczenia-spoleczne, mod-SUS-current-state-COV, mod-SUS-dzial-2-podleganie-ubezpieczeniom, mod-SUS-uzupelnienie-pokrycia-2026, mod-dodatek-pielegnacyjny-swiadczenie-rehabilitacyjne-wyrownawcze, mod-emerytury-pomostowe, mod-umowa-PL-Japonia-zabezpieczenie-spoleczne, mod-umowa-PL-UA-zabezpieczenie-spoleczne | nagłówek modułu |
 | KP — Kodeks pracy | Dz.U. 2026 poz. 1245 t.j. | mod-KP-art943-mobbing-dyskryminacja, mod-KP-current-state-COV, mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc, mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie, mod-KP-dzial-VI-czas-pracy, mod-KP-dzial-VII-urlopy-pracownicze, mod-KP-dzial-VIII-rodzicielstwo, mod-KP-konflikt-interesow-rodzina-nepotyzm, mod-KP-mobbing-dyskryminacja, mod-KP-naduzycia-pracodawcy-limity-kary-degradacja, mod-KP-praca-zdalna, mod-KP-prawo-pracy, mod-ROZP-SKLADKOWE-podstawa-wymiaru, mod-emerytury-pomostowe, mod-klasyfikacja-naruszen-bhp-prawa-pracy, mod-obchodzenie-prawa-pracy-reforma-PIP-2026, mod-reforma-stazu-pracy-2025-2026, mod-ustawa-PIP-inspekcja-pracy, mod-ustawa-ZFSS, mod-ustawa-karta-nauczyciela-pracownicze, mod-ustawa-minimalne-wynagrodzenie, mod-ustawa-rynek-pracy-zatrudnienie, mod-ustawa-zasilkowa-choroba-macierzynstwo, mod-ustawa-zasilkowa-current-state-COV, mod-ustawa-zwiazki-zawodowe-spory-zbiorowe, mod-ustawa-zwolnienia-grupowe, mod-wypadek-przy-pracy-choroba-zawodowa, mod-zwolnienia-grupowe-current-state-COV, mod-AI-Act-framework, mod-PrTelekom-poczta-UKE, mod-RODO-GDPR-2016-679, mod-RODO-szczegolowy, mod-ustawa-sygnalisci | nagłówek modułu |
+| O asystencji osobistej osób z niepełnosprawnościami | Dz.U. 2026 poz. 1556 (akt pierwotny, bez t.j.) | mod-ustawa-asystencja-osobista | nagłówek modułu |
 | O czasie pracy kierowców | Dz.U. 2026 poz. 477 t.j. | — | tytuł (heurystyka) |
 | O czasie pracy na statkach żeglugi śródlądowej | Dz.U. 2024 poz. 362 t.j. | — | tytuł (heurystyka) |
 | O dniach wolnych od pracy | Dz.U. 2025 poz. 296 t.j. | — | tytuł (heurystyka) |
@@ -21,6 +22,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O Instytucie Współpracy Polsko-Węgierskiej im. Wacława Felczaka | Dz.U. 2024 poz. 251 t.j. | — | tytuł (heurystyka) |
 | O jednorazowym dodatku pieniężnym dla niektórych emerytów, rencistów i osób pobierających świadczenia przedemerytalne, zasiłki przedemerytalne, emerytury pomostowe albo nauczycielskie świadczenia kompensacyjne w 2016 r | Dz.U. 2016 poz. 2011 t.j. | — | tytuł (heurystyka) |
 | O jednorazowym świadczeniu pieniężnym dla emerytów i rencistów w 2019 r | Dz.U. 2022 poz. 1535 t.j. | — | tytuł (heurystyka) |
+| O kasach zapomogowo-pożyczkowych | Dz.U. 2021 poz. 1666 (akt pierwotny, bez t.j.) | mod-ustawa-kasy-zapomogowo-pozyczkowe | nagłówek modułu |
 | O kolejnym dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów | Dz.U. 2025 poz. 183 t.j. | — | tytuł (heurystyka) |
 | O kolejnym w 2021 r. dodatkowym rocznym świadczeniu pieniężnym dla emerytów i rencistów | Dz.U. 2022 poz. 2235 t.j. | — | tytuł (heurystyka) |
 | O kombatantach oraz niektórych osobach będących ofiarami represji wojennych i okresu powojennego | Dz.U. 2022 poz. 2039 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | — | tytuł (heurystyka) |
@@ -33,12 +35,14 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O pracy na morzu | Dz.U. 2026 poz. 102 t.j.; zm. po t.j.: 2026/1079 od 2026-09-10 | — | tytuł (heurystyka) |
 | O pracy na statkach rybackich | Dz.U. 2025 poz. 1463 t.j. | — | tytuł (heurystyka) |
 | O rentach strukturalnych w rolnictwie | Dz.U. 2018 poz. 872 t.j. | — | tytuł (heurystyka) |
+| O rozpoznawaniu przez sądy spraw z zakresu prawa pracy i ubezpieczeń społecznych | Dz.U. 1985 poz. 85 (akt pierwotny, bez t.j.) | mod-ustawa-sady-pracy-1985-historyczna | nagłówek modułu |
 | O skutkach powierzania wykonywania pracy cudzoziemcom przebywającym wbrew przepisom na terytorium Rzeczypospolitej Polskiej | Dz.U. 2025 poz. 1567 t.j. | — | tytuł (heurystyka) |
 | O sposobie ustalania najniższego wynagrodzenia zasadniczego niektórych pracowników zatrudnionych w podmiotach leczniczych | Dz.U. 2022 poz. 2139 t.j. | — | tytuł (heurystyka) |
 | O społecznej inspekcji pracy | Dz.U. 2015 poz. 567 t.j.; zm. po t.j.: 2018/830 od 2018-05-02 | — | tytuł (heurystyka) |
 | O szczególnych rozwiązaniach związanych z ochroną miejsc pracy | Dz.U. 2025 poz. 1694 t.j. | — | tytuł (heurystyka) |
 | O szczególnych zasadach rozwiązywania z pracownikami stosunków pracy z przyczyn niedotyczących pracowników | Dz.U. 2026 poz. 1195 t.j. | — | tytuł (heurystyka) |
 | O służbie medycyny pracy | Dz.U. 2022 poz. 437 t.j.; zm. po t.j.: 2026/187 [OD 2028-05-19: 2026/187] | — | tytuł (heurystyka) |
+| O uczestnictwie pracowników w spółce powstałej w wyniku transgranicznego przekształcenia, połączenia lub podziału spółek | Dz.U. 2023 poz. 1784 (akt pierwotny, bez t.j.) | mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna | nagłówek modułu |
 | O ustaleniu i wypłacie zasiłków dla opiekunów | Dz.U. 2024 poz. 246 t.j. | — | tytuł (heurystyka) |
 | O weteranach działań poza granicami państwa | Dz.U. 2026 poz. 111 t.j. | — | tytuł (heurystyka) |
 | O współpracy Rady Ministrów z Prezydentem Rzeczypospolitej Polskiej oraz Sejmem i Senatem w sprawach związanych z członkostwem Rzeczypospolitej Polskiej w Unii Europejskiej | Dz.U. 2024 poz. 1379 t.j. | — | tytuł (heurystyka) |
@@ -54,6 +58,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O świadczeniu pieniężnym i uprawnieniach przysługującym cywilnym niewidomym ofiarom działań wojennych | Dz.U. 2021 poz. 1820 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym przysługującym osobom zesłanym lub deportowanym przez władze Związku Socjalistycznych Republik Radzieckich | Dz.U. 2021 poz. 2029 t.j. | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym z tytułu pełnienia funkcji sołtysa | Dz.U. 2024 poz. 1650 t.j. | — | tytuł (heurystyka) |
+| Przepisy — Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR04 | nagłówek modułu |
 | Rozporządzenie Ministra Edukacji Narodowej — w sprawie regulaminu pracy komisji do oceny wniosków o wpis na listę podmiotów uprawnionych do pełnienia funkcji zewnętrznego zapewniania jakości, wzoru umowy z podmiotem, któremu powierzono funkcję zewnętrznego zapewniania jakości, oraz sposobu ustalania wysokości wynagrodzenia z tytułu tej umowy | Dz.U. 2024 poz. 333 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Energii — w sprawie bezpieczeństwa i higieny pracy przy urządzeniach energetycznych | Dz.U. 2021 poz. 1210 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Gospodarki i Pracy — w sprawie szkolenia w dziedzinie bezpieczeństwa i higieny pracy | Dz.U. 2024 poz. 1327 t.j.; zm. po t.j.: 2025/1640 od 2025-12-12 | — | podstawa prawna: KP |
@@ -72,8 +77,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Polityki Społecznej — w sprawie określenia zakresu danych zawartych w dokumencie płatniczym przekazywanym przez zarządzającego do Zakładu Ubezpieczeń Społecznych | Dz.U. 2013 poz. 261 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Polityki Społecznej — w sprawie przyznawania nagród specjalnych w zakresie pomocy społecznej | Dz.U. 2024 poz. 1038 t.j. | — | podstawa prawna: UPS |
 | Rozporządzenie Ministra Polityki Społecznej — w sprawie specjalistycznych usług opiekuńczych | Dz.U. 2024 poz. 816 t.j. | — | podstawa prawna: UPS |
-| Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie bezpieczeństwa i higieny pracy na stanowiskach wyposażonych w monitory ekranowe | Dz.U. 2025 poz. 58 t.j. | — | podstawa prawna: KP |
-| Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie ogólnych przepisów bezpieczeństwa i higieny pracy | Dz.U. 2003 poz. 1650 t.j.; zm. po t.j.: 2007/330 od 2007-06-20, 2008/690 od 2008-07-09, 2011/1034 od 2011-09-06, 2021/2088 od 2021-11-20, 2026/927 [OD 2027-01-11: 2026/927] | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie sposobu usprawiedliwiania nieobecności w pracy oraz udzielania pracownikom zwolnień od pracy | Dz.U. 2014 poz. 1632 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie sposobu ustalania wynagrodzenia w okresie niewykonywania pracy oraz wynagrodzenia stanowiącego podstawę obliczania odszkodowań, odpraw, dodatków wyrównawczych do wynagrodzenia oraz innych należności przewidzianych w Kodeksie pracy | Dz.U. 2017 poz. 927 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie szczegółowych zasad i trybu powoływania oraz odwoływania członków Rady Nadzorczej Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych, a także szczegółowych zasad działania Rady Nadzorczej i szkolenia jej członków oraz wysokości ich wynagrodzenia za udział w posiedzeniach Rady | Dz.U. 2023 poz. 525 t.j. | — | podstawa prawna: URehab |
@@ -145,6 +148,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Prezydenta Rzeczypospolitej Polskiej — w sprawie szczegółowych zasad wynagradzania osób zajmujących kierownicze stanowiska państwowe | Dz.U. 2024 poz. 778 t.j. | — | podstawa prawna: o wynagrodzeniu osób zajmujących kierownicze stanowiska pańs |
 | Rozporządzenie Rady Ministrów — w sprawie algorytmu przekazywania środków Państwowego Funduszu Rehabilitacji Osób Niepełnosprawnych samorządom wojewódzkim i powiatowym | Dz.U. 2019 poz. 1605 t.j.; zm. po t.j.: 2019/1898 od 2019-10-08, 2022/3 od 2022-01-01, 2022/2128 od 2022-10-19, 2023/1066 od 2023-06-06, 2023/2569 od 2023-11-28, 2024/1984 od 2025-01-01, 2026/260 od 2026-03-05 | — | podstawa prawna: URehab |
 | Rozporządzenie Rady Ministrów — w sprawie chorób zawodowych | Dz.U. 2026 poz. 1297 t.j. | — | podstawa prawna: KP |
+| Rozporządzenie Rady Ministrów — w sprawie Programu Bonu Senioralnego na lata 2026-2028 | Dz.U. 2026 poz. 1277 (akt pierwotny, bez t.j.) | mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny | nagłówek modułu |
 | Rozporządzenie Rady Ministrów — w sprawie przygotowania zawodowego młodocianych i ich wynagradzania | Dz.U. 2018 poz. 2010 t.j.; zm. po t.j.: 2019/1636 od 2019-09-01, 2023/1348 od 2023-09-01, 2024/322 od 2024-03-07 | — | podstawa prawna: KP |
 | Rozporządzenie Rady Ministrów — w sprawie szczegółowych warunków i trybu udzielania pomocy finansowej na uzyskiwanie rent strukturalnych objętej planem rozwoju obszarów wiejskich | Dz.U. 2017 poz. 1220 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Rady Ministrów — w sprawie szczegółowych warunków realizacji rządowego programu wspierania niektórych osób pobierających świadczenie pielęgnacyjne | Dz.U. 2013 poz. 871 t.j. | — | podstawa prawna: UPS |
@@ -155,6 +159,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Rady Ministrów — w sprawie wspólnej odpowiedzialności materialnej pracowników za powierzone mienie | Dz.U. 1996 poz. 663 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Rady Ministrów — w sprawie wyłączenia niektórych rodzajów porozumień wertykalnych spod zakazu porozumień ograniczających konkurencję | Dz.U. 2014 poz. 1012 t.j. | — | podstawa prawna: UOKiK |
 | Rozporządzenie Rady Ministrów — w sprawie zgłoszenia zamiaru koncentracji przedsiębiorców | Dz.U. 2018 poz. 367 t.j. | — | podstawa prawna: UOKiK |
+| Rozporządzenie — w sprawie bezpieczeństwa i higieny pracy na stanowiskach wyposażonych w monitory ekranowe | Dz.U. 2025 poz. 58 t.j. | mod-BHP-ogolne-oswietlenie-monitory | nagłówek modułu |
+| Rozporządzenie — w sprawie ogólnych przepisów bezpieczeństwa i higieny pracy | Dz.U. 2003 poz. 1650 t.j. | mod-BHP-ogolne-oswietlenie-monitory | nagłówek modułu |
 | SUS — o systemie ubezpieczeń społecznych | Dz.U. 2026 poz. 1474 t.j. | mod-FUS-zasilek-pogrzebowy-renta-rodzinna-waloryzacja, mod-KP-dzial-III-wynagrodzenie-swiadczenia-jawnosc, mod-KP-dzial-VIII-rodzicielstwo, mod-KP-prawo-pracy, mod-ROZP-SKLADKOWE-podstawa-wymiaru, mod-SUS-ZUS-ubezpieczenia-spoleczne, mod-SUS-current-state-COV, mod-SUS-dzial-2-podleganie-ubezpieczeniom, mod-SUS-uzupelnienie-pokrycia-2026, mod-obchodzenie-prawa-pracy-reforma-PIP-2026, mod-umowa-PL-Japonia-zabezpieczenie-spoleczne, mod-umowa-PL-UA-zabezpieczenie-spoleczne, mod-ustawa-swiadczenie-wspierajace-WZON, mod-ustawa-zasilkowa-current-state-COV | nagłówek modułu |
 | UAktRodz — o wspieraniu rodziców w aktywności zawodowej oraz w wychowaniu dziecka - "Aktywny rodzic" | Dz.U. 2026 poz. 532 t.j.; zm. po t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] | mod-ustawa-aktywny-rodzic | nagłówek modułu |
 | UOKiK — o ochronie konkurencji i konsumentów | Dz.U. 2025 poz. 1714 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06 | mod-reklama-wobec-nieletnich, mod-ustawa-UOKIK-antymonopolowe, mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK, mod-DMA-digital-markets-act, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF, mod-inwestycje-transgraniczne-FDI-BIT | nagłówek modułu |

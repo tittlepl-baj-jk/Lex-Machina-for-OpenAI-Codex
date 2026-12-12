@@ -84,3 +84,32 @@ console.log(`OK: ${n} przypadków zgodnych z parserem referencyjnym (Python) + p
   await assert.rejects(zPonowieniem(async () => { n++; throw new Error("UND_ERR_SOCKET"); }, { przerwa: 5, budzet: () => 100 }));
   assert.strictEqual(n, 1);
   console.log("OK: ponowienie po zerwanym połączeniu (w budżecie), bez ponawiania błędów HTTP"); }
+
+{ const { naSchemat } = await import("./cbosa-mcp-server.js");
+  const d = (case_number, finality) => ({ case_number, court: "WSA", judgment_date: "2023-05-12", url: "u", doc_id: "X", reasoning_available: true, operative_part: "s", finality });
+  const wsa = naSchemat({ status: "FOUND", matches: [d("IV SA/Wa 2145/22", null)], rejected: [] });
+  assert.match(wsa.ostrzezenie, /NSA go nie uchylił/);
+  const praw = naSchemat({ status: "FOUND", matches: [d("II SAB/Po 178/26", "orzeczenie nieprawomocne")], rejected: [] });
+  assert.strictEqual(praw.result.prawomocnosc, "orzeczenie nieprawomocne (wg CBOSA)");
+  assert.ok(praw.ostrzezenie, "nieprawomocny WSA: ostrzeżenie zostaje");
+  assert.ok(!naSchemat({ status: "FOUND", matches: [d("IV SA/Wa 787/13", "orzeczenie prawomocne")], rejected: [] }).ostrzezenie, "prawomocny: bez ostrzeżenia");
+  assert.ok(!naSchemat({ status: "FOUND", matches: [d("III OSK 2652/23", null)], rejected: [] }).ostrzezenie, "NSA: bez ostrzeżenia");
+  console.log("OK: sprawdz_sygnature — prawomocność i ostrzeżenie dla WSA"); }
+
+// Wybór fragmentów (wzór Leksio read_document_text): sekcja, akapity, frazy; zdanie odrębne osobno.
+{ const { zastosujWybor, oddzielZdanieOdrebne } = await import("../wspolne/wybor-tekstu.mjs");
+  const html = `<html><head><TITLE>I OSK 1/24 - Wyrok NSA z 2024-05-10</TITLE></head><body>` +
+    `<table><tr><td class="info-list-label">Data orzeczenia</td><td class="info-list-value">2024-05-10</td></tr>` +
+    `<tr><td class="info-list-label">Sąd</td><td class="info-list-value">Naczelny Sąd Administracyjny</td></tr></table>` +
+    `<div class="lista-label">Sentencja</div><span class="info-list-value-uzasadnienie"><p>Oddala skargę kasacyjną.</p></span>` +
+    `<div class="lista-label">Uzasadnienie</div><span class="info-list-value-uzasadnienie"><p>Organ odmówił pozwolenia.</p>` +
+    `<p>Zarzut naruszenia art. 7 k.p.a. jest niezasadny.</p><p>Sąd rozważył argumenty.</p><p>Zdanie odrębne</p><p>Uważam inaczej.</p></span></body></html>`;
+  const d = parsujDokument(html, "AAAAAAAAAA");
+  const sek = { sentencja: d.operative_part, ...oddzielZdanieOdrebne(d.reasoning) };
+  const calosc = [d.operative_part, d.reasoning].join("\n");
+  assert.strictEqual(zastosujWybor(calosc, sek, { sekcja: "sentencja" }).tekst, "Oddala skargę kasacyjną.");
+  assert.ok(!zastosujWybor(calosc, sek, { sekcja: "uzasadnienie" }).tekst.includes("Uważam"));
+  assert.strictEqual(zastosujWybor(calosc, sek, { sekcja: "zdanie_odrebne" }).tekst, "Zdanie odrębne\nUważam inaczej.");
+  const w = zastosujWybor(calosc, sek, { sekcja: "uzasadnienie", szukaj: ["art. 7 k.p.a."], otoczenie: 0 }).wybor;
+  assert.deepStrictEqual([w.frazy[0].akapity, w.wyjatki[0].tekst], [[2], "Zarzut naruszenia art. 7 k.p.a. jest niezasadny."]);
+  console.log("OK: cbosa_pobierz — sekcje, zdanie odrębne, frazy na karcie CBOSA"); }

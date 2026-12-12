@@ -9,15 +9,15 @@ import { dirname, join } from "node:path";
 
 const TU = dirname(fileURLToPath(import.meta.url));
 const SERWERY = [
-  ["cbosa-example", "cbosa-mcp-server.js", ["cbosa_pobierz", "cbosa_sprawdz_sygnature", "cbosa_szukaj"]],
+  ["cbosa-example", "cbosa-mcp-server.js", ["cbosa_diagnoza", "cbosa_pobierz", "cbosa_sprawdz_sygnature", "cbosa_szukaj"]],
   ["ceidg-example", "ceidg-mcp-server.js", ["ceidg_szukaj_firmy"]],
   ["eureka-example", "eureka-mcp-server.js", ["eureka_pobierz", "eureka_sprawdz_sygnature", "eureka_szukaj"]],
-  ["eurlex-example", "eurlex-mcp-server.js", ["eurlex_lookup", "eurlex_tsue"]],
-  ["isap-eli-example", "isap-eli-mcp-server.js", ["isap_lookup", "isap_tekst"]],
+  ["eurlex-example", "eurlex-mcp-server.js", ["eurlex_lookup", "eurlex_tekst", "eurlex_tsue"]],
+  ["isap-eli-example", "isap-eli-mcp-server.js", ["isap_diagnoza", "isap_lookup", "isap_tekst"]],
   ["kio-example", "kio-mcp-server.js", ["kio_kontrola_sadowa", "kio_pobierz", "kio_sprawdz_sygnature", "kio_szukaj"]],
   ["krs-example", "krs-mcp-server.js", ["krs_lookup", "krs_reprezentacja", "krs_szukaj"]],
   ["nbp-example", "nbp-mcp-server.js", ["nbp_kurs_waluty"]],
-  ["saos-example", "saos-mcp-server.js", ["saos_cytator", "saos_search"]],
+  ["saos-example", "saos-mcp-server.js", ["saos_cytator", "saos_pobierz", "saos_przepis", "saos_search"]],
   ["sn-example", "sn-mcp-server.js", ["sn_captcha_auto", "sn_pobierz", "sn_sesja_status", "sn_sesja_ustaw", "sn_sprawdz_sygnature", "sn_szukaj"]],
   ["sudop-example", "sudop-mcp-server.js", ["sudop_szukaj_pomocy", "sudop_odbierz_wynik"]],
   ["sp-example", "sp-mcp-server.js", ["sp_pobierz", "sp_sprawdz_sygnature", "sp_szukaj"]],
@@ -25,6 +25,7 @@ const SERWERY = [
   ["etpcz-example", "etpcz-mcp-server.js", ["etpcz_pobierz", "etpcz_szukaj"]],
   ["uodo-example", "uodo-mcp-server.js", ["uodo_pobierz", "uodo_sprawdz_sygnature", "uodo_szukaj"]],
   ["wl-example", "wl-mcp-server.js", ["wl_sprawdz_nip", "wl_sprawdz_rachunek"]],
+  ["organy-example", "organy-mcp-server.js", ["knf_pobierz", "knf_szukaj", "uokik_klauzule", "zus_pobierz", "zus_szukaj"]],
 ];
 const wybrane = process.argv.slice(2);
 let bledy = 0;

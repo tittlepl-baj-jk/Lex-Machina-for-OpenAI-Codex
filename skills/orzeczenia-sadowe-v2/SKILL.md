@@ -1,6 +1,6 @@
 ---
 name: orzeczenia-sadowe-v2
-version: "2.34"
+version: "2.39"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_code_execution, optional_document_and_interactive_ui"
@@ -115,6 +115,11 @@ Przed każdym web_search/web_fetch poniżej: sprawdź KROK 1 z
 orzecznictwa (np. SAOS/CBOSA) jest podłączony i dostępny w tej rozmowie, użyj
 go najpierw (KROK 2 tamtego pliku); w przeciwnym razie przejdź od razu do
 web_search/web_fetch poniżej, bez zmian względem dotychczasowej procedury.
+Konektory według sądu: SN `sn_*`, sądy powszechne `sp_*` (Portal Orzeczeń, przed SAOS), NSA/WSA `cbosa_*`
+(snapshot 🟨 bez awansu, brak trafień = OUT_OF_SCOPE), TK `tk_*`, KIO `kio_*` (zaskarżenie: `kio_kontrola_sadowa`),
+ETPCz `etpcz_*`, TSUE `eurlex_tsue`. W aplikacji dodatkowo `search_case_law` `source=BAZA` (z `bases`: SP, SN,
+CBOSA, TK, KIO, UODO, EUREKA, ZUS, UOKIK, KNF, RF, URE, UKE, KRRIT, RPO, RIO, DZU, WSD, OSD, NIL, SEJM) oraz
+lokalna baza `search_case_law_library` / `read_case_law_text`; tabela: `shared/MCP-INTEGRACJA.md`.
 Każde powołanie sygnatury, daty lub sądu = osobny web_search/web_fetch w tej odpowiedzi
 (lub odpowiadające zapytanie MCP, jeśli tryb MCP-FIRST aktywny).
 Zakaz nie wygasa po żadnej liczbie wiadomości. Nawet gdy model "jest pewny" — weryfikacja obowiązkowa.
@@ -518,7 +523,7 @@ ani żadnych NSA/WSA.
 |---|---|
 | **A. Sygnatura znana** | od razu baza urzędowa po repertorium (`JUR:sygnatury-repertoria`, ROUTING BAZ; Faza 1-S). Bez `web_search`, bez SAOS. |
 | **B. Temat, orzeczenia nowsze** (SN po 2016, TK po 2015, KIO po 2018 albo dowolne z ostatnich ~2–3 lat) | **równolegle:** (1) `web_search` ogólny — szuka sygnatur w źródłach wtórnych (komunikaty prasowe sądów, serwisy prawnicze, artykuły kancelarii); (2) wyszukiwarki pełnotekstowe urzędowe: formularz `sn.pl` (pole treści), CBOSA (`wszystkieSlowa`), `orzeczenia.uzp.gov.pl`, TK. |
-| **C. Temat, orzeczenia starsze albo sądy powszechne** | SAOS (Faza 1-T.1) + `web_search`; SAOS także jako **cytator** (późniejsze orzeczenia powołujące sygnaturę: `saos_cytator` / `saos_cite_check`). |
+| **C. Temat, orzeczenia starsze albo sądy powszechne** | SAOS (Faza 1-T.1) + `web_search`; SAOS także jako **cytator** (późniejsze orzeczenia powołujące sygnaturę: `saos_cytator` / `saos_cite_check`) i do orzeczeń powołujących **przepis** (`saos_przepis`: akt po publikacji pierwotnej, np. KK 1997/553). Długie orzeczenie: `sn_pobierz` / `cbosa_pobierz` / `saos_pobierz` z `szukaj` albo `sekcja`, nie całość (`saos_pobierz` łączy wyrok SP z osobno opublikowanym uzasadnieniem). Wyrok TSUE: `eurlex_tekst` z `punkty` albo `szukaj` (urzędowe numery punktów). Tezę sądu bierz z `sekcja: wlasne_rozwazania`; relacja sądu niższej instancji i zarzuty stron to nie teza; `zakres_rozstrzygniecia.granice` ogranicza, na co orzeczenie można powołać. |
 | **D. `sn.pl` zablokowany** (403 WAF / captcha) | `web_search` po tropy + SAOS **tylko dla orzeczeń sprzed 2017**. Brak trafienia ≠ nieistnienie orzeczenia (`OUT_OF_SCOPE`). Użytkownik może przejść weryfikację `sn.pl` we własnej przeglądarce (aplikacja Lex Machina: okno weryfikacji `sn.pl`) albo dostarczyć plik. ⛔ Bez podmiany UA i obchodzenia WAF (`shared/DOSTEP-MASZYNOWY-API.md` §0–§1). |
 
 ⛔ **Zapytanie `web_search` (ścieżki B i D) = abstrakcyjna fraza prawna.** Zakaz
@@ -1154,6 +1159,7 @@ Kat. 6A zawsze powołuj jako pierwsze w piśmie — przed Kat. 1, 3A, 5.
 2. Czy doszło do nowelizacji po datach orzeczeń?
 3. Czy SN nie zajął odmiennego stanowiska w uchwale składu 7 / całej Izby / pełnego składu?
 4. Czy dostępna jest uchwała Kat. 6A dotycząca tej materii? (sprawdź na sn.pl → Izba=Uchwaly)
+5. Czy przepisy, które orzeczenie stosowało albo wykładało, mają dziś (albo w dniu zdarzenia sprawy) tę samą treść normatywną? Procedura, kryterium i źródła: `references/AKTUALNOSC-ORZECZEN.md` (w aplikacji narzędzie `check_case_law_currency`). Zmiana treści normy przy kwestii rozstrzygniętej = orzeczenie nie wyraża obecnego stanu prawnego.
 
 ---
 

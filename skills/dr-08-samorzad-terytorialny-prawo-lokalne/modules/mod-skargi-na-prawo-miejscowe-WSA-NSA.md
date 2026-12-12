@@ -8,6 +8,7 @@
 **Akt:** PPSA (Prawo o postępowaniu przed sądami administracyjnymi) — t.j. Dz.U. 2026 poz. 143 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 53, 264).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** USG art. 101 — Dz.U. 2026 poz. 662 | PPSA — Dz.U. 2026 poz. 143
@@ -19,7 +20,9 @@
 ## 1. CORE
 
 ### Zakres
-Skarga na uchwałę lub zarządzenie JST naruszające interes prawny skarżącego (art. 101 USG / art. 88 USP / art. 90 USW), skarga na bezczynność w podjęciu uchwały, tryb wezwania do usunięcia naruszenia, właściwość WSA, skutki wyroku stwierdzającego nieważność.
+Skarga na uchwałę lub zarządzenie JST naruszające interes prawny skarżącego (art. 101 USG / art. 88 USP / art. 90 USW), skarga na bezczynność w podjęciu uchwały, termin i tryb wniesienia (bez wezwania — uchylone), właściwość WSA, skutki wyroku stwierdzającego nieważność; granica roku z art. 94 USG.
+
+⛔ **Poprawione 2026-12-03 (zgł. #168, ELI):** wezwanie do usunięcia naruszenia przed skargą NIE obowiązuje — art. 101 ust. 3 USG i art. 52 § 4 PPSA są uchylone; skargę wnosi się za pośrednictwem organu (art. 54 § 1 PPSA), a nie bezpośrednio do WSA.
 
 ### Akty
 
@@ -28,7 +31,7 @@ Skarga na uchwałę lub zarządzenie JST naruszające interes prawny skarżąceg
 | USG art. 101–102 | Dz.U. 2026 poz. 662 t.j. |
 | USP art. 88–89 | Dz.U. 2025 poz. 1684 t.j. |
 | USW art. 90–91 | Dz.U. 2026 poz. 720 t.j. |
-| PPSA art. 3 §2 pkt 5, art. 52 §4 | Dz.U. 2026 poz. 143 t.j. |
+| PPSA art. 3 §2 pkt 5, art. 53 §2a, art. 54 §1 | Dz.U. 2026 poz. 143 t.j. |
 
 ---
 
@@ -37,8 +40,11 @@ Skarga na uchwałę lub zarządzenie JST naruszające interes prawny skarżąceg
 ```
 □ Jaki akt JST narusza interes prawny skarżącego?
 □ Na czym polega naruszenie interesu prawnego (konkretne, indywidualne prawo)?
-□ Czy złożono wezwanie do usunięcia naruszenia? Kiedy? Czy JST odpowiedziała?
-□ Termin na skargę do WSA: 30 dni od odpowiedzi JST lub od upływu terminu
+□ Termin: skarga na uchwałę / zarządzenie (art. 101 ust. 1 USG) — w każdym czasie
+  (art. 53 § 2a PPSA: ustawa nie przewiduje środków zaskarżenia i nie stanowi inaczej)
+□ Czy od podjęcia uchwały minął rok? Wtedy (poza aktem prawa miejscowego i
+  nieprzedłożeniem wojewodzie) WSA nie stwierdza nieważności, tylko niezgodność
+  z prawem (art. 94 ust. 1–2 w zw. z art. 101 ust. 4 USG)
 □ Właściwy WSA: siedziba organu JST który wydał akt
 □ Czy jest rozstrzygnięcie nadzorcze Wojewody?
 ```
@@ -50,18 +56,20 @@ Skarga na uchwałę lub zarządzenie JST naruszające interes prawny skarżąceg
 ### Schemat skargi na akt prawa miejscowego (art. 101 USG)
 
 ```
-Podmiot z interesem prawnym
-  ↓
-WEZWANIE do JST do usunięcia naruszenia prawa
-  (pisemnie, bez terminu zawitego na złożenie wezwania)
-  ↓ [30 dni] JST:
-    Odpowiedź: uwzględnienie lub odmowa
-    Milczenie: po 30 dniach = podstawa do skargi
-  ↓ [30 dni od odpowiedzi / upływu 30 dni milczenia]
-SKARGA DO WSA
-  → Składana bezpośrednio do WSA (art. 52 §4 PPSA — bez przekazania przez JST)
+Podmiot z interesem prawnym lub uprawnieniem naruszonym uchwałą/zarządzeniem
+  (art. 101 ust. 1 USG; także w imieniu grupy mieszkańców za pisemną zgodą — ust. 2a)
+  ↓ bez wezwania (art. 101 ust. 3 USG i art. 52 § 4 PPSA uchylone)
+SKARGA DO WSA — w każdym czasie (art. 53 § 2a PPSA)
+  → Wnoszona ZA POŚREDNICTWEM organu JST, który podjął akt (art. 54 § 1 PPSA);
+    organ przekazuje ją z aktami i odpowiedzią w 30 dni (§ 2) i może ją w tym
+    terminie uwzględnić (§ 3)
+  → Skarga wniesiona wprost do WSA zachowuje termin; sąd przesyła ją organowi
+    (art. 53 § 4 PPSA)
   → Właściwy WSA: siedziba organu JST
-  → Opłata: od rodzaju aktu — weryfikuj KSCU w ELI (RZĄD 1)
+  → Wpis od skargi: wg PPSA i rozporządzenia RM w sprawie wpisu w postępowaniu
+    przed sądami administracyjnymi (nie ustawa o kosztach sądowych w sprawach
+    cywilnych)
+  → Nie przysługuje, jeżeli w sprawie orzekał już sąd i skargę oddalił (art. 101 ust. 2)
 
 WSA może:
   → Stwierdzić nieważność aktu (całość lub część)
@@ -89,12 +97,12 @@ Interes prawny musi być:
 
 ## 4. STRATEGIA, QUALITY GATE, OUTPUT
 
-**Strategia:** Przed skargą do WSA — złóż wezwanie i zachowaj potwierdzenie. Wykaż konkretny interes prawny powiązany z przepisem prawa. Przy oddaleniu z braku interesu — rozważ skargę do Wojewody o wszczęcie nadzoru.
+**Strategia:** Wezwanie nie jest warunkiem skargi. Wykaż konkretny interes prawny powiązany z przepisem prawa; sprawdź, czy od podjęcia uchwały minął rok (art. 94 USG). Przy oddaleniu z braku interesu — rozważ skargę do Wojewody o wszczęcie nadzoru.
 
-**Quality gate:** Wezwanie złożone? Termin 30 dni na skargę nie upłynął? Interes prawny konkretny i udokumentowany? Właściwy WSA?
+**Quality gate:** Skarga za pośrednictwem organu? Interes prawny konkretny i udokumentowany? Granica roku z art. 94 USG? Sąd nie oddalił już skargi w tej sprawie? Właściwy WSA?
 
-**Output:** Kwalifikacja skargi → wezwanie → termin → interes prawny → zarzuty → dowody → rekomendacja.
+**Output:** Kwalifikacja skargi → termin (art. 53 § 2a PPSA) i art. 94 USG → interes prawny → zarzuty → dowody → rekomendacja.
 
 **Powiązania:** `mod-JST-ustroj-samorzad-gminny-powiatowy-wojewodztwa` | `mod-nadzor-wojewody-RIO-legalnosc-uchwal` | `dr-05` → `mod-KPA-postepowanie-administracyjne` | `pisma-procesowe-v3`
 
-**Źródła:** USG: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20250001153 | PPSA: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000143
+**Źródła:** USG: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000662 | PPSA: https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000143

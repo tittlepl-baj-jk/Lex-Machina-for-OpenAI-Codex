@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-13 (339)
+## Obowiązujące teksty jednolite — DR-13 (342)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -43,6 +43,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O zaopatrzeniu inwalidów wojennych i wojskowych oraz ich rodzin | Dz.U. 2025 poz. 195 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | — | tytuł (heurystyka) |
 | O świadczeniu pieniężnym i uprawnieniach przysługujących żołnierzom zastępczej służby wojskowej przymusowo zatrudnianym w kopalniach węgla, kamieniołomach, zakładach rud uranu i batalionach budowlanych | Dz.U. 2021 poz. 1774 t.j. | — | tytuł (heurystyka) |
 | Prawo o ustroju sądów wojskowych | Dz.U. 2025 poz. 1614 t.j. | — | tytuł (heurystyka) |
+| Przepisy — Przepisy wprowadzające ustawę o Straży Marszałkowskiej | Dz.U. 2018 poz. 730 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR13 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Służbie Kontrwywiadu Wojskowego oraz Służbie Wywiadu Wojskowego | Dz.U. 2006 poz. 711 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR13 | nagłówek modułu |
 | Rozporządzenie Ministra Finansów — w sprawie przeprowadzania badania psychofizjologicznego, testu sprawności fizycznej oraz badania psychologicznego funkcjonariuszy Służby Celno-Skarbowej | Dz.U. 2022 poz. 379 t.j. | — | podstawa prawna: w sprawie przeprowadzania badania psychofizjologicznego, tes |
 | Rozporządzenie Ministra Finansów — w sprawie wzoru certyfikatu weryfikacji dostawy oraz sposobu ewidencjonowania wydanych certyfikatów | Dz.U. 2018 poz. 590 t.j. | — | podstawa prawna: o obrocie z zagranicą towarami, technologiami i usługami o z |
 | Rozporządzenie Ministra Gospodarki — w sprawie trybu wydawania pozwoleń na prowadzenie działalności z wykorzystaniem toksycznych związków chemicznych lub ich prekursorów | Dz.U. 2021 poz. 885 t.j. | — | podstawa prawna: o wykonywaniu Konwencji o zakazie prowadzenia badań, produkc |
@@ -347,5 +349,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | USPB — o środkach przymusu bezpośredniego i broni palnej | Dz.U. 2026 poz. 244 t.j.; zm. po t.j.: 2026/737 od 2026-06-23, 2026/815 od 2026-07-04 | mod-BronAmunU-pozwolenia-cofniecie-strzelnice, mod-ustawa-policja | nagłówek modułu |
 | UZK — o zarządzaniu kryzysowym | Dz.U. 2026 poz. 574 t.j.; zm. po t.j.: 2026/815 od 2026-07-04, 2026/1206 [OD 2027-01-11: 2026/1206] | mod-stany-nadzwyczajne-sytuacje-kryzysowe, mod-akty-porzadkowe-bezpieczenstwo-lokalne, mod-lokalne-dane-publiczne-RODO-BIP, mod-ustawa-zarzadzanie-kryzysowe, mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa, mod-ustawa-obrona-ojczyzny-mobilizacja, mod-ustawa-zarzadzanie-kryzysowe-obrona-cywilna | nagłówek modułu |
 | UZW — o Żandarmerii Wojskowej i wojskowych organach porządkowych | Dz.U. 2026 poz. 159 t.j.; zm. po t.j.: 2026/815 od 2026-07-04, 2026/1281 od 2026-10-31 | mod-BronAmunU-pozwolenia-cofniecie-strzelnice, mod-ustawa-sluzby-operacyjne-retencja-danych, mod-ustawa-zandarmeria-wojskowa | nagłówek modułu |
+| WT — w sprawie warunków technicznych, jakim powinny odpowiadać budynki i ich usytuowanie, oraz warunków technicznych użytkowania budynków mieszkalnych | Dz.U. 2026 poz. 1579 (akt pierwotny, bez t.j.) | mod-PrBud-prawo-budowlane, mod-ustawa-PSP-OSP-ochrona-przeciwpozarowa | nagłówek modułu |
 
 <!-- mapy_tj:koniec -->

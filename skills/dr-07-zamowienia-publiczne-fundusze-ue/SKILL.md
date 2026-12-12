@@ -1,6 +1,6 @@
 ---
 name: dr-07-zamowienia-publiczne-fundusze-ue
-version: "3.26"
+version: "3.30"
 description: "Zamówienia publiczne i fundusze UE: PZP, postępowania zakupowe, KIO, środki ochrony prawnej, finansowanie UE i powiązane zagadnienia realizacyjne."
 dependencies:
   requires:
@@ -36,6 +36,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)`
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `kio_*` (w tym `kio_kontrola_sadowa`), `bzp_szukaj`, `umowy_*`, `sudop_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[KIO]`.
 
 > Procedura szczegółowa (warstwa strukturalna SAOS/MCP, kontrakt sygnatur,
 > gradient weryfikacji cytatu): `view prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` — wczytaj
@@ -79,7 +83,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zamówienia publiczne, fundusze UE, pomoc publiczna — pojęcia (wykonawca, zamawiający, oferta, rażąco niska cena, kryteria oceny ofert) mają definicje ustawowe wprost w PZP (art. 7) i nie wymagają osobnego pliku w prawo-polskie-v2/krajowe/shared/definicje/. Żaden plik tematyczny nie obejmuje dziedziny PZP.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (20 łącznie — ✓ 20 OK, ☐ 0 STUB)
+## Moduły (21 łącznie — ✓ 21 OK, ☐ 0 STUB)
 
 ```
   [✓] OK    mod-PZP-dzial-IV-szczegolne-instrumenty
@@ -113,8 +117,8 @@ ustawy), sam rdzeń klasycznego przetargu generujący najwięcej sporów.
                zmiany treści oferty], uzupełnienie przesłanek odrzucenia
                [art. 226]; szczegółowy przebieg rozprawy przed KIO —
                dowody [art. 536/539/541, ⚡ PREKLUZJA DOWODOWA od
-               12.06.2026, nowelizacja deregulacyjna art. 28 ustawy
-               21.05.2025], odroczenie i otwarcie rozprawy na nowo
+               13.03.2026, art. 28 i art. 48 pkt 2 ustawy z 21.05.2025,
+               Dz.U. 2025 poz. 769], odroczenie i otwarcie rozprawy na nowo
                [art. 550-551], rodzaje orzeczeń wyrok/postanowienie
                [art. 552-555, zakaz orzekania ponad zarzuty — kluczowe
                dla redakcji odwołania]. ⚠️ [NIEWERYFIKOWANE RZĄD 1]
@@ -128,8 +132,9 @@ ustawy), sam rdzeń klasycznego przetargu generujący najwięcej sporów.
   [✓] OK    mod-PZP-dzial-V-VI-sektorowe-obronne-infrastruktura-krytyczna
               (dodany 2026-07-18: 7 sektorów działalności, "przedsiębiorstwa
                publiczne" = korporacje pod dominującym wpływem publicznym,
-               mechanizm art. 131a ust. 1a — infrastruktura krytyczna +
-               niejawny wykaz RCB → surowszy reżim obronny)
+               dział VI wg definicji art. 7 pkt 36 [obronność i
+               bezpieczeństwo]; „art. 131a” nie istnieje w Pzp 2019 —
+               poprawione 2026-12-03, zgł. #168)
   [✓] OK    mod-PZP-dzial-XI-XII-kontrola-kary-UZP
               (dodany 2026-07-18: kontrola doraźna/uprzednia Prezesa UZP
                [odrębna od NIK/RIO — bada TYLKO zgodność z PZP, nie
@@ -162,6 +167,8 @@ ustawy), sam rdzeń klasycznego przetargu generujący najwięcej sporów.
   [✓] OK    mod-ustawa-Prokuratorii-Generalnej
   [✓] OK    mod-ustawa-PZP-certyfikacja-wykonawcow
               (certyfikacja od 12.07.2026 — nowa ustawa Dz.U. 2025 poz. 1235)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR07
+              (przepisy wprowadzające (DR-07): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać

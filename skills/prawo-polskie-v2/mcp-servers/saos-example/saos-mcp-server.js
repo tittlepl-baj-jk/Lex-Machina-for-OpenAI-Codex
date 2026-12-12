@@ -45,6 +45,7 @@ import { z } from "zod";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { sygnal, owinSerwer, budzetWyczerpany } from "../wspolne/budzet.mjs";
+import { schematWyboru, zastosujWybor, sekcjeOrzeczenia, oddzielZdanieOdrebne, sekcjeZRolami, zakresRozstrzygniecia, UWAGA_WYBORU } from "../wspolne/wybor-tekstu.mjs";
 
 // ⭐ USTALENIE 2026-09-27h: SAOS zawiera także orzeczenia KIO — courtType=NATIONAL_APPEAL_CHAMBER
 //    zwraca 22 168 orzeczeń (sygnatury typu "KIO/UZP 2/07"). ⛔ KOREKTA 2026-10-02: wniosek „osobny konektor
@@ -112,6 +113,11 @@ export function sadIRok(syg) {
   m = t.match(new RegExp(`^[IVX]+\\s+(?:${REPERT_SN})\\s+\\d+\\/(\\d{2,4})$`)); if (m) return { courtType: "SUPREME", rok: rok(m[1]) };
   return null;
 }
+/** Sygnatura sądu administracyjnego (NSA, WSA): „II OSK 123/20”, „I OPS 5/17”, „II SA/Wa 1/25”. */
+export function sygnaturaAdministracyjna(syg) {
+  const t = String(syg ?? "").trim().replace(/\s+/g, " ");
+  return /^[IVX]+\s+(?:OSK|FSK|GSK|OPS|FPS|GPS|OZ|FZ|GZ|OW|SA|SAB|SO|SAF)\b/i.test(t) || /^[IVX]+\s+SA[B]?\/[A-Za-zżźćńółęąś]{2,3}\s+\d+\/\d{2,4}$/i.test(t);
+}
 export function pozaZasiegiem(syg, courtType, dataOd) {
   const r = sadIRok(syg) ?? (courtType ? { courtType, rok: dataOd ? Number(String(dataOd).slice(0, 4)) : null } : null);
   const z = r && ZASIEG[r.courtType];
@@ -140,6 +146,32 @@ export function tozsamaSygnatura(pytana, item) {
  * Normalizuje surową odpowiedź SAOS do schematu z shared/SCHEMAT-ODPOWIEDZI-MCP.md.
  * Czysta funkcja — testowalna bez sieci. Każdy wynik to KANDYDAT (Zasada 5).
  */
+// ── Wyrok i osobne uzasadnienie (wzór Leksio get_related_documents; 2026-12-09). Sądy powszechne publikują
+// uzasadnienie jako osobny dokument SAOS (judgmentType REASONS) z tą samą sygnaturą. Zmierzone: „I C 571/25”
+// SR Mrągowo — SENTENCE 556560 + REASONS 556561 (ten sam wydział); data uzasadnienia ≠ data wyroku (bywa
+// rok różnicy: IV Ka 389/25), więc klucz to sąd + wydział + sygnatura, nie data. „II K 116/26” w SR Toruń
+// i SO Olsztyn to dwie różne sprawy: inny sąd = inna grupa.
+const kluczSprawy = (item) => [item?.division?.court?.id ?? item?.courtType ?? "", item?.division?.id ?? "",
+  ...sygnaturyTrafienia(item).map(normalizujSygnature).sort()].join("|");
+
+/** Elementy SAOS → grupy { glowny, uzasadnienia: [REASONS] }; REASONS łączy się tylko z jedynym wyrokiem grupy. */
+export function grupujWyrokZUzasadnieniem(items) {
+  const grupy = new Map();
+  for (const it of items) {
+    const k = kluczSprawy(it);
+    if (!grupy.has(k)) grupy.set(k, []);
+    grupy.get(k).push(it);
+  }
+  const wynik = [];
+  for (const czlonkowie of grupy.values()) {
+    const glowne = czlonkowie.filter((i) => i.judgmentType !== "REASONS"), uz = czlonkowie.filter((i) => i.judgmentType === "REASONS");
+    if (glowne.length === 1) wynik.push({ glowny: glowne[0], uzasadnienia: uz });
+    else if (glowne.length === 0 && uz.length) wynik.push({ glowny: uz.at(-1), uzasadnienia: [], tylkoUzasadnienie: true, inne: uz.slice(0, -1) });
+    else czlonkowie.forEach((i) => wynik.push({ glowny: i, uzasadnienia: [] })); // kilka wyroków jednej sygnatury: bez łączenia
+  }
+  return wynik;
+}
+
 export function normalizujOdpowiedzSAOS(rawItems, kontekst = {}) {
   if (kontekst.courtType === "ADMINISTRATIVE") {
     return {
@@ -178,9 +210,13 @@ export function normalizujOdpowiedzSAOS(rawItems, kontekst = {}) {
     rawItems = zgodne;
   }
 
-  const zmapowane = rawItems.map((item) => {
+  const zmapowane = grupujWyrokZUzasadnieniem(rawItems).map(({ glowny: item, uzasadnienia, tylkoUzasadnienie }) => {
     const sygn = (item.courtCases ?? []).map((c) => c.caseNumber).filter(Boolean);
+    const dok = (i) => ({ id: i.id ?? null, data: i.judgmentDate ?? null, url_zrodlowy: i.id ? `https://www.saos.org.pl/judgments/${i.id}` : i.href ?? null });
     return {
+      ...(item.id ? { id: item.id } : {}),
+      ...(uzasadnienia.length ? { uzasadnienie_osobne: uzasadnienia.map(dok) } : {}),
+      ...(tylkoUzasadnienie ? { uwaga_rodzaj: "REASONS = samo uzasadnienie; wyrok tej sprawy nie trafił do wyników SAOS (sentencja bywa na początku uzasadnienia)." } : {}),
       identyfikator: sygn.length ? sygn.join("; ") : null,
       sad: nazwaSadu(item),
       typ_sadu: item.courtType ?? null,
@@ -240,16 +276,24 @@ async function pobierzStrone(qs) {
   for (let proba = 1; proba <= PROBY; proba++) {
     try {
       const resp = await fetch(url, { signal: sygnal(TIMEOUT_MS) });
-      if (!resp.ok) throw new Error(`SAOS API zwróciło HTTP ${resp.status}`);
+      if (!resp.ok) {
+        // 4xx (429 ponawia warstwa wspólna z Retry-After) nie zmieni się przy ponowieniu.
+        throw Object.assign(new Error(`SAOS API zwróciło HTTP ${resp.status}`), { bezPonowienia: resp.status >= 400 && resp.status < 500 });
+      }
       // 27p: zmierzone — w czasie „Przerwy technicznej” SAOS zwraca HTTP 200 ze stroną HTML.
+      // Przerwa trwa godziny (mcp-saos 1.3.0: upstream_maintenance, retryable=false): bez ponawiania w pętli.
       const typ = resp.headers.get("content-type") ?? "";
       if (!typ.includes("json")) {
         const t = (await resp.text()).slice(0, 2000);
-        throw new Error(/Przerwa techniczna/i.test(t) ? "SAOS: przerwa techniczna (HTML zamiast JSON)" : `SAOS zwrócił ${typ || "brak typu"} zamiast JSON`);
+        if (/Przerwa techniczna|maintenance/i.test(t)) {
+          throw Object.assign(new Error("SAOS: przerwa techniczna (HTML zamiast JSON) — trwa zwykle godziny; to nie jest brak orzeczeń"), { bezPonowienia: true });
+        }
+        throw new Error(`SAOS zwrócił ${typ || "brak typu"} zamiast JSON`);
       }
       return await resp.json();
     } catch (e) {
       ostatni = e;
+      if (e?.bezPonowienia) throw new Error(`${e.message} (V-SYG-0)`);
     }
   }
   throw new Error(`${ostatni?.message ?? ostatni} (po ${PROBY} próbach, V-SYG-0)`);
@@ -300,6 +344,98 @@ server.registerTool(
   }
 );
 
+// ── saos_pobierz: treść orzeczenia z osobnym uzasadnieniem (REASONS) w jednym odczycie (2026-12-09) ──────────
+/** HTML textContent SAOS → tekst z akapitami (wiersz = akapit). */
+export function tekstSaos(html) {
+  // Złamania wierszy źródła HTML są w środku akapitów: akapit wyznaczają tylko znaczniki.
+  return String(html ?? "").replace(/\s+/gu, " ")
+    .replace(/<\s*(?:br\b[^>]*|\/(?:p|div|li|tr|h[1-6]|table)\s*)>/giu, "\n")
+    .replace(/<!--[\s\S]*?-->/gu, "").replace(/<[^>]+>/gu, " ")
+    .replace(/&nbsp;|&#160;/gu, " ").replace(/&amp;/gu, "&").replace(/&lt;/gu, "<").replace(/&gt;/gu, ">").replace(/&quot;/gu, '"')
+    .replace(/&#(\d+);/gu, (_, n) => String.fromCodePoint(Number(n)))
+    .split("\n").map((w) => w.replace(/\s+/gu, " ").trim()).filter(Boolean).join("\n");
+}
+
+async function orzeczenieSaos(id) {
+  let ostatni;
+  for (let p = 1; p <= PROBY; p++) {
+    try {
+      const r = await fetch(`https://www.saos.org.pl/api/judgments/${id}`, { signal: sygnal(TIMEOUT_MS) });
+      if (r.status === 404) return null;
+      if (!r.ok || !(r.headers.get("content-type") ?? "").includes("json")) throw new Error(`SAOS HTTP ${r.status}`);
+      return (await r.json()).data ?? null;
+    } catch (e) { ostatni = e; }
+  }
+  throw new Error(`${ostatni?.message ?? ostatni} (po ${PROBY} próbach)`);
+}
+
+/**
+ * Sekcje z wyroku i osobnego uzasadnienia: sentencja z dokumentu wyroku, uzasadnienie z dokumentu REASONS
+ * (od nagłówka „Uzasadnienie”, gdy dokument REASONS powtarza wyrok). Bez REASONS — podział jednego tekstu.
+ */
+export function sekcjeSaos(tekstWyroku, tekstUzasadnienia) {
+  if (!tekstUzasadnienia) return sekcjeOrzeczenia(tekstWyroku);
+  const zWyroku = tekstWyroku ? sekcjeOrzeczenia(tekstWyroku) : null;
+  const zUz = sekcjeOrzeczenia(tekstUzasadnienia);
+  const sentencja = zWyroku?.sentencja ?? zUz.sentencja ?? null;
+  return { sentencja, ...oddzielZdanieOdrebne(zUz.uzasadnienie ?? tekstUzasadnienia) };
+}
+
+server.registerTool("saos_pobierz", {
+  title: "SAOS — treść orzeczenia po id, z osobnym uzasadnieniem",
+  description: "Treść orzeczenia SAOS po id (z saos_search). Sądy powszechne publikują uzasadnienie jako osobny dokument (REASONS): " +
+    "narzędzie łączy wyrok i jego uzasadnienie (ten sam sąd, wydział i sygnatura) w jeden odczyt i podaje oba dokumenty. " +
+    "Wybór: sekcja (sentencja, uzasadnienie, wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy), akapity '12-20', szukaj. " +
+    "SAOS = KANDYDAT do weryfikacji Tier 1.",
+  inputSchema: { id: z.number().int().positive().describe("id orzeczenia SAOS, np. 556560"), ...schematWyboru(z) },
+}, async ({ id, ...wyb }) => {
+  const baza = { query_type: "orzeczenie", source: "saos" };
+  const odp = (w) => ({ content: [{ type: "text", text: JSON.stringify(w, null, 2) }] });
+  try {
+    const d = await orzeczenieSaos(id);
+    if (!d) return odp({ status: "NOT_FOUND", ...baza, id, uwaga: "SAOS nie ma dokumentu o tym id." });
+    const sygnatura = d.courtCases?.[0]?.caseNumber ?? null;
+    let grupa = null;
+    if (sygnatura && d.courtType === "COMMON") {
+      const { items } = await pobierzZSaos({ sygnatura });
+      grupa = grupujWyrokZUzasadnieniem(items).find((g) => [g.glowny, ...g.uzasadnienia].some((i) => i.id === id)) ?? null;
+    }
+    const tekst = tekstSaos(d.textContent);
+    let tekstWyroku = tekst, tekstUz = null, wyrok = d, uzasadnienie = null;
+    if (d.judgmentType === "REASONS") {
+      tekstUz = tekst; uzasadnienie = d;
+      const g = grupa && !grupa.tylkoUzasadnienie ? grupa.glowny : null;
+      wyrok = g ?? null;
+      tekstWyroku = g ? tekstSaos((await orzeczenieSaos(g.id))?.textContent) : null;
+    } else if (grupa?.uzasadnienia.length) {
+      uzasadnienie = grupa.uzasadnienia.at(-1);
+      tekstUz = tekstSaos((await orzeczenieSaos(uzasadnienie.id))?.textContent);
+    }
+    const sad = nazwaSadu(d);
+    const sekcje = sekcjeZRolami(sekcjeSaos(tekstWyroku, tekstUz), sad);
+    const zakres_rozstrzygniecia = zakresRozstrzygniecia(sekcje.sentencja, sekcje.uzasadnienie, sad);
+    const calosc = [sekcje.sentencja, sekcje.uzasadnienie, sekcje.zdanie_odrebne].filter(Boolean).join("\n");
+    const dok = (i, rola) => i && { id: i.id, rodzaj: i.judgmentType, rola, data: i.judgmentDate ?? null, url_zrodlowy: `https://www.saos.org.pl/judgments/${i.id}` };
+    const meta = { identyfikator: sygnatura, sad, wydzial: d.division?.name ?? null, data_wyroku: wyrok?.judgmentDate ?? null,
+      dokumenty: [dok(wyrok, "wyrok"), dok(uzasadnienie, "uzasadnienie (osobny dokument SAOS)")].filter(Boolean), rola: "KANDYDAT" };
+    const uwagi = [];
+    if (d.judgmentType === "REASONS" && !wyrok) uwagi.push("Wyrok tej sprawy nie występuje w SAOS osobno: sentencję czytaj z początku uzasadnienia albo z portalu sądu.");
+    if (d.judgmentType !== "REASONS" && d.courtType === "COMMON" && !uzasadnienie && !sekcje.uzasadnienie) uwagi.push("SAOS nie ma uzasadnienia tej sprawy (mogło nie zostać sporządzone albo opublikowane).");
+    uwagi.push("SAOS to źródło pomocnicze (KANDYDAT): treść potwierdź w portalu orzeczeń sądu.");
+    const w = zastosujWybor(calosc, sekcje, wyb);
+    if (w?.brak_sekcji) return odp({ status: "NOT_FOUND", ...baza, result: meta, uwaga: `Brak sekcji ${w.sekcja} w tym orzeczeniu. ${uwagi.join(" ")}` });
+    if (w) return odp({ status: "FOUND", ...baza, confidence: "candidate-only", result: { ...meta, sekcja: w.sekcja, ...(w.wybor ?? { tresc: w.tekst }), zakres_rozstrzygniecia },
+      uwaga: `${w.wybor ? UWAGA_WYBORU + " " : ""}${uwagi.join(" ")}` });
+    const MAX = 15000, uz = sekcje.uzasadnienie;
+    return odp({ status: "FOUND", ...baza, confidence: "candidate-only", result: { ...meta, sentencja: sekcje.sentencja?.slice(0, 8000) ?? null,
+      uzasadnienie: uz?.slice(0, MAX) ?? null, ...(uz && uz.length > MAX ? { uzasadnienie_uciete: true, dlugosc_uzasadnienia: uz.length } : {}),
+      ...(sekcje.zdanie_odrebne ? { zdanie_odrebne: sekcje.zdanie_odrebne.slice(0, 8000) } : {}), zakres_rozstrzygniecia },
+      uwaga: `${uz && uz.length > MAX ? "Uzasadnienie ucięte: czytaj dalej przez akapity albo szukaj. " : ""}${uwagi.join(" ")}` });
+  } catch (e) {
+    return odp({ status: "ERROR", ...baza, id, detail: String(e?.message ?? e), uwaga: "Awaria SAOS to nie dowód braku orzeczenia; ponów później." });
+  }
+});
+
 // ── saos_cytator (AUDYT-2026-09-27q; luka F-212 wobec mcp-saos `saos_cite_check`) ────────────────
 // Mechanika jak u konkurencji (pełnotekstowe wyszukanie późniejszych orzeczeń zawierających sygnaturę + skan
 // fraz W OKNIE wokół KAŻDEGO wystąpienia sygnatury), implementacja i lista wzorców własne. Różnice:
@@ -308,9 +444,16 @@ server.registerTool(
 // 27t: zmierzone na żywo — patrz POPRAWKA 27t niżej.
 // ⛔ 27t: `\w` w JS obejmuje TYLKO litery ASCII — „odstąpi\w*” nie dopasowywało „odstąpił”, „podziela\w*” —
 //    „podzielając” itd. Wszystkie końcówki fleksyjne: \p{L} (każda litera, flaga u).
+// 2026-12-03 (porównanie z matematicsolutions/mcp-saos: 17 fraz zmierzonych na żywym SAOS): brakowało czasu
+//    teraźniejszego („odstępuje”), rzeczownika („odstąpienie od dotychczasowej linii”), „traci moc uchwała”
+//    i „odmiennie niż w uchwale/wyroku”; zaprzeczenie („nie ma podstaw, aby odstąpić”, „Nie jest to pogląd
+//    odosobniony”) dawało fałszywy sygnał odstąpienia — to aprobata (ZAPRZECZENIE niżej).
 const WZORCE_ODSTAPIENIA = [
-  [/odst[ąa]pi\p{L}*\s+od\s+(?:tego\s+|powyższego\s+)?(?:pogl[ąa]d|stanowisk|zapatrywa|lini)/iu, "odstąpienie od poglądu"],
-  [/nie\s+podziela\p{L}*\s+(?:tego\s+|powyższego\s+|wyra[żz]onego\s+)?(?:pogl[ąa]d|stanowisk|zapatrywa)/iu, "niepodzielenie poglądu"],
+  [/odst(?:[ąa]pi|[ęe]pu|[ąa]pien)\p{L}*\s+od\s+(?:tego\s+|powyższego\s+|dotychczasow\p{L}*\s+)?(?:pogl[ąa]d|stanowisk|zapatrywa|lini)/iu, "odstąpienie od poglądu"],
+  // „stanowiska organu rentowego / strony / powoda…” to stanowisko uczestnika, nie pogląd orzeczenia.
+  [/nie\s+podziela\p{L}*\s+(?:tego\s+|powyższego\s+|wyra[żz]onego\s+)?(?:pogl[ąa]d|stanowisk(?!\p{L}*\s+(?:organu|strony|stron|powod|pozwan|skar[żz][ąa]c|wnioskodawc|uczestnik|apeluj|oskar[żz]|prokurator|obro[ńn]c|pe[łl]nomocnik))|zapatrywa)/iu, "niepodzielenie poglądu"],
+  [/traci\s+moc\s+uchwa[łl]/iu, "utrata mocy uchwały"],
+  [/odmiennie\s+ni[żz]\s+w\s+(?:uchwal|wyrok|postanowieni|orzeczeni)/iu, "rozbieżność orzecznicza"],
   [/(?:utraci[łl]\p{L}*|traci)\s+(?:na\s+)?aktualno/iu, "utrata aktualności"],
   [/zdezaktualizowa/iu, "zdezaktualizowanie"],
   [/nie\s+zas[łl]ugu\p{L}*\s+na\s+aprobat/iu, "brak aprobaty"],
@@ -322,8 +465,10 @@ const WZORCE_ODSTAPIENIA = [
 ];
 const WZORCE_KONTEKSTU = [
   [/uchwa[łl]\p{L}*\s+(?:sk[łl]adu\s+siedmiu|pe[łl]nego\s+sk[łl]adu|ca[łl]ej\s+izby|po[łl][ąa]czonych\s+izb)/iu, "uchwała poszerzonego składu"],
-  [/zagadnieni\p{L}*\s+prawn\p{L}*\s+(?:przedstawion|budz[ąa]c|wymagaj[ąa]c)/iu, "przedstawione zagadnienie prawne"],
+  [/zagadnieni\p{L}*\s+prawn\p{L}*\s+(?:przedstawion|budz[ąa]c|wymagaj[ąa]c|do\s+rozstrzygni)/iu, "przedstawione zagadnienie prawne"],
 ];
+// Zaprzeczenie tuż przed frazą odstąpienia: aprobata poglądu, nie odstąpienie od niego.
+const ZAPRZECZENIE = /(?:\bnie\s+(?:ma|by[łl]o|widzi|znajduje|zachodz\p{L}*|sposób|spos[óo]b|mo[żz]na|nale[żz]y|ma\s+potrzeby)\b[^.;]{0,50}|\bbrak\s+(?:jest\s+)?(?:podstaw|powod[óo]w|przes[łl]anek|racji)[^.;]{0,40}|\bnie\s+jest\s+(?:to\s+)?|\bnie\s+)$/iu;
 
 export function regexSygnatury(syg) {
   const esc = String(syg).trim().replace(/[.*+?^${}()|[\]\\]/g, "\\$&").replace(/\s*\\?\/\s*/g, "\\s*/\\s*").replace(/\s+/g, "\\s+");
@@ -379,7 +524,9 @@ export function skanujCytowanie(tekst, syg, okno = 700) {
         //      „nie podziela stanowiska tego Sądu [rejonowego]” w innym zdaniu, 411 zn. dalej).
         if (!toSamoZdanie(t.slice(Math.min(najbl.do, fOd), Math.max(najbl.od, fDo)))) continue;
         let typ = typBazowy, etk = et;
-        if (typBazowy === "odstapienie" && najbl.do <= fOd) {
+        if (typBazowy === "odstapienie" && !/^nie\s/iu.test(m[0]) && ZAPRZECZENIE.test(t.slice(Math.max(0, fOd - 90), fOd))) {
+          typ = "aprobata"; etk = `zaprzeczone: ${et} (sąd podtrzymuje pogląd)`;
+        } else if (typBazowy === "odstapienie" && najbl.do <= fOd) {
           const pom = t.slice(najbl.do, fOd);
           if (pom.length <= 250 && !/[.;]\s+\p{Lu}/u.test(pom) && /(S[ąa]d\s+Najwy[żz]sz\p{L}*|SN|Trybuna[łl]\p{L}*|Izba|S[ąa]d)\s*(?:\S+\s+){0,3}$/u.test(pom)) {
             typ = "kontekst"; etk = `cytowane orzeczenie samo odstąpiło od innego poglądu (${et})`;
@@ -478,6 +625,13 @@ server.registerTool("saos_cytator", {
     dataOd: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional().describe("tylko orzeczenia od tej daty"),
   },
 }, async ({ sygnatura, dataOd }) => {
+  // Sygnatura NSA/WSA: SAOS ich nie obejmuje, więc status OUT_OF_SCOPE, nie NOT_FOUND (model czyta
+  // najpierw status; test konektorów 01.11.2026: II OPS 6/19, I OPS 5/17).
+  if (sygnaturaAdministracyjna(sygnatura)) {
+    return { content: [{ type: "text", text: JSON.stringify({ status: "OUT_OF_SCOPE", query_type: "cytowania", source: "saos", snapshot: "🟨",
+      powod: `SAOS nie obejmuje NSA ani WSA, więc nie zna cytowań ${sygnatura}. Źródło właściwe: CBOSA (orzeczenia.nsa.gov.pl). Brak wyniku tutaj NIE oznacza braku cytowań.`,
+      retrieved_at: new Date().toISOString() }, null, 2) }] };
+  }
   try {
     const { items, total } = await kandydaciCytujacy(sygnatura, dataOd);
     const norm = (x) => String(x).replace(/\s+/g, " ").replace(/\s*\/\s*/g, "/").trim().toUpperCase();
@@ -513,6 +667,108 @@ server.registerTool("saos_cytator", {
     return { content: [{ type: "text", text: JSON.stringify(w, null, 2) }] };
   } catch (e) {
     return { content: [{ type: "text", text: JSON.stringify({ status: "ERROR", query_type: "cytowania", source: "saos", detail: String(e?.message ?? e), retrieved_at: new Date().toISOString() }, null, 2) }] };
+  }
+});
+
+// ── saos_przepis (wzór Leksio get_provision_materials): orzeczenia powołujące przepis ──────────────
+// Zmierzone 08.12.2026 (art. 190a KK): pole referencedRegulation SAOS = 13 trafień (wypełnione dla nielicznych
+// orzeczeń), fraza all="art. 190a" = 1196, z lawJournalEntryCode=1997/553 = 1177; pełny tekst 15/15 próbnych
+// zawiera przepis. SAOS przypisuje powołania t.j. do publikacji PIERWOTNEJ (2024/17 itd. = 0 trafień).
+/** „Dz.U. 1997 nr 88 poz. 553”, „DU/1997/553”, „1997/553” → "1997/553"; null gdy nie da się odczytać. */
+export function kodAktu(akt) {
+  const t = String(akt ?? "");
+  const rok = /\b(19[1-9]\d|20\d{2})\b/.exec(t)?.[1];
+  const poz = /poz\.?\s*(\d{1,5})/i.exec(t)?.[1] ?? /(?:^|\/)(?:DU\/)?(?:19|20)\d{2}\/(\d{1,5})\s*$/i.exec(t.trim())?.[1];
+  return rok && poz ? `${rok}/${Number(poz)}` : null;
+}
+
+/** „190a § 1 pkt 2” → { artykul: "190a", jednostki: [["§","1"],["pkt","2"]] }. */
+export function parsujPrzepis(przepis) {
+  const t = String(przepis ?? "").replace(/^\s*art\.?\s*/i, "").trim();
+  const m = /^(\d+[a-z]{0,3})\b\s*(.*)$/iu.exec(t);
+  if (!m) return null;
+  const jednostki = [...m[2].matchAll(/(§|ust\.?|pkt|lit\.?)\s*(\d+[a-z]{0,3}|[a-z]{1,2})(?![\p{L}\d])/giu)]
+    .map(([, j, n]) => [j.replace(/\.$/, "").toLowerCase(), n.toLowerCase()]);
+  return { artykul: m[1].toLowerCase(), jednostki };
+}
+
+const esc = (x) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+/** Pierwsze miejsce w tekście, gdzie przepis jest powołany (z jednostkami w oknie 60 znaków). */
+export function dopasujPrzepis(tekst, { artykul, jednostki = [] }, okno = 250) {
+  // textContent SAOS to HTML: przepis bywa w atrybucie linku (title="… art. 190 a § 2") — tylko tekst widoczny.
+  const t = String(tekst ?? "").replace(/<[^>]*>/g, " ").replace(/&nbsp;/g, " ").replace(/&quot;/g, '"').replace(/&amp;/g, "&")
+    .replace(/\s+/g, " ");
+  const [, nr, lit] = /^(\d+)([a-z]*)$/.exec(artykul) ?? [null, artykul, ""];
+  const reArt = new RegExp(`art\\.?\\s*${esc(nr)}\\s*${esc(lit)}(?![\\p{L}\\d])`, "giu");
+  const reJednostek = new RegExp("^" + jednostki.map(([j, n]) =>
+    `\\s*${j === "§" ? "§" : esc(j) + "\\.?"}\\s*${esc(n)}(?![\\p{L}\\d])`).join(""), "iu");
+  let pierwsze = null;
+  for (const m of t.matchAll(reArt)) {
+    pierwsze ??= m.index;
+    // Jednostki zaraz po numerze artykułu i w kolejności („art. 190a § 2 k.k. i art. 17 § 1” to NIE § 1).
+    const ogon = t.slice(m.index + m[0].length, m.index + m[0].length + 60);
+    const pelne = reJednostek.test(ogon);
+    if (pelne) return { trafienie: "pelne", fragment: t.slice(Math.max(0, m.index - okno), m.index + okno) };
+  }
+  if (pierwsze === null) return { trafienie: "brak", fragment: null };
+  return { trafienie: "sam_artykul", fragment: t.slice(Math.max(0, pierwsze - okno), pierwsze + okno) };
+}
+
+server.registerTool("saos_przepis", {
+  title: "SAOS — orzeczenia powołujące przepis (art. N aktu)",
+  description: "Orzeczenia SP/SN/TK/KIO z SAOS powołujące przepis: fraza 'art. N' zawężona do aktu po pozycji Dz.U. PUBLIKACJI PIERWOTNEJ " +
+    "(KK = 1997/553, KC = 1964/93; SAOS tak zapisuje też powołania t.j.). Najnowsze najpierw; dla pierwszych kandydatów pełny tekst " +
+    "sprawdzany, czy przepis (z §/ust./pkt) naprawdę w nim jest, z fragmentem. BEZ NSA/WSA (CBOSA). Kandydaci, nie teza.",
+  inputSchema: {
+    akt: z.string().min(6).max(80).describe("Publikacja pierwotna: 'Dz.U. 1997 nr 88 poz. 553', 'DU/1997/553' albo '1997/553'"),
+    przepis: z.string().min(1).max(60).describe("np. '190a', '190a § 1', '16 ust. 1 pkt 11'"),
+    courtType: z.enum(["COMMON", "SUPREME", "CONSTITUTIONAL_TRIBUNAL", "NATIONAL_APPEAL_CHAMBER"]).optional(),
+    dataOd: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    dataDo: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional(),
+    pageSize: z.number().int().min(1).max(50).optional().describe("Kandydaci (domyślnie 20)"),
+    sprawdz: z.number().int().min(0).max(20).optional().describe("Ile pełnych tekstów sprawdzić (domyślnie 10)"),
+  },
+}, async ({ akt, przepis, courtType, dataOd, dataDo, pageSize = 20, sprawdz = 10 }) => {
+  const odp = (o) => ({ content: [{ type: "text", text: JSON.stringify({ query_type: "orzeczenia_przepisu", source: "saos", ...o, retrieved_at: new Date().toISOString() }, null, 2) }] });
+  const kod = kodAktu(akt), p = parsujPrzepis(przepis);
+  if (!kod || !p) return odp({ status: "ERROR", detail: !kod ? `Nie odczytano roku i pozycji Dz.U. z '${akt}'.` : `Nie odczytano numeru artykułu z '${przepis}'.` });
+  const qs = new URLSearchParams({ all: `"art. ${p.artykul}"`, lawJournalEntryCode: kod, pageSize: String(pageSize),
+    sortingField: "JUDGMENT_DATE", sortingDirection: "DESC" });
+  if (courtType) qs.set("courtType", courtType);
+  if (dataOd) qs.set("judgmentDateFrom", dataOd);
+  if (dataDo) qs.set("judgmentDateTo", dataDo);
+  try {
+    const d = await pobierzStrone(qs);
+    const items = d.items ?? [], total = d.info?.totalResults ?? items.length;
+    if (!items.length) {
+      return odp({ status: "OUT_OF_SCOPE", snapshot: "🟨", liczba_trafien: 0, akt_kod: kod,
+        powod: `SAOS nie ma orzeczeń z 'art. ${p.artykul}' powiązanych z aktem ${kod}. Sprawdź, czy ${kod} to publikacja PIERWOTNA (nie t.j.). ` +
+          "Brak trafień nie znaczy, że przepisu nikt nie stosował: SAOS ma SN do 2016, TK do 2015, KIO do 2018, bez NSA/WSA (CBOSA)." });
+    }
+    const wyniki = new Map();
+    const doSprawdzenia = items.slice(0, sprawdz);
+    for (let i = 0; i < doSprawdzenia.length && !budzetWyczerpany(); i += 5) {
+      await Promise.all(doSprawdzenia.slice(i, i + 5).map(async (it) => {
+        const t = await pelnaTresc(it.id);
+        wyniki.set(it.id, t == null ? { trafienie: "nie_pobrano" } : dopasujPrzepis(t, p));
+      }));
+    }
+    const kandydaci = items.map((it) => {
+      const w = wyniki.get(it.id);
+      return { sygnatura: czysc(it.courtCases?.[0]?.caseNumber), data: it.judgmentDate, sad: nazwaSadu(it), rodzaj: it.judgmentType,
+        id_saos: it.id, url_zrodlowy: `https://www.saos.org.pl/judgments/${it.id}`,
+        przepis_w_tresci: w ? w.trafienie : "niesprawdzone", ...(w?.fragment ? { fragment: w.fragment } : {}) };
+    });
+    const pelne = kandydaci.filter((k) => k.przepis_w_tresci === "pelne").length;
+    return odp({ status: pelne ? "FOUND" : "AMBIGUOUS", snapshot: "🟨", liczba_trafien: total, akt_kod: kod,
+      przepis: `art. ${p.artykul}${p.jednostki.map(([j, n]) => ` ${j}${j === "§" ? "" : "."} ${n}`).join("")}`,
+      sprawdzono_pelnych: wyniki.size, potwierdzonych: pelne, kandydaci,
+      uwaga: "Kandydaci z frazy w treści, od najnowszych. przepis_w_tresci: pelne = przepis z jednostkami w tekście; sam_artykul = artykuł bez " +
+        "wskazanej jednostki; brak = fraza tylko w metadanych; niesprawdzone = pełnego tekstu nie czytano. Powołanie nie mówi, jak sąd przepis " +
+        "wyłożył: przeczytaj fragment i orzeczenie. Zasięg SAOS: SP bieżąco, SN do 2016, TK do 2015, KIO do 2018; NSA/WSA = CBOSA." +
+        (total > items.length ? ` Pokazano ${items.length} z ${total}; zawęź datami albo courtType.` : "") });
+  } catch (e) {
+    return odp({ status: "ERROR", detail: String(e?.message ?? e) });
   }
 });
 

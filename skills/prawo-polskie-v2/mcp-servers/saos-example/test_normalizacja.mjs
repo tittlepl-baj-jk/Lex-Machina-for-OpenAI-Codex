@@ -120,3 +120,64 @@ import { toSamoZdanie } from "./saos-mcp-server.js";
 { const w = normalizujOdpowiedzSAOS(fx("COMMON"), { sygnatura: "II PK 291/09", kompletne: false });
   assert.strictEqual(w.status, "ERROR");
   console.log("OK: #90 niepełne stronicowanie bez trafienia → ERROR, nie NOT_FOUND"); }
+
+// 2026-12-03: frazy zmierzone na żywym SAOS przez matematicsolutions/mcp-saos (docs/CITE-CHECK.md, MIT) —
+// czas teraźniejszy, rzeczownik, „traci moc uchwała”, „odmiennie niż w…”, a zaprzeczenie = aprobata.
+{
+  const syg = "III CZP 11/20";
+  const typy = (zdanie) => skanujCytowanie(`Uzasadnienie. ${zdanie} (wyrok Sądu Najwyższego z dnia 1 lutego 2020 r., ${syg}). Dalej.`, syg).sygnaly.map((x) => x.typ);
+  const przypadki = [
+    ["Sąd odstępuje od poglądu wyrażonego w uzasadnieniu wyroku częściowego", ["odstapienie"]],
+    ["uzasadniają odstąpienie od dotychczasowej linii orzeczniczej", ["odstapienie"]],
+    ["z chwilą podjęcia niniejszej uchwały traci moc uchwała nr", ["odstapienie"]],
+    ["Sąd Najwyższy uznał, odmiennie niż w uchwale z dnia 15 listopada 2001 r.", ["odstapienie"]],
+    ["nie ma podstaw, aby odstąpić od poglądu wyrażonego przez", ["aprobata"]],
+    ["Nie jest to pogląd odosobniony .", ["aprobata"]],
+    ["Sąd nie podziela stanowiska organu rentowego", []],
+    ["nie podziela poglądu zaprezentowanego w wyroku Sądu Najwyższego", ["odstapienie"]],
+    ["może przedstawić zagadnienie prawne do rozstrzygnięcia składowi siedmiu sędziów", ["kontekst"]],
+  ];
+  for (const [zdanie, oczekiwane] of przypadki) assert.deepStrictEqual(typy(zdanie), oczekiwane, zdanie);
+  console.log("OK: cytator — 9 fraz z pomiaru mcp-saos (odstąpienie, aprobata przy zaprzeczeniu, stanowisko strony)");
+}
+
+// saos_przepis (wzór Leksio get_provision_materials): kod aktu, przepis, dopasowanie w treści.
+{ const { kodAktu, parsujPrzepis, dopasujPrzepis } = await import("./saos-mcp-server.js");
+  const assert = (await import("node:assert/strict")).default;
+  assert.equal(kodAktu("Dz.U. 1997 nr 88 poz. 553"), "1997/553");
+  assert.equal(kodAktu("Dz. U. z 1964 r. Nr 16, poz. 93"), "1964/93");
+  assert.equal(kodAktu("DU/1997/553"), "1997/553");
+  assert.equal(kodAktu("1997/553"), "1997/553");
+  assert.equal(kodAktu("kodeks karny"), null);
+  assert.deepEqual(parsujPrzepis("art. 190a § 1"), { artykul: "190a", jednostki: [["§", "1"]] });
+  assert.deepEqual(parsujPrzepis("16 ust. 1 pkt 11"), { artykul: "16", jednostki: [["ust", "1"], ["pkt", "11"]] });
+  const t = "Sąd zważył, że art. 190 k.k. nie ma zastosowania. Oskarżony wypełnił znamiona art. 190a  §  1 k.k., uporczywie nękając.";
+  assert.equal(dopasujPrzepis(t, parsujPrzepis("190a § 1")).trafienie, "pelne");
+  assert.equal(dopasujPrzepis(t, parsujPrzepis("190a § 2")).trafienie, "sam_artykul");
+  assert.equal(dopasujPrzepis("art. 190a k.k.", parsujPrzepis("190")).trafienie, "brak");
+  assert.equal(dopasujPrzepis("art. 190 a k.k.", parsujPrzepis("190a")).trafienie, "pelne");
+  assert.equal(dopasujPrzepis("art. 190a § 2 k.k. i na podstawie art. 17 § 1 pkt 3 k.p.k.", parsujPrzepis("190a § 1")).trafienie, "sam_artykul");
+  assert.equal(dopasujPrzepis("art. 190a§1 kk", parsujPrzepis("190a § 1")).trafienie, "pelne");
+  assert.equal(dopasujPrzepis("art. 16 ust. 1 pkt 11 ustawy", parsujPrzepis("16 ust. 1 pkt 11")).trafienie, "pelne");
+  assert.equal(dopasujPrzepis("art. 16 ust. 1 pkt 1 ustawy", parsujPrzepis("16 ust. 1 pkt 11")).trafienie, "sam_artykul");
+  const h = '<a title="Kodeks karny (art. 190 a;art. 190 a § 2)">art. 190a § 2 k.k.</a>';
+  const w = dopasujPrzepis(h, parsujPrzepis("190a § 2"));
+  assert.ok(w.trafienie === "pelne" && !w.fragment.includes("<") && !w.fragment.includes("title"));
+  console.log("OK: saos_przepis — kod aktu, przepis z jednostkami, dopasowanie w treści"); }
+
+{ // 2026-12-09: wyrok + osobne uzasadnienie (REASONS) — kształt z żywego SAOS („I C 571/25”, „II K 116/26”).
+  const { grupujWyrokZUzasadnieniem, normalizujOdpowiedzSAOS, sekcjeSaos, tekstSaos } = await import("./saos-mcp-server.js");
+  const wyd = (sad, w) => ({ id: w, name: "I Wydział Cywilny", court: { id: sad, name: `Sąd ${sad}` } });
+  const it = (id, typ, syg, sad, w, data) => ({ id, judgmentType: typ, courtType: "COMMON", courtCases: [{ caseNumber: syg }], division: wyd(sad, w), judgmentDate: data, textContent: "x" });
+  const para = [it(556560, "SENTENCE", "I C 571/25", 46, 270, "2026-11-04"), it(556561, "REASONS", "I C 571/25", 46, 270, "2026-11-27")];
+  const w = normalizujOdpowiedzSAOS(para, { sygnatura: "I C 571/25", kompletne: true });
+  assert.strictEqual(w.status, "FOUND", "wyrok + jego uzasadnienie to jedna sprawa, nie AMBIGUOUS");
+  assert.strictEqual(w.result.id, 556560); assert.deepStrictEqual(w.result.uzasadnienie_osobne.map((u) => u.id), [556561]);
+  const dwaSady = [it(547511, "REASONS", "II K 116/26", 7, 1, "2026-03-31"), it(556648, "REASONS", "II K 116/26", 42, 244, "2026-12-01")];
+  assert.strictEqual(normalizujOdpowiedzSAOS(dwaSady, { sygnatura: "II K 116/26", kompletne: true }).status, "AMBIGUOUS", "inny sąd = inna sprawa");
+  const dwaWyroki = grupujWyrokZUzasadnieniem([it(1, "SENTENCE", "I C 1/25", 46, 270), it(2, "DECISION", "I C 1/25", 46, 270), it(3, "REASONS", "I C 1/25", 46, 270)]);
+  assert.strictEqual(dwaWyroki.length, 3, "dwa orzeczenia jednej sygnatury: uzasadnienia nie przypisujemy");
+  assert.strictEqual(tekstSaos("<p>Powód wniósł\n   o zasądzenie</p><p>Sąd zważył</p>"), "Powód wniósł o zasądzenie\nSąd zważył");
+  const s = sekcjeSaos("Sygn. akt I C 571/25\nWYROK\nzasądza 100 zł", "Sygn. akt I C 571/25\nUZASADNIENIE\nPowód wniósł o zapłatę.\nSąd zważył, co następuje.");
+  assert.match(s.sentencja, /zasądza 100 zł/); assert.match(s.uzasadnienie, /^UZASADNIENIE\nPowód/); assert.ok(!s.uzasadnienie.includes("Sygn. akt"));
+  console.log("OK: SAOS — wyrok z osobnym uzasadnieniem w jednej grupie, różne sądy osobno, sekcje z dwóch dokumentów"); }

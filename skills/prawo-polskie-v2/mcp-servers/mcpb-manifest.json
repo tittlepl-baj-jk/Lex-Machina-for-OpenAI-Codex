@@ -32,6 +32,10 @@
   },
   "tools": [
     {
+      "name": "isap_diagnoza",
+      "description": "ELI: diagnoza obu hostów (api.sejm.gov.pl, eli.gov.pl) — DNS, TLS, HTTP i rozpoznanie odmowy zapory F5"
+    },
+    {
       "name": "isap_lookup",
       "description": "ISAP/ELI: akty w Dz.U. i M.P. po tytule"
     },
@@ -81,7 +85,7 @@
     },
     {
       "name": "cbosa_pobierz",
-      "description": "CBOSA: pełny dokument orzeczenia"
+      "description": "CBOSA: dokument orzeczenia; sekcja, akapity albo frazy z sąsiednimi akapitami"
     },
     {
       "name": "sn_sprawdz_sygnature",
@@ -93,7 +97,7 @@
     },
     {
       "name": "sn_pobierz",
-      "description": "SN: pełny tekst orzeczenia po karcie (…?orzeczenie=ID)"
+      "description": "SN: tekst orzeczenia po karcie (…?orzeczenie=ID); sekcja, akapity albo frazy"
     },
     {
       "name": "sn_sesja_status",
@@ -176,6 +180,14 @@
       "description": "SAOS: późniejsze cytowania i sygnały odstąpienia (pełne treści, kierunek, to samo zdanie)"
     },
     {
+      "name": "saos_pobierz",
+      "description": "SAOS: treść orzeczenia po id z osobnym uzasadnieniem (REASONS) w jednym odczycie; sekcje i wybór akapitów"
+    },
+    {
+      "name": "saos_przepis",
+      "description": "SAOS: orzeczenia powołujące przepis (art. N aktu, z §/ust./pkt), sprawdzone w pełnym tekście"
+    },
+    {
       "name": "uodo_sprawdz_sygnature",
       "description": "UODO: istnienie decyzji Prezesa UODO i jej aktualna prawomocność"
     },
@@ -194,6 +206,50 @@
     {
       "name": "wl_sprawdz_rachunek",
       "description": "Biała lista VAT: czy rachunek jest przypisany do NIP (z requestId)"
+    },
+    {
+      "name": "umowy_szukaj",
+      "description": "Centralny Rejestr Umów JSFP: wyszukiwanie umów jednostek publicznych"
+    },
+    {
+      "name": "umowy_pobierz",
+      "description": "Centralny Rejestr Umów JSFP: umowa po identyfikatorze (strony, wartość, aneksy)"
+    },
+    {
+      "name": "dzu_szukaj",
+      "description": "Dzienniki urzędowe województw: wyszukiwanie aktów prawa miejscowego"
+    },
+    {
+      "name": "dzu_akt",
+      "description": "Dzienniki urzędowe województw: akt, powiązania (uchylenia, rozstrzygnięcia nadzorcze), treść z PDF"
+    },
+    {
+      "name": "bzp_szukaj",
+      "description": "BZP (e-Zamówienia): ogłoszenia o zamówieniach krajowych"
+    },
+    {
+      "name": "zus_szukaj",
+      "description": "ZUS: pisemne interpretacje z BIP ZUS (sygnatura, kategoria, daty, opis zagadnienia)"
+    },
+    {
+      "name": "zus_pobierz",
+      "description": "ZUS: decyzja albo wniosek; skan jako obrazy stron"
+    },
+    {
+      "name": "knf_szukaj",
+      "description": "KNF/UKNF: stanowiska, komunikaty, wytyczne, wykazy kar (pełny zakres dat)"
+    },
+    {
+      "name": "knf_pobierz",
+      "description": "KNF/UKNF: treść artykułu albo PDF"
+    },
+    {
+      "name": "uokik_klauzule",
+      "description": "UOKiK: rejestr klauzul niedozwolonych z uwagami o zmianie w II instancji"
+    },
+    {
+      "name": "oznaczenie_sprawdz",
+      "description": "Jedno wejście dla oznaczenia: sygnatura, przepis ze skrótem aktu, publikator, ELI, interpretacja KIS, TSUE, KRS/NIP"
     }
   ],
   "user_config": {

@@ -16,14 +16,20 @@ import { readFileSync } from "node:fs";
 export const OZNACZENIE = "LAW_SOURCE_VERIFICATION_REQUIRED";
 
 // Strona samej ochrony, nie źródła: znaczniki dostawców. Zwykła strona z reCAPTCHA w formularzu nie jest blokadą.
+// „One moment, please...” / „Proszę czekać…”: wyzwanie JS rejestru UOKiK (jak isUokikRegisterCheck w aplikacji; 2026-12-08).
 const STRONA_OCHRONY =
-  /<title>Just a moment\.\.\.<\/title>|cf-chl-|\/cdn-cgi\/challenge-platform\/|Attention Required! \| Cloudflare|captcha-delivery\.com|geo\.captcha|_Incapsula_Resource|incident_id|Request unsuccessful\. Incapsula|TSPD_101|The requested URL was rejected\. Please consult with your administrator|Weryfikacja przeglądarki|weryfikacja przegladarki/iu;
+  /<title>Just a moment\.\.\.<\/title>|cf-chl-|\/cdn-cgi\/challenge-platform\/|Attention Required! \| Cloudflare|captcha-delivery\.com|geo\.captcha|_Incapsula_Resource|incident_id|Request unsuccessful\. Incapsula|TSPD_101|<title>\s*(?:One moment, please\.\.\.|Proszę czekać…)\s*<\/title>|The requested URL was rejected\. Please consult with your administrator|Weryfikacja przeglądarki|weryfikacja przegladarki/iu;
 const POMIJANE = /(^|\.)sn\.pl$/iu;
 const CIASTKO = /^[A-Za-z0-9_.\-]{1,128}=[^;\r\n]{0,4096}$/;
 
 export class BlokadaPrzegladarki extends Error {
-  constructor(host, status) {
-    super(`${OZNACZENIE}:${host} — źródło odpowiada stroną weryfikacji przeglądarki (HTTP ${status}), nie danymi. Aplikacja otworzy okno tego źródła; po weryfikacji zapytanie zostanie ponowione. To nie jest brak danych w źródle.`);
+  constructor(host, status, maOkno = true) {
+    // Zgł. #180: bez LEX_BROWSER_SESSIONS_FILE (Claude desktop, Claude Code) nikt nie otworzy okna — nie obiecujemy go.
+    super(`${OZNACZENIE}:${host} — źródło odpowiada stroną weryfikacji przeglądarki (HTTP ${status}), nie danymi. ` +
+      (maOkno ? "Aplikacja otworzy okno tego źródła; po weryfikacji zapytanie zostanie ponowione."
+        : "Ten host (np. Claude desktop, Claude Code) nie obsługuje okna weryfikacji: sesji przeglądarki nie da się tu przekazać, " +
+          "a odmowa F5 („The requested URL was rejected”) to blokada adresu lub klienta, nie zadanie do rozwiązania. Użyj źródła zastępczego narzędzia albo spróbuj później.") +
+      " To nie jest brak danych w źródle.");
     this.name = "BlokadaPrzegladarki";
     this.host = host;
   }
@@ -84,7 +90,7 @@ export function zainstalujSesjePrzegladarki(env = process.env) {
     const typ = odpowiedz.headers.get("content-type") ?? "";
     if ([401, 403, 429, 503].includes(odpowiedz.status) || (/text\/html/iu.test(typ) && odpowiedz.ok)) {
       const tekst = await odpowiedz.clone().text().catch(() => "");
-      if (jestStronaOchrony(odpowiedz.status, typ, tekst)) throw new BlokadaPrzegladarki(host, odpowiedz.status);
+      if (jestStronaOchrony(odpowiedz.status, typ, tekst)) throw new BlokadaPrzegladarki(host, odpowiedz.status, Boolean(env.LEX_BROWSER_SESSIONS_FILE));
     }
     return odpowiedz;
   };

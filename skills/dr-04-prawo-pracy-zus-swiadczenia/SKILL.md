@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.65"
+version: "3.72"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -36,6 +36,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)`
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `sp_*`, `sn_*`, `saos_*`, `zus_szukaj`/`zus_pobierz` (interpretacje ZUS z BIP; decyzja-skan jako obrazy stron);
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[ZUS, SP, SN]` (ZUS = pisemne interpretacje składkowe).
 
 
 > ⛔ **SELF-CHECK ANTY-FASADA — obowiązkowy przed wysłaniem odpowiedzi/pisma**
@@ -103,7 +107,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   prawo-polskie-v2/krajowe/shared/mod-niewidomy-prawa-prawne.md, prawo-polskie-v2/krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (44 łącznie — ✓ 44 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
+## Moduły (51 łącznie — ✓ 51 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
 
   [✓] OK    mod-KP-current-state-COV
   [✓] OK    mod-SUS-current-state-COV
@@ -156,6 +160,8 @@ AUDIT-JOURNAL.md`.
                zależnie od charakteru i wagi. Domyka lukę po odkryciu,
                że prawo pracy/BHP NIE jest w katalogu ustawy o
                sygnalistach — patrz dr-15-compliance-iso-governance-audyt/modules/mod-ustawa-sygnalisci.md)
+  [✓] NOWY  mod-BHP-ogolne-oswietlenie-monitory
+              (oświetlenie § 25–28a, temperatura § 30a od 2027-01-11, monitory ekranowe)
   [✓] NOWY  mod-umowa-PL-UA-zabezpieczenie-spoleczne
               (dodany 2026-10-04i, domyka F-231: umowa dwustronna RP–Ukraina
                o zabezpieczeniu społecznym, Dz.U. 2013 poz. 1373 — zakres
@@ -334,6 +340,18 @@ AUDIT-JOURNAL.md`.
   [✓] OK    mod-ustawa-pomoc-spoleczna
   [✓] OK    mod-ustawa-ochrona-konkurencji-konsumentow-UOKiK
   [✓] OK    mod-ustawa-swiadczenie-wspierajace-WZON
+  [✓] NOWY  mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna
+              (uczestnictwo pracowników w spółce transgranicznej Dz.U. 2023 poz. 1784: SZN, porozumienie, zasady standardowe, ochrona przedstawicieli)
+  [✓] NOWY  mod-ustawa-asystencja-osobista
+              (asystencja osobista Dz.U. 2026 poz. 1556: 13–65 lat, 20–240 h/mies., decyzja wojewódzkiego zespołu, realizator powiat; etapy z art. 133)
+  [✓] NOWY  mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny
+              (osoby starsze i opieka długoterminowa Dz.U. 2026 poz. 986: koordynator powiatowy, bon senioralny 65+, kryterium 3410 zł (waloryzacja w M.P.); uchyliła ustawę z 2015 r.)
+  [✓] NOWY  mod-ustawa-kasy-zapomogowo-pozyczkowe
+              (KZP Dz.U. 2021 poz. 1666: utworzenie (10 osób), członkostwo, fundusze, pożyczki, poręczyciele, likwidacja)
+  [✓] NOWY  mod-ustawa-sady-pracy-1985-historyczna
+              (ustawa z 1985 r. o rozpoznawaniu przez sądy spraw z prawa pracy i ubezpieczeń społecznych — historyczna; dziś KPC, USP, KP dział XII)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR04
+              (przepisy wprowadzające (DR-04): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać

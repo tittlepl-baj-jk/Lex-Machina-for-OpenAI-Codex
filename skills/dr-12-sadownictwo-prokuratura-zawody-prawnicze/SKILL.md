@@ -1,6 +1,6 @@
 ---
 name: dr-12-sadownictwo-prokuratura-zawody-prawnicze
-version: "4.41"
+version: "4.45"
 description: "Sądownictwo, prokuratura i zawody prawnicze: ustrój sądów, prokuratura, adwokaci, radcowie, notariusze, komornicy, koszty i odpowiedzialność zawodowa."
 dependencies:
   requires:
@@ -43,6 +43,10 @@ PRZED każdym powołaniem:
 
 Naruszenie HARD GATE = błąd kwalifikowany. Nie ma wyjątków.
 ```
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `sp_*`, `sn_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[WSD, OSD, NIL, SN]`; sąd właściwy: `court_for_address`.
 
 
 > ⛔ **SELF-CHECK ANTY-FASADA — obowiązkowy przed wysłaniem odpowiedzi/pisma**
@@ -264,7 +268,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   obligatoryjny vs fakultatywny, kryteria ETPCz art. 6 §3 lit. c)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (14 łącznie — ✓ 14 OK, ☐ 0 STUB)
+## Moduły (16 łącznie — ✓ 16 OK, ☐ 0 STUB)
 
 ```
 SĄDOWNICTWO I PROCEDURA:
@@ -344,6 +348,10 @@ ZAWODY PRAWNICZE — USTAWY KORPORACYJNE:
                publicznego z mocy art. 1 ustawy; samorząd PIRP/KRRP;
                zastępstwo przed UP RP/sądami w sprawach IP z wyjątkiem
                postępowania karnego; pełny intake/mapa proceduralna/quality gate)
+  [✓] NOWY  mod-ustawa-lekarz-sadowy
+              (lekarz sądowy Dz.U. 2007 poz. 849: zaświadczenie o niezdolności do stawiennictwa (art. 214¹ KPC), wykaz prezesa sądu okręgowego, rejestr, wynagrodzenie)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR12
+              (przepisy wprowadzające (DR-12): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać

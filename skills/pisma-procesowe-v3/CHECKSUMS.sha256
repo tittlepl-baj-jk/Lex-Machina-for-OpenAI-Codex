@@ -17,10 +17,10 @@ da2d6cd07122b5bb0f984bedfbdd73d962d5d6ab7f1b0d8f3378e8f5727e31b4  ./modules/MOD-
 96a1bd96a36e46228252d8832197e1209a03d4b84f533de508090a7e830d199c  ./modules/MOD-ROUTE.md
 f161dff0901ea5e5b5e097e61c2b3b3578b9715b0ddcb9ba241f9de8f83c90cc  ./modules/MOD-SKUTEK-PROCESOWY.md
 73c594e935fa0e57c848f1d69291f524d585215cfe16a1798b755f4c711c69bf  ./modules/MOD-STRESS-TEST.md
-ced57afdb629ea9e8cdc5ad8803974449abf1f2653a1db4f70d52266ff299c93  ./modules/MOD-SZABLONY.md
+27b5f71382b32b011f82e228e5cad8fc3acb21f3069f8e85f7f7c73b3dd44fa5  ./modules/MOD-SZABLONY.md
 789013820fcc56822f435daedb3b28dcdeb18cd0b867b54c198dcbac0a9c3894  ./PORTABILITY-MANIFEST.md
 e8968ab958861b59f14aec98c659f1ee1844dc69387efff383ba27d7945cebf9  ./references/AUTOMAT-STANOW.md
-66f1537df956fe9614f541b61cc81e3ee6ad1efdbe570c43a92cdb306d592a72  ./references/CHANGELOG.md
+09caac99479437c7ff28dd623d9970516a58de22abe771ad3400b94171ffbc15  ./references/CHANGELOG.md
 63452d484401f3866bd4b00b51432f7e72221331aae7b73d688270daf636b3c9  ./references/checklists/formal-validator.md
 1403cea37494e5ac11092b993277ec5e3689c59f3d58c0a6e20269cf4049604c  ./references/checklists/opponent-pleading-audit-checklist-v9.md
 3c3bc87292e646ce9ff137fecd989e7130ef3fae93ceca1d0090ebfd427e5d93  ./references/DODATKI.md
@@ -40,10 +40,10 @@ de2b571c2f03ff432fc0076d99d1ddc409c8ea65745b83dfa56761a7ce679433  ./references/e
 5dde69b7044cd544148fccd41e3329a0c89f7e130eaa22bc4a33a9c71241f70f  ./references/engines/timeline-conflict-engine-v10.md
 522bb82f8bc1671c031fef7c2e11c4c226723e2f454acc9cfd2f2f7573dedd49  ./references/HISTORIA-ZMIAN-PLIKOW.md
 5359bca1ad8b9b88e659f45b25a5d51de97ea269a7318a04d72a2713f465e699  ./references/MODULY-MAPA.md
-a0176b2ed69288311555c6b4a185943734b2da3a6039930d855fbb96bcdb72f0  ./references/SELF-CHECK-PISMA.md
+765a1f51295b9c478f805e1ee176e34e0d82cf730c8104ac75ea8903a3e994e2  ./references/SELF-CHECK-PISMA.md
 2a4fecf74fa5c91bfdb0cc41b9348a118429c76ed8ac32472b16108b39298576  ./references/templates/odpowiedz-na-pozew-expert-template.md
 20e6ca73a625d34e4a7ca8e4989ce9175fd94bfeb0e87980bab0ae8a549a4fd5  ./references/templates/pozew-expert-template.md
 d2ab390a8f0ed12592d6c8c47652a499a406499e41415514047554f83a5cb229  ./references/W1-SZCZEGOLY.md
 f4bde3fd7f98d6d511c5def5d2d7f6100ab074727f396589916513068840071f  ./references/W2-SZCZEGOLY.md
 6ab40fc7b673ce34603b2f02ef34f02e5eaedfbd522ce424d9673e1e5c4b42cf  ./references/W3-WERYFIKACJA.md
-85d0edcea03b3b91434b74ee7e4067403f6e40e73a62f06137e08e0aeae7db49  ./SKILL.md
+be88318fbe51c6a56f3907f037083d495da8f68ce995656ec2bf1dd6002b605b  ./SKILL.md

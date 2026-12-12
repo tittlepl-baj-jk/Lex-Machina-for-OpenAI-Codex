@@ -10,10 +10,10 @@
 - Repozytorium: <https://github.com/michaleiatrak-star/Lex-Machina>
 - Bazowa gałąź: `main`
 - Ostatni zsynchronizowany commit:
-  `a4bc587942c03001ee47ed660a79cb8db5397bf8`
+  `211b61797f96137701dc0941ca403771dcf4e4c6`
 - Drzewo źródłowe: `Wersja rozwojowa rozpakowana`
-- Git tree źródła: `acaec7210d00c4bfd8da392c3feb8d4561c9d665`
-- Data synchronizacji pełnego drzewa: 2026-11-29
+- Git tree źródła: `1db078b3627127f309ab9474efef1dfd0bdbbcd7`
+- Data synchronizacji pełnego drzewa: 2026-12-12
 - Data utworzenia portu: 2026-08-23
 
 ## Konfiguracja Git
@@ -44,7 +44,7 @@ Michała Wiatraka. Port nie powinien wykonywać automatycznego push do upstream.
 Od 0.8.0 kroki 3-6 realizuje odtwarzalny `scripts/build_port.py`, a listę
 adaptacji zapisuje manifest. `scripts/check_upstream.py` sprawdza bieżący
 katalog źródłowy u autora. Brak nowego tagu portu nie dowodzi aktualności źródła.
-Wydanie 0.9.0 używa kanału rozwojowego, wybranego przez użytkownika.
+Wydanie 0.10.0 używa kanału rozwojowego, wybranego przez użytkownika.
 
 ## Konwencja commitów
 

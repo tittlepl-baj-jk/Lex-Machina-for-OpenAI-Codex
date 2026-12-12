@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-10 (560)
+## Obowiązujące teksty jednolite — DR-10 (570)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -83,6 +83,13 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O środkach ochrony roślin | Dz.U. 2026 poz. 624 t.j. | — | tytuł (heurystyka) |
 | PrFarm — Prawo farmaceutyczne | Dz.U. 2026 poz. 612 t.j.; zm. po t.j.: 2026/791 od 2026-07-01, 2026/1004 od 2026-08-27, 2026/1079 od 2026-09-10 | mod-GIF-GIS-nadzor-farmaceutyczny-sanitarny, mod-PrFarm-prawo-farmaceutyczne, mod-PrFarm-refundacja-nadzor-sankcje, mod-PrFarm-szczegolowy, mod-REACH-CLP-chemikalia, mod-rzecznik-praw-pacjenta-RPP, mod-ustawa-aptekarz-zawod, mod-ustawa-bezpieczenstwo-zywnosci, mod-ustawa-lekarz-weterynarii-zawod, mod-ustawa-system-informacji-ochrona-zdrowia-SIOZ, mod-ustawa-zawody-prawnicze-pokrewne, mod-wyroby-medyczne | nagłówek modułu |
 | PrOsw — Prawo oświatowe | Dz.U. 2026 poz. 820 t.j.; zm. po t.j.: 2026/982 od 2026-08-06, 2026/904 od 2026-09-01, 2026/1036 od 2026-09-01, 2026/1123 [OD 2028-01-01: 2026/1123] | mod-prawa-ucznia, mod-ustawa-edukacja-specjalna-dostepnosc, mod-ustawa-oswiata-szkolnictwo-wyzsze | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające reformę ustroju szkolnego | Dz.U. 1999 poz. 96 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawy reformujące system nauki | Dz.U. 2010 poz. 620 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo farmaceutyczne, ustawę o wyrobach medycznych oraz ustawę o Urzędzie Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych | Dz.U. 2001 poz. 1382 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo o szkolnictwie wyższym i nauce | Dz.U. 2018 poz. 1669 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo oświatowe | Dz.U. 2017 poz. 60 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Krajowym Ośrodku Wsparcia Rolnictwa | Dz.U. 2017 poz. 624 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o prawach pacjenta i Rzeczniku Praw Pacjenta, ustawę o akredytacji w ochronie zdrowia oraz ustawę o konsultantach w ochronie zdrowia | Dz.U. 2009 poz. 641 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR10 | nagłówek modułu |
 | PSWN — Prawo o szkolnictwie wyższym i nauce | Dz.U. 2026 poz. 1362 t.j. | mod-prawa-ucznia, mod-ustawa-edukacja-specjalna-dostepnosc, mod-ustawa-oswiata-szkolnictwo-wyzsze, mod-ustawa-psycholog-zawod, mod-ustawa-nauczyciele-uczelnie | nagłówek modułu |
 | Rozporządzenie Ministra Administracji i Cyfryzacji — w sprawie wzorów informacji przekazywanych przez wójta (burmistrza, prezydenta miasta) i wojewodę, trybu zwrotu części wydatków gmin wykonanych w ramach funduszu sołeckiego oraz wzoru wniosku o ten zwrot | Dz.U. 2023 poz. 453 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Edukacji i Nauki — w sprawie dziedzin nauki i dyscyplin naukowych oraz dyscyplin artystycznych | Dz.U. 2025 poz. 211 t.j. | — | podstawa prawna: PSWN |
@@ -325,6 +332,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzoru znaku graficznego zawierającego informację "Produkt polski" | Dz.U. 2023 poz. 2750 t.j. | — | podstawa prawna: UJHAR |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów formularzy służących do sporządzania kwartalnych i rocznych informacji o liczbie uzyskanych tusz wołowych i wieprzowych w poszczególnych klasach jakości | Dz.U. 2020 poz. 49 t.j. | — | podstawa prawna: UJHAR |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów środków identyfikacji dla bydła, owiec i kóz, świń, jeleniowatych, wielbłądowatych i koniowatych oraz szczegółowej specyfikacji technicznej tych środków | Dz.U. 2025 poz. 26 t.j. | — | podstawa prawna: o systemie identyfikacji i rejestracji zwierząt |
+| Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie wzorów świadectw jakości | Dz.U. 2023 poz. 1479 (akt pierwotny, bez t.j.) | mod-ustawa-nazwy-pochodzenia-oznaczenia-geograficzne | nagłówek modułu |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zakresu sprawozdań dotyczących realizacji Programu Rozwoju Obszarów Wiejskich na lata 2007-2013 oraz trybu i terminów przekazywania tych sprawozdań | Dz.U. 2014 poz. 427 t.j. | — | tytuł (heurystyka) |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zastosowań małoobszarowych środka ochrony roślin | Dz.U. 2025 poz. 1441 t.j. | — | podstawa prawna: o środkach ochrony roślin |
 | Rozporządzenie Ministra Rolnictwa i Rozwoju Wsi — w sprawie zawartości substancji niepożądanych w paszach | Dz.U. 2025 poz. 1016 t.j. | — | podstawa prawna: o paszach |
@@ -370,6 +378,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Zdrowia — w sprawie leków, które mogą być traktowane jako surowce farmaceutyczne przy sporządzaniu leków recepturowych | Dz.U. 2025 poz. 388 t.j. | — | podstawa prawna: URef |
 | Rozporządzenie Ministra Zdrowia — w sprawie listy czynników alarmowych, rejestrów zakażeń szpitalnych i czynników alarmowych oraz raportów o bieżącej sytuacji epidemiologicznej szpitala | Dz.U. 2024 poz. 335 t.j. | — | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie medycznych czynności ratunkowych i świadczeń zdrowotnych innych niż medyczne czynności ratunkowe, które mogą być udzielane przez ratownika medycznego | Dz.U. 2025 poz. 576 t.j. | — | podstawa prawna: o zawodzie ratownika medycznego oraz samorządzie ratowników |
+| Rozporządzenie Ministra Zdrowia — w sprawie metod oznaczeń próbek niezbędnych do kontroli bezpieczeństwa produktów kosmetycznych | Dz.U. 2020 poz. 931 (akt pierwotny, bez t.j.) | mod-ustawa-produkty-kosmetyczne | nagłówek modułu |
 | Rozporządzenie Ministra Zdrowia — w sprawie metody zapobiegania COVID-19 | Dz.U. 2023 poz. 2072 t.j. | — | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie nadania statutu Agencji Oceny Technologii Medycznych i Taryfikacji | Dz.U. 2018 poz. 1400 t.j.; zm. po t.j.: 2026/303 od 2026-03-25 | — | podstawa prawna: USOZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie nadania statutu Głównemu Inspektoratowi Farmaceutycznemu | Dz.U. 2023 poz. 1812 t.j. | — | podstawa prawna: PrFarm |
@@ -460,6 +469,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków wynagradzania za pracę pracowników podmiotów leczniczych działających w formie jednostki budżetowej | Dz.U. 2026 poz. 1170 t.j. | — | podstawa prawna: UDL |
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków występowania o sporządzenie dokumentu elektronicznego potwierdzającego prawo do świadczeń opieki zdrowotnej | Dz.U. 2021 poz. 1996 t.j. | — | podstawa prawna: USOZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie warunków zdrowotnych wykonywania prac podwodnych | Dz.U. 2022 poz. 2174 t.j. | — | tytuł (heurystyka) |
+| Rozporządzenie Ministra Zdrowia — w sprawie wskaźników jakości opieki kardiologicznej | Dz.U. 2026 poz. 134 (akt pierwotny, bez t.j.) | mod-ustawa-Krajowa-Siec-Kardiologiczna | nagłówek modułu |
 | Rozporządzenie Ministra Zdrowia — w sprawie współdziałania między organami Państwowej Inspekcji Sanitarnej, Inspekcji Weterynaryjnej oraz Inspekcji Ochrony Środowiska w zakresie zwalczania zakażeń i chorób zakaźnych, które mogą być przenoszone ze zwierząt na ludzi lub z ludzi na zwierzęta | Dz.U. 2026 poz. 1014 t.j. | — | podstawa prawna: UZChZ |
 | Rozporządzenie Ministra Zdrowia — w sprawie wykazu granicznych stacji sanitarno-epidemiologicznych | Dz.U. 2026 poz. 171 t.j. | — | podstawa prawna: UPIS |
 | Rozporządzenie Ministra Zdrowia — w sprawie wykazu laboratoriów referencyjnych | Dz.U. 2021 poz. 145 t.j. | — | podstawa prawna: UBZZ |

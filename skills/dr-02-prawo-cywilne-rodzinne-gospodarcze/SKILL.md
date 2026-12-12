@@ -1,6 +1,6 @@
 ---
 name: dr-02-prawo-cywilne-rodzinne-gospodarcze
-version: "3.131"
+version: "3.138"
 description: "Prawo cywilne, rodzinne i gospodarcze: KC, KPC, spadki, rodzina, spółki, upadłość, restrukturyzacja, windykacja i odpowiedzialność kontraktowa/deliktowa."
 dependencies:
   requires:
@@ -36,6 +36,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)`
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `sp_*` (sądy powszechne), `sn_*`, `krs_*`, `ceidg_szukaj_firmy`, `wl_*`, `uokik_klauzule` (rejestr klauzul niedozwolonych);
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[SP, SN, UOKIK, RF]`; sąd właściwy: `court_for_address`.
 
 > Procedura szczegółowa (warstwa strukturalna SAOS/MCP, kontrakt sygnatur,
 > gradient weryfikacji cytatu): `view prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` — wczytaj
@@ -122,7 +126,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W35 Nakaz zapłaty: sprzeciw vs zarzuty vs EPU (różne terminy/skutki)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (86 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
+## Moduły (93 łącznie — rejestracja w SKILL.md; głębokość w MAPA-POKRYCIA)
 
   [✓] OK    mod-KC-current-state-COV
   [✓] OK    mod-KPC-current-state-COV
@@ -614,6 +618,20 @@ nieobecnej art. 184). Rozgraniczenie od kuratora sądowego
   [✓] NOWY  mod-ustawa-przedsiebiorcy-zagraniczni-oddzialy-przedstawicielstwa
               (u.p.z.: art. 4 dostęp osób zagranicznych, oddział art. 14–20, przedstawicielstwo art. 21–31; t.j. Dz.U. 2026 poz. 1313)
   [✓] OK    mod-ustawa-timeshare-zastaw-rejestrowy
+  [✓] NOWY  mod-ustawa-anty-SLAPP-debata-publiczna
+              (anty-SLAPP Dz.U. 2026 poz. 830: kaucja, oczywista bezzasadność, nadużycie prawa procesowego, grzywna do 100-krotności minimalnego wynagrodzenia, art. 4¹ zd. 2 KPC)
+  [✓] NOWY  mod-ustawa-ogolne-bezpieczenstwo-produktow
+              (nadzór nad ogólnym bezpieczeństwem produktów Dz.U. 2025 poz. 1826 (rozporządzenie 2023/988): Prezes UOKiK, Inspekcja Handlowa, zakup kontrolny, kary do 1 000 000 zł)
+  [✓] NOWY  mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej
+              (renta z art. 444 § 2 KC od UFG po wyczerpaniu sumy gwarancyjnej z umów sprzed 1.01.2006 r., Dz.U. 2019 poz. 1631)
+  [✓] NOWY  mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990
+              (zwrot korzyści uzyskanych niesłusznie kosztem Skarbu Państwa, Dz.U. 1990 poz. 255; roczny termin na powództwo upłynął — znaczenie historyczne)
+  [✓] NOWY  mod-ustawa-podmioty-obslugujace-kredyty-nabywcy
+              (obsługa nieobsługiwanych kredytów (dyrektywa 2021/2167) Dz.U. 2025 poz. 146: zezwolenie KNF, obowiązki wobec kredytobiorcy, sankcje)
+  [✓] NOWY  mod-ustawa-OIPE-PEPP
+              (OIPE/PEPP Dz.U. 2023 poz. 1843: wpłaty od 15 lat, limit, wypłata po 60/55 latach, transfer, małżonek; zm. 2026/1206 od 11.01.2027)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR02
+              (przepisy wprowadzające (DR-02): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## ⛔ Pułapki procesowe (sprawdź zawsze, gdy pytanie ich dotyczy)

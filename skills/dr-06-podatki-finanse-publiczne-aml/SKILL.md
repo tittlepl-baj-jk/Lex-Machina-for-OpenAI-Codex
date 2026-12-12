@@ -1,6 +1,6 @@
 ---
 name: dr-06-podatki-finanse-publiczne-aml
-version: "3.99.22"
+version: "3.99.29"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
 dependencies:
   requires:
@@ -37,6 +37,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 2. Zweryfikuj interpretacje, objaśnienia podatkowe oraz informacje MF/KIS w oficjalnym serwisie `podatki.gov.pl`, w szczególności w systemie **EUREKA**: `podatki.gov.pl/narzedzia/eureka/`.
 3. Zweryfikuj orzecznictwo podatkowe w `orzeczenia.nsa.gov.pl`; dla spraw powszechnych pomocniczo także `orzeczenia.ms.gov.pl` / `sn.pl`.
 4. **NIGDY** nie podawaj artykułu, stawki, progu, kwoty, terminu, sankcji, interpretacji ani tezy orzeczenia wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `eureka_*`, `cbosa_*`, `wl_*`, `nbp_kurs_waluty`, `umowy_*`, `knf_*` (stanowiska KNF/UKNF);
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[EUREKA, CBOSA, KNF, RIO]`; interpretacja KIS: `verify_interpretation`.
 
 **Prawo podatkowe, stawki, progi, formularze, obowiązki raportowe, KSeF/JPK oraz praktyka interpretacyjna MF/KIS zmieniają się wielokrotnie w ciągu roku.**
 W sprawach podatkowych sama treść modułu lokalnego jest tylko punktem startu; rozstrzygające jest aktualne brzmienie aktu i aktualna linia interpretacyjna/orzecznicza zweryfikowana online.
@@ -110,7 +114,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   przed powołaniem wskaż pozycję Dz.U. z odczytu treści
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (47 łącznie — ✓ 47 OK, ☐ 0 STUB)
+## Moduły (51 łącznie — ✓ 51 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-14:** dodano `mod-OP-dzial-IV-rozdzial-11-dowody.md`
 — zamyka rdzeń F-70: dowody w postępowaniu podatkowym (180-200),
@@ -734,6 +738,14 @@ przez cross-reference, bez duplikacji treści).
                zaufania publicznego — samorząd KIDP; krąg uprawnionych
                szerszy niż tylko doradcy podatkowi — adwokaci/radcowie/
                biegli rewidenci w określonym zakresie)
+  [✓] NOWY  mod-ustawa-OKI-osobiste-konta-inwestycyjne
+              (OKI Dz.U. 2026 poz. 1098 od 1.01.2027: podatek od wartości aktywów (2027: 0,85%), zwolnienia 25 000 / 100 000 zł, zeznanie 15.03–31.05)
+  [✓] NOWY  mod-ustawa-System-Informacji-Finansowej-SInF
+              (SInF Dz.U. 2023 poz. 180: Szef KAS, rejestr rachunków i skrytek, przekaz przez STIR w 3 dni, dostęp GIIF i organów z art. 19, kary do 1 500 000 zł)
+  [✓] NOWY  mod-ustawa-podatek-wyrownawczy-Filar-2
+              (podatek wyrównawczy Dz.U. 2024 poz. 1685: grupy od 750 mln euro, stawka minimalna 15%, informacja 15 mies., zeznanie 18 mies.)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR06
+              (przepisy wprowadzające (DR-06): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać

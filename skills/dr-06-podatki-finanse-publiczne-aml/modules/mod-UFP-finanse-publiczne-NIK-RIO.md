@@ -3,6 +3,7 @@
 **Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
 **Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status modułu: pełny moduł prawa polskiego klasy wzorcowej — analogiczny funkcjonalnie do modułów prawa pracy i prawa karnego.
 Data wdrożenia: 2026-05-28
@@ -14,9 +15,9 @@ Data wdrożenia: 2026-05-28
 Moduł obejmuje finanse publiczne, budżety jednostek, dotacje, subwencje, środki publiczne, kontrolę NIK/RIO, odpowiedzialność za naruszenie dyscypliny finansów publicznych, gospodarkę finansową JST oraz kontrole wydatkowania środków.
 
 ### Akty i źródła kontrolne
-- Ustawa o finansach publicznych — tekst ujednolicony ISAP, WDU20091571240; ISAP wskazuje aktualizację opracowania 2026-05-22.
+- Ustawa o finansach publicznych — **t.j. Dz.U. 2026 poz. 1447** (obwieszczenie z 2.10.2026; ELI 2026-12-03); ISAP: WDU20260001447.
 - Ustawa o odpowiedzialności za naruszenie dyscypliny finansów publicznych — WDU20050140114; ISAP tekst ujednolicony opracowany 2025-10-31.
-- Ustawa o NIK — WDU19950130059, tekst ujednolicony w ISAP.
+- Ustawa o NIK — t.j. Dz.U. 2022 poz. 623 (akt bazowy WDU19950130059).
 - Ustawa o regionalnych izbach obrachunkowych — WDU19920850428, tekst ujednolicony w ISAP.
 - Akty wykonawcze budżetowe i sprawozdawcze — kontrola ISAP przed użyciem.
 
@@ -274,12 +275,12 @@ Kontroler PRZYGOTOWUJE wystąpienie pokontrolne, KTÓRE ZAWIERA:
 ### 11.3 ⭐ Obowiązek poinformowania NIK o realizacji wniosków
 
 ```
-⚠️ ODNOTOWANA ROZBIEŻNOŚĆ ŹRÓDEŁ co do DOKŁADNEGO terminu — jedno
-źródło (infor.pl) wskazuje SZTYWNY termin "30 DNI od dnia DORĘCZENIA
-wystąpienia pokontrolnego"; INNE źródła (w tym analiza historyczna
-zmian ustawy) wskazują, że TERMIN jest USTALANY W SAMYM wystąpieniu,
-NIE KRÓTSZY jednak niż 14 DNI — NIE wybrano ARBITRALNIE jednej wersji,
-ZWERYFIKUJ dokładne, AKTUALNE brzmienie na ISAP przy konkretnej sprawie
+Art. 62 ustawy o NIK (t.j. Dz.U. 2022 poz. 623, ELI 2026-12-03): kierownik jednostki
+kontrolowanej informuje NIK o sposobie wykorzystania uwag i wykonania wniosków
+W TERMINIE OKREŚLONYM W WYSTĄPIENIU, nie krótszym niż 14 DNI od otrzymania
+wystąpienia (a po zastrzeżeniach — od otrzymania uchwały o ich oddaleniu w
+całości albo zmienionego wystąpienia). Sztywnego terminu „30 dni” ustawa NIE
+przewiduje (ksiegowosc.infor.pl — błędnie). (Rozbieżność zamknięta — zgł. #168.)
 
 □ NIEZALEŻNIE od dokładnego terminu — MECHANIZM jest JASNY: kierownik
   jednostki kontrolowanej (lub organ, KTÓREMU przekazano wystąpienie)
@@ -320,7 +321,7 @@ ZWERYFIKUJ dokładne, AKTUALNE brzmienie na ISAP przy konkretnej sprawie
 □ Czy zastrzeżenia są NALEŻYCIE UMOTYWOWANE — atakuj USTALENIA
   faktyczne, METODOLOGIĘ kontroli, oraz PODSTAWĘ prawną
 □ Czy KLIENT rozumie DOKŁADNY termin na poinformowanie NIK o realizacji
-  wniosków — ZWERYFIKUJ na ISAP (odnotowana rozbieżność 14 vs 30 dni)
+  wniosków — termin z wystąpienia, min. 14 dni (art. 62 ustawy o NIK)
 □ Czy sprawa dotyczy KONTROLI DORAŹNEJ (specjalnej/rozpoznawczej/
   sprawdzającej) czy PLANOWEJ — wpływa na KONTEKST oceny zasadności
 ```
@@ -335,5 +336,4 @@ ZWERYFIKUJ dokładne, AKTUALNE brzmienie na ISAP przy konkretnej sprawie
   rodzaje kontroli (planowa/specjalna/rozpoznawcza/sprawdzająca).
 - prawo.uwb.edu.pl — kontekst ustrojowy (podległość Sejmowi, skład
   komisji rozstrzygającej).
-- ksiegowosc.infor.pl — termin 30 dni na informację o realizacji
-  wniosków (⚠️ możliwa rozbieżność z innymi źródłami, patrz 11.3).
+- (ksiegowosc.infor.pl podawał „30 dni” — niezgodne z art. 62 ustawy o NIK; patrz 11.3.)

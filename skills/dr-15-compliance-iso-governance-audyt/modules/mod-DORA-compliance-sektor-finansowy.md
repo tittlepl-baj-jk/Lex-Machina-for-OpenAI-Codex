@@ -3,6 +3,7 @@
 **Akt:** UNRF (ustawa o nadzorze nad rynkiem finansowym) — t.j. Dz.U. 2026 poz. 935 (zm. po t.j.: 2026/1206 od 2026-09-29 — art. 2, 6b, 8, 9, 9a, 10, 12, 14, 14a, 15, 15a, 17ca, 17g, 19c, 20; 2026/1003 od 2026-10-28 — art. 17g, 17h; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 1, 6, 6b).
 **Akt:** KSC (ustawa o krajowym systemie cyberbezpieczeństwa) — t.j. Dz.U. 2026 poz. 20 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 1, 2, 2a, 3, 3a, 4, 5, 5a, 6, 7, 7a, 7b, 7c, 7d, 7e, 7f, 7g, 7i, 7j, 7k; 2026/815 od 2026-07-04 — art. 15, 26, 46; 2026/1003 od 2026-10-28 — art. 26; 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł regulacji UE klasy wzorcowej. Stan metodyczny: 2026-06-07.
 Rozporządzenia UE i standardy techniczne (RTS/ITS) muszą być każdorazowo weryfikowane
@@ -16,7 +17,7 @@ Powiązane akty krajowe weryfikuj w ELI (RZĄD 1).
   Stosowane od: 17.01.2025 — brak okresu przejściowego
 - Rozporządzenia delegowane KE (RTS) — Dz.Urz. UE L 2024 i 2025
   [VER: eba.europa.eu, esma.europa.eu, eiopa.europa.eu — aktualne RTS/ITS]
-- Ustawa o krajowym systemie cyberbezpieczeństwa (KSC) — Dz.U. 2024 poz. 1226 ze zm.
+- Ustawa o krajowym systemie cyberbezpieczeństwa (KSC) — t.j. Dz.U. 2026 poz. 20, zm. Dz.U. 2026 poz. 252 (implementacja NIS2: podmioty kluczowe i ważne; ELI 2026-12-03; „2024 poz. 1226” nieaktualne — zgł. #168)
   [WYMAGA WERYFIKACJI RZĄD 1: isap.sejm.gov.pl — nakładanie DORA/NIS2/KSC]
 - Ustawa o nadzorze nad rynkiem finansowym — Dz.U. 2024 poz. 724 ze zm.
   [WYMAGA WERYFIKACJI RZĄD 1]
@@ -226,5 +227,5 @@ web_search: "DORA RTS standardy techniczne EBA ESMA EIOPA 2024 2025 obowiązują
 web_search: "DORA incydent ICT raportowanie KNF terminy klasyfikacja 2025"
 web_search: "DORA art. 30 klauzule umowy dostawcy ICT wymagania"
 web_search: "DORA NIS2 nakładanie Polska implementacja KSC 2025"
-web_search: "ustawa KSC cyberbezpieczeństwo Dz.U. 2024 poz. 1226 isap aktualny"
+isap_lookup / isap_tekst: KSC DU/2018/1560 (t.j. Dz.U. 2026 poz. 20 + zm. 2026/252)
 ```

@@ -9,6 +9,12 @@ z upstream są odróżniane od zmian przygotowanych specjalnie dla Codex.
 
 Brak zmian.
 
+## [0.10.0] - 2026-12-12
+
+- Zsynchronizowano rozwijane źródło autora `211b61797f96137701dc0941ca403771dcf4e4c6`; zachowano router 3.81 i 32 skille.
+- Przejęto zmiany m.in. w analizie umów, wspólnej bibliotece i opisach konektorów; funkcje dostępne tylko w aplikacji nie są deklarowane jako gotowe integracje Codex.
+- Zachowano dostosowania Codex i Windows, generator, manifest oraz kontrolę źródła autora.
+
 ## [0.9.0] - 2026-11-29
 
 - Zsynchronizowano rozwijane źródło autora `a4bc587942c03001ee47ed660a79cb8db5397bf8`, w tym router 3.81.

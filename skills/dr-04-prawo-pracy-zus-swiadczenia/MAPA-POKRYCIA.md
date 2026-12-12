@@ -55,7 +55,7 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 
 ## Ustawa o emeryturach i rentach z FUS
 
-**Baza operacyjna:** Dz.U. 2025 poz. 1749 t.j.; fresh gate przed cytowaniem jednostki.
+**Baza operacyjna:** Dz.U. 2026 poz. 1533 t.j.; fresh gate przed cytowaniem jednostki.
 
 | Zakres | Status bieżący | Dowód pokrycia |
 |---|---|---|
@@ -78,6 +78,17 @@ Mapa pokazuje wyłącznie bieżący stan pokrycia używany przez system. Histori
 | ustawa zasiłkowa | 🟢 B+ / COV; `mod-ustawa-zasilkowa-current-state-COV.md` mapuje wszystkie 13 rozdziałów |
 | handel w niedziele | 🟢/🟡; bieżąca metryka w MAPA-AKTOW |
 | „Za życiem” i świadczenia szczególne | 🟢/🟡; bieżące metryki w MAPA-AKTOW |
+
+## Akty spoza map — uzupełnienie 2026-12
+
+| Zakres | Status bieżący | Główny moduł |
+|---|---|---|
+| Uczestnictwo pracowników w spółce po transgranicznym przekształceniu, połączeniu lub podziale | 🟢 B (cała ustawa) | `mod-ustawa-uczestnictwo-pracownikow-spolka-transgraniczna.md` |
+| Asystencja osobista osób z niepełnosprawnościami | 🟢 B (struktura całej ustawy) | `mod-ustawa-asystencja-osobista.md` |
+| Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | 🟢 B (cała ustawa) | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny.md` |
+| Kasy zapomogowo-pożyczkowe (KZP) | 🟢 B (cała ustawa) | `mod-ustawa-kasy-zapomogowo-pozyczkowe.md` |
+| Sądy pracy i ubezpieczeń społecznych — ustawa z 1985 r. (historyczna) | 🟢 FULL (mapa art. 1–20) | `mod-ustawa-sady-pracy-1985-historyczna.md` |
+| Przepisy wprowadzające Kodeks pracy | B (przepisy własne ustaw wprowadzających) | `mod-przepisy-wprowadzajace-DR04.md` |
 
 ## Aktywne luki
 

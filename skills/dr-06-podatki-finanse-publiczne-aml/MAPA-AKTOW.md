@@ -50,11 +50,23 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Doradztwo podatkowe | Dz.U. 2026 poz. 1274 t.j. ze zm. | `mod-ustawa-doradcy-podatkowi-zawod` | ✅ aktywny; fresh gate |
 | PKPiR / ewidencje uproszczone | właściwe akty wykonawcze obowiązujące od 2026 r. | `mod-PKPiR-ewidencje-uproszczone` | ✅ aktywny; fresh gate |
 | JPK / księgi elektroniczne / e-sprawozdania | właściwe ustawy i akty wykonawcze | `mod-JPK-ksiegi-elektroniczne-e-sprawozdania` | ✅ aktywny; temporal gate |
-| Kasy rejestrujące | właściwe akty wykonawcze MF | `mod-kasy-rejestrujace-fiskalizacja` | ✅ aktywny; fresh gate |
+| Kasy rejestrujące (kasy fiskalne, kasy online, fiskalizacja sprzedaży) | właściwe akty wykonawcze MF | `mod-kasy-rejestrujace-fiskalizacja` | ✅ aktywny; fresh gate |
 | Rachunkowość budżetowa JSFP | Dz.U. 2026 poz. 909 t.j. | `mod-rachunkowosc-budzetowa-JSFP` | ✅ aktywny |
 | PKWiU / PKOB / CN | aktualne klasyfikacje statystyczne i okresy przejściowe | `mod-PKWiU-klasyfikacje-statystyczne` | ✅ aktywny; temporal gate |
 | Podatki sektorowe | akty właściwe dla podatku bankowego, gier, tonażowego, opłaty cukrowej i sprzedaży detalicznej; podatek od nadzwyczajnych zysków ze zbycia paliw ciekłych — Dz.U. 2026 poz. 1287 (w mocy 1.11.2026) | `mod-podatki-sektorowe-bankowy-gry-tonazowy-cukrowy-detaliczny` | ✅ aktywny; fresh gate |
 | Regulacja alkoholu i tytoniu | właściwe ustawy sektorowe | `mod-alkohol-tyton-regulacja-sprzedazy` | ✅ aktywny; fresh gate |
+
+### Akty spoza map — uzupełnienie (plan P1, ELI 2026-12-02)
+
+| Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
+|---|---|---|---|
+| Osobiste konta inwestycyjne (OKI) i podatek od wartości aktywów | Dz.U. 2026 poz. 1098 (akt pierwotny, w życie 1.01.2027); rozporządzenia Dz.U. 2026 poz. 1569, 1578 ✅ [VER] ELI 2026-12-02 | `mod-ustawa-OKI-osobiste-konta-inwestycyjne` | 🟢 B; fresh gate (stawka z M.P.) |
+| System Informacji Finansowej (SInF) — centralny rejestr rachunków | Dz.U. 2023 poz. 180 (akt pierwotny); zm. 2026/1206 [OD 2027-01-11: 2026/1206] (art. 37) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-System-Informacji-Finansowej-SInF` | 🟢 B |
+| Opodatkowanie wyrównawcze grup (Filar II: IIR, QDMTT, UTPR) | Dz.U. 2024 poz. 1685 (akt pierwotny, w życie 1.01.2025; zm. 2026/347 art. 4) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-podatek-wyrownawczy-Filar-2` | 🟢 B/COV; rachunek z przepisu |
+| Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej | Dz.U. 2016 poz. 1948 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR06` | B; intertemporalne |
+| Przepisy wprowadzające ustawę o finansach publicznych | Dz.U. 2009 poz. 1241 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR06` | B; intertemporalne |
+| Przepisy wprowadzające ustawę - Prawo celne | Dz.U. 2004 poz. 623 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR06` | B; intertemporalne |
+
 
 ## Reguły runtime
 

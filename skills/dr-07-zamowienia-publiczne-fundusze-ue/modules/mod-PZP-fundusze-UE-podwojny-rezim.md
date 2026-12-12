@@ -3,6 +3,7 @@
 **Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 [OD 2026-12-01: 2026/1347] — art. 214, 364).
 **Akt:** UPSPP (ustawa o postępowaniu w sprawach dotyczących pomocy publicznej) — t.j. Dz.U. 2026 poz. 500.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-18
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "przetargi
@@ -53,6 +54,14 @@ ale Wytyczne WPROWADZAJĄ WŁASNY, ODRĘBNY obowiązek konkurencyjnego
 wyboru wykonawcy (rozeznanie rynku, upublicznienie zapytania ofertowego,
 minimalne terminy na składanie ofert) — analogiczny w celu, ale NIE
 identyczny proceduralnie z PZP.
+
+**Próg stosowania zasady konkurencyjności:** wg zgłoszenia #168 — zamówienia
+o wartości > 80 000 zł netto (Wytyczne dotyczące kwalifikowalności wydatków
+na lata 2021–2027 w brzmieniu z 25.03.2025, sekcja 3.2.1; wcześniej 50 000 zł);
+poniżej progu — zasady z umowy o dofinansowanie / regulaminu wyboru projektów.
+⚠️ [DO WERYFIKACJI] Wytyczne nie są aktem w ELI; sprawdź brzmienie i datę
+stosowania w aktualnej wersji Wytycznych (funduszeeuropejskie.gov.pl) przed
+powołaniem kwoty (2026-12-03: strona dokumentu niedostępna z narzędzia).
 
 **Praktyczna pułapka:** beneficjent, który POPRAWNIE ustalił, że PZP go
 nie obowiązuje (wartość poniżej progu), może MIMO TO popełnić

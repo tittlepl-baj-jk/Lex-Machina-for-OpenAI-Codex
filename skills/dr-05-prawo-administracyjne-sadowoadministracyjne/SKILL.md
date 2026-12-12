@@ -1,6 +1,6 @@
 ---
 name: dr-05-prawo-administracyjne-sadowoadministracyjne
-version: "3.45"
+version: "3.50"
 description: "Prawo administracyjne i sądowoadministracyjne: KPA, PPSA, decyzje, bezczynność, WSA/NSA, egzekucja administracyjna, cudzoziemcy i postępowania urzędowe."
 dependencies:
   requires:
@@ -36,6 +36,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)`
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `cbosa_*` (snapshot 🟨 bez awansu, brak trafień = OUT_OF_SCOPE);
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[CBOSA]`.
 
 > Procedura szczegółowa (warstwa strukturalna SAOS/MCP, kontrakt sygnatur,
 > gradient weryfikacji cytatu): `view prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` — wczytaj
@@ -93,7 +97,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W29 Pełnomocnik z urzędu — prawo do sądu (art. 117 KPC)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (23 łącznie — ✓ 23 OK, ☐ 0 STUB)
+## Moduły (25 łącznie — ✓ 25 OK, ☐ 0 STUB)
 
   [✓] OK    mod-KPA-current-state-COV
 
@@ -257,6 +261,10 @@ KOMPLETNOŚĆ — wszystkie tematy potwierdzone obecne po podziale.
                oddalenie skargi [151, uzasadnienie tylko na wniosek],
                akty z art. 3 §2 pkt 4-4b — interpretacje podatkowe [146],
                umorzenie postępowania [161])
+  [✓] NOWY  mod-ustawy-Eurodac-EES-systemy-UE-granica
+              (systemy UE na granicy: Eurodac Dz.U. 2026 poz. 760 i EES Dz.U. 2024 poz. 1688 — organy, dostęp, pobieranie biometrii, prawa osoby)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR05
+              (przepisy wprowadzające (DR-05): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## KPA i PPSA — teraz kanonicznie w DR-05

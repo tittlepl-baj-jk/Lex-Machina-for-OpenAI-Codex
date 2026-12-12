@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-02 (278)
+## Obowiązujące teksty jednolite — DR-02 (289)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -35,8 +35,11 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O kredycie hipotecznym oraz o nadzorze nad pośrednikami kredytu hipotecznego i agentami | Dz.U. 2025 poz. 720 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | — | tytuł (heurystyka) |
 | O listach zastawnych i bankach hipotecznych | Dz.U. 2023 poz. 110 t.j.; zm. po t.j.: 2026/644 [OD 2030-01-10: 2026/644] | — | tytuł (heurystyka) |
 | O materiałach wybuchowych przeznaczonych do użytku cywilnego | Dz.U. 2022 poz. 2378 t.j. | — | tytuł (heurystyka) |
+| O nadzorze nad ogólnym bezpieczeństwem produktów | Dz.U. 2025 poz. 1826 (akt pierwotny, bez t.j.) | mod-ustawa-ogolne-bezpieczenstwo-produktow | nagłówek modułu |
 | O obowiązkach przedsiębiorców w zakresie gospodarowania niektórymi odpadami oraz o opłacie produktowej | Dz.U. 2024 poz. 433 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | tytuł (heurystyka) |
 | O odwróconym kredycie hipotecznym | Dz.U. 2025 poz. 573 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | — | tytuł (heurystyka) |
+| O ogólnoeuropejskim indywidualnym produkcie emerytalnym | Dz.U. 2023 poz. 1843 (akt pierwotny, bez t.j.) | mod-ustawa-OIPE-PEPP | nagłówek modułu |
+| O podmiotach obsługujących kredyty i nabywcach kredytów | Dz.U. 2025 poz. 146 (akt pierwotny, bez t.j.) | mod-ustawa-podmioty-obslugujace-kredyty-nabywcy | nagłówek modułu |
 | O prawie pomocy w postępowaniu w sprawach cywilnych prowadzonym w państwach członkowskich Unii Europejskiej oraz o prawie pomocy w celu ugodowego załatwienia sporu przed wszczęciem takiego postępowania | Dz.U. 2022 poz. 284 t.j. | — | tytuł (heurystyka) |
 | O przejrzystości stosunków finansowych pomiędzy organami publicznymi a przedsiębiorcami publicznymi oraz o przejrzystości finansowej niektórych przedsiębiorców | Dz.U. 2021 poz. 2205 t.j. | — | tytuł (heurystyka) |
 | O przekształcaniu jednoosobowych spółek Skarbu Państwa prowadzących działalność z wykorzystaniem dóbr kultury w państwowe instytucje kultury | Dz.U. 2017 poz. 1357 t.j. | — | tytuł (heurystyka) |
@@ -52,6 +55,8 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O spółdzielniach rolników | Dz.U. 2025 poz. 443 t.j. | — | tytuł (heurystyka) |
 | O spółdzielniach socjalnych | Dz.U. 2026 poz. 48 t.j.; zm. po t.j.: 2026/986 od 2026-08-07 | — | tytuł (heurystyka) |
 | O spłacie niektórych niezaspokojonych należności przedsiębiorców, wynikających z realizacji udzielonych zamówień publicznych | Dz.U. 2020 poz. 227 t.j. | — | tytuł (heurystyka) |
+| O szczególnych uprawnieniach osób poszkodowanych w przypadku wyczerpania sumy gwarancyjnej ustalonej na podstawie przepisów obowiązujących przed dniem 1 stycznia 2006 r | Dz.U. 2019 poz. 1631 (akt pierwotny, bez t.j.) | mod-ustawa-renta-UFG-wyczerpanie-sumy-gwarancyjnej | nagłówek modułu |
+| O szczególnych środkach ochrony w postępowaniu cywilnym osób uczestniczących w debacie publicznej | Dz.U. 2026 poz. 830 (akt pierwotny, bez t.j.) | mod-ustawa-anty-SLAPP-debata-publiczna | nagłówek modułu |
 | O służbie cywilnej | Dz.U. 2026 poz. 590 t.j. | — | tytuł (heurystyka) |
 | O udostępnianiu informacji gospodarczych i wymianie danych gospodarczych | Dz.U. 2025 poz. 85 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | tytuł (heurystyka) |
 | O usługach hotelarskich oraz usługach pilotów wycieczek i przewodników turystycznych | Dz.U. 2023 poz. 1944 t.j. | — | tytuł (heurystyka) |
@@ -67,6 +72,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O zasadach kształtowania wynagrodzeń osób kierujących niektórymi spółkami | Dz.U. 2020 poz. 1907 t.j. | — | tytuł (heurystyka) |
 | O zasadach nabywania od Skarbu Państwa akcji w procesie konsolidacji spółek sektora elektroenergetycznego | Dz.U. 2021 poz. 116 t.j. | — | tytuł (heurystyka) |
 | O zasadach zbywania mieszkań będących własnością przedsiębiorstw państwowych, niektórych spółek handlowych z udziałem Skarbu Państwa, państwowych osób prawnych oraz niektórych mieszkań będących własnością Skarbu Państwa | Dz.U. 2016 poz. 52 t.j. | — | tytuł (heurystyka) |
+| O zwrocie korzyści uzyskanych niesłusznie kosztem Skarbu Państwa lub innych państwowych osób prawnych | Dz.U. 1990 poz. 255 (akt pierwotny, bez t.j.) | mod-ustawa-zwrot-korzysci-Skarb-Panstwa-1990 | nagłówek modułu |
 | O świadczeniu pieniężnym i uprawnieniach przysługującym cywilnym niewidomym ofiarom działań wojennych | Dz.U. 2021 poz. 1820 t.j.; zm. po t.j.: 2026/26 [OD 2027-01-01: 2026/26] | — | tytuł (heurystyka) |
 | OchrLok — o ochronie praw lokatorów, mieszkaniowym zasobie gminy i o zmianie Kodeksu cywilnego | Dz.U. 2023 poz. 725 t.j. | mod-kaucja-najem-lokalu, mod-ustawa-ochrona-praw-lokatorow-najem-eksmisja | nagłówek modułu |
 | OfPubl — o ofercie publicznej i warunkach wprowadzania instrumentów finansowych do zorganizowanego systemu obrotu oraz o spółkach publicznych | Dz.U. 2025 poz. 592 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206], 2026/1074 [OD 2027-02-11: 2026/1074], 2026/176 [OD 2027-02-18: 2026/176] | mod-KSH-wrogie-przejecie-obrona-bialy-rycerz | nagłówek modułu |
@@ -81,6 +87,13 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PrStow — Prawo o stowarzyszeniach | Dz.U. 2020 poz. 2261 t.j.; zm. po t.j.: 2026/316 od 2026-03-27, 2026/346 [OD 2028-09-30: 2026/346] | mod-ustawa-fundacje-stowarzyszenia | nagłówek modułu |
 | PrUp — Prawo upadłościowe | Dz.U. 2026 poz. 913 t.j.; zm. po t.j.: 2026/1206 [OD 2027-01-11: 2026/1206] | mod-PrUp-PrRestr-uzupelnienie-pokrycia-2026, mod-PrUpad-konsument-workflow, mod-PrUpad-likwidacja-miedzynarodowe-szczegolne, mod-PrUpad-organy-procedura, mod-PrUpad-podzial-335-360, mod-PrUpad-postepowania-odrebne-426-491-38, mod-PrUpad-skutki-masa-bezskutecznosc, mod-PrUpad-syndyk-likwidacja, mod-PrUpad-uklad-likwidacja-zakonczenie, mod-PrUpad-upadlosc-restrukturyzacja, mod-PrUpad-wierzytelnosci-235-266, mod-PrUpad-wniosek-ogloszenie, mod-PrUpad-zakonczenie-zakaz-karne, mod-PrUpad-zrodla-i-wersje, mod-ustawa-doradca-restrukturyzacyjny-zawod | nagłówek modułu |
 | PrWeksl — Prawo wekslowe | Dz.U. 2022 poz. 282 t.j. | mod-prawo-wekslowe-czekowe, mod-wekslowe-kontrola-przedsiebiorcy-koncesje | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające kodeks cywilny | Dz.U. 1964 poz. 94 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające Kodeks postępowania cywilnego | Dz.U. 1964 poz. 297 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające kodeks rodzinny i opiekuńczy | Dz.U. 1964 poz. 60 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo przedsiębiorców oraz inne ustawy dotyczące działalności gospodarczej | Dz.U. 2018 poz. 650 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o działalności pożytku publicznego i o wolontariacie | Dz.U. 2003 poz. 874 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o Krajowym Rejestrze Sądowym | Dz.U. 1997 poz. 770 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę o zasadach zarządzania mieniem państwowym | Dz.U. 2016 poz. 2260 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR02 | nagłówek modułu |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 29 kwietnia w sprawie trybu postępowania związanego z nieodpłatnym informowaniem w programach jednostek publicznej radiofonii i telewizji o prowadzonej przez organizacje pożytku publicznego nieodpłatnej działalności pożytku publicznego | Dz.U. 2026 poz. 1044 t.j. | — | podstawa prawna: URTV |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — w sprawie metod technicznych ustalania zasięgu programu na obszarze objętym rozpowszechnianiem programu w sposób rozsiewczy naziemny | Dz.U. 2026 poz. 1104 t.j. | — | podstawa prawna: URTV |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — w sprawie sposobu prowadzenia dokumentacji oraz sposobu sporządzania sprawozdań z realizacji misji publicznej składanych przez jednostki publicznej radiofonii i telewizji | Dz.U. 2026 poz. 1101 t.j. | — | podstawa prawna: URTV |
@@ -139,8 +152,6 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | Rozporządzenie Ministra Kultury i Dziedzictwa Narodowego — w sprawie bezpieczeństwa i higieny pracy przy organizacji i realizacji widowisk | Dz.U. 2016 poz. 1814 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Obrony Narodowej — w sprawie organizacji oraz działania Komisji Badania Wypadków Lotniczych Lotnictwa Państwowego | Dz.U. 2026 poz. 1141 t.j. | — | podstawa prawna: PrLot |
 | Rozporządzenie Ministra Obrony Narodowej — w sprawie pozbawiania cech użytkowych broni palnej innej niż strzelecka broń palna i wyrobów o przeznaczeniu wojskowym lub policyjnym | Dz.U. 2024 poz. 439 t.j. | — | podstawa prawna: o wykonywaniu działalności gospodarczej w zakresie wytwarzan |
-| Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie bezpieczeństwa i higieny pracy na stanowiskach wyposażonych w monitory ekranowe | Dz.U. 2025 poz. 58 t.j. | — | podstawa prawna: KP |
-| Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie ogólnych przepisów bezpieczeństwa i higieny pracy | Dz.U. 2003 poz. 1650 t.j.; zm. po t.j.: 2007/330 od 2007-06-20, 2008/690 od 2008-07-09, 2011/1034 od 2011-09-06, 2021/2088 od 2021-11-20, 2026/927 [OD 2027-01-11: 2026/927] | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie sposobu usprawiedliwiania nieobecności w pracy oraz udzielania pracownikom zwolnień od pracy | Dz.U. 2014 poz. 1632 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Socjalnej — w sprawie sposobu ustalania wynagrodzenia w okresie niewykonywania pracy oraz wynagrodzenia stanowiącego podstawę obliczania odszkodowań, odpraw, dodatków wyrównawczych do wynagrodzenia oraz innych należności przewidzianych w Kodeksie pracy | Dz.U. 2017 poz. 927 t.j. | — | podstawa prawna: KP |
 | Rozporządzenie Ministra Pracy i Polityki Społecznej — w sprawie bezpieczeństwa i higieny pracy przy pracach związanych z ekspozycją na promieniowanie optyczne | Dz.U. 2013 poz. 1619 t.j. | — | podstawa prawna: KP |

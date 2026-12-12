@@ -1,6 +1,6 @@
 ---
 name: dr-15-compliance-iso-governance-audyt
-version: "3.27"
+version: "3.32"
 description: "Compliance, governance i audyt: systemy zgodności, sygnaliści, AML instytucjonalny, zarządzanie ryzykiem, kontrole, ISO i audyt organizacyjno-prawny."
 dependencies:
   requires:
@@ -38,6 +38,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 3. Zweryfikuj status normy ISO w `iso.org` lub PKN (pkn.pl)
 4. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 5. **NIGDY** nie podawaj artykułu, klauzuli normy, kary ani terminu wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `krs_*`, `wl_*`, `uodo_*`, `knf_*`, `uokik_klauzule`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[KNF, UOKIK, RF, UODO]`; dokument z domeny organu: `fetch_auxiliary_legal_source`.
 
 **Obszar compliance był intensywnie legislowany w 2024–2026:**
 - Ustawa o sygnalistach (Dz.U. 2024 poz. 928) — stosunkowo nowa, mogły wejść nowelizacje.
@@ -90,7 +94,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   Beneficjentów Rzeczywistych (CRBR), ustawa AML art. 2 ust. 2 pkt 1)
   — kluczowe dla due diligence AML i compliance KYC
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (10 łącznie — ✓ 10 OK, ☐ 0 STUB)
+## Moduły (11 łącznie — ✓ 11 OK, ☐ 0 STUB)
 
 ```
 PRAWO KRAJOWE — COMPLIANCE I NADZÓR:
@@ -152,8 +156,9 @@ NORMY ISO — ZARZĄDZANIE I CERTYFIKACJA:
               (ISO/IEC 27001:2022 — Information security management systems;
                ISO 22301:2019 — ciągłość działania (BCP/DRP/BIA);
                ISO 31000:2018 — zarządzanie ryzykiem (niecertyfikowalny);
-               powiązana: ustawa KSC — Dz.U. 2024 poz. 1226 ze zm.;
-               KSC art. 8: OUK obowiązani do systemu zarządzania bezp. informacji)
+               powiązana: ustawa KSC — t.j. Dz.U. 2026 poz. 20 + zm. 2026/252
+               [NIS2: podmioty kluczowe i ważne; zgłoszenia 24 h / 72 h /
+               miesiąc — art. 11 ust. 1 pkt 4–4c]; poprawione 2026-12-03, zgł. #168)
 
   [✓] OK    mod-ISO-42001-AI-management
               (ISO/IEC 42001:2023 — Artificial intelligence. Management system;
@@ -161,6 +166,8 @@ NORMY ISO — ZARZĄDZANIE I CERTYFIKACJA:
                systemy wysokiego ryzyka — obowiązki dostawcy art. 16, deployera art. 26;
                GPAI od 08.2025; kary: do 35 mln EUR lub 7% obrotu rocznego;
                organ krajowy ds. AI: Polska — wyznaczenie w toku [WERYFIKUJ])
+  [✓] NOWY  mod-ustawa-dostepnosc-produktow-uslug-EAA
+              (dostępność produktów i usług Dz.U. 2024 poz. 731 od 28.06.2025: zakres art. 3, wyłączenie mikroprzedsiębiorców, skarga konsumenta, organy nadzoru, PFRON, przejściowe do 2030)
 ```
 
 ---

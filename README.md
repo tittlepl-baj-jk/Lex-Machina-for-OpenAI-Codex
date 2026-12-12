@@ -49,9 +49,9 @@ Wyniki testów oraz ich ograniczenia: [VALIDATION.md](VALIDATION.md).
 
 ## Źródło i wydanie
 
-- wydanie integracji: `v0.9.0-codex`;
+- wydanie integracji: `v0.10.0-codex`;
 - kanał: oficjalny rozwojowy `Wersja rozwojowa rozpakowana`;
-- przypięty commit autora: `a4bc587942c03001ee47ed660a79cb8db5397bf8`;
+- przypięty commit autora: `211b61797f96137701dc0941ca403771dcf4e4c6`;
 - router: `3.81`; oryginalny frontmatter pozostaje zachowany;
 - 32 aktywne skille; dokładne wersje i hashe w `manifest.json`.
 
@@ -88,7 +88,7 @@ Potrzebne: Git, Python i PyYAML (`requirements-build.txt`).
 Checkout autora musi być czysty i przypięty do sprawdzonego commitu.
 
 ```text
-python scripts/build_port.py --checkout PATH_TO_OFFICIAL_CHECKOUT --output NEW_CANDIDATE --channel development --date 2026-11-29
+python scripts/build_port.py --checkout PATH_TO_OFFICIAL_CHECKOUT --output NEW_CANDIDATE --channel development --date 2026-12-12
 python NEW_CANDIDATE/scripts/validate_port.py
 ```
 

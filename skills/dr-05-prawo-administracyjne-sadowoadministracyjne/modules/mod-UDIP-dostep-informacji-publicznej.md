@@ -4,6 +4,7 @@
 **Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. 2025/1844 od 2026-07-01 — art. 10).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Źródło weryfikacji:** UDIP — Dz.U. 2022 poz. 902 t.j. ze zm. | KPA — Dz.U. 2025 poz. 1691 | PPSA — Dz.U. 2026 poz. 143
@@ -54,9 +55,11 @@ Udostępnienie informacji:        niezwłocznie, nie później niż w 14 dniach
                                   (art. 13 ust. 1 UDIP — weryfikuj w ELI (RZĄD 1))
 Przedłużenie do 2 miesięcy:      gdy informacja wymaga przetworzenia / wyszukania
                                   → organ musi powiadomić w terminie 14 dni
-Wniosek o ponowne rozpatrzenie:  14 dni od doręczenia decyzji odmownej
-                                  (stosuje się przepisy KPA — art. 127 §3)
-Skarga do WSA na decyzję:        30 dni od doręczenia decyzji po ponownym rozpatrzeniu
+Odwołanie od decyzji odmownej:   do organu wyższego stopnia (np. SKO) — KPA, 14 dni
+                                  od doręczenia; organ odwoławczy rozpoznaje je w 14 dni
+                                  (art. 16 ust. 2 pkt 1 UDIP)
+Wniosek o ponowne rozpatrzenie:  TYLKO gdy brak organu wyższego stopnia (art. 127 § 3 KPA)
+Skarga do WSA na decyzję:        30 dni od doręczenia decyzji ostatecznej (art. 53 § 1 PPSA)
 Skarga do WSA na bezczynność:    po wniesieniu ponaglenia (nie ma sztywnego terminu
                                   — składaj gdy organ nie odpowiada po rozsądnym czasie)
 ```
@@ -71,15 +74,16 @@ Wniosek (pisemny / e-mail / platforma ePUAP)
 Udostępnienie niezwłocznie lub w 14 dniach
   ↓ [ODMOWA]
 Decyzja administracyjna (art. 16 UDIP) — musi mieć formę decyzji z uzasadnieniem
-  ↓ [14 dni] WNIOSEK O PONOWNE ROZPATRZENIE (art. 127 §3 KPA — do tego samego organu)
-  LUB bezpośrednio:
-  ↓ [30 dni] SKARGA DO WSA — art. 52 § 3 PPSA pozwala wnieść skargę
-     BEZ uprzedniego wniosku o ponowne rozpatrzenie, zawsze gdy taki
-     wniosek przysługuje (nie tylko "gdy brak wyższego organu").
-     ⛔ Wyjątki: decyzje ministra ds. zagranicznych w sprawach z ustawy
-     o cudzoziemcach oraz decyzje konsula.
-     ⚠️ art. 52 § 4 PPSA UCHYLONY; "wezwanie do usunięcia naruszenia
-     prawa" zniknęło z procedury w 2017 r.
+  ↓ [14 dni] ODWOŁANIE do organu wyższego stopnia (KPA; rozpoznanie w 14 dni —
+     art. 16 ust. 2 pkt 1 UDIP). Wniosek o ponowne rozpatrzenie — tylko gdy organu
+     wyższego stopnia nie ma (art. 127 § 3 KPA).
+  ↓ [30 dni od doręczenia decyzji ostatecznej] SKARGA DO WSA (art. 53 § 1 PPSA).
+     Art. 52 § 3 PPSA pozwala pominąć WNIOSEK O PONOWNE ROZPATRZENIE (gdy to on
+     przysługuje), ale NIE zwalnia z ODWOŁANIA do organu wyższego stopnia
+     (art. 52 § 1–2: wyczerpanie środków zaskarżenia).
+     ⛔ Także pominięcia wniosku nie ma przy decyzjach MSZ (sprawy cudzoziemców)
+     i konsula (art. 52 § 3 zd. 2).
+     ⚠️ art. 52 § 4 PPSA UCHYLONY. (Poprawione 2026-12-03, zgł. #168.)
 
   ↓ [MILCZENIE / BEZCZYNNOŚĆ]
 Ponaglenie do organu wyższego stopnia (art. 37 KPA)

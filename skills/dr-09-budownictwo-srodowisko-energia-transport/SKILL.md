@@ -1,6 +1,6 @@
 ---
 name: dr-09-budownictwo-srodowisko-energia-transport
-version: "3.68"
+version: "3.75"
 description: "Budownictwo, środowisko, energia i transport: prawo budowlane, planowanie, odpady, ochrona środowiska, energetyka, drogi i regulacje transportowe."
 dependencies:
   requires:
@@ -36,6 +36,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)`
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, kary, terminu ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `cbosa_*`, `dzu_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[URE, CBOSA]`.
 
 Akty DR-09 (zwłaszcza Prawo budowlane, POŚ, Prawo wodne) są **bardzo często nowelizowane** —
 tekst sprzed 6 miesięcy może być już nieaktualny. Zawsze pobieraj aktualny t.j. przed użyciem.
@@ -91,7 +95,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W14 ⚠️ Reforma upol 2025 — nowe definicje budynek/budowla (dot. też DR-06)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (39 łącznie — ✓ 39 OK, ☐ 0 STUB)
+## Moduły (45 łącznie — ✓ 45 OK, ☐ 0 STUB)
 
 ```
 BUDOWNICTWO:
@@ -505,6 +509,8 @@ ENERGIA I ZASOBY:
               (koncesje, taryfy, przyłączenia, prosument, OZE, gaz, URE)
   [✓] OK    mod-ustawa-charakterystyka-energetyczna
               (certyfikaty energetyczne, EPBD recast 2024, NZEB)
+  [✓] NOWY  mod-ustawa-termomodernizacja-CEEB
+              (premia termomodernizacyjna/kompensacyjna BGK, CEEB, deklaracje źródeł ciepła)
   [✓] OK    mod-PrWodne-gospodarka-sciekowa
               (Prawo wodne, Wody Polskie, pozwolenia wodnoprawne, opłaty)
   [✓] OK    mod-prawo-geologiczne-gornicze
@@ -529,6 +535,16 @@ TRANSPORT:
               (obszary morskie, pozwolenia na sztuczne wyspy/MFW i kable, plan zagospodarowania obszarów morskich, administracja morska, kary do 1 000 000 SDR; t.j. Dz.U. 2026 poz. 1305)
   [✓] NOWY  mod-umowa-przewozu-CMR-konwencje-przewozowe
               (umowa przewozu i odpowiedzialność przewoźnika: KC art. 774–793, Prawo przewozowe t.j. Dz.U. 2024 poz. 1262, CMR Dz.U. 1962 poz. 238 z Protokołami 1978 i e-CMR 2008, Konwencja montrealska Dz.U. 2007 poz. 235, system warszawski, COTIF/CIM, konwencja o konosamentach; ELI 2026-11-09)
+  [✓] NOWY  mod-ustawa-wsparcie-energochlonnych-2027
+              (wsparcie energochłonnych Dz.U. 2026 poz. 1584 od 1.01.2027: dopłata do 50% ceny RK, warunki z art. 7, po decyzji KE; art. 38ae CIT)
+  [✓] NOWY  mod-ustawa-dzialalnosc-kosmiczna
+              (działalność kosmiczna Dz.U. 2026 poz. 465: zezwolenie Prezesa POLSA, odpowiedzialność na zasadzie ryzyka, obowiązkowe OC, rejestr obiektów)
+  [✓] NOWY  mod-ustawa-wielkoobszarowe-tereny-zdegradowane
+              (wielkoobszarowe tereny zdegradowane Dz.U. 2023 poz. 1719: 5 terenów z załącznika, decyzja starosty o poprawie stanu środowiska, wywłaszczenie, koszty i zwrot)
+  [✓] NOWY  mod-ustawy-homologacja-pojazdy-silniki
+              (homologacja pojazdów Dz.U. 2023 poz. 919 i silników maszyn mobilnych Dz.U. 2020 poz. 1339: Dyrektor TDT, indywidualne dopuszczenie, akcje serwisowe, nadzór rynku)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR09
+              (przepisy wprowadzające (DR-09): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ---

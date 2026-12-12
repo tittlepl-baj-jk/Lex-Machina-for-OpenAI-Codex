@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.272"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.280"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -27,6 +27,7 @@ references:
   - references/WARN-OTWARTE.md
   - references/CHECKLIST-DEDUP.md
   - references/mapa_dzu_2026-10-04.md
+  - references/plan_akty_spoza_map.csv
   - references/mapa_dzu_2026-08-28.md
   - references/ALIASY-NAZW-AKTOW.md
   - references/SKRYPTY-RECZNE.md
@@ -1341,6 +1342,7 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
     ├── PAMIEC-TRWALA-ROUTER.md                 ← POZYCJA 13 menu (FAZA 0D)
     ├── F-108-lista-MS-egzamin-2026.md          ← benchmark F-108 (52 akty MS; 52/52 B+/COV, 0 FULL)
     ├── mapa_dzu_2026-10-04.md                  ← mapa Dz.U. AKTUALNA (AUDYT-2026-10-04, 2026/1161)
+    ├── plan_akty_spoza_map.csv                 ← plan i postęp wpisywania aktów obowiązujących spoza map (P1–P4, status ZROBIONE/DO_ZROBIENIA)
     ├── mapa_dzu_2026-08-28.md                  ← generacja poprzednia; dane test_f108_consistency.py
     │                                             (starsze generacje usunięte w 6.208 — historia w Git)
     └── raporty-pokrycia-2026-08-13/            ← 12 raportów + indeks = 13 plików
@@ -1348,4 +1350,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.272 | Ostatnia aktualizacja: 2026-11-27 (commercial-legal-pl v0.8 (Apache 2.0, opracowanie ). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.280 | Ostatnia aktualizacja: 2026-12-08 (Zgł. #172 pkt 3/4/6/7/8/11). Stopkę aktualizuj razem z polem `version`.*

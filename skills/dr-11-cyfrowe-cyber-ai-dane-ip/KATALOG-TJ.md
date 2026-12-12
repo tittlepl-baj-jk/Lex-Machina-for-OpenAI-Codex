@@ -2,7 +2,7 @@
 
 <!-- mapy_tj:start -->
 
-## Obowiązujące teksty jednolite — DR-11 (60)
+## Obowiązujące teksty jednolite — DR-11 (62)
 
 Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite z ELI przypisane do tej dziedziny (nagłówki **Akt:** modułów oraz katalog ELI), w konwencji modułów. Indeks core-law (RAG) czyta ten plik; routing modułów — tylko MAPA-AKTOW. Brzmienie przepisu zawsze z ELI.
 
@@ -20,6 +20,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | O szczególnych zasadach wykonywania niektórych zadań dotyczących informatyzacji w zakresie działów administracji rządowej budżet i finanse publiczne | Dz.U. 2025 poz. 1642 t.j. | — | tytuł (heurystyka) |
 | O szczególnych zasadach wynagradzania osób realizujących zadania z zakresu cyberbezpieczeństwa | Dz.U. 2026 poz. 1363 t.j. | — | tytuł (heurystyka) |
 | O wspieraniu rozwoju usług i sieci telekomunikacyjnych | Dz.U. 2026 poz. 562 t.j.; zm. po t.j.: 2026/815 od 2026-07-04 | — | tytuł (heurystyka) |
+| O zarządzaniu danymi | Dz.U. 2026 poz. 548 (akt pierwotny, bez t.j.) | mod-ustawa-zarzadzanie-danymi-DGA | nagłówek modułu |
 | O zużytym sprzęcie elektrycznym i elektronicznym | Dz.U. 2024 poz. 573 t.j.; zm. po t.j.: 2026/176 [OD 2027-02-18: 2026/176] | — | tytuł (heurystyka) |
 | O zwalczaniu nadużyć w komunikacji elektronicznej | Dz.U. 2024 poz. 1803 t.j.; zm. po t.j.: 2026/252 od 2026-04-03, 2026/1206 [OD 2027-01-11: 2026/1206] | — | tytuł (heurystyka) |
 | PKE — Prawo komunikacji elektronicznej | Dz.U. 2024 poz. 1221 (akt pierwotny, bez t.j.) | mod-DORA-eIDAS-cyfrowe-finanse, mod-KSC-NIS2-cyberbezpieczenstwo-telekom, mod-PrTelekom-poczta-UKE, mod-ustawa-uslugi-elektroniczne, mod-ustawa-regulatorzy-UOKiK-URE-UKE-KNF | nagłówek modułu |
@@ -27,6 +28,7 @@ Generowane przez `scripts/mapy_tj.py`: wszystkie obowiązujące teksty jednolite
 | PrAut — o prawie autorskim i prawach pokrewnych | Dz.U. 2025 poz. 24 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06, 2026/1477 od 2026-11-10 | mod-AI-Act-framework, mod-PrAut-media-internet-dobra-osobiste, mod-PrAut-wlasnosc-intelektualna-IP, mod-RODO-GDPR-2016-679, mod-RODO-szczegolowy, mod-ustawa-uslugi-elektroniczne | nagłówek modułu |
 | PrPoczt — Prawo pocztowe | Dz.U. 2026 poz. 558 t.j. | mod-PrTelekom-poczta-UKE | nagłówek modułu |
 | PrPras — Prawo prasowe | Dz.U. 2018 poz. 1914 t.j. | mod-RODO-DSAR-zadania-osob, mod-RODO-szczegolowy, mod-UODO-postepowanie-ochrona-danych | nagłówek modułu |
+| Przepisy — Przepisy wprowadzające ustawę - Prawo komunikacji elektronicznej | Dz.U. 2024 poz. 1222 (akt pierwotny, bez t.j.) | mod-przepisy-wprowadzajace-DR11 | nagłówek modułu |
 | PWP — Prawo własności przemysłowej | Dz.U. 2023 poz. 1170 t.j.; zm. po t.j.: 2026/1296 od 2026-11-06 | mod-AI-Act-framework, mod-PrAut-media-internet-dobra-osobiste, mod-PrAut-wlasnosc-intelektualna-IP, mod-ustawa-prawo-wlasnosci-przemyslowej | nagłówek modułu |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — Rozporządzenie Krajowej Rady Radiofonii i Telewizji z dnia 29 kwietnia w sprawie trybu postępowania związanego z nieodpłatnym informowaniem w programach jednostek publicznej radiofonii i telewizji o prowadzonej przez organizacje pożytku publicznego nieodpłatnej działalności pożytku publicznego | Dz.U. 2026 poz. 1044 t.j. | — | podstawa prawna: URTV |
 | Rozporządzenie Krajowej Rady Radiofonii i Telewizji — w sprawie metod technicznych ustalania zasięgu programu na obszarze objętym rozpowszechnianiem programu w sposób rozsiewczy naziemny | Dz.U. 2026 poz. 1104 t.j. | — | podstawa prawna: URTV |

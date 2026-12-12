@@ -6,6 +6,7 @@
 **Akt:** PrPras (Prawo prasowe) — t.j. Dz.U. 2018 poz. 1914.
 **Akt:** KP (Kodeks pracy) — t.j. Dz.U. 2026 poz. 1245.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## ZASADY ABSOLUTNE — SPRAWDŹ JAKO PIERWSZE
 ```
@@ -43,7 +44,9 @@ A. SKARGA DO PREZESA UODO
    WSA → NSA (kasacja)
 
 B. POZEW CYWILNY O ODSZKODOWANIE (art. 82 RODO)
-   ↓ SR: do 100 000 zł / SO: powyżej 100 000 zł (art. 17 pkt 4 KPC — zm. od 01.07.2023)
+   ↓ ZAWSZE sąd okręgowy, bez względu na wartość (art. 17 pkt 4^5 KPC: roszczenia z naruszenia praw
+     z przepisów o ochronie danych osobowych); w zakresie nieuregulowanym RODO — KC (art. 92 u.o.d.o.)
+     (ELI 2026-12-03; wcześniej „SR do 100 000 zł” — zgł. #168)
    Niezależny od postępowania A — można prowadzić równolegle
    Ciężar dowodu: na administratorze (art. 82 ust. 3 RODO — egzoneracja)
 

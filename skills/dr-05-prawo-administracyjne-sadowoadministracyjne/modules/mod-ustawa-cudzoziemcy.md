@@ -3,6 +3,7 @@
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
 **Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
+**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Hasła spraw:** karta pobytu, zezwolenie na pobyt czasowy, pobyt stały, wiza, cudzoziemiec, legalizacja pobytu, zobowiązanie do powrotu, deportacja
 
@@ -207,7 +208,9 @@ Wyjątek od prawa pracy: dotyczy WYŁĄCZNIE tranzytu (pkt 14) i tranzytu lotnic
 ```
 Okres: do 1 roku; przedłużalna jednokrotnie (art. 82 u.c.)
 Wydaje: konsul / MSZ; w wyjątkowych przypadkach Szef USC
-Odwołanie od odmowy: bezpośrednio do WSA (art. 52 §4 PPSA — brak etapu odwoławczego)
+Odmowa wizy przez konsula: wniosek o ponowne rozpatrzenie sprawy przez konsula,
+  dopiero potem skarga do WSA — art. 52 § 3 zd. 2 PPSA wyłącza dla konsula i MSZ
+  skargę bez wniosku o ponowne rozpatrzenie (poprawione 2026-12-03, zgł. #168)
 
 CELE wizy krajowej D (art. 60 ust. 1) z adnotacją w polu "uwagi":
   pkt 1   — turystyczny
@@ -603,15 +606,22 @@ web_search: "ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP tekst jed
 
 ---
 
-## ANEKS B — WYJĄTEK: DECYZJE KONSULA / MSZ → WSA BEZ ETAPU ODWOŁAWCZEGO
+## ANEKS B — DECYZJE KONSULA / MSZ: NAJPIERW WNIOSEK O PONOWNE ROZPATRZENIE
 
 ```
-Art. 52 §4 PPSA (Dz.U. 2026 poz. 143) — weryfikuj aktualne brzmienie w ELI (RZĄD 1):
-  Decyzje wydane przez konsula lub ministra właściwego ds. zagranicznych
-  → Skargę do WSA można wnieść BEZ uprzedniego wyczerpania trybu odwoławczego
-  (tryb odwoławczy jest niedostępny lub bezcelowy przy aktach organów RP za granicą)
-  
-Przykłady: odmowa wizy przez konsula, decyzja dotycząca dokumentów za granicą
+Art. 52 § 3 PPSA (Dz.U. 2026 poz. 143, ELI 2026-12-03):
+  zd. 1 — gdy stronie przysługuje wniosek o ponowne rozpatrzenie sprawy, może ona
+          wnieść skargę bez skorzystania z tego wniosku;
+  zd. 2 — TO PRAWO NIE PRZYSŁUGUJE, gdy decyzję lub postanowienie wydał minister
+          właściwy do spraw zagranicznych w sprawach z ustawy o cudzoziemcach
+          albo konsul.
+  → Odmowa wizy przez konsula / decyzja MSZ: najpierw wniosek o ponowne
+    rozpatrzenie sprawy, potem skarga do WSA.
+  → Art. 52 § 4 PPSA jest UCHYLONY — nie powołuj go.
+  (Poprawione 2026-12-03, zgł. #168: wcześniej odwrotnie — „skarga bez trybu
+  odwoławczego”.)
+  Skargę na decyzję MSZ / wniesioną przez konsula minister przekazuje sądowi
+  w 60 dni (art. 54 § 2 PPSA).
 ```
 
 ---

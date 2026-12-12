@@ -1,6 +1,6 @@
 ---
 name: dr-08-samorzad-terytorialny-prawo-lokalne
-version: "3.31"
+version: "3.36"
 description: "Samorząd terytorialny i prawo lokalne: gmina, powiat, województwo, uchwały, akty prawa miejscowego, nadzór, kompetencje JST i lokalne planowanie."
 dependencies:
   requires:
@@ -36,6 +36,10 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 1. Zweryfikuj brzmienie i Dz.U. w `ELI (RZĄD 1)`
 2. Zweryfikuj orzeczenie w `orzeczenia.ms.gov.pl` / `nsa.gov.pl` / `sn.pl`
 3. **NIGDY** nie podawaj artykułu, terminu, kary ani sygnatury wyłącznie z pamięci modelu.
+
+**Źródła tej dziedziny** (dopasowanie nazw i statusy: `shared/MCP-INTEGRACJA.md`):
+- konektory Lex Machina: `dzu_szukaj`, `dzu_akt`, `cbosa_*`, `umowy_*`;
+- tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[DZU, RIO, CBOSA]`.
 
 
 > ⛔ **SELF-CHECK ANTY-FASADA — obowiązkowy przed wysłaniem odpowiedzi/pisma**
@@ -81,7 +85,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-107 Droga wewnętrzna (definicja negatywna — mandat zasadniczo niedopuszczalny)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (21 łącznie — ✓ 21 OK, ☐ 0 STUB)
+## Moduły (22 łącznie — ✓ 22 OK, ☐ 0 STUB)
 
   [✓] OK    mod-wojewoda-administracja-rzadowa-current-state-COV
 
@@ -129,6 +133,8 @@ MODUŁY DZIEDZINOWE (prawo materialne):
                brak zaskarżalności wezwania do WSA — tylko zarzuty UPEA art.33;
                stawki % płacy min.; karta parkingowa; parking prywatny; zaskarżenie uchwały)
               (scalony: zabytki + rewitalizacja + cmentarze)
+  [✓] NOWY  mod-przepisy-wprowadzajace-DR08
+              (przepisy wprowadzające (DR-08): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
 
 ## Jak wywołać
