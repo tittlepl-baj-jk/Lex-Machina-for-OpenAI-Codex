@@ -23,6 +23,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
@@ -85,6 +86,11 @@ MUTACJE = [
     ("T17", "test_router_contract.py", lambda R: ["--repo-root", R], "utrata PATH-SELFTEST w routerze",
      lambda R: (R / "prawny-router-v3/SKILL.md").write_text(
          (R / "prawny-router-v3/SKILL.md").read_text(encoding="utf-8").replace("PATH-SELFTEST", "PATH-XXX"), encoding="utf-8")),
+    ("T17", "test_router_contract.py", lambda R: ["--repo-root", R], "PAKIET-PL2 bez sprawdzenia obecności prawo-polskie-moduly-v1",
+     lambda R: _sub(R / "prawny-router-v3/SKILL.md", "view prawo-polskie-moduly-v1/SKILL.md", "view prawo-polskie-v2/SKILL.md")),
+    ("T17", "test_router_contract.py", lambda R: ["--repo-root", R], "przeterminowany wpis TYMCZASOWE w routerze",
+     lambda R: (R / "prawny-router-v3/SKILL.md").write_text(re.sub(r"<!-- TYMCZASOWE do: \d{4}-\d{2}-\d{2}", "<!-- TYMCZASOWE do: 2000-01-01",
+         (R / "prawny-router-v3/SKILL.md").read_text(encoding="utf-8"), count=1), encoding="utf-8")),
     ("T18", "check_coverage_coherence.py", lambda R: [R], "brak ROUTING-MAP",
      lambda R: (R / "prawo-polskie-v2/ROUTING-MAP.md").unlink()),
     ("T22", "check_frontmatter_rejestracja.py", lambda R: [R], "skrypt w scripts/ bez wpisu we frontmatterze",
@@ -92,11 +98,31 @@ MUTACJE = [
     ("T50", "check_jurysdykcja.py", lambda R: [R], "klucz JUR: spoza manifestu jurysdykcji",
      lambda R: _sub(R / "analizator-dowodow-v3/modules/MD5-terminy.md", "view JUR:terminy-procesowe", "view JUR:nie-ma-takiego-klucza")),
     ("T50", "check_jurysdykcja.py", lambda R: [R], "moduł klucza JUR: usunięty z pakietu jurysdykcji",
-     lambda R: (R / "prawo-polskie-v2/krajowe/analizator-dowodow-v3/modules/MP10-koszty.md").unlink()),
+     lambda R: (R / "prawo-polskie-moduly-v1/krajowe/analizator-dowodow-v3/modules/MP10-koszty.md").unlink()),
     ("T50", "check_jurysdykcja.py", lambda R: [R], "dostawca jurysdykcji bez katalogu konektorów",
      lambda R: _sub(R / "prawo-polskie-v2/JURYSDYKCJA.md", "| `konektory` | `prawo-polskie-v2/mcp-servers` |", "| `konektory-usuniete` | `x` |")),
     ("T51", "check_gauntlet_akceptacja.py", lambda R: ["--repo-root", R], "reguła izolacji recenzenta usunięta z MOD-PEER-REVIEW",
      lambda R: _sub(R / "shared/MOD-PEER-REVIEW.md", "nigdy pytanie w starej sesji", "pytanie w tej samej sesji")),
+    ("T52", "migawka_stanu.py", lambda R: ["--sprawdz", "--root", R], "moduł DR z t.j. spoza migawki",
+     lambda R: _sub(R / "dr-02-prawo-cywilne-rodzinne-gospodarcze/MAPA-AKTOW.md", "**Zamknięcie stanu:** ", "**Zamknięcie stanu:** 1999-")),
+    ("T53", "korekty_eli.py", lambda R: ["--sprawdz", "--root", R], "korekta ELI bez dowodu z tekstu aktu",
+     lambda R: _sub(R / "prawo-polskie-v2/krajowe/shared/KOREKTY-ELI.md", "| 2027-01-01 | § 1:", "| 2027-01-01 | x |")),
+    ("T54", "wzory_urzedowe.py", lambda R: ["sprawdz"], "wpis rejestru wzorów bez daty kontroli",
+     lambda R: _sub(R / "prawo-polskie-moduly-v1/krajowe/wzory-urzedowe/rejestr/DU.json", '"sprawdzono": "', '"sprawdzono_x": "')),
+    ("T61", "check_jurysdykcje_krajow.py", lambda R: [R], "moduł prawa Rwandy z odwołaniem do aktu spoza tabeli",
+     lambda R: _sub(R / "jurysdykcje/rwanda/rw-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-umowy.md", "[UM art. 4]", "[XX art. 4]")),
+    ("T61", "check_jurysdykcje_krajow.py", lambda R: [R], "klucz JUR: pakietu Rwandy bez modułu",
+     lambda R: (R / "jurysdykcje/rwanda/prawo-rwandyjskie/krajowe/terminy.md").unlink()),
+    ("T61", "check_jurysdykcje_krajow.py", lambda R: [R], "moduł prawa Rwandy bez sekcji wywoływanej przez narzędzie",
+     lambda R: _sub(R / "jurysdykcje/rwanda/prawo-rwandyjskie/krajowe/pisma-szablony.md", "### SZ2 — ", "### ")),
+    ("T61", "check_jurysdykcje_krajow.py", lambda R: [R], "mapa aktów Rwandy niezgodna z artykułami w module",
+     lambda R: _sub(R / "jurysdykcje/rwanda/rw-07-zamowienia-publiczne-ppp/MAPA-AKTOW.md", "— art. ", "— artykuły ")),
+    ("T59", "test_kontrola_tresci.py", lambda R: [], "test różnicowy przestaje wykrywać starą wartość",
+     lambda R: _sub(R / "audyt-systemu-v4/scripts/roznice_artykulow.py", 'v in d["usuniete"]]', 'v in d["usuniete"] and False]')),
+    ("T59r", "kontrola_tresci.py", lambda R: ["--sprawdz", "--root", R], "otwarte znalezisko w rejestrze kontroli treści",
+     lambda R: _sub(R / "audyt-systemu-v4/references/KONTROLA-TRESCI.json", '"wynik": "zgodne"', '"wynik": ""')),
+    ("T60", "roznice_artykulow.py", lambda R: ["--sprawdz", "--root", R], "nowy t.j. w nagłówku bez testu różnicowego",
+     lambda R: _sub(R / "audyt-systemu-v4/references/ROZNICE-TJ.json", '"DU/2026/795"', '"DU/1999/795"')),
     ("T29", "check_oplaty_mapa.py", lambda R: ["--katalog", R], "brak satelity TABELE-OPLAT",
      lambda R: (R / "prawo-polskie-v2/krajowe/shared/oplaty/05-sprawy-karne.md").unlink()),
     ("T34", "check_archiwa_repo.py", lambda R: ["--repo-root", R], "drzewo różne od paczki ZIP",
@@ -153,10 +179,10 @@ MUTACJE = [
                 _sub(R / "audyt-systemu-v4/SKILL.md", "  - scripts/check_testy_skilli.py\n",
                      "  - scripts/check_testy_skilli.py\n  - scripts/check_mutacja_poza_zestawem.py\n"))),
     ("T28", "check_wartosci_prawne.py", lambda R: ["--katalog", R, "--tylko-fail"], "nawrót znanego błędnego cytatu (art. 328¹)",
-     lambda R: (R / "prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPF-SPG.md").write_text(
-         (R / "prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPF-SPG.md").read_text(encoding="utf-8") + "\nWniosek z art. 328¹ KPC.\n", encoding="utf-8")),
+     lambda R: (R / "prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPF-SPG.md").write_text(
+         (R / "prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPF-SPG.md").read_text(encoding="utf-8") + "\nWniosek z art. 328¹ KPC.\n", encoding="utf-8")),
     ("T32", "check_tabele_satelickie.py", lambda R: ["--repo-root", R], "plik z rejestru tabel opłat nie istnieje",
-     lambda R: (R / "prawo-polskie-v2/krajowe/pisma-proste-v2/references/M6-oplaty.md").unlink()),
+     lambda R: (R / "prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/M6-oplaty.md").unlink()),
     ("T36", "check_eli_extract.py", lambda R: ["--repo-root", R], "ekstraktor jednostek ELI zepsuty",
      lambda R: _sub(R / "shared/tools/eli_art_extract.py", "def wyciagnij(html: str, cytat: str) -> dict:\n",
                     "def wyciagnij(html: str, cytat: str) -> dict:\n    return {'status': 'NOT_FOUND'}\n")),
@@ -188,6 +214,24 @@ def kopia(root: Path, cel: Path) -> Path:
     return R
 
 
+def _sprawdz(root: Path, praca: Path, mutacja: tuple, kontrola: dict) -> tuple[int, str]:
+    """(1 przy błędzie, wiersz raportu) dla jednej mutacji na jej własnej kopii."""
+    klucz, skrypt, args, opis, mutuj = mutacja
+    if kontrola[skrypt] != 0:
+        return 1, f"  ❌ {klucz}: przebieg kontrolny {skrypt} na czystej kopii = {kontrola[skrypt]} (oczekiwano 0)"
+    try:
+        R = kopia(root, praca)
+        mutuj(R)
+        kod, _ = uruchom(R, skrypt, args(str(R)))
+    except RuntimeError as exc:
+        return 1, f"  ❌ {klucz}: {exc}"
+    finally:
+        shutil.rmtree(praca, ignore_errors=True)
+    if kod == 0:
+        return 1, f"  ❌ {klucz} NIEWYKRYTA: {opis} — {skrypt} zwrócił 0"
+    return 0, f"  ✅ {klucz}: {opis} → kod {kod}"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--repo-root", default=os.environ.get("LEX_MACHINA_ROOT") or str(SCRIPTS.parents[1]))
@@ -201,30 +245,16 @@ def main() -> int:
     with tempfile.TemporaryDirectory(prefix="lex-mutacje-") as tmp:
         tmp = Path(tmp)
         czysta = kopia(root, tmp / "czysta")
-        kontrola = {}
-        for klucz, skrypt, args, _, _ in mutacje:
-            if skrypt not in kontrola:
-                kontrola[skrypt] = uruchom(czysta, skrypt, args(str(czysta)))[0]
-        for klucz, skrypt, args, opis, mutuj in mutacje:
-            if kontrola[skrypt] != 0:
-                bledy += 1
-                print(f"  ❌ {klucz}: przebieg kontrolny {skrypt} na czystej kopii = {kontrola[skrypt]} (oczekiwano 0)")
-                continue
-            praca = tmp / f"m-{klucz}"
-            R = kopia(root, praca)
-            try:
-                mutuj(R)
-            except RuntimeError as exc:
-                bledy += 1
-                print(f"  ❌ {klucz}: {exc}")
-                continue
-            kod, out = uruchom(R, skrypt, args(str(R)))
-            shutil.rmtree(praca, ignore_errors=True)
-            if kod == 0:
-                bledy += 1
-                print(f"  ❌ {klucz} NIEWYKRYTA: {opis} — {skrypt} zwrócił 0")
-            else:
-                print(f"  ✅ {klucz}: {opis} → kod {kod}")
+        # Mutacje i kontrole są niezależne (każda na własnej kopii albo tylko czyta czystą) — równolegle.
+        with ThreadPoolExecutor(max_workers=max(1, min(4, os.cpu_count() or 1))) as pula:
+            skrypty = {skrypt: args for _, skrypt, args, _, _ in reversed(mutacje)}
+            kontrola = dict(zip(skrypty, pula.map(
+                lambda para: uruchom(czysta, para[0], para[1](str(czysta)))[0], skrypty.items())))
+            wyniki = list(pula.map(lambda para: _sprawdz(root, tmp / f"m-{para[0]}", para[1], kontrola),
+                                   enumerate(mutacje)))
+        for blad, wiersz in wyniki:
+            bledy += blad
+            print(wiersz)
     if bledy:
         print(f"WYNIK T49: FAIL — {bledy} z {len(mutacje)} mutacji niewykrytych albo bez ważnej kontroli.")
         return 1

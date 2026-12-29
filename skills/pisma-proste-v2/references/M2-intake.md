@@ -11,7 +11,7 @@ Na podstawie opisu użytkownika ustal typ pisma według tabeli:
 | Słowa kluczowe | Typ pisma | Schemat | Termin zawity |
 |---|---|---|---|
 | „nakaz zapłaty", „sprzeciw", „EPU", „e-sąd" | Sprzeciw od nakazu | SPA | **14 dni** |
-| „nakaz zapłaty", „zarzuty", „postępowanie nakazowe" | Zarzuty od nakazu | SPB | **miesiąc** (PL i UE; 3 miesiące poza UE — art. 480^2 § 2 pkt 3–4 KPC) |
+| „nakaz zapłaty", „zarzuty", „postępowanie nakazowe" | Zarzuty od nakazu | SPB | **miesiąc** (PL i UE; 3 miesiące poza UE — art. 480² § 2 pkt 3–4 KPC) |
 | „klauzula wykonalności", „tytuł wykonawczy" | Wniosek o klauzulę | SPC | brak |
 | „komornik", „egzekucja", „wszczęcie egzekucji" | Wniosek o egzekucję | SPD | brak |
 | „wezwanie do zapłaty", „wezwanie przedsądowe", „dług" | Wezwanie przedsądowe | SPE | brak |
@@ -20,6 +20,16 @@ Na podstawie opisu użytkownika ustal typ pisma według tabeli:
 | „zwolnienie od kosztów", „kosztów sądowych", „ZFSZ" | Wniosek zw. od kosztów | SPH | brak |
 | „przywrócenie terminu", „termin upłynął" | Wniosek o przywrócenie | SPH | 7 dni od ustania przeszkody |
 | „wgląd do akt", „dostęp do akt" | Wniosek o wgląd | SPH | brak |
+| „ostateczne wezwanie", „ostatnie wezwanie przed pozwem" | Ostateczne wezwanie do zapłaty | SPE-O | brak |
+| „zawezwanie do próby ugodowej", „odpowiedź na zawezwanie" | Odpowiedź na zawezwanie | SPI | wg wezwania sądu |
+| „odstąpienie od umowy", „zwrot towaru 14 dni" | Odstąpienie od umowy | SPR | wg schematu |
+| „interpretacja ZUS", „obowiązek składkowy" | Wniosek o interpretację ZUS | SPJ | brak |
+| „interpretacja podatkowa", „Dyrektor KIS" | Wniosek o interpretację podatkową | SPM-KIS | brak |
+| „naruszenie RODO", „skarga do UODO" | Skarga do Prezesa UODO | SPK | wg schematu |
+| „skarga na komornika", „czynność komornika" | Skarga na czynności komornika | SPL | wg schematu |
+| „kredyt darmowy", „SKD" | Oświadczenie o sankcji kredytu darmowego | SPM | wg schematu |
+| „wypowiedzenie umowy", „wypowiedz najem / abonament" | Wypowiedzenie umowy | SPN | wg umowy i schematu |
+| „reklamacja", „rękojmia", „niezgodność z umową" | Reklamacja | SPO | wg schematu |
 | „doręczenie przez komornika", „art. 139¹" | Wniosek o doręczenie | SPH | brak |
 | „sprzeciw od referendarza", „orzeczenie referendarza" | Sprzeciw od ref. | SPH | **7 dni** |
 
@@ -36,12 +46,22 @@ nigdy osobno o każdy element.
 
 ```
 □ TYP PISMA     — jeśli nieustalony z opisu
-□ WNIOSKODAWCA  — imię i nazwisko (lub nazwa firmy), adres, PESEL lub NIP
+□ WNIOSKODAWCA  — imię i nazwisko (lub nazwa firmy), adres, NIP firmy; PESEL tylko według reguły niżej
 □ POZWANY/DŁUŻNIK — imię i nazwisko (lub nazwa firmy), adres
 □ SĄD / ORGAN   — pełna nazwa, miejscowość, wydział (jeśli znany)
 □ SYGNATURA     — jeśli dotyczy istniejącego postępowania (np. „I C 123/24")
 □ PODSTAWA      — co chcemy uzyskać / co się stało (krótki opis)
 ```
+
+### PESEL — tylko gdy jest wymagany (dla każdego pisma)
+
+- **Nie wpisuj, nie dopytuj i nie zostawiaj pola na PESEL**, gdy żaden przepis ani urzędowy formularz go nie wymaga:
+  pisma do organów, urzędów i funduszy (także ochrony środowiska), wezwania, reklamacje, oświadczenia do kontrahenta,
+  dalsze pisma w toczącej się sprawie (tam wystarcza sygnatura), pisma pozwanego.
+- Wpisz PESEL, gdy to pierwsze pismo wszczynające sprawę w sądzie (dane wnoszącego) albo gdy żąda go przepis szczególny
+  lub formularz; przy polu podaj tę podstawę. Wykaz i przepisy: `JUR:shared-walidacja-wymogi-kpc` („Kiedy PESEL w piśmie”).
+- PESEL drugiej strony tylko wtedy, gdy wymaga go przepis albo pomaga ją ustalić w egzekucji; nigdy w wezwaniu do niej.
+- NIP firmy podawaj jak dotąd.
 
 ### DANE SPECYFICZNE WG TYPU
 

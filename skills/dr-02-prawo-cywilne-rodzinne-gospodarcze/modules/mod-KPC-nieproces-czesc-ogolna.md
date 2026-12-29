@@ -1,8 +1,8 @@
 # Moduł — KPC Księga druga: POSTĘPOWANIE NIEPROCESOWE, część ogólna
 v1.0.0 (utworzony 2026-08-14d — naprawa flagi F-65)
 
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468. **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: art. 519¹, art. 511 § 2, numery art. 509, 509¹, 514 § 2, 515, 516, 518¹). **Zmiany KPC po t.j. 2026/468 (ELI 2026-11-13, wszystkie w mocy):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). Brzmienie po zmianie: tekst nowelizacji w ELI.
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)). **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1; poprawki: art. 519¹, art. 511 § 2, numery art. 509, 509¹, 514 § 2, 515, 516, 518¹). **Zmiany KPC po t.j. 2026/468 (ELI 2026-12-16; w mocy, o ile nie oznaczono [OD …]):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). **Przyszła:** 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — przejściowy art. 2: sprawy, w których odwołanie wniesiono przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się. Brzmienie po zmianie: tekst nowelizacji w ELI.
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ **DLACZEGO TEN MODUŁ POWSTAŁ:** audyt pokrycia KPC z 2026-08-13
 > wykazał, że CAŁA Księga II KPC (0×🟢 / 6×🔴) nie miała w systemie
@@ -119,14 +119,16 @@ OBOWIĄZEK SĄDU [art. 510 § 2 ✓]
 
 ⛔⛔ NAJWAŻNIEJSZA KONSEKWENCJA PROCESOWA:
   Pominięcie zainteresowanego, który powinien był zostać wezwany,
-  to klasyczna podstawa zarzutu apelacyjnego, a w skrajnych
-  wypadkach — podstawa nieważności postępowania (pozbawienie
-  możności obrony praw). Przy audycie cudzego postępowania
+  to klasyczna podstawa zarzutu apelacyjnego, ale NIE nieważność
+  postępowania: to uchybienie procesowe, którego wpływ na wynik trzeba
+  wykazać (uchwała 7 sędziów SN, zasada prawna, 20.04.2010,
+  III CZP 112/09). Zainteresowany, który nie był uczestnikiem, może
+  żądać WZNOWIENIA, jeżeli prawomocne postanowienie co do istoty
+  narusza jego prawa (art. 524 § 2). Przy audycie cudzego postępowania
   nieprocesowego SPRAWDŹ TO W PIERWSZEJ KOLEJNOŚCI: czy krąg
   uczestników jest kompletny wobec kryterium z art. 510 § 1.
-  ⚠️ Kwalifikacja skutku (nieważność vs zwykłe uchybienie) zależy
-  od okoliczności i linii orzeczniczej — przed postawieniem zarzutu
-  potwierdź aktualną linię przez `orzecznictwo-sadowe-v2`.
+  ⚠️ Przed postawieniem zarzutu potwierdź aktualną linię
+  orzeczniczą przez `orzeczenia-sadowe-v2`.
   ⭐ Bogate orzecznictwo do tego przepisu jest skatalogowane m.in.
   w serwisie standardyprawa.pl (kategoria: uczestnik/zainteresowany
   w postępowaniu nieprocesowym) — punkt startowy do kwerendy,
@@ -189,16 +191,20 @@ SKŁAD SĄDU — PRZYSPOSOBIENIE [art. 509 ✓]
 
 REFERENDARZ SĄDOWY [art. 509¹ § 1–3 ✓; skarga — art. 518¹ § 1¹ ✓]
   □ Czynności w postępowaniu WIECZYSTOKSIĘGOWYM może wykonywać
-    referendarz sądowy
-  □ Analogicznie w postępowaniach dotyczących rejestrów i ewidencji
+    referendarz sądowy (§ 1)
+  □ Rejestry i ewidencje (§ 2) — z wyjątkiem m.in. rozprawy i odmowy
+    wpisu partii politycznej
+  □ Sprawy SPADKOWE (§ 3) — z wyłączeniem rozprawy, zabezpieczenia
+    spadku i przesłuchania świadków testamentu ustnego; sprawy
+    DEPOZYTOWE (§ 4) — z wyłączeniem stwierdzenia likwidacji depozytu
   □ ⚡ Na orzeczenie referendarza służy SKARGA — także w przypadkach,
     w których na postanowienie sądu służyłaby APELACJA
     ⭐ To odrębność wobec ogólnej reguły: skarga na referendarza
     „zastępuje" apelację, nie jest środkiem niższego rzędu.
-    Termin i tryb — patrz `pisma-proste-v2` (sprzeciw/skarga
-    od orzeczenia referendarza).
+    Termin: TYDZIEŃ, liczony wg art. 518¹ § 4 (od czynności, od
+    doręczenia albo od dowiedzenia się); tryb — `pisma-proste-v2`.
 
-WYŁĄCZENIE ART. 48¹ KPC [art. 48¹ ✓ jako przepis wyłączany]
+WYŁĄCZENIE ART. 48¹ KPC [art. 508 § 4 ✓]
   □ Przepisu o wyznaczeniu innego sądu w przypadku wyłączenia
     sędziego NIE STOSUJE SIĘ w postępowaniu wieczystoksięgowym
     i rejestrowym oraz w sprawach z zakresu prawa spadkowego
@@ -224,7 +230,10 @@ PREKLUZJA DOWODOWA (art. 205¹-205¹²) A NIEPROCES — ✅ ZWERYFIKOWANE
         sporządzenia planu rozprawy. Późniejsze — CO DO ZASADY
         POMIJANE.
     (b) JEŚLI NIE wyznaczono — strona może przytaczać twierdzenia i
-        dowody AŻ DO ZAMKNIĘCIA ROZPRAWY — znacznie SZERSZE możliwości.
+        dowody AŻ DO ZAMKNIĘCIA ROZPRAWY, ale z zastrzeżeniem
+        niekorzystnych skutków działania NA ZWŁOKĘ lub
+        niezastosowania się do zarządzeń przewodniczącego i
+        postanowień sądu (§ 2).
   □ WENTYL BEZPIECZEŃSTWA: nawet przy wariancie (a), spóźnione dowody
     NIE są pomijane, jeśli strona UPRAWDOPODOBNI, że ich wcześniejsze
     powołanie NIE BYŁO MOŻLIWE, albo że POTRZEBA ich powołania
@@ -244,12 +253,14 @@ PREKLUZJA DOWODOWA (art. 205¹-205¹²) A NIEPROCES — ✅ ZWERYFIKOWANE
     mechanizm w typowych sprawach nieprocesowych (np. o stwierdzenie
     nabycia spadku, dział spadku) — w praktyce nieprocesowej
     POSIEDZENIA PRZYGOTOWAWCZE są rzadkością (typowe dla procesu
-    kontradyktoryjnego dwustronnego), więc wariant (b) — BEZ
-    ograniczenia do zamknięcia rozprawy — będzie w nieprocesie
+    kontradyktoryjnego dwustronnego), więc wariant (b) — do
+    zamknięcia rozprawy (art. 205¹² § 2) — będzie w nieprocesie
     NORMĄ, nie wyjątkiem. **Praktyczny wniosek: w typowej sprawie
-    nieprocesowej ryzyko "przekluzji" dowodu jest NISKIE** — twierdzenia
+    nieprocesowej ryzyko "przekluzji" dowodu jest MNIEJSZE** — twierdzenia
     i dowody można zwykle zgłaszać aż do zamknięcia rozprawy, chyba że
-    sąd sam zdecydował się na tryb z posiedzeniem przygotowawczym.
+    sąd wyznaczył posiedzenie przygotowawcze ALBO przewodniczący
+    zakreślił termin zarządzeniem — uchybienie mu grozi pominięciem
+    (art. 205¹² § 2 in fine).
 ```
 
 ---
@@ -263,8 +274,9 @@ PREKLUZJA DOWODOWA (art. 205¹-205¹²) A NIEPROCES — ✅ ZWERYFIKOWANE
     WSKAZANYCH W USTAWIE
   ⛔⛔ ALERT: to kryterium ISTOTY SPRAWY, nie nazwa orzeczenia,
   decyduje o środku zaskarżenia. Wniesienie zażalenia tam, gdzie
-  służyła apelacja (i odwrotnie) to błąd prowadzący do odrzucenia
-  środka. W razie wątpliwości, czy postanowienie orzeka „co do
+  służyła apelacja (i odwrotnie) grozi odrzuceniem środka głównie
+  z powodu TERMINU (zażalenie — tydzień, apelacja — 2 tygodnie; samo
+  mylne oznaczenie pisma nie szkodzi, art. 130 § 1 zd. 2). W razie wątpliwości, czy postanowienie orzeka „co do
   istoty" — rozstrzygnij to PRZED upływem terminu, nie po.
   ⚠️ OBOWIĄZKOWO uruchom `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md`
   (bramka wprowadzona przy fladze F-13) — dotyczy KAŻDEGO pisma
@@ -298,7 +310,7 @@ SKARGA KASACYJNA W NIEPROCESIE [art. 519¹ ✓ — t.j. 2026/468]
 ## 7. MAPA NAWIGACYJNA TYTUŁU II — GDZIE SZUKAĆ SPRAWY
 
 ```
-Struktura potwierdzona w źródłach Rzędu 2 (5 serwisów zgodnych):
+Struktura wg t.j. KPC Dz.U. 2026 poz. 468 (ELI):
 
 KSIĘGA DRUGA. POSTĘPOWANIE NIEPROCESOWE
 ├─ TYTUŁ I. Przepisy ogólne .................... 506–525  ← TEN MODUŁ
@@ -308,34 +320,29 @@ KSIĘGA DRUGA. POSTĘPOWANIE NIEPROCESOWE
    │  │  ├─ Oddz. 1. O uznanie za zmarłego ............ 526–534
    │  │  ├─ Oddz. 2. O stwierdzenie zgonu ............. 535–538
    │  │  └─ Oddz. 3. Uchylenie postanowień ............ 539–543
-   │  └─ Rozdz. 2. Ubezwłasnowolnienie ......... 544–560¹²
+   │  └─ Rozdz. 2. Ubezwłasnowolnienie ......... 544–560¹
    │     ├─ Oddz. 1. Przepisy ogólne .................. 544–547
    │     ├─ Oddz. 2. DORADCA TYMCZASOWY ............... 548–551
-   │     └─ Oddz. 3. Postępowanie ..................... 552–567⁵
-   ├─ Dział Ia. Przeciwdziałanie przemocy domowej (zakres art. ?)
+   │     └─ Oddz. 3. Postępowanie ..................... 552–560¹
+   ├─ Dział Ia. Przeciwdziałanie przemocy domowej ..... 560²–560¹²
    ├─ Dział II. Prawo rodzinne, opiekuńcze, kuratela .. 561–605
+   ├─ Dział III. Prawo rzeczowe ................ 606–626¹³
+   │     zasiedzenie 609–610, przepadek rzeczy 610¹–610⁷, zarząd
+   │     611–616, zniesienie współwłasności 617–625, droga konieczna i
+   │     służebność przesyłu 626, wieczystoksięgowe 626¹–626¹³
+   ├─ Dział IV. Prawo spadkowe ................. od 627
+   │     stwierdzenie nabycia spadku od 669, DZIAŁ SPADKU 680–689,
+   │     inne sprawy spadkowe 690–691
    ├─ Dział IVa. Przedsiębiorstwa państwowe i samorząd załogi
-   ├─ (…) sprawy spadkowe:
-   │     Rozdz. 9. DZIAŁ SPADKU ...................... 680–689
-   │     Rozdz. 10. Inne sprawy spadkowe .............. 690–691
-   └─ DEPOZYT SĄDOWY:
-         Rozdz. 1. Złożenie przedmiotu świadczenia ... 692–693¹⁰
-         Rozdz. 2. Zwrot składającemu / wydanie
-                   uprawnionemu .................... 693¹¹–693¹⁷
-         Rozdz. 3. Likwidacja niepodjętego depozytu ... (art. ?)
+   ├─ Dział IVb. Prawo pracy ................... od 691¹⁰
+   ├─ Dział V. DEPOZYT SĄDOWY .................. 692–693²²
+   │     złożenie 692–693¹⁰, zwrot/wydanie 693¹¹–693¹⁷, likwidacja
+   │     niepodjętego depozytu 693¹⁸–693²²
+   └─ Dział VI. Postępowanie rejestrowe ........ 694¹–694⁸
 
-⚠️ ROZBIEŻNOŚĆ ŹRÓDŁOWA, NIEROZSTRZYGNIĘTA: te same serwisy podają
-zakres Księgi II jako 506–694⁸, a jednocześnie zakres Tytułu II
-jako 526–729. Wartości te są ze sobą niezgodne. Prawdopodobnie
-jedna z nich obejmuje także postępowanie rejestrowe/wieczystoksięgowe
-umieszczone dalej, ale to HIPOTEZA. ⛔ Jeżeli granica Księgi II ma
-znaczenie w sprawie — ustal ją w ISAP, nie na podstawie tego modułu.
-
-⚠️ Powyższa mapa jest NIEPEŁNA — źródła nie wyliczyły Działów III,
-IV, V i dalszych (m.in. sprawy z zakresu prawa rzeczowego:
-zasiedzenie, zniesienie współwłasności, rozgraniczenie; postępowanie
-wieczystoksięgowe; postępowanie rejestrowe). To NIE oznacza, że
-ich nie ma — oznacza, że nie zostały odczytane.
+Granica Księgi II: art. 506–694⁸. Księga trzecia (art. 695–715) jest
+uchylona, a art. 716–729 to Księga czwarta (odtworzenie zaginionych lub
+zniszczonych akt).
 ```
 
 ---
@@ -360,13 +367,13 @@ w praktyce kancelaryjnej):
      Działy nieodczytane w tej sesji.
   3) ⭐ POSTĘPOWANIE WIECZYSTOKSIĘGOWE — odrębny reżim, kognicja
      sądu wieczystoksięgowego, rola referendarza
-  4) UBEZWŁASNOWOLNIENIE (544–560¹²) — w tym instytucja DORADCY
+  4) UBEZWŁASNOWOLNIENIE (544–560¹) — w tym instytucja DORADCY
      TYMCZASOWEGO (548–551), rzadko opisywana, a praktycznie ważna
   5) Dział II — prawo rodzinne, opiekuńcze, kuratela (561–605);
      ⚠️ sprawdź nakładanie się z istniejącymi modułami DR-02 o KRO
      przed tworzeniem nowego pliku (CHECKLIST-DEDUP)
   6) Dział Ia — przeciwdziałanie przemocy domowej
-  7) DEPOZYT SĄDOWY (692–693¹⁷) — pełny tryb
+  7) DEPOZYT SĄDOWY (692–693²²) — pełny tryb
   8) Art. 519¹ — pełny katalog dopuszczalności skargi kasacyjnej
   9) Postępowanie rejestrowe
 
@@ -394,7 +401,7 @@ niemal zawsze modyfikuje regułę ogólną (zwłaszcza właściwość).
 ## Weryfikacja online
 ```
 web_search: "art. 510 KPC zainteresowany uczestnik orzecznictwo SN"
-web_search: "art. 519(1) KPC skarga kasacyjna nieproces pełny katalog"
+web_search: "art. 519¹ KPC skarga kasacyjna nieproces pełny katalog"
 web_search: "KPC Księga druga zakres artykułów 694(8) czy 729 ISAP"
 ELI: brzmienie jednostek — t.j. KPC 2026/468 i zmiany po t.j. z nagłówka
 ```

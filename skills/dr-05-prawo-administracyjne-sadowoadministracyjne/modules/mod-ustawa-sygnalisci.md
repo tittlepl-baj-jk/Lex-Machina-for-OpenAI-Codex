@@ -20,8 +20,9 @@
 ```
 Ustawa z 14.06.2024 r. o ochronie sygnalistów (Dz.U. 2024 poz. 928)
   → Implementacja Dyrektywy UE 2019/1937
-  → W życie: 25.09.2024 (kanały zewnętrzne) / 01.01.2025 (małe podmioty 50–249 pracowników)
-  → Zastąpiła fragmentaryczną ochronę z KP i innych aktów
+  → W życie: 25.09.2024; zgłoszenia zewnętrzne (rozdział 4) — 25.12.2024 (art. 64). Podmioty
+    50–249 osób nie mają odrębnego, późniejszego terminu
+  → Nie zastąpiła przepisów odrębnych o szczególnym trybie zgłoszeń — działają obok (art. 10)
 ```
 
 ---
@@ -29,14 +30,14 @@ Ustawa z 14.06.2024 r. o ochronie sygnalistów (Dz.U. 2024 poz. 928)
 ## 1. CORE
 
 ### Zakres tego modułu (DR-05)
-Ochrona sygnalisty zgłaszającego naruszenia: dobór kanału zgłoszenia (wewnętrzny / zewnętrzny / publiczny), prawa sygnalisty wobec organu i pracodawcy, ochrona przed działaniami odwetowymi (roszczenia, domniemanie), ścieżka procesowa gdy doszło do odwetu, pisma: zawiadomienie do RPO/PIP, pozew o odszkodowanie, zawiadomienie o przestępstwie.
+Ochrona sygnalisty zgłaszającego naruszenia: dobór kanału zgłoszenia (wewnętrzny / zewnętrzny / publiczny), prawa sygnalisty wobec organu i pracodawcy, ochrona przed działaniami odwetowymi (roszczenia, domniemanie), ścieżka procesowa gdy doszło do odwetu, pisma: zgłoszenie zewnętrzne do RPO lub właściwego organu publicznego, pozew o odszkodowanie, zawiadomienie o przestępstwie.
 
 ### Akty
 
 | Akt | Dz.U. |
 |---|---|
 | Ustawa o ochronie sygnalistów | Dz.U. 2024 poz. 928 |
-| Dyrektywa UE 2019/1937 | bezpośrednio stosowana pomocniczo |
+| Dyrektywa UE 2019/1937 | wdrożona tą ustawą; nie stosuje się wprost do pracodawcy prywatnego — służy wykładni prounijnej |
 
 ---
 
@@ -53,10 +54,12 @@ Ochrona sygnalisty zgłaszającego naruszenia: dobór kanału zgłoszenia (wewn�
   to ZNACZY: pracownik zgłaszający WYŁĄCZNIE naruszenie prawa pracy/BHP
   (bez elementu z innej dziedziny katalogu, np. korupcji) NIE korzysta
   z trybu/ochrony TEJ ustawy — ma inną, wcześniejszą podstawę ochrony
-  przed odwetem (nowelizacja KP z 21.11.2008), oraz zwykłą skargę
+  przed odwetem (art. 18³ᵉ KP), oraz zwykłą skargę
   pracowniczą do PIP (NIE tryb "sygnalisty")
 □ Czy naruszenie mieści się w zakresie dyrektywy/ustawy (katalog art. 3 —
   BEZ prawa pracy/BHP, patrz wyżej)?
+□ Czy informacja nie jest wyłączona z ustawy (art. 5: informacje niejawne, tajemnica zawodów medycznych
+  i prawniczych, narada sędziowska, tajemnica postępowania przygotowawczego, zamówienia obronne)?
 □ Który kanał zgłoszenia wybrać: wewnętrzny (pracodawca) / zewnętrzny (organ) / jawny?
 □ Czy nastąpiły już działania odwetowe (zwolnienie, pominięcie awansu, szykana)?
 □ Jaki status prawny sygnalisty: pracownik / zleceniobiorca / samozatrudniony / b. pracownik?
@@ -72,14 +75,21 @@ Ochrona sygnalisty zgłaszającego naruszenia: dobór kanału zgłoszenia (wewn�
 
 ```
 WEWNĘTRZNY (do pracodawcy):
-  → Pracodawcy ≥ 50 pracowników muszą mieć procedurę wewnętrzną
+  → Procedurę wewnętrzną musi mieć podmiot, na rzecz którego 1 stycznia lub 1 lipca pracuje zarobkowo ≥ 50 osób
+    (etaty i osoby na innej podstawie; art. 23 ust. 1–2); bez progu: usługi finansowe, AML, bezpieczeństwo
+    transportu, ochrona środowiska w zakresie aktów UE z załącznika do dyrektywy (ust. 3); nie dotyczy
+    jednostek gmin i powiatów poniżej 10 000 mieszkańców (ust. 5)
   → Termin: 7 dni na potwierdzenie przyjęcia + 3 miesiące na informację
     o podjętych działaniach (weryfikuj w ustawie — ISAP)
+  → Zgłoszenia przyjmują i weryfikują wyłącznie osoby z PISEMNYM upoważnieniem podmiotu prawnego, zobowiązane
+    do tajemnicy także po ustaniu zatrudnienia (art. 27 ust. 2)
+  → Kandydat dostaje informację o procedurze wraz z rozpoczęciem rekrutacji lub negocjacji przed umową (art. 24 ust. 6)
   → Sygnalista NIE ma obowiązku korzystania z kanału wewnętrznego
 
 ZEWNĘTRZNY (do organów publicznych, ZALEŻNIE OD DZIEDZINY naruszenia):
-  → RPO (bip.brpo.gov.pl) — organ DOMYŚLNY dla dziedzin bez własnego
-    organu (konstytucyjne prawa/wolności) + koordynacja/przekierowanie
+  → RPO (bip.brpo.gov.pl) — przyjmuje zgłoszenia z dziedzin art. 3 ust. 1 pkt 1–16, wstępnie weryfikuje i
+    przekazuje organowi właściwemu (art. 31 ust. 1 pkt 2); sam rozpatruje tylko pkt 17 (konstytucyjne
+    wolności i prawa), gdy żaden inny organ nie jest właściwy (pkt 3)
   → ⚠️ PIP — NIE dla prawa pracy/BHP jako takiego w TRYBIE SYGNALISTY
     (patrz poprawka wyżej) — właściwa tylko dla ODWETU związanego z
     zatrudnieniem (mobbing/degradacja za zgłoszenie INNEJ dziedziny)
@@ -90,27 +100,39 @@ ZEWNĘTRZNY (do organów publicznych, ZALEŻNIE OD DZIEDZINY naruszenia):
     dziedziny z katalogu art. 3
 
 KANAŁ JAWNY (ujawnienie publiczne):
-  → Dopuszczalne gdy: brak działania organów po zgłoszeniu wewnętrznym/zewnętrznym
-    LUB bezpośrednie i oczywiste zagrożenie interesu publicznego
-    LUB działania odwetowe
+  → Ochrona przysługuje (art. 51), gdy sygnalista dokonał zgłoszenia wewnętrznego, a potem
+    zewnętrznego, albo od razu zewnętrznego, a w terminie nie podjęto działań następczych ani nie
+    przekazano informacji zwrotnej; ujawnienie od razu — tylko w wypadkach z art. 51 ust. 2
+  → Informacja przekazana bezpośrednio do PRASY (gdy stosuje się Prawo prasowe) nie jest objęta
+    ochroną z art. 51 i 52 (art. 53)
 ```
 
 ### Ochrona sygnalisty — zakres
 
 ```
-ZAKAZ DZIAŁAŃ ODWETOWYCH (art. 12 ustawy — weryfikuj w ELI (RZĄD 1)):
+ZAKAZ DZIAŁAŃ ODWETOWYCH (art. 11–12 ustawy):
   → Zakaz zwolnienia, degradacji, pominięcia awansu
   → Zakaz szykanowania, izolacji, mobbingu
-  → Zakaz ujawnienia tożsamości sygnalisty
-  → DOMNIEMANIE: działanie po zgłoszeniu = działanie odwetowe (ciężar obalenia na pracodawcy)
+  → Warunek ochrony (art. 6): uzasadnione podstawy, by sądzić, że informacja jest prawdziwa i dotyczy naruszenia prawa
+  → DOMNIEMANIE (art. 12 ust. 3; poza stosunkiem pracy odpowiednio — art. 13 ust. 1): działanie po zgłoszeniu = działanie odwetowe (ciężar obalenia na pracodawcy)
 
-OCHRONA TOŻSAMOŚCI:
+OCHRONA TOŻSAMOŚCI (art. 8):
   → Dane sygnalisty: objęte ochroną — nie ujawnia się bez zgody
-  → Wyjątek: wymogi postępowania sądowego
+  → Wyjątek: konieczny i proporcjonalny obowiązek prawny w postępowaniu wyjaśniającym organu, przygotowawczym
+    lub sądowym, z uprzednim powiadomieniem sygnalisty (art. 8 ust. 2–3)
+
+ODPOWIEDZIALNOŚĆ KARNA (grzywna, ograniczenie albo pozbawienie wolności):
+  → Utrudnianie lub uniemożliwianie zgłoszenia: do roku; z przemocą, groźbą bezprawną lub podstępem — do 3 lat (art. 54)
+  → Odwet wobec sygnalisty, osoby pomagającej lub powiązanej: do 2 lat; uporczywie — do 3 lat (art. 55)
+  → Ujawnienie tożsamości tych osób wbrew ustawie: do roku (art. 56)
 
 OCHRONA MAJĄTKOWA SYGNALISTY (przy działaniach odwetowych):
-  → Prawo do odszkodowania (min. 3-krotność średniego wynagrodzenia — weryfikuj w ustawie)
-  → Przywrócenie do pracy lub równoważna ochrona
+  → Odszkodowanie nie niższe niż JEDNO przeciętne miesięczne wynagrodzenie w gospodarce narodowej
+    z poprzedniego roku LUB zadośćuczynienie (art. 14)
+  → Przywrócenie do pracy — na zasadach Kodeksu pracy
+
+RYZYKO SYGNALISTY: świadome zgłoszenie nieprawdy → odszkodowanie lub zadośćuczynienie dla poszkodowanego
+  (art. 15); wiedza, że do naruszenia nie doszło → grzywna, ograniczenie wolności albo pozbawienie wolności do 2 lat (art. 57)
 ```
 
 ---
@@ -122,7 +144,7 @@ OCHRONA MAJĄTKOWA SYGNALISTY (przy działaniach odwetowych):
 | Złożenie zgłoszenia | Potwierdzenie przyjęcia / UPO | organ/pracodawca | wysoka | — | zachowaj kopię ze znacznikiem czasu |
 | Działanie odwetowe po zgłoszeniu | Data zgłoszenia vs data działania odwetowego | korespondencja | wysoka | związek przyczynowy | dokumentuj chronologię |
 | Naruszenie prawa (treść zgłoszenia) | Dokumenty, e-maile, screenshoty | wnioskodawca | wysoka | brak dostępu | wnioskuj o zabezpieczenie |
-| Dobra wiara sygnalisty | Okoliczności powzięcia wiedzy, brak korzyści | pośredni | średnia | subiektywne | zeznania świadków |
+| Uzasadnione podstawy, by uznać informację za prawdziwą (art. 6) | Okoliczności powzięcia wiedzy, źródła informacji | pośredni | średnia | subiektywne | zeznania świadków |
 
 ---
 
@@ -133,20 +155,22 @@ OCHRONA MAJĄTKOWA SYGNALISTY (przy działaniach odwetowych):
 1. Zbierz dowody naruszenia ZANIM złożysz zgłoszenie — po zgłoszeniu dostęp może być utrudniony.
 2. Zachowaj potwierdzenie złożenia z datą.
 3. Dokumentuj każde działanie pracodawcy po zgłoszeniu — domniemanie odwetu działa na korzyść.
-4. Kanał zewnętrzny (RPO/PIP) daje pełną ochronę i jest bezpłatny.
+4. Kanał zewnętrzny to RPO albo organ publiczny właściwy w dziedzinie z art. 3 (art. 2 pkt 6 i 17);
+   daje ochronę bez wcześniejszego zgłoszenia wewnętrznego. ⛔ Zgłoszenie do PIP naruszenia samego prawa pracy
+   lub BHP NIE jest zgłoszeniem w rozumieniu ustawy — art. 3 ust. 1 nie wymienia tej dziedziny.
 5. Pozew o odszkodowanie → `pisma-procesowe-v3` (pismo złożone, wątek pracowniczy + ustawa).
 
 ---
 
 ## 6. QUALITY GATE / OUTPUT
 
-**Quality gate:** Naruszenie w zakresie ustawy? Właściwy kanał wybrany? Dobra wiara sygnalisty? Aktualna ustawa z ISAP? Termin nie upłynął?
+**Quality gate:** Naruszenie w zakresie ustawy? Właściwy kanał wybrany? Uzasadnione podstawy co do prawdziwości informacji (art. 6)? Aktualna ustawa z ISAP? Termin nie upłynął?
 
 **Output:** 1. Kwalifikacja (zakres naruszenia / kanał); 2. Procedura zgłoszenia; 3. Ochrona sygnalisty; 4. Działania odwetowe (dowody i roszczenia); 5. Rekomendacja + ewentualne pisma.
 
 **Powiązania:**
 - `dr-04` → `mod-KP-prawo-pracy` — zwolnienie, roszczenia pracownicze
-- `dr-04` → `mod-ustawa-PIP-inspekcja-pracy` — PIP jako organ kontroli i kanał zewnętrzny
+- `dr-04` → `mod-ustawa-PIP-inspekcja-pracy` — skarga pracownicza i kontrola przestrzegania prawa pracy, także po odwecie; PIP nie jest kanałem zewnętrznym dla naruszeń prawa pracy
 - `dr-04` → `mod-KP-naduzycia-pracodawcy-limity-kary-degradacja` (dodane
   2026-07-17) — GDY odwet wobec sygnalisty przybiera formę DEGRADACJI:
   ten moduł (DR-05) dostarcza domniemanie odwetu, tamten (DR-04) dostarcza

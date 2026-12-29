@@ -1,8 +1,8 @@
 # Moduł — VAT: sankcje, dodatkowe zobowiązanie podatkowe, bony SPV/MPV, pusta faktura, wyłączenia i proporcja odliczenia
 
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚠️ TEN moduł jest CZĘŚCIĄ RODZINY plików VAT, PODZIELONEJ
 > 2026-08-12 (NOTA-4, audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł
@@ -46,8 +46,11 @@ systemowy mechanizm sankcyjny VAT)
     sprawy — SANKCJA 100% (art. 112c) POZOSTAJE sankcją SZTYWNĄ, BEZ
     słowa "do" — DALEJ NIE podlega miarkowaniu
   → ⚠️ STARSZE materiały/komentarze CYTUJĄCE sztywne stawki 15/20/30%
-    jako OBOWIĄZUJące SĄ NIEAKTUALNE dla okresów PO 6.06.2023 —
-    ZAWSZE weryfikuj, KTÓREGO okresu ROZLICZENIOWEGO dotyczy sprawa
+    jako OBOWIĄZUJące SĄ NIEAKTUALNE — decyduje STAN SPRAWY, nie okres
+    rozliczeniowy: nowe art. 112b–112c stosuje się też do postępowań i
+    kontroli wszczętych i NIEZAKOŃCZONYCH przed 6.06.2023 (art. 25
+    ustawy z 26.05.2023, Dz.U. 2023 poz. 1059), także za okresy
+    WCZEŚNIEJSZE
 
 ⭐⭐⭐ GENEZA REFORMY — WYROK TSUE C-935/19 "GRUPA WARZYWNA" (15.04.2021):
   TSUE stwierdził NIEZGODNOŚĆ dawnej, SZTYWNEJ 20% sankcji Z zasadą
@@ -57,17 +60,18 @@ systemowy mechanizm sankcyjny VAT)
   wpływów) — TRYBUNAŁ: sankcja NIE MOŻE być stosowana BEZ
   rozróżnienia MIĘDZY sytuacją zwykłego BŁĘDU w ocenie A sytuacją
   faktycznego OSZUSTWA/uszczuplenia — sposób USTALANIA sankcji MUSI
-  DAWAĆ organowi możliwość ZINDYWIDUALIZOWANIA kary — ⭐ WYROK miał
-  charakter DEFINITYWNY (bez odesłania SPRAWY do sądu krajowego DO
-  oceny w świetle KRYTERIÓW) — orzeczenie WPROST rozstrzygnęło o
-  niezgodności
-  → ⭐ LINIA orzecznicza POLSKICH sądów PRZED formalną nowelizacją
-    (np. WSA w Białymstoku, I SA/Bk 1/23): SANKCJA z art. 112b
-    możliwa WYŁĄCZNIE, gdy DZIAŁANIE podatnika ŚWIADOMIE zmierza DO
-    nadużyć/uszczuplenia — ZWYKŁE zaniedbanie (BEZ cech oszustwa,
-    BEZ realnego USZCZUPLENIA budżetu — np. GDY podatnik ZAPŁACIŁ
-    odsetki, generując DODATKOWY dochód budżetowy) NIE uzasadnia
-    sankcji, NAWET przed formalną korektą PRZEPISÓW
+  DAWAĆ organowi możliwość ZINDYWIDUALIZOWANIA kary — sentencja
+  rozstrzyga WPROST o sprzeczności takiego automatyzmu z prawem UE;
+  ocenę WYSOKOŚCI sankcji w sprawie TSUE pozostawił sądowi krajowemu
+  (pkt 28 wyroku)
+  → ⛔ NIE POWOŁUJ wyroku WSA w Białymstoku z 24.02.2023, I SA/Bk 1/23
+    (sankcja z art. 112b wyłącznie przy świadomym działaniu podatnika):
+    UCHYLONY przez NSA 15.04.2026, I FSK 855/23, sprawa wróciła do WSA.
+    NSA: art. 112b ust. 1 nie wymaga oszustwa podatkowego; teza, że
+    ZWYKŁE zaniedbanie nie upoważnia do instrumentalnego stosowania
+    sankcji, jest „co do zasady trafna”, ale nie przy dużej skali
+    i powtarzalności nieprawidłowości — badaj skalę, uszczuplenie
+    i proporcjonalność [pełny tekst: anylawyer.com, 2026-12-23]
 
 ⭐⭐ PRÓG ZAWYŻENIA/ZANIŻENIA I POZIOMY SANKCJI (art. 112b ust. 1-2a):
   □ DO 30% — PODSTAWOWY próg, GDY podatnik NIE koryguje deklaracji
@@ -77,20 +81,23 @@ systemowy mechanizm sankcyjny VAT)
     skarbowej, ZŁOŻY korektę deklaracji UWZGLĘDNIAJĄCĄ stwierdzone
     nieprawidłowości I najpóźniej W dniu złożenia TEJ korekty
     WPŁACI kwotę zobowiązania/zwróci NIENALEŻNY zwrot (art. 112b
-    ust. 2 pkt 1)
-  □ DO 15% — NAJNIŻSZY próg, GDY podatnik ZŁOŻYŁ korektę W TRAKCIE
-    kontroli CELNO-skarbowej, W terminie 14 DNI od doręczenia
-    UPOWAŻNIENIA do kontroli, I NAJPÓŹNIEJ w dniu jej złożenia
+    ust. 2 pkt 1); przy niezłożonej deklaracji — ZŁOŻY ją i najpóźniej
+    tego dnia wpłaci zobowiązanie (ust. 2 pkt 2)
+  □ DO 15% — NAJNIŻSZY próg, GDY podatnik ZŁOŻYŁ deklarację lub korektę
+    zgodnie z art. 62 ust. 4 UKAS (kontrola CELNO-skarbowa, 14 DNI od
+    doręczenia UPOWAŻNIENIA) I NAJPÓŹNIEJ w dniu jej złożenia
     WPŁACIŁ kwotę zobowiązania/zwrócił NIENALEŻNY zwrot (art. 112b
     ust. 2a) — SZYBKA reakcja podatnika JEST premiowana NAJNIŻSZYM
     progiem
 
 ⭐⭐⭐ KRYTERIA MIARKOWANIA (uwzględniane PRZEZ organ PRZY ustalaniu
   konkretnej wysokości W GRANICACH "do X%", wprowadzone nowelizacją
-  6.06.2023, art. 112b ust. 2b): RODZAJ i STOPIEŃ naruszenia
-  ciążącego NA podatniku obowiązku, KTÓRE skutkowało powstaniem
-  nieprawidłowości; WAGA i CZĘSTOTLIWOŚĆ stwierdzanych DOTYCHCZAS
-  nieprawidłowości — ⚠️ przepis TEN NIE odwołuje się DO art. 112c
+  6.06.2023, art. 112b ust. 2b): (1) okoliczności powstania
+  nieprawidłowości; (2) rodzaj i stopień naruszenia obowiązku; (3) rodzaj,
+  stopień i częstotliwość dotychczasowych nieprawidłowości dotyczących
+  nieprzedawnionych zobowiązań; (4) kwota nieprawidłowości; (5) działania
+  podatnika podjęte w celu usunięcia skutków (KOREKTA 2026-12-23: były tylko
+  pkt 2–3; t.j. 2026/1263) — ⚠️ przepis TEN NIE odwołuje się DO art. 112c
   (sankcja 100% POZOSTAJE poza mechanizmem MIARKOWANIA)
 
 ⭐⭐⭐ SANKCJA 100% — art. 112c (SZTYWNA, BEZ miarkowania nawet PO
@@ -101,7 +108,8 @@ systemowy mechanizm sankcyjny VAT)
     które NIE zostały dokonane (tzw. PUSTE faktury), (3) PODAJĄ
     kwoty NIEZGODNE z rzeczywistością (W części dotyczącej TYCH
     pozycji), (4) POTWIERDZAJĄ czynności OBJĘTE przepisami o
-    POZORNOŚCI/obejściu prawa (art. 58, 83 KC)
+    POZORNOŚCI/obejściu prawa (art. 58, 83 KC); [OD 2027-01-01: 2026/1270]
+    pkt 4 — czynności dokonane w warunkach nadużycia prawa (art. 5 ust. 5)
   □ ⭐⭐ ZMIANA OD 6.06.2023 co DO ZAKRESU zastosowania art. 112c
     (RÓWNIEŻ objęta NOWELIZACJĄ, mimo że wyrok TSUE dotyczył
     BEZPOŚREDNIO art. 112b): sankcja 100% MA zastosowanie WYŁĄCZNIE,
@@ -110,7 +118,8 @@ systemowy mechanizm sankcyjny VAT)
     odliczenia Z wadliwych faktur ZWIĄZANE Z brakiem NALEŻYTEJ
     staranności (BEZ świadomości udziału W oszustwie) NIE SĄ objęte
     100% sankcją PO tej zmianie
-  □ ⭐ ORZECZNICTWO (WSA w Bydgoszczy, I SA/Bd 165/19): PRZY
+  □ ⭐ ORZECZNICTWO (WSA w Bydgoszczy, 15.05.2019, I SA/Bd 165/19, prawomocny —
+    pełny tekst: anylawyer.com, 2026-12-23): PRZY
     przyjęciu do rozliczenia FAKTUR z art. 112c — sankcja WYNOSI
     100%, NIEZALEŻNIE od tego, CZY podatnik SAM koryguje deklarację,
     CZY robi TO organ — BRAK uzasadnienia dla "PREMIOWANIA"
@@ -118,29 +127,29 @@ systemowy mechanizm sankcyjny VAT)
 
 ⭐⭐⭐ WYŁĄCZENIA CAŁKOWITE — KIEDY SANKCJA NIE JEST NAKŁADANA (art.
   112b ust. 3):
-  □ pkt 1 lit. a — podatnik ZŁOŻYŁ korektę deklaracji I zapłacił
-    UISZCZONE zobowiązanie WRAZ z odsetkami ZA zwłokę — PRZED dniem
+  □ pkt 1 lit. a — podatnik ZŁOŻYŁ korektę deklaracji I wpłacił
+    wynikającą z niej kwotę WRAZ z odsetkami ZA zwłokę — PRZED dniem
     WSZCZĘCIA kontroli podatkowej/celno-skarbowej
   □ pkt 1 lit. b — podatnik ZŁOŻYŁ brakującą DEKLARACJĘ (uprzednio
     niezłożoną), wykazał W niej podatek WE właściwej wysokości I
     zapłacił GO wraz Z odsetkami — PRZED wszczęciem KONTROLI
-  □ pkt 2 lit. a — nieprawidłowość WYNIKA z OCZYWISTYCH błędów
-    RACHUNKOWYCH lub OCZYWISTYCH omyłek POPEŁNIONYCH w DEKLARACJI
-    podatkowej — ⚠️ ⭐ ISTOTNE ograniczenie zakresu: przepis DOTYCZY
-    wyłącznie BŁĘDÓW w SAMEJ deklaracji — NIE obejmuje BŁĘDÓW
-    popełnionych W EWIDENCJI (JPK), mimo że W praktyce TO WŁAŚNIE W
-    ewidencji NAJCZĘŚCIEJ powstają POMYŁKI (deklaracje ELEKTRONICZNE
-    zwykle SAME sumują pozycje) — LUKA w OCHRONIE podatnika,
-    sygnalizowana W piśmiennictwie
-  □ ⭐ RÓWNIEŻ: zaniżenie/zawyżenie ZWIĄZANE z BŁĘDNYM zastosowaniem
+  □ pkt 2 lit. a — nieprawidłowość wiąże się z popełnionymi w DEKLARACJI
+    błędami RACHUNKOWYMI lub OCZYWISTYMI omyłkami (oczywistość dotyczy
+    omyłek, nie błędów rachunkowych) — ⚠️ błędy popełnione wyłącznie W
+    EWIDENCJI (JPK) nie są tu wymienione
+  □ pkt 2 lit. b — podatku należnego lub naliczonego NIE UJĘTO w danym
+    okresie, ale ujęto go w okresie poprzednim albo następnym, jeżeli
+    nastąpiło to PRZED dniem wszczęcia kontroli podatkowej/celno-skarbowej
+  □ ⭐ POZA ust. 3 — ARGUMENT, nie wyłączenie ustawowe (organ może
+    miarkować sankcję wg ust. 2b): zaniżenie/zawyżenie ZWIĄZANE z BŁĘDNYM zastosowaniem
     przepisów PRAWA podatkowego, KTÓRE NIE miało NA celu wyłudzenia
     nienależnego ZWROTU ani świadomego ZANIŻENIA zobowiązania — NIE
-    MOŻE stanowić PODSTAWY sankcji (linia ORZECZNICZA rozwijająca
+    POWINNO stanowić PODSTAWY sankcji (linia ORZECZNICZA rozwijająca
     wyrok TSUE Grupa Warzywna — KRYTERIUM subiektywne: BRAK celowego
     działania)
 
 ⭐⭐ WYŁĄCZENIE PODMIOTOWE — ZBIEG z ODPOWIEDZIALNOŚCIĄ KARNĄ
-  SKARBOWĄ (art. 112b ust. 4, ⭐ POWIĄZANIE z pisma-procesowe-v3/
+  SKARBOWĄ (art. 112b ust. 3 pkt 3, a dla 100% art. 112c ust. 2, ⭐ POWIĄZANIE z pisma-procesowe-v3/
   reprezentacją W postępowaniach KARNOSKARBOWYCH): dodatkowego
   zobowiązania PODATKOWEGO (15/20/30%/100%) NIE stosuje SIĘ wobec
   OSÓB FIZYCZNYCH, które ZA TEN SAM czyn PONOSZĄ odpowiedzialność ZA
@@ -154,19 +163,25 @@ systemowy mechanizm sankcyjny VAT)
   spółki jako TAKIEJ — sankcja administracyjna Z VAT MOŻE być
   nałożona NA spółkę niezależnie)
 
-⭐ WYŁĄCZENIE PRZY MPP (POWIĄZANIE z sekcją split PAYMENT wyżej w
-  tym module, art. 108c ust. 1): JEŻELI nabywca ZAPŁACIŁ zobowiązanie
+⭐ WYŁĄCZENIE PRZY MPP (POWIĄZANIE z sekcją split PAYMENT w
+  `vat-podatek-od-towarow-i-uslug/part-02-odliczenie-splitpayment-zwrot-kasy.md`, art. 108c ust. 1): JEŻELI nabywca ZAPŁACIŁ zobowiązanie
   wynikające Z otrzymanej faktury Z ZASTOSOWANIEM mechanizmu
   podzielonej PŁATNOŚCI — DO wysokości kwoty ODPOWIADAJĄCEJ kwocie
   podatku Z tej faktury, naczelnik URZĘDU skarbowego/celno-
   skarbowego NIE stosuje przepisów O sankcji (112b ust. 1 pkt 1 —
   30%, ust. 2 pkt 1 — 20%, ust. 2a — 15%, ORAZ 112c — 100%) — ⭐
   DODATKOWY argument PRZEMAWIAJĄCY za STOSOWANIEM MPP przy
-  transakcjach Z załącznika 15
+  transakcjach Z załącznika 15. WYJĄTEK (art. 108c ust. 3): ochrona
+  NIE działa, gdy podatnik WIEDZIAŁ, że faktura pochodzi od podmiotu
+  nieistniejącego, stwierdza czynności niedokonane, podaje kwoty niezgodne
+  z rzeczywistością albo potwierdza czynności z art. 58 i 83 KC
+  ([OD 2027-01-01: 2026/1270] pkt 4 — czynności w warunkach nadużycia
+  prawa, art. 5 ust. 5)
 
 Checklist praktyczny:
-□ ZWERYFIKUJ, którego OKRESU rozliczeniowego dotyczy sprawa — PRZED/
-  PO 6.06.2023 — różne ZASADY (sztywne stawki vs "do X%")
+□ ZWERYFIKUJ, czy postępowanie/kontrola ZAKOŃCZYŁY SIĘ przed 6.06.2023
+  — jeśli NIE, stosuj zasady "do X%" także do WCZEŚNIEJSZYCH okresów
+  (art. 25 ustawy Dz.U. 2023 poz. 1059)
 □ Czy NIEPRAWIDŁOWOŚĆ wynika Z celowego działania (→ POTENCJALNIE
   100%, art. 112c) czy Z błędu W ocenie/zaniedbania BEZ cech
   oszustwa (→ NIŻSZY próg LUB brak sankcji w OGÓLE, zgodnie Z linią
@@ -225,8 +240,8 @@ sprzedawane ODPŁATNIE)
     (jest SUBSTYTUTEM zapłaty); RABAT/kod rabatowy "OBNIŻA cenę"
     towaru/usługi (NIE zastępuje zapłaty, TYLKO ją zmniejsza) —
     KONSEKWENCJA: rabaty/kody RABATOWE rozliczane są NA zasadach
-    OGÓLNYCH obniżenia podstawy OPODATKOWANIA (art. 29a — SEKCJA
-    wyżej w TYM module), NIE przez mechanizm ROZDZIAŁU 2a
+    OGÓLNYCH obniżenia podstawy OPODATKOWANIA (art. 29a — sekcja 4b
+    w `mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md`), NIE przez mechanizm ROZDZIAŁU 2a
   □ ⭐ ODESŁANIE: STATUS jako "instrument PŁATNICZY" analizowany PRZY
     okazji INNYCH przepisów (np. USTAWA o usługach płatniczych) —
     NIE jest TOŻSAMY ze statusem "bonu" NA gruncie VAT — TO DWIE
@@ -264,7 +279,8 @@ sprzedawane ODPŁATNIE)
     wynagrodzenie NIE JEST uznawane ZA NIEZALEŻNĄ, ODRĘBNĄ transakcję
     — VAT ZOSTAŁ już ROZLICZONY na etapie TRANSFERU, WIĘC sama
     "REALIZACJA"/wymiana bonu NA towar nie GENERUJE drugiego
-    zdarzenia OPODATKOWANEGO
+    zdarzenia OPODATKOWANEGO; dotyczy to tylko części wynagrodzenia
+    stanowiącej bon — DOPŁATA ponad bon jest opodatkowana
   □ ⭐ TRANSFER PRZEZ POŚREDNIKA (ust. 3-4): JEŻELI transferu DOKONUJE
     podatnik DZIAŁAJĄCY w IMIENIU innego podatnika — TRANSFER
     UZNAJE się za DOSTAWĘ/usługę DOKONANĄ przez TEGO, w KTÓREGO
@@ -275,8 +291,8 @@ sprzedawane ODPŁATNIE)
     partnerskich)
   □ ⭐ MOMENT obowiązku PODATKOWEGO (art. 19a ust. 1a, 4a): Z CHWILĄ
     dokonania TRANSFERU bonu SPV (NIE Z chwilą JEGO faktycznego
-    wykorzystania PRZEZ konsumenta) — POWIĄZANIE z sekcją "obowiązek
-    podatkowy" wyżej W tym module
+    wykorzystania PRZEZ konsumenta) — POWIĄZANIE z sekcją 4a
+    w `mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md`
 
 ⭐⭐⭐ SKUTKI PODATKOWE BONU RÓŻNEGO PRZEZNACZENIA (MPV, art. 8b) —
   OPODATKOWANY DOPIERO PRZY REALIZACJI:
@@ -307,19 +323,19 @@ sprzedawane ODPŁATNIE)
     się ODPOWIEDNIEJ CZĘŚCI powyższych KWOT (proporcjonalnie DO
     wykorzystanej CZĘŚCI bonu)
   □ ⭐ PRZYKŁAD PRAKTYCZNY: karta PODARUNKOWA o wartości 100 ZŁ (MPV)
-    wymieniona NA spodnie — PODSTAWĄ opodatkowania JEST wartość
-    NOMINALNA bonu W momencie REALIZACJI (100 zł POMNIEJSZONE o VAT
-    zawarty W tej kwocie), NIE cena NABYCIA samej karty PRZEZ
-    konsumenta (JEŚLI była INNA, np. przy PROMOCYJNEJ sprzedaży
-    karty)
+    sprzedana ZA 80 zł i wymieniona NA spodnie — PODSTAWĄ opodatkowania
+    JEST WYNAGRODZENIE zapłacone za bon (80 zł POMNIEJSZONE o VAT), NIE
+    wartość nominalna; wartość 100 zł (pomniejszoną o VAT) przyjmuje się
+    TYLKO wtedy, gdy brak informacji o wynagrodzeniu (ust. 1a pkt 2)
   □ ODPOWIEDNIE STOSOWANIE (ust. 1c): DO powyższych przypadków
-    stosuje SIĘ odpowiednio ust. 2 i 5 art. 29a (koszt WYTWORZENIA
-    przy nieodpłatnym PRZEKAZANIU towarów, koszt świadczenia PRZY
-    nieodpłatnych usługach — POWIĄZANIE z sekcją 4b wyżej w TYM
-    module)
+    stosuje SIĘ odpowiednio ust. 2 i 5 art. 29a (cena NABYCIA, a gdy jej
+    brak — koszt WYTWORZENIA towarów, koszt świadczenia PRZY
+    nieodpłatnych usługach — POWIĄZANIE z sekcją 4b w
+    `mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md`)
 
 ⭐⭐⭐ NIEZREALIZOWANE BONY MPV — BRAK OPODATKOWANIA (⭐ ISTOTNE
-  praktycznie, potwierdzone INTERPRETACJĄ KIS z 30.05.2025): JEŻELI
+  praktycznie, potwierdzone INTERPRETACJĄ KIS z 30.05.2025,
+  0114-KDIP1-3.4012.336.2025.2.KP): JEŻELI
   bon MPV NIGDY nie zostanie ZREALIZOWANY (np. UTRACI ważność, KLIENT
   go NIE wykorzysta) — ŚRODKI pieniężne OTRZYMANE od klienta PRZY
   emisji NIE STANOWIĄ kwoty Z tytułu czynności PODLEGAJĄCEJ
@@ -332,7 +348,8 @@ sprzedawane ODPŁATNIE)
   tego tytułu, chyba że NASTĄPI zwrot ŚRODKÓW klientowi — WTEDY
   zastosowanie MAJĄ zasady OGÓLNE korekty)
 
-⭐ POWIĄZANIE Z INNYMI SEKCJAMI TEGO MODUŁU:
+⭐ POWIĄZANIE Z INNYMI MODUŁAMI VAT (sekcje 4a–4c są w
+  `mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md`):
   □ Sekcja "OBOWIĄZEK podatkowy" (4a) — MOMENT dla SPV to CHWILA
     transferu (art. 19a ust. 1a), NIE zasada OGÓLNA "dokonania
     dostawy"
@@ -344,7 +361,8 @@ sprzedawane ODPŁATNIE)
     stawkę
   □ MECHANIZM VAT marża/OSS — bony W handlu TRANSGRANICZNYM (np.
     karty PODARUNKOWE platform e-commerce) MOGĄ wymagać ŁĄCZNEJ
-    analizy Z sekcją OSS/IOSS wyżej W module, PRZY sprzedaży
+    analizy Z sekcją OSS/IOSS w
+    `vat-podatek-od-towarow-i-uslug/part-03-bialalista-wnt-oss-wis-grupaVAT.md`, PRZY sprzedaży
     KONSUMENTOM w innych KRAJACH UE
 
 Checklist praktyczny:
@@ -406,7 +424,8 @@ z zarzutem karnoskarbowym)
      osobie fizycznej", nie o „podatniku" — inaczej niż ust. 2)
   3) ⭐ KWOTY Z ART. 108 NIE ROZLICZA SIĘ W DEKLARACJI na zasadach
      ogólnych i NIE POMNIEJSZA SIĘ jej o podatek naliczony — to
-     zobowiązanie odrębne od rozliczenia okresowego
+     zobowiązanie odrębne od rozliczenia okresowego; wpłata BEZ WEZWANIA do
+     25. dnia miesiąca po miesiącu powstania obowiązku (art. 103 ust. 1)
 
 ⭐⭐⭐ CHARAKTER PRAWNY — KLUCZOWY ARGUMENT OBRONY:
   → Wyrok TK z 21.04.2015 r., sygn. **P 40/13** — TK badał zgodność art.
@@ -474,7 +493,7 @@ z zarzutem karnoskarbowym)
 
 □ POWIĄZANIA WEWNĄTRZ MODUŁU: art. 88 ust. 3a (sekcja 4h) — strona
   nabywcy | art. 112b–112c (sekcja 4e) — dodatkowe zobowiązanie |
-  art. 109a (sekcja 5) — odrębna sankcja 100% przy fakturze do paragonu
+  art. 109a (sekcja 5 w mod-VAT-ewidencja-deklaracje.md) — odrębna sankcja 100% przy fakturze do paragonu
   bez NIP
 
 ✅ [VER: lexlege.pl / arslege.pl / przepisy.gofin.pl — zgodne brzmienie
@@ -532,7 +551,8 @@ występował w całym DR-06)
        obejmuje całej faktury — organ często stosuje je zbyt szeroko
     c) potwierdzają czynności, do których mają zastosowanie **art. 58 i
        art. 83 Kodeksu cywilnego** (nieważność bezwzględna, pozorność) —
-       w części dotyczącej tych czynności
+       w części dotyczącej tych czynności; [OD 2027-01-01: 2026/1270]
+       lit. c — czynności dokonane w warunkach nadużycia prawa (art. 5 ust. 5)
   pkt 5 — faktury/faktury korygujące wystawione PRZEZ NABYWCĘ
     (samofakturowanie) NIE ZOSTAŁY ZAAKCEPTOWANE przez sprzedającego
   pkt 6 — (uchylony)
@@ -600,7 +620,8 @@ zdrowia, edukacja, finanse, NGO, spółdzielnie)
 ⭐⭐ ETAP 1 — PREWSPÓŁCZYNNIK (art. 86 ust. 2a–2h):
   □ Przesłanka: nabycia wykorzystywane ZARÓWNO do działalności
     gospodarczej, JAK I do celów innych, gdy PRZYPISANIE w całości do
-    działalności gospodarczej NIE JEST MOŻLIWE
+    działalności gospodarczej NIE JEST MOŻLIWE; NIE dotyczy celów osobistych z art. 7 ust. 2 i
+    art. 8 ust. 2 (tam opodatkowuje się nieodpłatne przekazanie)
   □ Kryterium ustawowe (ust. 2b): sposób określenia proporcji ma
     NAJBARDZIEJ ODPOWIADAĆ SPECYFICE działalności i dokonywanych nabyć —
     zapewniać odliczenie wyłącznie w części przypadającej na działalność
@@ -610,8 +631,10 @@ zdrowia, edukacja, finanse, NGO, spółdzielnie)
   □ Rozporządzenie MF z 17.12.2015 r. w sprawie sposobu określania
     zakresu wykorzystywania nabywanych towarów i usług do celów
     działalności gospodarczej w przypadku niektórych podatników
-    (Dz. U. z 2015 r. poz. 2193) — narzuca klucz obrotowy m.in. JST,
-    zakładom budżetowym, uczelniom, instytutom
+    (t.j. Dz.U. 2021 poz. 999) — wskazuje klucz obrotowy dla JST (odrębnie
+    dla każdej jednostki organizacyjnej, § 3), samorządowych i państwowych
+    instytucji kultury, uczelni publicznych i instytutów badawczych
+    (§ 4–7)
   □ ⭐⭐⭐ ART. 86 UST. 2h — PRAWO WYJŚCIA POZA ROZPORZĄDZENIE: podatnik,
     dla którego sposób określenia proporcji wskazuje rozporządzenie,
     MOŻE zastosować INNY, BARDZIEJ REPREZENTATYWNY sposób, jeżeli uzna,
@@ -624,6 +647,8 @@ zdrowia, edukacja, finanse, NGO, spółdzielnie)
       administracyjnych jest tu w znacznej części KORZYSTNA dla gmin
     ⚠️ [SPRAWDŹ AKTUALNĄ LINIĘ ORZECZNICZĄ przed sporządzeniem pisma —
        użyj skilla orzeczenia-sadowe-v2; NIE powołuj sygnatur z pamięci]
+  □ Dane SZACUNKOWE do prewspółczynnika (art. 86 ust. 2e–2f): zawiadom naczelnika
+    US do 25. dnia miesiąca po miesiącu pierwszego zastosowania
   □ Korekta roczna prewspółczynnika: art. 90c (odesłanie do art. 91 ust.
     2–9); ust. 3 art. 90c ⭐ POZWALA przy korekcie przyjąć INNY sposób
     określania proporcji niż przyjęty na dany rok, jeżeli byłby bardziej
@@ -691,11 +716,15 @@ zdrowia, edukacja, finanse, NGO, spółdzielnie)
     zwolnionymi/niepodlegającymi → ⚠️ TO GENERUJE SKOKOWY ZWROT
     ODLICZONEGO VAT przy sprzedaży nieruchomości ze zwolnieniem z art. 43
     ust. 1 pkt 10 — LICZ TO PRZED podjęciem decyzji o opcji opodatkowania
-    (patrz sekcja 4c)
+    (patrz sekcja 4c w
+    `mod-VAT-obowiazek-podstawa-zwolnienia-nieruchomosci.md`)
   □ ust. 7–7d — korekta przy ZMIANIE PRAWA do odliczenia (nabycie z
-    pełnym prawem, potem zmiana przeznaczenia i odwrotnie); ust. 7c —
-    korekty NIE dokonuje się, jeżeli od końca okresu rozliczeniowego
-    wydania do użytkowania upłynęło **12 MIESIĘCY**; ust. 7d — towary
+    pełnym prawem, potem zmiana przeznaczenia i odwrotnie); środki trwałe,
+    WNiP i grunty powyżej 15 000 zł — zasady 5/10 lat z ust. 2, przy
+    KAŻDEJ zmianie w okresie korekty (ust. 7a); ust. 7c — TYLKO dla
+    pozostałych towarów i usług z ust. 7b korekty NIE dokonuje się, jeżeli
+    od końca okresu rozliczeniowego wydania do użytkowania upłynęło
+    **12 MIESIĘCY**; ust. 7d — towary
     handlowe/surowce: korekta w deklaracji za okres, w którym nastąpiła
     zmiana
   □ ⭐ ust. 7e — podatnik korzystający ze zwolnień z art. 43 ust. 1 pkt 3,
@@ -734,14 +763,7 @@ zdrowia, edukacja, finanse, NGO, spółdzielnie)
    (⛔ poprzedni zapis „późniejszą zmianą 2020 poz. 289" był chronologicznie
    sprzeczny). **Cytuj: t.j. Dz.U. 2021 poz. 999.** Rekomendacja
    zamknięta 2026-09-16e (O-11(c)).
-⚠️ [ZALECANA WERYFIKACJA w ELI (RZĄD 1) — w szczególności aktualny status i tekst
-   rozporządzenia z 17.12.2015 r., którego metryki NIE potwierdzono w
-   źródle urzędowym]
-✅ [POZYCJA ZAMKNIĘTA 2026-08-20 (F-18) — znacznik wyżej był NIEAKTUALNY,
-   pozostawiony po fakcie: adnotacja tuż nad nim JUŻ potwierdza status
-   Rządem 1 (isap.sejm.gov.pl, WDU20150002193) + 6 źródeł Rządu 2.
-   Sprzeczność między treścią a znacznikiem wykryta i naprawiona
-   2026-08-21 przy okazji kolejnej sesji F-18]
+✅ Rozporządzenie odczytane w całości z t.j. Dz.U. 2021 poz. 999 (ELI, 2026-12-23).
 ```
 
 ---

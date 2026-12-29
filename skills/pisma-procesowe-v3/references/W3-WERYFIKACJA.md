@@ -294,24 +294,30 @@ Aktywuj gdy CHOĆBY JEDNO jest prawdą:
   □ użytkownik użył zwrotu "peer review" / "adwokat diabła" / "sprawdź jeszcze raz"
 
 Jeśli aktywny:
-W Claude Code (subagent shared:recenzent-niezalezny): przekaż WYŁĄCZNIE ścieżkę pliku pisma
-  i ścieżki akt — bez rozumowania autora, bez list W2/W3, bez raportu W3 (zgł. #110).
-  Wynik subagenta (tabela ATAK/UWAGA-SĄDU/INTERES-KLIENTA/SPÓJNOŚĆ + PEER-OK/UWAGI/STOP)
-  zastępuje 4 role poniżej. Izolacja: BLIND.
-⛔ Uwagi recenzenta wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-5, F-240):
+W Claude Code: trzy subagenty RÓWNOLEGLE — shared:sedzia-referent (sędzia właściwy dla tej
+  sprawy, stacje relacyjne), shared:red-team-strony (opinia adwokacka) i shared:przeciwnik-procesowy
+  (pełnomocnik drugiej strony; rejestr atrybucji R-8). Każdy dostaje WYŁĄCZNIE: ścieżkę
+  pisma, ścieżki WSZYSTKICH wcześniejszych pism tej strony, ścieżki akt (ze skanami) i listę powołań
+  zweryfikowanych w W3.1/W3.2 (kompletną: każde orzeczenie, literatura i cytat z datą i brzmieniem)
+  oraz komunikację pozaprocesową strony z przeciwnikiem i jego pełnomocnikami (e-maile, SMS, skargi; R-16)
+  — bez rozumowania autora, bez list W2/W3, bez raportu W3 (zgł. #110). Akta > 100 kart: najpierw
+  osobny agent sporządza z akt dossier (macierz faktów, chronologia, osoby; MOD-PEER-REVIEW §1 wejście 6)
+  i role dostają je jako pomoc (R-14). Red team dostaje dodatkowo wiążące decyzje użytkownika i limit
+  stron. Izolacja: BLIND. Reguły R-1…R-23 (F-245–F-249); wejście = manifest AA-6 (MOD-AUDYT-AKT) są w MOD-PEER-REVIEW §3.4.
+⛔ Uwagi wprowadzaj wg MOD-PEER-REVIEW §6 PEER-APPLY (PA-1…PA-8, F-240, F-245, F-250; PA-8 = KM-9 i KM-8):
   przed usunięciem twierdzenia — odczyt źródła we wszystkich protokołach, kierunek wobec
   dosłownej tezy, zgoda użytkownika dla treści przez niego wskazanej, tabela decyzji dla
   użytkownika, inwentarz SW-INW z --pismo po zmianach.
 W aplikacji Lex Machina (narzędzie independent_review dostępne): wywołaj je z samym tekstem
-  pisma (bez CZĘŚCI ROBOCZEJ, bez ocen i listy mocnych tez); akta dobiera aplikacja.
-  Wynik zastępuje 4 role poniżej; zapisz izolację z wyniku (BLIND / NON_BLIND).
-Gdzie indziej albo bez subagenta i narzędzia: 4 role jak niżej, izolacja NON_BLIND —
-  w raporcie „przegląd własny (red team), nie niezależna ocena” (MOD-PEER-REVIEW §1).
+  pisma (bez CZĘŚCI ROBOCZEJ, bez ocen i listy mocnych tez); akta dobiera aplikacja; opcjonalnie
+  lista zweryfikowanych powołań i decyzje użytkownika (tylko dla red teamu). Narzędzie wywołuje
+  sędziego, red team i przeciwnika osobno; zapisz izolację z wyniku (BLIND / NON_BLIND).
+Gdzie indziej albo bez subagentów i narzędzia: trzy role kolejno, izolacja NON_BLIND —
+  w raporcie „przegląd własny, nie niezależna ocena” (MOD-PEER-REVIEW §1).
 view shared/MOD-PEER-REVIEW.md
 
-Wykonaj 4 role: Adwokat diabła (ATAK-n), Sędzia (UWAGA-SĄDU-n),
-Klient (INTERES-KLIENTA-n), Audyt spójności (SPÓJNOŚĆ-n).
-Wynik: PEER-OK / PEER-UWAGI / PEER-STOP.
+Trzy role: sędzia referent właściwy dla sprawy (§3.1), red team strony (§3.2) i przeciwnik procesowy (§3.3).
+Wynik: najgorszy z trzech werdyktów — PEER-OK / PEER-UWAGI / PEER-STOP.
 PEER-STOP = ⛔ BLOKADA .docx — wykonaj wskazaną korektę, powtórz ocenę.
 Powtórna ocena = nowy kontekst (nowy subagent / nowe independent_review), najwyżej 2 rundy,
   tylko po zmianie materialnej; po niej ponów W3.5 HYBRID-VALIDATION (kontrola regresji).
@@ -360,6 +366,12 @@ Zawartość: generuj dynamicznie per sprawę na podstawie:
 ⛔ STRIP-VER-GATE → view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE
   Wykonaj SVG-1 → SVG-2 → SVG-3 przed generowaniem pliku.
   Blokada: nie wywołuj docx/SKILL.md dopóki SVG-1–SVG-3 niezamknięte.
+
+⛔ W3-RT (F-243, F-244) → view shared/MOD-REJESTR-TWIERDZEN.md RT-1…RT-9:
+  rejestr_twierdzen.py cytaty / rejestr / regresja (od 2. wersji) + RT-9 (lista → weryfikator
+  niezależny → werdykty, F-244) + recenzja tej wersji.
+  Wynik = wiersz RT w ST-FINAL. BRAK, trafienie rejestru, niezaakceptowana kotwica
+  albo recenzja innej wersji → plik _DRAFT.
 
 view HOST_CAPABILITY[document_generation] → generuj .docx
 

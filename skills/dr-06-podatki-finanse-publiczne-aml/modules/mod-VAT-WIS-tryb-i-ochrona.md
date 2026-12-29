@@ -1,11 +1,11 @@
 # Moduł — VAT: Wiążąca Informacja Stawkowa (WIS) — pełny tryb, moc wiążąca i ochronna, ważność, zmiana i wygaśnięcie (Dział VIII rozdz. 1a, art. 42a–42i)
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
-**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
 >
@@ -36,13 +36,14 @@
   VAT: dostawy towarów, IMPORTU towarów, WNT albo świadczenia usług.
   ZAWIERA:
   1) opis towaru albo usługi będących przedmiotem WIS,
-  2) KLASYFIKACJĘ — towaru wg **CN** (dział/pozycja/podpozycja/kod)
-     albo wg **PKOB** (obiekty budowlane), albo usługi wg **PKWiU**
+  2) KLASYFIKACJĘ — towaru wg **CN** (dział/pozycja/podpozycja/kod),
+     wg **PKWiU** albo wg **PKOB** (obiekty budowlane), albo usługi wg **PKWiU**
      (dział/grupa/klasa/kategoria/podkategoria/pozycja) — niezbędną do:
      a) określenia stawki właściwej dla towaru albo usługi,
      b) stosowania przepisów ustawy i przepisów wykonawczych —
         w przypadku, o którym mowa w art. 42b ust. 4,
-  3) STAWKĘ podatku właściwą dla towaru albo usługi.
+  3) STAWKĘ podatku właściwą dla towaru albo usługi — z wyjątkiem
+     przypadku z art. 42b ust. 4 (sama klasyfikacja).
 
 ⭐⭐⭐ DWA CELE WNIOSKU — ROZRÓŻNIENIE KLUCZOWE:
   1) określenie STAWKI VAT, albo
@@ -59,7 +60,8 @@
   ⭐ Do WIS stosuje się ODPOWIEDNIO przepisy Ordynacji podatkowej;
   wydanie poprzedza postępowanie podatkowe.
   ⛔ WIS ≠ WIA (akcyza) ≠ WIT (taryfa celna) ≠ WIP (pochodzenie) —
-  cztery odrębne instytucje, cztery odrębne tryby.
+  cztery odrębne instytucje, cztery odrębne tryby. Wyjątek: adresat ważnej WIA, który na potrzeby
+  VAT zastosuje określoną w niej klasyfikację CN, ma ochronę z art. 14k–14m OP (art. 42c ust. 3 pkt 2).
 ```
 
 ---
@@ -82,16 +84,28 @@
   □ zamawiającego w rozumieniu ustawy o umowie koncesji.
   ⛔ Zweryfikuj PEŁNY, aktualny katalog art. 42b ust. 1 w ISAP.
 
-⭐ FORMA: wniosek składany **WYŁĄCZNIE ELEKTRONICZNIE**.
-⭐ ELEMENTY: szczegółowy opis towaru/usługi, wskazanie celu wniosku,
-  proponowana klasyfikacja (opcjonalnie), oświadczenia.
+⭐ FORMA: wniosek i pisma składa się i doręcza **WYŁĄCZNIE przez konto w
+  e-Urzędzie Skarbowym** (art. 42g ust. 4); wnioskodawca musi mieć konto
+  z aktualnym e-mailem lub telefonem (art. 42b ust. 1a).
+⭐ TERMIN WYDANIA: 3 miesiące od otrzymania wniosku (art. 42g ust. 1).
+⭐ ELEMENTY: szczegółowy opis towaru/usługi, wskazanie celu wniosku
+  (przy art. 42b ust. 4 także przepisów), oświadczenie pod rygorem
+  odpowiedzialności karnej o braku postępowania, kontroli i decyzji w tym
+  zakresie (art. 42b ust. 3 — tylko wnioskodawcy z ust. 1 pkt 1 i 2; fałszywe = brak ochrony z art. 42c
+  ust. 1).
+WIS NIE WYDAJE SIĘ (postanowienie, zażalenie), gdy w dniu wniosku ten zakres jest przedmiotem
+  postępowania podatkowego, kontroli, rozstrzygnięcia albo porozumienia inwestycyjnego (art. 42b ust. 8a–8b).
 ⭐ MOŻLIWOŚĆ ŻĄDANIA PRÓBEK/DOKUMENTÓW: organ może wezwać do
   dostarczenia próbki towaru; koszty badań/analiz obciążają
   wnioskodawcę — ⛔ to jest realny, czasem znaczący koszt, którego
-  klient się nie spodziewa. Zweryfikuj aktualne zasady w art. 42b
-  ust. 7 i n. oraz art. 42e.
-⛔ OPŁATA: reżim opłat od wniosku o WIS był nowelizowany (SLIM VAT 3
-  m.in. w zakresie opłaty podstawowej). ⛔ NIE podawaj kwoty z pamięci
+  klient się nie spodziewa. Dokumenty i próbkę dostarcza się w **7 DNI**
+  od doręczenia wezwania (art. 42b ust. 7a i 8), zaliczkę na badania — w
+  terminie z wezwania, min. 7 dni (art. 42e ust. 4); uchybienie =
+  pozostawienie wniosku bez rozpatrzenia (postanowienie, zażalenie).
+⛔ OPŁATA: opłaty od samego wniosku ustawa nie przewiduje (art. 42d
+  uchylony); pozostaje opłata za badania lub analizy w wysokości
+  rzeczywistych wydatków, a w laboratoriach KAS według stawek ryczałtowych, jeżeli je określono
+  (art. 42e ust. 6). ⛔ NIE podawaj kwoty z pamięci
   ani z tego modułu — sprawdź aktualny stan na podatki.gov.pl
   i w art. 42e (opłata za badania/analizy; art. 42d uchylony) w ELI.
 ```
@@ -101,13 +115,15 @@
 ## 11c. ⭐⭐⭐ MOC WIĄŻĄCA I OCHRONA (art. 42c) — SEDNO INSTYTUCJI
 
 ```
-⭐⭐⭐ ZWIĄZANIE ORGANÓW: WIS wiąże organy podatkowe wobec podatnika,
-  dla którego została wydana, w odniesieniu do towaru albo usługi
-  będących jej przedmiotem.
+⭐⭐⭐ ZWIĄZANIE ORGANÓW **I ADRESATA** (art. 42c ust. 1): WIS wiąże organy
+  podatkowe wobec podmiotu z art. 42b ust. 1 pkt 1 i 2, dla którego została
+  wydana, **oraz ten podmiot** — co do czynności dokonanych w okresie
+  ważności WIS. ⛔ Zamawiający (pkt 3–5) nie jest objęty tym związaniem.
   ⭐ Z ochrony mogą korzystać RÓWNIEŻ INNI podatnicy — na zasadach
-  określonych w ustawie (⛔ zweryfikuj dokładny zakres art. 42c ust. 2
-  i n.: dotyczy to WIS opublikowanych w BIP/EUREKA i sytuacji
-  tożsamości towaru lub usługi).
+  określonych w art. 42c ust. 3 pkt 1: od dnia następującego po
+  zamieszczeniu WIS w BIP do dnia zamieszczenia decyzji o zmianie albo
+  uchyleniu, dnia poprzedzającego wygaśnięcie albo upływu ważności WIS;
+  ochrona przez odpowiednie stosowanie art. 14k–14m OP.
 
 ⭐⭐ ZAKRES OCHRONY W PRAKTYCE — co realnie chroni:
   □ przed określeniem zaległości wynikającej z zastosowania stawki
@@ -132,45 +148,49 @@
 ```
 ⭐⭐ OKRES WAŻNOŚCI (art. 42ha ust. 1): **5 LAT**, licząc od dnia
   NASTĘPUJĄCEGO po dniu doręczenia WIS.
-  ⭐ 5-letni okres dotyczy TAKŻE decyzji zmieniających WIS wydanych
-  na podstawie art. 42h ust. 2 albo 3 (liczony od ich wydania).
+  ⭐ Zmiana WIS następuje na podstawie art. 42h ust. 3 i 3a (ust. 2
+  uchylony); okres ważności decyzji o zmianie sprawdź w BIP (art. 42i).
 
 ⛔ UTRATA WAŻNOŚCI PRZED UPŁYWEM 5 LAT — z dniem następującym po dniu
   doręczenia:
   □ decyzji o ZMIANIE WIS, albo
-  □ decyzji o UCHYLENIU WIS.
-  ⛔ Zweryfikuj pełny katalog art. 42ha ust. 2 w ISAP.
+  □ decyzji o UCHYLENIU WIS;
+  a także z dniem WYGAŚNIĘCIA na podstawie art. 42h ust. 1 — decyduje
+  zdarzenie wcześniejsze (art. 42ha ust. 2).
 
 ⛔⛔ WYGAŚNIĘCIE Z MOCY PRAWA (art. 42h ust. 1) — MECHANIZM NAJBARDZIEJ
   RYZYKOWNY DLA PODATNIKA:
   WIS wygasa z mocy prawa w przypadku ZMIANY PRZEPISÓW prawa
   podatkowego w zakresie podatku odnoszących się do towaru albo usługi
-  będących jej przedmiotem, w wyniku której WIS staje się NIEZGODNA
-  z tymi przepisami. Wygaśnięcie następuje **Z DNIEM WEJŚCIA W ŻYCIE**
+  będących jej przedmiotem, w wyniku której klasyfikacja, stawka LUB sama PODSTAWA PRAWNA stawki
+  wskazana w WIS staje się NIEZGODNA z tymi przepisami. Wygaśnięcie następuje **Z DNIEM WEJŚCIA W ŻYCIE**
   przepisów, z którymi WIS stała się niezgodna.
   ⛔⛔ NIE MA ZAWIADOMIENIA. Podatnik może przez wiele miesięcy stosować
   wygasłą WIS w dobrej wierze — i nie być chroniony.
   ⭐⭐ SKUTEK OPERACYJNY DLA SYSTEMU: **każda WIS w aktach klienta wymaga
   ponownego sprawdzenia po każdej zmianie stawek/załączników** — w tym
   po zmianach rozporządzenia MF z 9.12.2023 (Dz.U. 2023 poz. 2670
-  ze zm.) i po zmianach przepisów epizodycznych (art. 146ea, 146ef,
-  146ej, 146x). To jest bezpośrednie sprzężenie z sekcją 3
+  ze zm.) i po zmianach przepisów epizodycznych (art. 146ef,
+  146ej). To jest bezpośrednie sprzężenie z sekcją 3
   `mod-VAT-podatek-od-towarow-i-uslug.md` — KROK weryfikacji stawki
   musi obejmować pytanie „czy WIS nie wygasła".
   ⭐ RATIO wg MF: 5-letni okres ważności ma zmniejszać ryzyko
   długotrwałego posługiwania się WIS, która wygasła niezauważenie,
   i pozwala wystąpić ponownie z uwzględnieniem aktualnego stanu prawnego.
 
-⭐ ZMIANA/UCHYLENIE (art. 42h ust. 2–3): Dyrektor KIS albo Szef KAS
-  może zmienić albo uchylić WIS m.in. w razie stwierdzenia jej
+⭐ ZMIANA/UCHYLENIE (art. 42h ust. 3–4): Dyrektor KIS z urzędu (także na
+  żądanie Szefa KAS, który może przejąć sprawę) zmienia albo uchyla
+  ostateczną WIS m.in. przy zmianie CN, wyroku TSUE oraz w razie jej
   nieprawidłowości spowodowanej BŁĘDNĄ WYKŁADNIĄ przepisów lub
   NIEWŁAŚCIWĄ OCENĄ co do zastosowania przepisu prawa materialnego,
   a także w trybie odwoławczym.
-  ⛔ Zweryfikuj, KTÓRY organ jest właściwy w danym trybie — to bywa
-  zmieniane.
+  ⭐ Adresat, który stosował WIS przed zmianą albo uchyleniem, korzysta
+  z ochrony z art. 14k–14m OP (art. 42c ust. 2). GRANICE: zwolnienie z podatku tylko dla zdarzeń PO
+  doręczeniu WIS (art. 14l) i, odpowiednio, do końca miesiąca (kwartału) doręczenia zmiany oraz przez
+  następny miesiąc (kwartał) przy rozliczeniu miesięcznym (kwartalnym) — art. 14m § 2 OP.
 
 ⭐ ŚRODKI ZASKARŻENIA: WIS jest decyzją → odwołanie w trybie Ordynacji
-  (14 dni), następnie skarga do WSA → `dr-05` / `mod-OP-ordynacja-podatkowa`.
+  (14 dni; rozpatruje ten sam organ, Dyrektor KIS — art. 221 § 2), następnie skarga do WSA → `dr-05` / `mod-OP-ordynacja-podatkowa`.
 ⭐ art. 42i — PUBLIKACJA WIS (bez danych identyfikujących) w BIP
   → operacyjnie: baza **EUREKA** (`podatki.gov.pl/narzedzia/eureka/`),
   opisana w `mod-VAT-klasyfikacja-produktow-baza-niejednoznacznosci.md`,

@@ -1,6 +1,6 @@
 ---
 name: dr-10-zdrowie-farmacja-zywnosc-rolnictwo
-version: "3.69"
+version: "3.100"
 description: "Zdrowie, farmacja, żywność i rolnictwo: działalność lecznicza, prawa pacjenta, produkty lecznicze, żywność, weterynaria i regulacje sektora rolnego."
 dependencies:
   requires:
@@ -42,7 +42,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 - tylko w aplikacji: `search_case_law` `source=BAZA`, `bases=[NIL, CBOSA]`.
 
 **Prawo farmaceutyczne i medyczne jest nowelizowane kilka razy rocznie.**
-Prawo farmaceutyczne: nowelizacje Dz.U. 2025 poz. 924, 1416, 1537 po t.j. Dz.U. 2026 poz. 612.
+Prawo farmaceutyczne: t.j. Dz.U. 2026 poz. 612; nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518 (reklama aptek od 3.12.2026).
 Wykaz leków refundowanych: aktualizowany co 3 miesiące — zawsze sprawdzaj mz.gov.pl.
 
 
@@ -85,7 +85,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 
 Ta dziedzina nie ma dedykowanego pliku w `prawo-polskie-v2/krajowe/shared/definicje/`. Zdrowie, farmacja, żywność, rolnictwo — pojęcia dziedzinowe (świadczenie zdrowotne, podmiot leczniczy, produkt leczniczy) zdefiniowane wprost w aktach sektorowych (ustawa o działalności leczniczej, Prawo farmaceutyczne) i pokryte w modułach DR-10. Żaden plik prawo-polskie-v2/krajowe/shared/definicje/ nie obejmuje tej dziedziny.
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (36 łącznie — ✓ 36 OK, ☐ 0 STUB)
+## Moduły (38 łącznie — ✓ 38 OK, ☐ 0 STUB)
 
 **NAPRAWA 2026-08-13 (F-45, częściowa):** dodano formalne wpisy `[✓]`
 dla dwóch modułów niżej — istniały fizycznie od 2026-08-12 (podział
@@ -108,6 +108,10 @@ tytułami, scalone bez utraty unikalnej treści):
 
 ```
 OŚWIATA:
+  [✓] NOWY  mod-egzamin-osmoklasisty-maturalny
+              (dodany 2026-12-25: egzamin ósmoklasisty, matura, egzamin zawodowy —
+               próg zdania z przepisami przejściowymi do 2026/2027, zastrzeżenia i wgląd
+               w 2 dni robocze, unieważnienie, Kolegium Arbitrażu Egzaminacyjnego)
   [✓] NOWY  mod-prawa-ucznia
               (dodany 2026-07-27, na żądanie użytkownika — katalog
                praw ucznia [wolność sumienia/religii, prywatność,
@@ -117,14 +121,17 @@ OŚWIATA:
 
 FARMACJA:
   [✓] OK    mod-PrFarm-prawo-farmaceutyczne
+              (scalony kanceryjski: framework + intake + GIF/WIF + URPL + refundacja +
+               reklama; t.j. Dz.U. 2026 poz. 612; alerty: TSUE C-200/24, projekt UDER114)
+  [✓] NOWY  mod-ustawa-badania-kliniczne
+              (dodany 2026-12-25: Dz.U. 2026 poz. 2 i rozporządzenie (UE) 536/2014 —
+               pozwolenie, ocena etyczna, zgoda, Fundusz Kompensacyjny Badań Klinicznych)
   [✓] OK    mod-rzadkie-choroby-genetyczne-plan-leki-sieroce
               (dodany 2026-07-20: Plan dla Chorób Rzadkich [6 obszarów,
                OECR, rejestr, paszport pacjenta], leki sieroce
                [mechanizm refundacji, 36+12 nowych terapii 2024-2025,
                proponowana nowelizacja]. Odpowiedź na pytanie
                użytkownika)
-              (scalony kanceryjski: framework + intake + GIF/WIF + URPL + refundacja +
-               reklama; t.j. Dz.U. 2026 poz. 612; alerty: TSUE C-200/2024, projekt UDER114)
   [✓] OK    mod-PrFarm-szczegolowy
               (szczegółowy framework: dopuszczanie do obrotu, GMP, reklama,
                apteki, hurtownie — uzupełnia mod-PrFarm-prawo-farmaceutyczne;
@@ -144,6 +151,9 @@ FARMACJA:
 
 MEDYCYNA I PRAWA PACJENTA:
   [✓] OK    mod-ustawa-prawa-pacjenta-framework
+              (prawa pacjenta RPP + Dz.U. 2024 poz. 581, błąd medyczny, FKZM, zgoda na leczenie,
+               dokumentacja medyczna, odpowiedzialność cywilna szpitala/lekarza;
+               scalony z: mod-ustawa-RPP-prawa-pacjenta)
   [✓] OK    mod-rzecznik-praw-pacjenta-RPP
               (dodany 2026-07-21: pełna treść o RPP [wszczęcie z
                wniosku/z urzędu, praktyki naruszające zbiorowe prawa
@@ -151,9 +161,6 @@ MEDYCYNA I PRAWA PACJENTA:
                rozstrzygnięcia z terminem 30 dni na odpowiedź adresata]
                — dotąd RPP był jednym słowem na liście. Odpowiedź na
                pytanie użytkownika)
-              (prawa pacjenta RPP + Dz.U. 2024 poz. 581, błąd medyczny, FKZM, zgoda na leczenie,
-               dokumentacja medyczna, odpowiedzialność cywilna szpitala/lekarza;
-               scalony z: mod-ustawa-RPP-prawa-pacjenta)
   [✓] OK    mod-ustawa-medyczne-szczegolowy
               (szczegółowy framework medyczny: intake, terminy, predykcja, orzecznictwo)
   [✓] OK    mod-ustawa-dzialalnosc-lecznicza-pacjent
@@ -174,11 +181,11 @@ ZAWODY MEDYCZNE:
   [✓] OK    mod-ustawa-zawod-lekarza
               (ustawa o zawodach lekarza i lekarza dentysty — Dz.U. 2026 poz. 37 t.j.)
   [✓] OK    mod-ustawa-pielegniarka-polozna
-              (ustawa o zawodach pielęgniarki i położnej — Dz.U. 2026 poz. 15 t.j.)
+              (ustawa o zawodach pielęgniarki i położnej — Dz.U. 2026 poz. 1628 t.j.)
   [✓] OK    mod-ustawa-zdrowie-psychiczne
               (ustawa o ochronie zdrowia psychicznego — przymus, psychiatria sądowa)
   [✓] OK    mod-ustawa-diagnostyka-laboratoryjna
-              (ustawa o medycynie laboratoryjnej / diagnostyce — Dz.U. 2022 poz. 2162)
+              (ustawa o medycynie laboratoryjnej — Dz.U. 2025 poz. 1295 t.j.)
   [✓] NOWY  mod-ustawa-aptekarz-zawod
               (Dz.U. 2025 poz. 1693 t.j.; zawód zaufania publicznego —
                samorząd NIA/okręgowe izby aptekarskie, rejestr farmaceutów;
@@ -256,6 +263,7 @@ view dr-10-zdrowie-farmacja-zywnosc-rolnictwo/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

@@ -1,8 +1,8 @@
 # Podmiana części przez osobę dokonującą naprawy — oszustwo,
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 przywłaszczenie, odpowiedzialność cywilna
 v1.0.0 (dodany 2026-08-04, na żądanie użytkownika)
 
@@ -17,15 +17,15 @@ oszustwach, portale motoryzacyjne/odszkodowawcze.
 WARSZTAT MONTUJE INNĄ (TANIĄ PODRÓBKĘ/UŻYWANĄ) — Z REALNYM WYROKIEM
 
 ```
-⭐⭐ REALNY, UDOKUMENTOWANY PRZYPADEK SĄDOWY (SAOS, sygn. II K 282/16) —
-DOKŁADNIE ODPOWIADAJĄCY scenariuszowi z pytania:
+⭐⭐ REALNY, UDOKUMENTOWANY PRZYPADEK SĄDOWY (SR w Toruniu, wyrok z
+6.06.2016, II K 282/16, SAOS 228791) — ZBLIŻONY do scenariusza:
 
-  STAN FAKTYCZNY: mechanik podjął się remontu silnika. Klienci (dwie
-  osoby) ZAKUPILI NA WŁASNY KOSZT konkretne, NOWE części zamienne:
+  STAN FAKTYCZNY: mechanik podjął się remontu silnika. Mechanik
+  kupił W HURTOWNI NA KOSZT klientów (dwie osoby) NOWE części zamienne:
   4 zawory wydechowe (128 zł), uszczelka pod głowicę (115 zł), 6
   popychaczy hydraulicznych (252 zł), zestaw rozrządu (200 zł), koło
-  zębate (270 zł) — ŁĄCZNA wartość części: 965 zł. ZAMIAST
-  zamontować DOSTARCZONE, nowe części, mechanik ZAMONTOWAŁ CZĘŚCI
+  zębate (270 zł) — ŁĄCZNA wartość części: 965 zł (szkodę sąd ustalił na 1500 zł). ZAMIAST
+  zamontować OPŁACONE, nowe części, mechanik ZAMONTOWAŁ CZĘŚCI
   UŻYWANE.
 
   KWALIFIKACJA PRAWNA: art. 286 §1 KK — OSZUSTWO. Sąd uznał, że
@@ -37,7 +37,8 @@ DOKŁADNIE ODPOWIADAJĄCY scenariuszowi z pytania:
   umowy
 
   WYROK: kara GRZYWNY — **1500 ZŁ** (50 stawek dziennych po 30 zł
-  każda) — sąd wskazał na PREWENCYJNY i REPRESYJNY cel kary,
+  każda) — sąd zastosował też art. 37a KK i orzekł obowiązek częściowego
+  naprawienia szkody (art. 46 §1 KK) — sąd wskazał na PREWENCYJNY i REPRESYJNY cel kary,
   proporcjonalny do STOPNIA SPOŁECZNEJ SZKODLIWOŚCI czynu
 
 ⭐ WNIOSEK PRAWNY OGÓLNY (na podstawie tego precedensu, z ogólną
@@ -71,7 +72,7 @@ CZĘŚCI KLIENTA (art. 284 KK)
   to DODATKOWO wypełniać znamiona PRZYWŁASZCZENIA.
 
   ✅ **ZWERYFIKOWANE 2026-08-18 (F-26) — WAŻNA KOREKTA KWALIFIKACJI:**
-  część dostarczona klientowi przez WARSZTAT do zamontowania jest RZECZĄ
+  część dostarczona WARSZTATOWI przez KLIENTA do zamontowania jest RZECZĄ
   POWIERZONĄ w rozumieniu art. 284 §2 KK, NIE podstawowym §1. Pełna
   treść (Dz.U. aktualny t.j., źródła zbieżne: lexlege.pl, arslege.pl,
   lukaszoles.pl, sprawy-karne.biz.pl, pwrz.pl):
@@ -82,8 +83,10 @@ CZĘŚCI KLIENTA (art. 284 KK)
     §1, bo sprawca nadużywa zaufania związanego z powierzeniem.
   - **§4:** jeśli przywłaszczenie na szkodę osoby NAJBLIŻSZEJ — ściganie
     NA WNIOSEK pokrzywdzonego.
+  - ⚠️ **PRÓG 800 zł:** przywłaszczenie rzeczy wartej do 800 zł to WYKROCZENIE
+    (art. 119 §1 KW), nie art. 284 KK; oszustwo (art. 286 KK) progu nie ma.
   ⭐⭐ **Znaczenie praktyczne tej korekty:** oryginalna część klienta
-  została mu FIZYCZNIE POWIERZONA warsztatowi w konkretnym celu
+  została FIZYCZNIE POWIERZONA warsztatowi w konkretnym celu
   (zamontowanie) — to podręcznikowy przypadek §2, nie §1. Prawidłowa
   kwalifikacja to "art. 286 §1 KK w zb. z art. 284 §2 KK w zw. z art.
   11 §2 KK" (zbieg kumulatywny), nie "art. 286 §1 w zb. z art. 284 §1" —
@@ -192,7 +195,10 @@ KROK 3 — DWIE RÓWNOLEGŁE ŚCIEŻKI, NIEWYKLUCZAJĄCE się wzajemnie:
     to zwykle UMOWA O DZIEŁO, art. 627 i n. KC w zw. z art. 638) —
     żądanie: usunięcia wady (ponowna, prawidłowa naprawa NA KOSZT
     warsztatu), obniżenia ceny, LUB odstąpienia od umowy (przy
-    wadzie istotnej) + ODSZKODOWANIE za szkodę (np. jeśli
+    wadzie istotnej); KONSUMENT przy umowie przenoszącej własność
+    towaru (np. część z warsztatu, dzieło będące towarem): zamiast
+    rękojmi KC rozdz. 5a ustawy o prawach konsumenta (art. 43a i n.,
+    Dz.U. 2026 poz. 1244 t.j.) + ODSZKODOWANIE za szkodę (np. jeśli
     zamontowana używana/podrobiona część spowodowała DALSZĄ awarię)
 
 ⚠️ NIE PODEJMUJ SAMODZIELNYCH DZIAŁAŃ "śledczych" (nie demontuj/nie

@@ -20,11 +20,12 @@ Podlega Sejmowi. Prezes NIK powoływany przez Sejm za zgoda Senatu.
 ```
 Kontrola obowiazkowa (art. 2 ust. 1):
   - organy administracji rzadowej, NBP, panstwowe osoby prawne
-  - inne jednostki organizacyjne w zakresie srodkow publicznych
+  - inne panstwowe jednostki organizacyjne
 
 Kontrola fakultatywna (art. 2 ust. 2):
-  - organy samorzadu terytorialnego i JST
-  - inne podmioty w zakresie wykorzystania dotacji z budzetu lub majtku publicznego
+  - organy samorzadu, samorzadowe osoby prawne i jednostki (art. 2 ust. 2)
+  - inne podmioty i przedsiebiorcy w zakresie wykorzystania majatku lub srodkow panstwowych
+    lub komunalnych (art. 2 ust. 3)
 ```
 
 ## Kryteria kontroli NIK (art. 5)
@@ -33,37 +34,29 @@ Legalnosc:    Zgodnosc z prawem
 Gospodarczosc: Efektywnosc ekonomiczna
 Celowosc:     Czy osiagnieto zakladane cele
 Rzetelnosc:   Prawdziwosc danych, dokumentow
+Samorzad:     legalnosc, gospodarnosc i rzetelnosc — BEZ celowosci (art. 5 ust. 2)
+Przedsiebiorcy i inne podmioty z art. 2 ust. 3: TYLKO legalnosc i gospodarnosc (art. 5 ust. 3)
 ```
 
 ## Procedura kontrolna
 ```
-Upowazmienie:  Kontroler legitimuje sie upowazmeniem
-Protokol:      Podpisywany przez kierownika jednostki kontrolowanej (lub zastrzezenia)
-Zastrzezenia:  ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — poprzednia
-               wersja podawała błędnie "14 dni". Aktualny art. 54 ustawy
-               o NIK (t.j. Dz.U. 2022 poz. 623, potwierdzone lexlege.pl,
-               arslege.pl) stanowi: zastrzeżenia do WYSTĄPIENIA
-               POKONTROLNEGO wnosi się w terminie 21 DNI od jego
-               przekazania. ⚠️ NIEROZSTRZYGNIĘTE W TEJ SESJI: część
-               starszych źródeł (z 2010 r.) mówi o odrębnym terminie
-               14-dniowym dla zastrzeżeń do samego "protokołu kontroli"
-               — ale te same starsze źródła wskazują, że nowelizacja z
-               2010 r. wprowadziła REZYGNACJĘ ZE SPORZĄDZANIA ODRĘBNEGO
-               PROTOKOŁU KONTROLI na rzecz wystąpienia pokontrolnego —
-               możliwe, że "protokół kontroli" jako odrębny dokument z
-               własnym terminem już nie istnieje w obecnej praktyce.
-               SPRAWDŹ aktualny stan w ELI (RZĄD 1) przed użyciem w piśmie.
-Wystapieniepokontrolne: Kierownik zawiadamia o sposobie realizacji wnioskow w terminie
-               NIE KRÓTSZYM niż 14 dni (potwierdzone: gov.pl/NIK,
-               nik.gov.pl — to inny termin niż zastrzeżenia, dotyczy
-               informowania o wykonaniu wniosków, nie ich zaskarżenia)
+Upowaznienie:  legitymacja sluzbowa i upowaznienie; kierownictwo NIK i kontrolerzy z art. 66a pkt 1-4
+               tylko legitymacja; sprawy scisle tajne — odrebne upowaznienie Prezesa NIK (art. 30 ust. 2 i 5)
+Wynik kontroli: wystąpienie pokontrolne (art. 53) — ustawa nie przewiduje odrębnego protokołu
+Zastrzeżenia:  do wystąpienia pokontrolnego, na piśmie, 21 DNI od przekazania (art. 54 ust. 1);
+               do dyrektora jednostki kontrolnej, a NBP, organy naczelne/centralne i podmioty z art. 4 ust. 1 — do Prezesa
+               NIK (ust. 2–3); na odmowę przyjęcia zastrzeżeń — zażalenie do Prezesa NIK (ust. 4)
+Informacja:    o wykorzystaniu uwag i wykonaniu wniosków — termin z wystąpienia, nie krótszy
+               niż 14 dni od jego otrzymania albo, po zastrzeżeniach, od otrzymania uchwały o ich oddaleniu
+               w całości lub zmienionego wystąpienia (art. 62)
 ```
 
 ## Zasady absolutne
 ```
 NIK nie moze wydawac polecen lub decyzji - tylko wnioski i zalecenia
-Odmowa udostepnienia danych: Kierownik odpowiada dyscyplinarnie i karnie (art. 98)
-Tajemnica sluzbowa NIK:      Kontroler obowiazany do zachowania tajemnicy
+Udaremnianie/utrudnianie kontroli, nieprzedstawienie dokumentow, brak lub falszywa informacja o wykonaniu
+  wnioskow: KAZDY, grzywna, ograniczenie wolnosci albo pozbawienie wolnosci do lat 3 (art. 98)
+Tajemnica kontrolerska:      pracownik NIK, takze po ustaniu zatrudnienia; zwalnia Prezes NIK albo sad (art. 73)
 ```
 
 ## Weryfikacja online

@@ -38,7 +38,10 @@
    [CP-1a]              CLAIM-VALIDATION:          ⬜ OCZEKUJE / ✅ ZAMKNIĘTY
    [CP-1b]              MOD-STRATEGIA-WYBOR:       ⬜ / ✅ / N/D
    [CP-1c-skan]         SD-VER KOMPLET:            ⬜ / ✅ / N/D
+   [CP-PD]              PORCJOWANIE DOWODÓW:       ⬜ / ✅ / N/D
+   [CP-FSL-D]           FSL-D PER-TEZA:            ⬜ / ✅ / N/D
    [CP-1c-macierz]      MACIERZ D×T:               ⬜ / ✅ / N/D
+   [CP-1c-lancuch]      ŁAŃCUCH DOWODOWY:          ⬜ / ✅ / N/D
    [CP-1d-anomalie]     MOD-DOKUMENT-ANOMALIE:     ⬜ / ✅ / N/D
    [CP-1d]              MOD-POSZLAKI-KONTEKST:     ⬜ / ✅
    [CP-W1]              RAMA W1:                   ⬜ / ✅
@@ -80,6 +83,9 @@
      ✅ [VER: URL, data]    → po faktycznym web_search/web_fetch — dane potwierdzone
      ⚠️ [ROZBIEŻNOŚĆ: opis] → weryfikacja ujawniła niezgodność akt z rejestrem
      ⛔ [NIEODCZYTALNY]     → brak dostępu; użyj danych z akt z ⚠️ [NIEWERYFIKOWANE]
+                              Numer rejestrowy strony, który stoi w umowie albo innym dokumencie z akt, WPISZ do
+                              oznaczenia stron. Pustego pola nie wstawiaj (wyjątek: PNP-6). Poza pismem podaj źródło („numer z umowy,
+                              porównać z odpisem przed podpisem”). Bez odczytania odpisu nie pisz „według aktualnego odpisu”.
 
    SPRAWDŹ TERAZ:
      □ Czy wszystkie podmioty w aktach/materiałach są na liście ⬛?     TAK/NIE
@@ -148,6 +154,10 @@
 □ Każdy ⚠️On z listy W2.3 ma wpis ✅ lub ⛔ w raporcie W3?
 □ MOD-FAKTY przeszedł bez ⛔ FIKCJA i bez ⛔ BRAK ŹRÓDŁA (gdy dostarczono materiały)?
 □ HYBRID-VALIDATION Block Zero zamknięty (wynik ✅)?
+□ ⛔ RT (F-243, shared/MOD-REJESTR-TWIERDZEN.md): oddaję plik albo kolejną wersję →
+  wiersz RT tej wersji (cytaty, rejestr, regresja, RT-9 werdykty, recenzja zmian)? Oceniam własne pismo
+  („gotowe”, „nic bym nie zmieniał”) → tylko z wynikiem RT tej wersji. Po skróceniu rozmowy →
+  role i fakty z rejestr.json, nie ze streszczenia (RT-8).
 □ WYMOGI FORMALNE: macierz elementów pisma z `JUR:wymogi-formalne-pism` – sąd z wydziałem, strony z rolami
   i adresami, elementy pierwszego pisma, sygnatura, umocowanie pełnomocnika? Brak = nie generuję .docx.
 □ FORMAL-VALIDATOR (checklists) — uruchomiony jako uzupełnienie HYBRID w W3.5?

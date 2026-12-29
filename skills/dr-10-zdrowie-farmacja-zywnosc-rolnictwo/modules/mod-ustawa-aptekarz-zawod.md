@@ -1,12 +1,13 @@
 # mod-ustawa-aptekarz-zawod — Aptekarz (farmaceuta) jako zawód zaufania publicznego
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103).
-**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38d, 38e).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
+**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
 **Akt:** UIA (ustawa o izbach aptekarskich) — t.j. Dz.U. 2025 poz. 1693.
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
-**Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 2, 2b, 3, 4, 4c, 4d, 4e, 4g, 4j, 4k, 4m, 4n, 4p, 8, 11, 13, 13a, 13d, 13e, 20).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
+**Akt:** UZF (ustawa o zawodzie farmaceuty) — t.j. Dz.U. 2025 poz. 608.
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Stan prawny na dzień:** 2026-12-24 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 **Status:** moduł NOWY — utworzony 2026-06-14 (audyt: pokrycie "zawodów zaufania
@@ -35,10 +36,11 @@ Ustawa o izbach aptekarskich (z 19.04.1991):
 
 Powiązane (kontekst — patrz mod-PrFarm-* dla treści):
   Prawo farmaceutyczne — DR-10/mod-PrFarm-prawo-farmaceutyczne
-  Ustawa o zawodzie farmaceuty (jeśli odrębna od ustawy o izbach aptekarskich)
-    — WERYFIKUJ online, czy istnieje osobna "ustawa o zawodzie farmaceuty"
-    z 2020 r. i jej aktualny t.j. (możliwy odrębny akt regulujący zakres
-    czynności zawodowych farmaceuty, niezależny od ustawy o izbach)
+  Ustawa z 10.12.2020 o zawodzie farmaceuty — t.j. Dz.U. 2025 poz. 608, ODRĘBNA od ustawy
+    o izbach: uzyskiwanie prawa wykonywania zawodu, wykonywanie zawodu, ustawiczny rozwój
+    zawodowy (art. 1); opieka farmaceutyczna, usługi i zadania zawodowe (art. 4);
+    kwalifikacje (art. 5); ochrona tytułu „farmaceuta” (art. 20); samodzielność aptekarza,
+    brak związania poleceniem służbowym (art. 35)
 ```
 
 ---
@@ -74,17 +76,18 @@ Powiązane (kontekst — patrz mod-PrFarm-* dla treści):
    właściwą okręgową izbę aptekarską o danych objętych rejestrem i KAŻDEJ
    ZMIANIE tych danych (weryfikuj aktualny katalog danych — obejmuje m.in.
    informacje o dopełnieniu obowiązku podnoszenia kwalifikacji zawodowych
-   wg art. 107zf Prawa farmaceutycznego).
+   — ustawa o izbach nadal powołuje uchylony
+   art. 107zf Prawa farmaceutycznego; obowiązek reguluje dziś ustawa o zawodzie farmaceuty).
 
 5. Odpowiedzialność dyscyplinarna i zawodowa farmaceuty — sądy/rzecznicy
    dyscyplinarni samorządu aptekarskiego. WERYFIKUJ aktualną procedurę
    (rozdziały dot. odpowiedzialności zawodowej w t.j. 2025/1693).
    Baza orzeczeń (⚙️ spięte z prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md, sekcja "zawody
    zaufania publicznego — odpowiedzialność dyscyplinarna"): I instancja
-   (sąd dyscyplinarny izby aptekarskiej) → z reguły BRAK publicznej bazy,
-   oznacz ⚠️ [NIEWERYFIKOWALNE — instancja korporacyjna]; odwołanie/kasacja
-   → orzeczenia.ms.gov.pl (sąd apelacyjny) / sn.pl (dalsza kasacja, gdy
-   przepis dopuszcza) — pełna procedura KROK 0–5 HARDGATE.
+   (okręgowy sąd aptekarski) → z reguły BRAK publicznej bazy,
+   oznacz ⚠️ [NIEWERYFIKOWALNE — instancja korporacyjna]; odwołanie
+   → Naczelny Sąd Aptekarski (art. 50 ust. 3 pkt 1; NIE sąd apelacyjny); od jego
+   prawomocnego orzeczenia kasacja do SN w 2 miesiące od doręczenia (art. 46b) → sn.pl — pełna procedura KROK 0–5 HARDGATE.
 
 6. ⚠️ ROZGRANICZENIE Z mod-PrFarm-*:
    → SPRAWA O APTEKARZA jako osobę (prawo wykonywania zawodu, wpis do
@@ -123,12 +126,13 @@ wykonywania zawodu, wpis do rejestru, kara dyscyplinarna)
   ↓
 Kwalifikacja: postępowanie korporacyjne (izba) / odpowiedzialność
   dyscyplinarna / sprawa o niezdolność do wykonywania zawodu / kontrola
-  sądowa uchwały (WSA — sprawdź aktualny tryb w t.j. 2025/1693)
+  sądowa uchwały (odwołanie do NRA, na uchwałę NRA skarga do WSA, stosuje się KPA —
+  art. 24 ustawy o zawodzie farmaceuty, t.j. 2025/608)
   ↓
 Właściwy organ: okręgowa izba aptekarska / Naczelna Izba Aptekarska / sąd
   dyscyplinarny izby / WSA (jeśli decyzja administracyjna)
   ↓
-Środek: odwołanie korporacyjne (do NIA) / skarga do WSA / odwołanie
+Środek: odwołanie korporacyjne (do Naczelnej Rady Aptekarskiej) / skarga do WSA / odwołanie
   dyscyplinarne
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
@@ -158,7 +162,7 @@ Nie twórz fikcyjnych sygnatur. Szukaj w:
 
 web_search: "izba aptekarska odmowa prawa wykonywania zawodu skarga WSA orzecznictwo"
 web_search: "odpowiedzialność dyscyplinarna farmaceuty izba aptekarska orzecznictwo"
-web_fetch: https://www.orzeczenia.ms.gov.pl (sąd apelacyjny — odwołanie) / https://www.sn.pl/pl/wyszukiwarka-orzeczen (kasacja)
+web_fetch: https://www.sn.pl/pl/wyszukiwarka-orzeczen (kasacja od orzeczeń Naczelnego Sądu Aptekarskiego)
 web_search: "ustawa o zawodzie farmaceuty 2020 tekst jednolity isap"
 ```
 
@@ -172,7 +176,7 @@ web_search: "ustawa o zawodzie farmaceuty 2020 tekst jednolity isap"
   mod-PrFarm-*)?
 □ Jeśli sprawa dotyczy opinii izby w postępowaniu zezwoleniowym (apteka/
   hurtownia) — czy zastosowano OBA moduły (ten + mod-PrFarm-*)?
-□ Czy sprawdzono istnienie odrębnej "ustawy o zawodzie farmaceuty" (2020)
+□ Czy przy uprawnieniach i zadaniach zastosowano ustawę o zawodzie farmaceuty (Dz.U. 2025 poz. 608)
   i jej relację do ustawy o izbach aptekarskich?
 □ Czy każde brzmienie przepisu zweryfikowane online — żadnych cytatów
   z pamięci?

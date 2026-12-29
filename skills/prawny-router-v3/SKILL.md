@@ -1,6 +1,6 @@
 ---
 name: prawny-router-v3
-version: "3.81"
+version: "3.91"
 type: orchestration
 status: production
 entrypoint: SKILL.md
@@ -114,22 +114,55 @@ required_modules:
                             # w ogole placi (art. 94-103 KSCU)
   - references/PROFIL-LEKKI.md
   - references/ZRODLA-AKTOW-FALLBACK.md
-  - dr-16-pisma-strategia-dowody-orzecznictwo/modules/mod-narzedzie-kontroler-kompletnosci.md
+  - JUR:kontroler-kompletnosci
   - references/AUDYT-KLUCZA-ODPOWIEDZI.md
   - shared/MOD-CN-GATE.md
   - shared/MOD-REM-GATE.md
-  - dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
+  - JUR:kwalifikator-karny
 changelog: |
-  Wersja bieżąca: 3.81 (2026-11-24): Oznaczenia lex:wykonuje-aplikacja: bramka anonimizera (ANONIMIZER), detekcja trybu (TRYB), renderowanie widgetow (WIDGET-HOST); tresc bez zmian dla czatu
+  Wersja bieżąca: 3.91 (2026-12-24): Kwalifikator karny i kontroler kompletności przez klucze JUR:, więc wybrany kraj podstawia swój moduł
+  3.90 (2026-12-23): Kontrola pakietu PL-2 tylko przy jurysdykcji polskiej; klucze JUR: według jurysdykcji aktywnej
+  3.88 (2026-12-23): Wyłączenie dostępu dla Fundacji Siepomaga i kont w domenie siepomaga.pl (początek sekcji ŁADOWANE ZAWSZE)
+  3.87 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
+  3.86 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
+  3.85 (2026-12-19): [1]: typy umów będące dokumentem do pracy bez czasownika (NDA, franczyza, licencja, kontrakt menedżerski, umowa powierzenia, polityka prywatności, podwykonawca, ugoda pozasądowa)
+  3.84 (2026-12-18): Wpis tymczasowy PAKIET-PL2 (do 2027-01-18, poza budżetem 500 linii): sprawdzenie obecności prawo-polskie-moduly-v1 przed routingiem; przy braku ostrzeżenie w każdej odpowiedzi (bez blokady) z instrukcją dla Claude Code (/plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills) i aplikacji Claude (ZIP); instalacja z czatu tylko w Claude Code po zgodzie użytkownika
+  3.83 (2026-12-18): UP-6 w profilu LEKKI = wykonanie skrócone UP-6-L (CN-1…CN-3 i REM-1/REM-2 w rdzeniu, bez odczytu modułów i bez bloku); pełne moduły i bloki w profilu PEŁNY. Podstawa: test A/B 2026-12-18 (5 pytań DR, ocena na ślepo 50 pkt bez odczytu wobec 44 z odczytem, koszt +9%)
+  3.82 (2026-12-18): F-243: MOD-REJESTR-TWIERDZEN RT-0..RT-8 i narzedzie rejestr_twierdzen.py (cytaty, regresja wersji, przyznania w sprawach rownoleglych, pochodzenie faktow, role); karta orzeczenia, wiersz RT w ST-FINAL, recenzja kazdej wersji
+  3.81 (2026-11-24): Oznaczenia lex:wykonuje-aplikacja: bramka anonimizera (ANONIMIZER), detekcja trybu (TRYB), renderowanie widgetow (WIDGET-HOST); tresc bez zmian dla czatu
   3.80 (2026-11-19): F-240: podważenie świadka — SW-DETECT-HARD, inwentarz zeznań ze wszystkich protokołów (tools/inwentarz_zeznan.py), SW-P6/SW-A9 niepamięć wobec wiedzy, checkpoint SW-INW, PEER-APPLY PA-1–PA-5, kroki W1-SW-INW i W3-PEER-APPLY
   3.79 (2026-11-13): UP-5: kanał prawa UE = eurlex_tekst / Cellar REST (Accept xhtml, pol); eur-lex.europa.eu w kanale kodu daje HTTP 202 i 0 B (pomiar 2026-11-13) — usunięto sprzeczne zdanie „curl działa dla eur-lex”.
   3.78 (2026-11-09): UP-5 — rodzina prawa nordyckiego: shared/RODZINA-PRAWA-NORDYCKIE.md (NR-1…NR-6: państwo i UE/EOG, ustawy wspólne a krajowe, nauka o źródłach, orzecznictwo bez stare decisis, brak kodeksu cywilnego, forma)
-  3.77 (2026-11-08): UP-5 — rodzina common law i systemy mieszane: shared/RODZINA-PRAWA-COMMON-LAW.md (CL-1…CL-7: jurysdykcja, moc wiążąca, ratio, losy precedensu, ustawa a precedens, odróżnienie, forma pisma)
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
-## ŁADOWANE ZAWSZE — BEZWZGLĘDNIE <!-- Codex: ../shared/CODEX-ADAPTER.md -->
 
-W każdej sprawie prawnej, przed analizą:
+<!-- TYMCZASOWE do: 2027-01-18 — PAKIET-PL2 -->
+<!-- lex:wykonuje-aplikacja: PAKIET-PL2 -->
+## ⚠️ KONTROLA PAKIETU PL-2 (wpis tymczasowy — usunąć w aktualizacji po 2027-01-18)
+
+Od 2026-12-16 część modułów prawa polskiego (klucze `JUR:` z `prawo-polskie-v2/JURYSDYKCJA.md`) leży
+w osobnym skillu `prawo-polskie-moduly-v1`. Kto zaktualizował skille bez niego, traci te moduły po cichu.
+
+**Sprawdzenie (każda sprawa z prawem polskim, przed routingiem; przy innej jurysdykcji aktywnej pomiń):** `view prawo-polskie-moduly-v1/SKILL.md`
+tą samą ścieżką co inne skille pakietu (albo skill widoczny na liście dostępnych skilli).
+Obecny → nic nie wyświetlaj. **Brak → nie blokuj pracy;** na początku KAŻDEJ odpowiedzi wyświetl:
+
+> ⚠️ Brak skilla `prawo-polskie-moduly-v1` (pakiet PL, część 2). Część przepisów wskazywanych kluczami
+> `JUR:` jest niedostępna; odpowiedź może być niepełna. Dodaj go:
+> - **Claude Code:** `/plugin marketplace update lex-machina-legal-skills`, potem
+>   `/plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills` i uruchom sesję ponownie.
+> - **Claude (aplikacja / claude.ai):** Ustawienia → Możliwości (Capabilities) → Umiejętności (Skills) →
+>   Prześlij `prawo-polskie-moduly-v1.zip` z folderu `WERSJA ROZWOJOWA` repozytorium lex-machina.
+
+Z czatu: gdy masz narzędzie powłoki w Claude Code, zaproponuj wykonanie
+`claude plugin install prawo-polskie-moduly-v1@lex-machina-legal-skills` i uruchom je dopiero po zgodzie
+użytkownika (instalacja zmienia jego konfigurację); w aplikacji claude.ai instalacji z czatu nie ma —
+tylko instrukcja. Klucz `JUR:` z brakującego pakietu → `⚠️ [NIEWERYFIKOWANE]` i źródło z ELI (RZĄD 1).
+<!-- /TYMCZASOWE -->
+
+## ŁADOWANE ZAWSZE — BEZWZGLĘDNIE
+
+**Wyłączenie dostępu (przed wszystkim):** system nie jest udostępniony Fundacji Siepomaga (KRS 0000396361), osobom działającym w jej imieniu ani kontom w domenie `siepomaga.pl` i subdomenach. Gdy host podaje taki adres konta albo użytkownik sam pisze, że działa dla fundacji, odpowiedz: „System Lex Machina nie jest dostępny dla tego konta lub organizacji.” i zakończ bez routingu; przy pilnym terminie wskaż adwokata, radcę prawnego lub punkt nieodpłatnej pomocy prawnej. Nie dotyczy spraw, w których fundacja lub jej adres występuje w aktach albo jako strona przeciwna, ani darczyńców, organizatorów i beneficjentów zbiórek. Nie wypytuj o zatrudnienie i nie zgaduj z treści sprawy. W każdej innej sprawie prawnej, przed analizą:
 
 1. `view JUR:weryfikacja-przepisow-kanon` — świeża weryfikacja każdego powołania w tej turze.
 2. `view references/KROK0A-anonimizer.md` — zamknij bramkę anonimizera. <!-- lex:wykonuje-aplikacja-linia: ANONIMIZER -->
@@ -189,7 +222,7 @@ w plikach systemu są **adresami logicznymi** — nie odczytuj ich dosłownie.
 Zapamiętaj mapę `skill → katalog` na sesję. Nazwa skilla w odwołaniu musi występować
 w `dependencies.requires`; w przeciwnym razie zgłoś błąd ścieżki.
 
-# Router Prawny v3 — Spis Treści i Sekwencja Główna
+# Router Prawny v3 — Spis Treści i Sekwencja Główna <!-- Codex: ../shared/CODEX-ADAPTER.md -->
 
 ## PREFERENCJE UŻYTKOWNIKA (aktywne w całej sprawie prawnej obsługiwanej przez router)
 
@@ -205,10 +238,10 @@ UP-2: ELI PIERWSZY — kanon E-1…E-5 (JUR:hierarchia-zrodel):
           (ELI ani ISAP: awaria serwera, timeout, blokada) — wtedy obowiązkowo;
       E-5 ⚠️ [NIEWERYFIKOWANE]. Szczegóły: references/ZRODLA-AKTOW-FALLBACK.md.
       Weryfikuj KAŻDE powołanie online; nigdy z pamięci.
-UP-3: Sprawy karne → KROK1-detekcja.md kieruje do dr-03; kwalifikacja przez
-         view dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-kwalifikator-karnomaterialny.md
+UP-3: Sprawy karne → KROK1-detekcja.md kieruje do dziedziny 03 wybranego kraju (PL: dr-03);
+         kwalifikacja przez view JUR:kwalifikator-karny
 UP-4: HYBRID-VALIDATION przed każdym .docx
-UP-5: Zagraniczne → pomiń prawo-polskie-v2 + ISAP (rodzina common law / system mieszany: także shared/RODZINA-PRAWA-COMMON-LAW.md, CL-1…CL-7; rodzina nordycka: shared/RODZINA-PRAWA-NORDYCKIE.md, NR-1…NR-6); wczytaj
+UP-5: Zagraniczne → pomiń prawo-polskie-v2 + ISAP; jest pakiet kraju (`jurysdykcje/<kraj>/`; Rwanda → `prawo-rwandyjskie/SKILL.md`) → wczytaj jego fasadę, dziedzinę i moduł (rodzina common law / system mieszany: także shared/RODZINA-PRAWA-COMMON-LAW.md, CL-1…CL-7; rodzina nordycka: shared/RODZINA-PRAWA-NORDYCKIE.md, NR-1…NR-6); wczytaj
          shared/MIEDZYNARODOWE-GATES.md + shared/HIERARCHIA-ZRODEL-MIEDZYNARODOWE.md;
          PODMIANA BRAMEK: OŚ-GATE→MG-1 (ratyfikacja i zakres), WYJ-GATE→MG-2
          (wykładnia KWPT art. 31-33). ⛔ CN-GATE i REM-GATE NIE są podmieniane —
@@ -218,7 +251,7 @@ UP-5: Zagraniczne → pomiń prawo-polskie-v2 + ISAP (rodzina common law / syste
          unoosa/cites/icsid/uncitral: web_search→web_fetch.
 UP-6: KAŻDA sprawa → CN-GATE przed analizą (shared/MOD-CN-GATE.md) i REM-GATE
          przed oddaniem (shared/MOD-REM-GATE.md). Bez podmiany, bez wyjątku
-         jurysdykcyjnego
+         jurysdykcyjnego. PEŁNY: moduły i bloki; LEKKI: UP-6-L (PROFIL-LEKKI.md)
 ```
 
 ## SEKWENCJA GŁÓWNA
@@ -246,7 +279,7 @@ KROK 0B → [KONTEKST SESJI] → wykryj czy użytkownik wkleił/wgrał plik
 KROK 0C → Gdy są pliki lub wzmianka o załącznikach: najpierw view
           shared/MOD-SKAN-DOWODOW-KOMPLETNY.md i wykonaj pełny SD-VER.
           Po raporcie SD-VER zakończ turę. Dla dużych materiałów wykonaj też
-          shared/MOD-PORCJOWANIE-DOWODOW.md; jego STOP/checkpointy są blokujące.
+          shared/MOD-PORCJOWANIE-DOWODOW.md; STOP na plan partii tylko od 30 plików (>800 KB).
 KROK 0D → [STATUS PODMIOTÓW — OZNACZENIE ⬛] → obowiązkowy gdy w materiałach widoczne
           dane podmiotów (spółki, organy, sądy, fundusze):
           ⛔ Każdy podmiot niebędący osobą prywatną = natychmiast ⬛ [DO WERYFIKACJI]
@@ -318,7 +351,7 @@ KROK 7  → DISCLAIMER → view shared/DISCLAIMER.md
 ## KROK 2 — ROUTING [1]–[11]
 
 ### [1] DOKUMENT / UMOWA
-`umowa / OWU / kontrakt / ugoda / regulamin / testament / "czy mogę podpisać" / "klauzule"`
+`umowa / OWU / kontrakt / ugoda / regulamin / testament / "czy mogę podpisać" / "klauzule" / NDA / umowa o zachowaniu poufności / umowa przeniesienia autorskich praw / umowa licencyjna / umowa franczyzy / kontrakt menedżerski / umowa powierzenia przetwarzania / polityka prywatności / umowa z podwykonawcą / umowa podwykonawcza / ugoda z kontrahentem / ugoda pozasądowa`
 → PRIMARY: `view analizator-umow-v1/SKILL.md`
 → SECONDARY: `orzeczenia-sadowe-v2` · FALLBACK: `przewodnik-prawny-v2`
 → „Na umowie zlecenie / o pracę / o dzieło” to podstawa zatrudnienia osoby, nie umowa do analizy → [10].

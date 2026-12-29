@@ -1,8 +1,8 @@
 # KC — część 2: skarga pauliańska
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j., wszystkie w mocy: 2026/473, 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06 — zakres: nagłówek mod-KPC-art162-zastrzezenie-protokol; z przepisów powołanych w module zmieniony tylko art. 17 — dodany pkt 4⁶).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
 
 > Część modułu `mod-KC-cywilne-zobowiazania-odpowiedzialnosc.md`
 > (podział 2026-08-20, naprawa F-78 — plik źródłowy przekroczył 1300
@@ -25,19 +25,25 @@ Cel: ochrona wierzyciela przed uszczupleniem przez dłużnika majątku nadające
      się do egzekucji
 
 Przesłanki (wszystkie łącznie):
-  [A] Wierzytelność wierzyciela wobec dłużnika istnieje
-  [B] Dłużnik dokonał czynności prawnej z osobą trzecią
+  [A] Wierzytelność wierzyciela wobec dłużnika istnieje; wierzyciel PRZYSZŁY — gdy dłużnik działał w ZAMIARZE
+      pokrzywdzenia, a przy czynności odpłatnej osoba trzecia o tym zamiarze WIEDZIAŁA (art. 530 KC)
+  [B] Dłużnik dokonał czynności prawnej, wskutek której osoba trzecia uzyskała KORZYŚĆ MAJĄTKOWĄ
   [C] Czynność krzywdzi wierzycieli (art. 527 §2 KC: dłużnik stał się
       niewypłacalny lub pogłębił niewypłacalność)
   [D] Dłużnik działał ze świadomością pokrzywdzenia wierzycieli
-  [E] Osoba trzecia wiedziała lub mogła się dowiedzieć o tej świadomości
+  [E] Osoba trzecia wiedziała o tej świadomości albo przy zachowaniu należytej
+      staranności mogła się o niej dowiedzieć
 
 Domniemania odwracalne (dłużnik / os. trzecia musi obalić):
-  → Czynność nieodpłatna → wiedza os. trzeciej domniemana (art. 528 KC)
+  → Czynność nieodpłatna → wiedza os. trzeciej BEZ ZNACZENIA — skarga nawet, gdy nie wiedziała i nie mogła się dowiedzieć (art. 528 KC; to nie domniemanie)
+  → Darowizna przy niewypłacalności dłużnika (istniejącej lub nią wywołanej) → domniemana świadomość pokrzywdzenia
+    po stronie DŁUŻNIKA (art. 529 KC)
   → Osoba bliska dłużnika → wiedza domniemana (art. 527 §3 KC)
   → Przedsiębiorca w stałym stosunku gosp. → wiedza domniemana (art. 527 §4 KC)
 
 Termin prekluzji: 5 lat od daty pokrzywdzającej czynności (art. 534 KC)
+  WYJĄTEK — odrzucenie spadku przez dłużnika: 6 miesięcy od dowiedzenia się o odrzuceniu,
+  najpóźniej 3 lata od odrzucenia (art. 1024 § 2 KC)
   ⚠️ Biegnie od czynności, NIE od dowiedzenia się wierzyciela!
 Powództwo: przeciwko osobie trzeciej (nie dłużnikowi)
 Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
@@ -47,8 +53,7 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
 (uchwała SN, skład 7 sędziów, z 19.03.2025, sygn. **III CZP 9/24**)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 5+ źródeł zgodnych (isp-modzelewski.pl,
-   akademialtca.pl, inewi.pl, kancelariamw.pl, elzbietaliberda.pl)
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst uchwały
 
 ⭐⭐⭐ TEZA 1 — jeżeli dłużnik wyzbył się nieruchomości OBCIĄŻONEJ
   HIPOTEKĄ, pokrzywdzenie wierzycieli ZACHODZI, gdy czynność ta
@@ -80,9 +85,8 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
   (zamknięcia rozprawy, art. 316 §1 KPC) — obejmuje to RÓWNIEŻ DALSZE,
   POŚREDNIE skutki zaskarżonej transakcji, nie tylko skutek bezpośredni.
   Linia orzecznicza od lat 2000., podsumowana w postanowieniu SN z
-  sygn. **I CSK 1119/23** [⚠️ NIEZWERYFIKOWANE RZĄD 1 w tej sesji — data
-  i pełna treść wymagają potwierdzenia przed powołaniem, znalezione
-  wyłącznie w materiale źródłowym Wolters Kluwer]: bada się, czy
+  10.10.2024, **I CSK 1119/23** (odmowa przyjęcia skargi do rozpoznania)
+  ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23: bada się, czy
   EKWIWALENT uzyskany przez dłużnika (np. cena rynkowa) nadal znajduje
   się w jego majątku LUB jest dostępny dla wierzycieli — jeśli NIE,
   pokrzywdzenie zachodzi, CHYBA że ekwiwalent został spożytkowany na
@@ -96,8 +100,7 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
 (postanowienie SN z 10.07.2024, sygn. **I CSK 3618/23**)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 3 źródła zgodne (kancelariamw.pl,
-   elzbietaliberda.pl, filipiakbabicz.com)
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst postanowienia
 
 ⭐⭐⭐ Przy łańcuszku czynności (A→B→C→D...) pozywa się OSTATNIEGO
   beneficjenta (art. 531 §2 KC) — ⭐⭐⭐ WIERZYCIEL NIE MUSI występować z
@@ -107,11 +110,12 @@ Skutek: bezskuteczność czynności wyłącznie wobec skarżącego wierzyciela
   RÓWNIEŻ pierwsza czynność została dokonana w okolicznościach
   uzasadniających uznanie jej za bezskuteczną (czyli: udowodnić
   przesłanki wobec transakcji dłużnik-B ORAZ wiedzę C o tych
-  okolicznościach).
+  okolicznościach ALBO nieodpłatność rozporządzenia na C — art. 531
+  § 2 KC).
   ⚠️ Orzeczenie NIE ma charakteru uchwały — NIE zamyka innych
   interpretacji. Istnieje starszy wyrok (sygn. II CSK 448/11, 12.04.2012
-  — potwierdzone niezależnie), wskazujący zaskarżenie PIERWSZEJ czynności
-  z udziałem osoby czwartej. Z ostrożności procesowej REKOMENDACJA:
+  — potwierdzone w SN 2026-12-23): także w pozwie przeciwko dalszemu nabywcy zaskarża się
+  czynność DŁUŻNIKA; bezskuteczność samej ostatniej czynności nie wystarcza do egzekucji. Z ostrożności procesowej REKOMENDACJA:
   żądaniem pozwu objąć zarówno czynność dłużnik-osoba trzecia, JAK I
   czynność osoba trzecia-osoba czwarta.
 ```
@@ -121,35 +125,34 @@ przeciwko osobie trzeciej (uchwała SN, skład 7 sędziów, z 16.06.2021,
 sygn. **III CZP 60/19**)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 4 źródła zgodne (kancelariamw.pl,
-   elzbietaliberda.pl, i domyślne potwierdzenie w kolejnych uchwałach
-   [III CZP 32/22] przywołujących tę linię)
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst uchwały
 
 ⭐⭐⭐ ZMIANA MODELU: DOTĄD egzekucja formalnie była kierowana PRZECIWKO
   DŁUŻNIKOWI (wyrok pauliański tworzył fikcję prawną, że przedmiot
   nadal jest w jego majątku). OD TEJ UCHWAŁY: zaspokojenie następuje w
   drodze egzekucji skierowanej BEZPOŚREDNIO przeciwko OSOBIE TRZECIEJ —
-  wyrok pauliański SAM W SOBIE ma stanowić tytuł wykonawczy przeciwko
-  osobie trzeciej (⭐ konstrukcja skargi pauliańskiej SIĘ NIE ZMIENIA —
+  wyrok pauliański może być samodzielną podstawą egzekucji przeciwko
+  osobie trzeciej PO NADANIU przeciwko niej klauzuli wykonalności i pod
+  warunkiem uzyskania tytułu wykonawczego przeciwko dłużnikowi (⭐ konstrukcja skargi pauliańskiej SIĘ NIE ZMIENIA —
   osoba trzecia NIE staje się dłużnikiem, jej obowiązek ma charakter
   PUBLICZNOPRAWNY — znoszenia egzekucji).
   ⭐⭐⭐ PRAKTYCZNE ZNACZENIE DLA REDAKCJI POZWU/WYROKU: sentencja MUSI
-  zawierać sformułowanie w rodzaju "i zezwala na prowadzenie egzekucji
-  przeciwko trzecionabywcy z tego składnika majątkowego" — samo
-  określenie wierzyciela/wierzytelności/zaskarżonej czynności/przedmiotu
-  majątkowego (dawny standard) JUŻ NIE WYSTARCZA. Realizacja ochrony
+  określać, do JAKIEJ wierzytelności i z JAKICH przedmiotów powód może
+  dochodzić zaspokojenia z majątku pozwanego. Formuła wprost („nakazuje
+  pozwanemu znoszenie egzekucji”) może ujednolicić praktykę, ale według
+  uzasadnienia III CZP 60/19 „nie jest jednak niezbędne”.
+  ⚠️ Teza pochodzi z UZASADNIENIA; sentencja uchwały dotyczy uczestnika
+  postępowania egzekucyjnego (art. 997 KPC). Realizacja ochrony
   nadal wymaga DWÓCH wyroków: (1) tytuł wykonawczy przeciwko dłużnikowi
-  [zasądzenie wierzytelności], (2) wyrok pauliański, teraz SAM będący
-  tytułem wykonawczym przeciwko osobie trzeciej.
+  [zasądzenie wierzytelności], (2) wyrok pauliański z klauzulą
+  wykonalności nadaną przeciwko osobie trzeciej.
 ```
 
 ### 8d. Wierzyciel pauliański a wierzyciele hipoteczni osoby trzeciej
 (uchwała SN z 2.02.2022, sygn. **III CZP 32/22**, OSNC 2022/9, poz. 87)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 5 źródeł zgodnych (standardyprawa.pl,
-   filipiakbabicz.com, kancelariamadejczyk.biz, palestra.pl [przegląd
-   orzecznictwa SN], sn.pl [strona własna Sądu Najwyższego])
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst uchwały
 
 ⭐⭐⭐ Mimo art. 532 KC (pierwszeństwo wierzyciela pauliańskiego przed
   wierzycielami osoby trzeciej), w RAZIE ZBIEGU z wierzycielem
@@ -158,8 +161,9 @@ sygn. **III CZP 60/19**)
   wieczystej roszczenia wierzyciela pauliańskiego — ZASTOSOWANIE MAJĄ
   REGUŁY PIERWSZEŃSTWA z ustawy o księgach wieczystych i hipotece, NIE
   pierwszeństwo z art. 532 KC (⭐⭐⭐ osłabienie pozycji wierzyciela
-  pauliańskiego — art. 532 KC NIE dotyczy wierzycieli RZECZOWYCH osoby
-  trzeciej, tylko jej wierzycieli osobistych)
+  pauliańskiego — art. 532 KC literalnie nie ogranicza pierwszeństwa do
+  wierzycieli osobistych osoby trzeciej, ale ustępuje regułom u.k.w.h. przy hipotece
+  ustanowionej czynnością prawną przed ujawnieniem roszczenia)
   ⭐⭐ WYJĄTEK/OBRONA: wierzyciel pauliański MOŻE zwalczyć pierwszeństwo
   hipoteczne, wykazując, że wierzyciel hipoteczny uzyskał zabezpieczenie
   w ZŁEJ WIERZE w rozumieniu art. 6 ust. 2 u.k.w.h. (wiedział o
@@ -169,8 +173,9 @@ sygn. **III CZP 60/19**)
   ⭐⭐⭐ ŚRODEK ZAPOBIEGAWCZY: zabezpieczenie w KAŻDYM procesie pauliańskim
   w formie wpisu do KW ZAKAZU rozporządzania i obciążania nieruchomości
   (art. 730 i n. KPC) — chroni przed KOLEJNYMI zabezpieczeniami rzeczowymi
-  osoby trzeciej. ⚠️ Zakaz ten NIE chroni skutecznie przed hipotekami
-  PRZYMUSOWYMI ustanowionymi w wyniku czynności procesowej (np. na
+  osoby trzeciej. ⚠️ Uchwała nie wypowiada się o hipotece
+  przymusowej (dotyczy hipoteki z czynności prawnej na użytkowaniu
+  wieczystym). Zakaz może NIE chronić przed hipotekami PRZYMUSOWYMI ustanowionymi w wyniku czynności procesowej (np. na
   szkodę wierzyciela pauliańskiego) — tu konieczna osobna skarga
   pauliańska przeciwko takiej hipotece przymusowej.
 ```
@@ -179,8 +184,7 @@ sygn. **III CZP 60/19**)
 (uchwała SN, skład 7 sędziów, z 14.06.2023, sygn. **III CZP 84/22**)
 
 ```
-✅ ZWERYFIKOWANE 2026-08-20 — 3 źródła zgodne (prawo.pl, kancelariamw.pl,
-   elzbietaliberda.pl)
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 — pełny tekst uchwały
 
 ⭐⭐⭐ ZMIANA PARADYGMATU: DOTĄD powszechnie przyjmowano, że z chwilą
   ogłoszenia upadłości dłużnika wierzyciele INDYWIDUALNI TRACĄ
@@ -192,7 +196,9 @@ sygn. **III CZP 60/19**)
   ⭐⭐ MECHANIZM: wierzyciel może CAŁY CZAS wytoczyć/popierać sprawę
   pauliańską, ryzykując jedynie, że syndyk W KTÓRYMŚ MOMENCIE wstąpi do
   procesu W JEGO MIEJSCE (wtedy wierzyciel traci samodzielność, a
-  ewentualny sukces zasila masę upadłości). JEŚLI syndyk NIE wstąpi
+  ewentualny sukces zasila masę upadłości). Syndyk może żądać uznania
+  czynności za bezskuteczną tylko w 2 LATA od ogłoszenia upadłości, chyba
+  że podnosi to zarzutem (art. 132 ust. 3 PrUpad). JEŚLI syndyk NIE wstąpi
   (np. brak środków, odmienna ocena szans) — wierzyciel, który wygra
   sprawę, wygrywa ją DLA SIEBIE indywidualnie, ze skutkami OGRANICZONYMI
   do art. 532 KC (tylko względem SIEBIE, NIE względem masy upadłości).
@@ -209,7 +215,7 @@ sygn. **III CZP 60/19**)
 | Temat | Gdzie |
 |---|---|
 | Podział majątku wspólnego, dział spadku jako czynność krzywdząca | poza zakresem tej naprawy |
-| Skarga pauliańska a upadłość OSOBY TRZECIEJ (nie dłużnika) | kwestia NIE do końca rozstrzygnięta w orzecznictwie (materiał źródłowy wskazuje na dwie linie orzecznicze — wyrok V CSK 13/18 i wyrok V CSK 321/15 — ⚠️ NIEZWERYFIKOWANE RZĄD 1/2 niezależnie w tej sesji, wymaga weryfikacji przed powołaniem) |
+| Skarga pauliańska a upadłość OSOBY TRZECIEJ (nie dłużnika) | Wyrok SN z 27.03.2019, V CSK 13/18: po ogłoszeniu upadłości osoby trzeciej wierzyciel zgłasza wierzytelność sędziemu komisarzowi, a syndyk nie ma legitymacji biernej w procesie pauliańskim „z pominięciem procedury dochodzenia wierzytelności określonej w prawie upadłościowym” (na tle PrUp w ówczesnym brzmieniu). Inna sytuacja — wyrok SN z 11.02.2016, V CSK 321/15: czynność bezskuteczna wobec masy (art. 134 PrUp), syndyk zbywcy może żądać wyłączenia przedmiotu z masy upadłości nabywcy. ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 |
 | Uchwała o wypłacie dywidendy jako przedmiot skargi pauliańskiej | ⚠️ NIE zbadane w tej sesji — punkt startowy |
 
 
@@ -227,10 +233,6 @@ sygn. **III CZP 60/19**)
 ---
 
 ## ⚠️ POZOSTAJE DO POGŁĘBIENIA (jawnie oznaczone, poza zakresem tej naprawy)
-- Postanowienie I CSK 1119/23 (ekwiwalentność świadczeń) — data i pełna
-  treść niepotwierdzone RZĄD 1 w tej sesji.
-- Wyroki V CSK 13/18 i V CSK 321/15 (upadłość osoby trzeciej) —
-  niezweryfikowane niezależnie, tylko z materiału źródłowego.
 - Art. 13f KSCU (opłata stała 1000 zł powyżej 20 000 zł WPS przy
   stwierdzonym roszczeniu) — ZWERYFIKOWANE i POTWIERDZONE (lexlege.pl,
   isap.sejm.gov.pl PDF, zimmerman.com.pl), ale NIE dopisane jeszcze do

@@ -25,7 +25,7 @@ def frontmatter(path):
 
 class EditionTests(unittest.TestCase):
     def test_skill_versions_and_plugin_metadata(self):
-        self.assertEqual(len(MANIFEST["source_versions"]), 32)
+        self.assertEqual(len(MANIFEST["source_versions"]), 33)
         for name, version in MANIFEST["source_versions"].items():
             with self.subTest(skill=name):
                 meta = frontmatter(SKILLS / name / "SKILL.md")
@@ -33,6 +33,13 @@ class EditionTests(unittest.TestCase):
                 plugin = json.loads((SKILLS / name / ".claude-plugin/plugin.json").read_text(encoding="utf-8"))
                 for field in ["name", "version", "description"]:
                     self.assertEqual(str(meta[field]), plugin[field])
+
+    def test_jurisdiction_packages_are_available(self):
+        manifest = (SKILLS / "prawo-polskie-v2/JURYSDYKCJA.md").read_text(encoding="utf-8")
+        self.assertIn("prawo-polskie-moduly-v1/krajowe/", manifest)
+        self.assertTrue((SKILLS / "prawo-polskie-moduly-v1/SKILL.md").is_file())
+        self.assertTrue((SKILLS / "jurysdykcje/rwanda/prawo-rwandyjskie/JURYSDYKCJA.md").is_file())
+        self.assertIn("JUR:<klucz>", (SKILLS / "shared/CODEX-ADAPTER.md").read_text(encoding="utf-8"))
 
     def test_codex_ui_metadata_supported(self):
         for name in MANIFEST["source_versions"]:

@@ -1,5 +1,25 @@
 # CHANGELOG — dr-01-ustroj-konstytucyjny-i-zrodla-prawa
 
+
+- 3.49 (2026-12-25): Inspekcja 2026-12-25: brakujące wiersze aktów, zakresy zmian z rejestru w nagłówkach, rejestr zmian nie traci uściśleń (ELI 2026-12-25)
+- 3.48 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
+- 3.48 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
+- 3.47 (2026-12-23): Uzupełnienia modułów: KRUS art. 16, podmioty zbiorowe art. 4a, sygnaliści, zdrowie zwierząt i schroniska, sumy kontrolne
+- 3.46 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
+- 3.45 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
+- 3.44 (2026-12-23): inspekcja 155 modułów i map z ELI 2026-12-23: poprawki terminów, kar, właściwości, organów, numerów t.j.
+- 3.43 (2026-12-23): Inspekcja kolejnych 75 najstarszych modulow DR: korekty z ELI (KK, KW, KP, KPA, PrFarm, cudzoziemcy, compliance)
+- 3.42 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
+- 3.41 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
+- 3.40 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
+- 3.39 (2026-12-22): Przegląd ELI 2026-12-22: zmiany po t.j. (2026/1733, 1742, 1744, 1745, 1632 w życie), migawki stanu prawnego zamknięte 2026-12-22
+- 3.38 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
+- 3.37 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
+- 3.36 (2026-12-18): W-6 z wyprzedzeniem: PUSP 2026/1621 od 2026-12-19 (art. 5 § 2a — forma komunikowania się i bezpłatny tłumacz; art. 157 § 1–1e — lista biegłych w systemie teleinformatycznym, przejściowe art. 2–3 do 2027-03-19; art. 175da § 9) — sprawdzone w ELI, reguła w mod-USP; migawka zamknięta
+- 3.35 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
+- 3.34 (2026-12-16): mapa_dzu: t.j. Dz.U. 2026 poz. 1603 (UPPC, ELI 2026-12-16) — synchronizacja T11
+- 3.33 (2026-12-16): Etap 2 aktualizacji prawa: nowelizacje po t.j. wdrożone w modułach DR-01–DR-16 (nagłówki W-2, brzmienie od/do i przepisy przejściowe W-4–W-6, odczyt z text.pdf w ELI 2026-12-16; check_nowelizacje 1435 -> 9 znalezisk, pozostałe 9 to moduły metodyczne DR-16 bez jednego aktu); korekty merytoryczne potwierdzone w ELI (m.in. KK art. 205 uchylony, art. 67 § 3 KK, art. 190 KPK, VAT art. 100 ust. 3–7, ryczałt 12,5%, PrFarm art. 94a i 129b od 2026-12-03, UPPC t.j. 2026/1603); REJESTR-ZMIAN-W-CZASIE tabele B i C; migawka stanu zamknięta na 2026-12-16 (T52 PASS, otwarte 0)
+- 3.32 (2026-12-16): Migawka stanu prawnego (W-8, T52): sekcja migawki 2026-12-16 w MAPA-AKTOW każdej DR i w ROUTING-MAP (t.j. i akty pierwotne z nagłówków, nowelizacje po nich wg ELI, otwarte pozycje). DR-10: usunięty błędny nagłówek „UDL — t.j. 2026/15→1628” (to t.j. ustawy o zawodach pielęgniarki i położnej; UDL = t.j. 2026/156, zm. 2026/972 — art. 27a), nagłówek UZPP t.j. 2026/1628 (obejmuje 2026/26, 203, 986, 1123; art. 16 ust. 2026/1123 od 2027-01-01). DR-08: skrót USP z pełną nazwą (samorząd powiatowy ≠ ustrój sądów). KATALOG-TJ przebudowany (mapy_tj.py).
 - 3.31 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
 - 3.30 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 - 3.29 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13

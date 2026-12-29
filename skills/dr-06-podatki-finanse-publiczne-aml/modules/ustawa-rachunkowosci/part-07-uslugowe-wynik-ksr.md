@@ -1,7 +1,7 @@
 # Ustawa o rachunkowości — część 7: usługowe prowadzenie ksiąg, wynik finansowy, Krajowe Standardy Rachunkowości
 
 **Akt:** AML (ustawa o przeciwdziałaniu praniu pieniędzy oraz finansowaniu terroryzmu) — t.j. Dz.U. 2025 poz. 644 (zm. po t.j.: 2025/1669 od 2026-06-30 — art. 72; 2026/875 [OD 2027-01-01: 2026/875] — art. 129f, 129h; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 2, 89).
-**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 2, 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
+**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ustawa-rachunkowosci.md` (podział 2026-08-20,
@@ -53,24 +53,25 @@ WYMOGI OSOBOWE (art. 76a ust. 3) — działalność MOGĄ wykonywać
   odpowiedzialności CYWILNEJ za szkody WYRZĄDZONE w związku Z
   prowadzoną działalnością — SZCZEGÓŁOWY zakres ubezpieczenia
   OBOWIĄZKOWEGO (W TYM sumę GWARANCYJNĄ) OKREŚLA rozporządzenie
-  ministra WŁAŚCIWEGO ds. instytucji FINANSOWYCH — ⚠️ [DO
-  WERYFIKACJI PRZY SPRAWIE] aktualna suma GWARANCYJNA na DANY rok
-  (wskazywana W ROUTING-MAP jako Dz.U. 2014 poz. 1616 — ⚠️
-  [NIEWERYFIKOWANE BEZPOŚREDNIO] sprawdź, CZY NIE zastąpiono
-  NOWSZYM aktem WYKONAWCZYM)
+  ministra WŁAŚCIWEGO ds. instytucji FINANSOWYCH — Dz.U. 2014 poz. 1616 (obowiązuje, ELI
+  2026-12-23); suma GWARANCYJNA — co najmniej równowartość 10 000 euro na
+  jedno zdarzenie (§ 4), polisa najpóźniej w dniu poprzedzającym rozpoczęcie
+  działalności (§ 3); wyjątek: biegli rewidenci i doradcy podatkowi, których
+  OC zawodowe obejmuje usługowe prowadzenie ksiąg (art. 76h ust. 3)
 
-⭐ POWIĄZANIE Z SANKCJAMI (art. 77, sekcja 5 w pliku
+⭐ POWIĄZANIE Z SANKCJAMI (art. 79 pkt 6 i 7, sekcja 5 w pliku
 `part-05-sankcje-skonsolidowane.md`): PROWADZENIE działalności
   usługowego PROWADZENIA ksiąg BEZ wymaganego UBEZPIECZENIA OC (art.
-  76h ust. 1) JEST samodzielnym CZYNEM zabronionym Z art. 77 u.o.r.
-  (ROZSZERZONY katalog, patrz SEKCJA 5) — ⭐⭐ PRAKTYCZNA implikacja:
+  76h ust. 1) JEST samodzielnym CZYNEM zabronionym Z art. 79 pkt 7 u.o.r.
+  (grzywna albo ograniczenie wolności; pkt 6 — działanie bez warunków
+  z art. 76a ust. 3) — ⭐⭐ PRAKTYCZNA implikacja:
   KAŻDY klient prowadzący BIURO rachunkowe POWINIEN być zapytany
   O aktualność POLISY OC PRZED podjęciem współpracy Z NIM jako klient
   KANCELARII (RYZYKO odpowiedzialności KARNEJ po JEGO stronie, ALE
   RÓWNIEŻ ryzyko dla KLIENTÓW tego biura W razie SZKODY BEZ pokrycia)
 
 ⭐ POWIĄZANIE Z AML: biura RACHUNKOWE (usługowe PROWADZENIE ksiąg) SĄ
-  ZWYKLE "instytucjami OBOWIĄZANYMI" na GRUNCIE ustawy AML — SPRAWDŹ
+  "instytucjami OBOWIĄZANYMI" na GRUNCIE ustawy AML (art. 2 ust. 1 pkt 17) — SPRAWDŹ
   POWIĄZANIE z mod-ustawa-AML-instytucje-obowiazkowe.md, JEŻELI
   klient PROWADZI/korzysta Z usług BIURA rachunkowego — OBOWIĄZKI
   AML SĄ ODRĘBNE od samych wymogów Z Rozdziału 8a u.o.r.
@@ -92,8 +93,9 @@ metody WYCENY z art. 28, BEZ mechanizmu USTALANIA wyniku finansowego.
   sekcja)
 
 ⚠️ [ZAKRES OGRANICZONY W TEJ SESJI] SZCZEGÓŁOWA treść art. 42-44
-  (WARIANTY rachunku ZYSKÓW i strat — kalkulacyjny VS porównawczy,
-  ustalanie WYNIKU w JEDNOSTKACH prowadzących DZIAŁALNOŚĆ o różnym
+  (art. 42 — składniki wyniku jednostek innych niż banki i zakłady
+  ubezpieczeń, art. 43 — banki, art. 44 — ubezpieczyciele; WARIANTY rachunku
+  ZYSKÓW i strat, kalkulacyjny VS porównawczy, reguluje art. 47; ustalanie WYNIKU w JEDNOSTKACH prowadzących DZIAŁALNOŚĆ o różnym
   CHARAKTERZE, MECHANIZM rezerw i ROZLICZEŃ międzyokresowych PRZY
   ustalaniu wyniku) NIE BYŁA przedmiotem PEŁNEJ, pogłębionej
   weryfikacji W tej sesji — SYGNALIZOWANA jako TEMAT do dalszego
@@ -147,9 +149,10 @@ Dz.U.
 
 STANDARDY JUŻ PRZYWOŁANE W TYM MODULE (potwierdzenie SPÓJNOŚCI
   wewnętrznej):
-  □ KSR nr 4 — rezerwy, bierne ROZLICZENIA międzyokresowe kosztów,
-    zobowiązania WARUNKOWE (przywołany W sekcji 4b, wycena)
-  □ KSR nr 12 — inwentaryzacja (przywołany W sekcji 3b)
+  □ KSR nr 6 — rezerwy, bierne ROZLICZENIA międzyokresowe kosztów,
+    zobowiązania WARUNKOWE (sekcja 4b, wycena); KSR nr 4 dotyczy utraty wartości aktywów
+  □ inwentaryzacja (sekcja 3b) — NIE KSR nr 12 (ten dotyczy działalności rolniczej); szukaj
+    stanowiska Komitetu Standardów Rachunkowości w sprawie inwentaryzacji zapasów
 
 ⭐ ZNACZENIE PRAKTYCZNE: KSR NIE MAJĄ mocy PRAWA powszechnie
   obowiązującego (W przeciwieństwie DO samej ustawy), ALE STANOWIĄ

@@ -1,8 +1,8 @@
 # mod-KK-slupy-fikcyjna-reprezentacja-spolki
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-17
 **Rola w systemie:** odpowiedź na pytanie użytkownika o dwa zjawiska
@@ -57,32 +57,32 @@ UŁATWIA jego popełnienie.
 □ Fikcyjne faktury VAT / karuzele VAT — mechanizm "znikającego podatnika":
   sieć spółek, w tym prowadzonych przez słupów, wprowadza do obrotu
   fikcyjne faktury w celu wyłudzenia zwrotu podatku — surowe zagrożenie
-  karą (do 25 lat pozbawienia wolności przy zorganizowanej przestępczości
-  fakturowej wielkiej wartości — ⚠️ zweryfikuj aktualny wymiar i
-  kwalifikację, np. zbieg z art. 258 KK, przy konkretnej sprawie)
+  karą (art. 277a §1 KK: od 5 do 25 lat, gdy fałszerstwo z art. 270a §1
+  lub 271a §1 dotyczy faktur na kwotę ponad 10-krotności mienia wielkiej
+  wartości; działanie w grupie nie jest wymagane, zbieg z art. 258 KK osobno)
 ```
 
 ### 3. Rozbieżność orzecznictwa — "świadomy" vs "nieświadomy" słup
 
-**Odnotowana WPROST rozbieżność w praktyce sądowej** (potwierdzona
-niezależnie przez różne źródła praktyków): sądy różnie podchodzą do
-oceny słupów, którzy twierdzą, że NIE MIELI świadomości uczestnictwa
-w przestępczym procederze:
+**Punkt wyjścia z ustawy:** bez umyślności nie ma odpowiedzialności za oszustwo, pranie pieniędzy
+ani udział w grupie (art. 8 KK — występek nieumyślny tylko, gdy ustawa tak stanowi). Umyślność to
+jednak także ZAMIAR EWENTUALNY: sprawca przewiduje możliwość popełnienia czynu i na to się godzi
+(art. 9 § 1 KK). Samo milczenie albo bierność nie zastępuje zamiaru.
 ```
-LINIA SUROWSZA: "niedziałanie/bierność jest również popełnieniem
-  przestępstwa przez milczenie" — sądy przyjmujące tę linię NIE biorą
-  pod uwagę argumentu o braku świadomości, traktując rolę słupa jako
-  z natury rzeczy podejrzaną (zwłaszcza gdy figurant otrzymywał
-  wynagrodzenie za samo "użyczenie" danych/podpisu)
-LINIA ŁAGODNIEJSZA: uwzględnia, że część osób REALNIE nie miała
-  świadomości popełnienia przestępstwa (zwerbowani pod pozorem
-  "łatwego zarobku", w tym uczciwie działający przedsiębiorcy
-  wciągnięci nieświadomie w łańcuch karuzeli VAT jako "pośrednicy")
+OCENA SUROWSZA: z okoliczności (wynagrodzenie za samo "użyczenie" danych lub
+  podpisu, brak realnych czynności, oddanie dostępu do rachunku) sąd wyprowadza,
+  że figurant GODZIŁ SIĘ na przestępstwo — zamiar ewentualny
+OCENA ŁAGODNIEJSZA: figurant został wprowadzony w błąd i przestępstwa nie
+  przewidywał (zwerbowany pod pozorem "łatwego zarobku", przedsiębiorca
+  nieświadomie wciągnięty w karuzelę VAT) — brak zamiaru
 ```
+⚠️ To dwa kierunki oceny dowodów, a nie potwierdzone sygnaturami linie orzecznicze; przed powołaniem
+wyszukaj orzeczenia (`orzeczenia-sadowe-v2`).
+
 **Znaczenie praktyczne dla obrony:** kluczowa linia obrony to wykazanie
 BRAKU ZAMIARU (art. 9 KK — wymóg winy umyślnej dla większości z tych
-przestępstw) — ale orzecznictwo jest NIEJEDNOLITE co do tego, jak
-wysoko ustawia się próg wymaganej świadomości. Argument "nie wiedziałem,
+przestępstw) — ale o zamiarze rozstrzyga ocena całokształtu
+okoliczności. Argument "nie wiedziałem,
 byłem tylko figurantem" bywa oceniany surowo, zwłaszcza gdy figurant
 otrzymał WYNAGRODZENIE za samo pełnienie tej roli (co sądy traktują
 jako poszlakę świadomości nielegalnego charakteru przedsięwzięcia).
@@ -100,7 +100,7 @@ wolności, nie zamiast niej.
 
 Rzeczywisty decydent, ukryty za słupem, odpowiada jako:
 ```
-□ Sprawca KIEROWNICZY lub POLECAJĄCY (art. 18 §1 zd. 2-3 KK) — kieruje
+□ Sprawca KIEROWNICZY lub POLECAJĄCY (art. 18 §1 KK) — kieruje
   wykonaniem czynu przez inną osobę (słupa) lub wykorzystując jej
   uzależnienie poleca jej wykonanie czynu — odpowiada JAK ZA
   SPRAWSTWO, z pełnym zagrożeniem karą właściwym dla przestępstwa
@@ -117,13 +117,15 @@ DODATKOWO na odpowiedzialność z:
 ```
 □ Art. 296 KK (nadużycie zaufania przy zarządzaniu majątkiem spółki) —
   do 5 lat, przy szkodzie wielkich rozmiarów do 10 lat
-□ Art. 586-590 KSH (przestępstwa gospodarcze): niezgłoszenie wniosku
-  o upadłość w terminie (art. 586, do 1 roku), podanie fałszywych
-  danych w dokumentach rejestrowych, nieprowadzenie ksiąg rachunkowych
+□ KSH: niezgłoszenie wniosku o upadłość (art. 586, do 1 roku), ogłaszanie lub
+  przedstawianie nieprawdziwych danych (art. 587, do 2 lat; nieumyślnie do 1 roku)
+□ Nieprowadzenie ksiąg rachunkowych — ustawa o rachunkowości, nie KSH
 □ Art. 299 KSH (odpowiedzialność CYWILNA, nie karna) — subsydiarna
-  odpowiedzialność członków zarządu wobec wierzycieli przy bezskutecznej
+  odpowiedzialność członków zarządu spółki z o.o. wobec wierzycieli przy bezskutecznej
   egzekucji z majątku spółki — to JEST realnym ryzykiem finansowym
-  słupa, niezależnym od odpowiedzialności karnej
+  słupa, niezależnym od odpowiedzialności karnej; zwolnienie (§ 2): wniosek
+  o upadłość lub restrukturyzacja we właściwym czasie, brak winy albo brak
+  szkody wierzyciela
 ```
 **Praktyczna pułapka dla "słupa":** formalne pełnienie funkcji prezesa
 naraża go na kumulację odpowiedzialności karnej (jako współsprawca/
@@ -140,7 +142,7 @@ za wynagrodzeniem" jest ryzykiem wielowarstwowym, nie tylko jednym.
 ```
 1. FALSUS PROCURATOR (art. 103 KC) — dotyczy PEŁNOMOCNIKA działającego
    bez umocowania lub z przekroczeniem jego zakresu
-2. FAŁSZYWY ORGAN OSOBY PRAWNEJ (art. 39 KC + analogia do art. 103 KC)
+2. FAŁSZYWY ORGAN OSOBY PRAWNEJ (art. 39 KC — reguluje to wprost)
    — dotyczy osoby działającej JAKO ORGAN spółki (np. rzekomy członek
    zarządu) bez odpowiedniego umocowania/wpisu/uchwały
 ```
@@ -161,13 +163,20 @@ za wynagrodzeniem" jest ryzykiem wielowarstwowym, nie tylko jednym.
 ```
 
 **Potwierdzenie może być DOROZUMIANE** (np. przez wykonywanie umowy),
-ale orzecznictwo (SA Warszawa, VII AGa 196/19) nakazuje NIE interpretować
-takich zachowań rozszerzająco — wymaga wykazania, że mocodawca WIEDZIAŁ
-o zawarciu umowy w jego imieniu.
+ale mocodawca musi WIEDZIEĆ o zawarciu umowy w jego imieniu (SA w Szczecinie
+z 26.01.2016, I ACa 1037/15, SAOS 226239). Kto powołuje się na potwierdzenie, musi je
+wykazać; odmowa nie wymaga formy szczególnej i może nią być sam pozew oparty
+na nieważności umowy (SA Warszawa z 7.11.2022, VII AGa 196/19, SAOS 482197).
 
-### 9. Fałszywy organ osoby prawnej (art. 39 KC) — zastosowanie per analogiam art. 103 KC
+### 9. Fałszywy organ osoby prawnej (art. 39 KC)
 
-**Kluczowe ustalenie orzecznicze (SN, wyrok z 22.01.2014, sygn. III CSK
+**Stan obowiązujący (art. 39 KC, wprost):** § 1 — umowa zawarta bez umocowania lub
+z jego przekroczeniem zależy od potwierdzenia przez osobę prawną; § 2 — druga strona
+może wyznaczyć termin, po nim jest wolna; § 3 — brak potwierdzenia: zwrot świadczenia
+i naprawienie szkody; § 4 — czynność JEDNOSTRONNA (np. wypowiedzenie) jest NIEWAŻNA,
+chyba że adresat zgodził się na działanie bez umocowania.
+
+**Tło historyczne — orzeczenie na tle DAWNEGO brzmienia art. 39 KC (SN, wyrok z 22.01.2014, sygn. III CSK
 33/13):** ustawodawca NIE miał woli uznania WSZYSTKICH czynności
 dokonanych przez osoby działające jako organ osoby prawnej BEZ
 umocowania za BEZWZGLĘDNIE NIEWAŻNE. Możliwe jest zastosowanie per
@@ -180,11 +189,12 @@ a) organ jest "prawidłowo ukształtowany", ale dla skuteczności czynności
 b) gdy od początku brakuje właściwej reprezentacji osoby prawnej
    (np. osoba w ogóle nie jest/nie była członkiem zarządu)
 ```
-**Powiązanie z art. 17 KSH:** czynności prawne wymagające zgody
-korporacyjnej (uchwały wspólników/rady nadzorczej) dokonane BEZ tej
-zgody — objęte SANKCJĄ BEZSKUTECZNOŚCI ZAWIESZONEJ (nie nieważnością
-bezwzględną), z możliwością potwierdzenia NASTĘPCZO, nawet z MOCĄ
-WSTECZNĄ (art. 17 §2 KSH).
+**Powiązanie z art. 17 KSH:** brak uchwały wspólników, walnego lub rady nadzorczej
+wymaganej przez USTAWĘ → czynność NIEWAŻNA (§ 1), chyba że zgodę wyrażono przed
+oświadczeniem spółki albo do 2 MIESIĘCY po nim — z mocą wsteczną (§ 2). Zgoda wymagana
+wyłącznie przez UMOWĘ LUB STATUT → czynność WAŻNA, odpowiedzialność tylko wewnętrzna (§ 3).
+Działanie osoby bez umocowania jako organu → art. 39 KC: ważność umowy zależy od
+potwierdzenia przez osobę prawną (bezskuteczność zawieszona wprost z ustawy).
 
 **Znaczenie wpisu w KRS (art. 14 i 17 ustawy o KRS):** orzecznictwo SN
 zajmowało się odrębnie kwestią skutków czynności dokonanej przez osobę
@@ -203,15 +213,15 @@ Fikcyjna reprezentacja może ZBIEGAĆ SIĘ z odpowiedzialnością karną, gdy:
 □ Wiąże się z PODROBIENIEM dokumentu (fałszywa uchwała zarządu,
   sfałszowany podpis, sfabrykowane pełnomocnictwo) → art. 270 KK
   (patrz `mod-KK-art270-310-falszerstwa-dokumentow.md`)
-□ Wiąże się z podaniem FAŁSZYWYCH DANYCH do KRS → art. 587-590 KSH
+□ Wiąże się z podaniem FAŁSZYWYCH DANYCH do KRS → art. 587 KSH
 □ Osoba "rzekomo reprezentująca" wykorzystała to do WYŁUDZENIA/OSZUSTWA
   kontrahenta → art. 286 KK (Część A powyżej)
 □ Rzeczywisty decydent posłużył się fikcyjną reprezentacją, by uniknąć
   ZAKAZU prowadzenia działalności/pełnienia funkcji orzeczonego przez
   sąd (np. zakaz z art. 41 §1 KK lub art. 373-374 Prawa upadłościowego)
   → możliwe naruszenie art. 244 KK (niezastosowanie się do orzeczonego
-  środka karnego) — ⚠️ NIE zweryfikowano wprost w tej sesji, sprawdź
-  przy konkretnej sprawie, gdzie słup jest używany WŁAŚNIE do obejścia
+  przez sąd zakazu m.in. zajmowania stanowiska lub prowadzenia działalności),
+  gdy słup jest używany WŁAŚNIE do obejścia
   zakazu orzeczonego wobec realnego decydenta
 ```
 
@@ -221,7 +231,7 @@ Fikcyjna reprezentacja może ZBIEGAĆ SIĘ z odpowiedzialnością karną, gdy:
 □ Czy osoba działająca "jako organ" spółki miała FORMALNE umocowanie
   (wpis do KRS, uchwała powołująca) w chwili dokonania czynności?
 □ Jeśli NIE — czy czynność została NASTĘPCZO potwierdzona przez
-  właściwy organ spółki (per analogiam art. 103 KC)?
+  spółkę przez właściwy organ (art. 39 §1 KC)? Czynność jednostronna: nieważna (§4)
 □ Czy druga strona (kontrahent) działała w DOBREJ WIERZE, opierając się
   na wpisie w KRS — czy to ją chroni niezależnie od rzeczywistego
   stanu umocowania?
@@ -284,12 +294,12 @@ START: Czy osoba formalnie pełni funkcję (prezes/wspólnik) BEZ
 │              odpowiedzialność z KSH/art. 296 KK jeśli formalnie
 │              członek zarządu
 │        Zawsze sprawdź RÓWNOLEGLE: kto jest rzeczywistym decydentem
-│        (sprawca kierowniczy/polecający, art. 18 §1 zd. 2-3)
+│        (sprawca kierowniczy/polecający, art. 18 §1)
 │
 └─ NIE (pytanie dot. WAŻNOŚCI konkretnej czynności prawnej, nie
    odpowiedzialności karnej osoby) → FIKCYJNA REPREZENTACJA (Część B)
    → ustal, czy to falsus procurator (pełnomocnik, art. 103 KC) czy
-     fałszywy organ (art. 39 KC per analogiam) → sprawdź czy nastąpiło
+     fałszywy organ (art. 39 KC) → sprawdź czy nastąpiło
      potwierdzenie, czy kontrahent chroniony wpisem w KRS, czy zbieg
      z odpowiedzialnością karną (Część B.10)
 ```

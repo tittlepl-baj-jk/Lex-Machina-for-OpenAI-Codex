@@ -30,6 +30,12 @@ kopii każdego skilla w sesji. Wersję odczytuj z oryginalnego YAML w SKILL.md.
 Nie odczytuj starego CODEX-SOURCE-FRONTMATTER.yaml: ta edycja zachowuje źródłowe
 metadane bez przepisywania i nie wymaga hotfixu T38.
 
+`view JUR:<klucz>` rozwiąż według aktywnej jurysdykcji przez jej plik
+`JURYSDYKCJA.md`, jak opisuje UNIVERSAL-RUNTIME-ADAPTER.md §1B. Polska:
+`prawo-polskie-v2/JURYSDYKCJA.md`; moduły mogą należeć także do
+`prawo-polskie-moduly-v1`. Pakiety innych krajów znajdują się pod
+`jurysdykcje/<kraj>/`; nie zastępuj brakującego modułu prawem innego kraju.
+
 ## Operacje i artefakty
 
 `view` oznacza świeży odczyt pliku; web_search/web_fetch odpowiadają narzędziom
@@ -97,13 +103,18 @@ def build(checkout: Path, output: Path, channel: str, date: str) -> dict:
         raise ValueError("Official checkout must be clean before building")
     source = choose_source(checkout, channel)
     versions = source_versions(source)
-    if len(versions) != 32:
-        raise ValueError(f"Source shape changed: expected 32 skills, found {len(versions)}")
+    if len(versions) != 33 or "prawo-polskie-moduly-v1" not in versions:
+        raise ValueError(f"Source shape changed: expected 33 skills including PL modules, found {len(versions)}")
     skills = output / "skills"
     skills.mkdir(parents=True)
     for name in versions:
         shutil.copytree(source / name, skills / name,
                         ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
+    jurisdiction = source / "jurysdykcje"
+    if not (jurisdiction / "rwanda" / "prawo-rwandyjskie" / "JURYSDYKCJA.md").is_file():
+        raise ValueError("Source jurisdiction package is missing")
+    shutil.copytree(jurisdiction, skills / "jurysdykcje",
+                    ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
     changes = []
     for name in versions:
         path = skills / name / "SKILL.md"
@@ -126,9 +137,10 @@ def build(checkout: Path, output: Path, channel: str, date: str) -> dict:
         note = ("\n<!-- Codex integration: source frontmatter preserved. -->\n"
                 f"> Przed wykonaniem w Codex odczytaj `{link}`.\n\n")
         if name == "prawny-router-v3":
-            body = text[match.end():].lstrip("\n")
-            first, separator, rest = body.partition("\n")
-            text = text[:match.end()] + first + f" <!-- Codex: ../shared/CODEX-ADAPTER.md -->" + separator + rest
+            text, count = re.subn(r"(?m)^(# Router Prawny v3 —[^\n]*)$",
+                                  r"\1 <!-- Codex: ../shared/CODEX-ADAPTER.md -->", text, count=1)
+            if count != 1:
+                raise ValueError("Router heading not found; cannot safely insert Codex adapter reference")
         else:
             text = text[:match.end()] + note + text[match.end():].lstrip("\n")
         path.write_text(text, encoding="utf-8")
@@ -152,7 +164,8 @@ def build(checkout: Path, output: Path, channel: str, date: str) -> dict:
     old = "[sys.executable, str(path)] + args,"
     if old in text:
         text = text.replace(old, '[sys.executable, "-B", "-X", "utf8", str(path)] + args,', 1)
-        text = text.replace("        text=True,\n", '        text=True,\n        encoding="utf-8", errors="replace",\n', 1)
+        if 'encoding="utf-8"' not in text:
+            text = text.replace("        text=True,\n", '        text=True,\n        encoding="utf-8", errors="replace",\n', 1)
         runner.write_text(text, encoding="utf-8")
         changes.append({"path": runner.relative_to(output).as_posix(), "change": "Windows UTF-8 subprocess output; prevent Python cache"})
 
@@ -186,6 +199,23 @@ def build(checkout: Path, output: Path, channel: str, date: str) -> dict:
             common.write_text(text, encoding="utf-8")
             changes.append({"path": common.relative_to(output).as_posix(),
                             "change": "Normalize reference graph paths on Windows without changing graph rules"})
+
+    # Registry keys use forward slashes even when the host is Windows. Without
+    # this, open findings are silently skipped by the offline content audit.
+    content_audit = skills / "audyt-systemu-v4" / "scripts" / "kontrola_tresci.py"
+    if content_audit.exists():
+        text = content_audit.read_text(encoding="utf-8")
+        replacements = {
+            "str(p.resolve().relative_to(a.root.resolve()))": "p.resolve().relative_to(a.root.resolve()).as_posix()",
+            "str(f.relative_to(root))": "f.relative_to(root).as_posix()",
+        }
+        for before, after in replacements.items():
+            if before not in text:
+                raise ValueError(f"Content audit path contract changed: {before}")
+            text = text.replace(before, after)
+        content_audit.write_text(text, encoding="utf-8")
+        changes.append({"path": content_audit.relative_to(output).as_posix(),
+                        "change": "Normalize registry paths on Windows so open content findings are not skipped"})
 
     endpoints = 0
     for path in sorted(skills.rglob("*")):

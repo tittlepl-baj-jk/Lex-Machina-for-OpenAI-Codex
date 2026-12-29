@@ -1,6 +1,6 @@
 # Moduł [AY] — Pomoc społeczna, świadczenia i sprawy lokalowe publiczne
 
-**Akt:** UPS (ustawa o pomocy społecznej) — t.j. Dz.U. 2026 poz. 639 (zm. 2026/974 od 2026-08-05 — art. 1, 50–50b; 2026/986 od 2026-08-07 — art. 16b, 111a–112b).
+**Akt:** UPS (ustawa o pomocy społecznej) — t.j. Dz.U. 2026 poz. 639 (zm. 2026/974 od 2026-08-05 — art. 50, 50a, 50b (dodany); 2026/986 od 2026-08-07 — art. 16b, 111b (dodany), 112b (dodany); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 107 ust. 5b pkt 5).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -49,22 +49,23 @@ KRYTERIUM DOCHODOWE (art. 8 ustawy, podstawa: rozporządzenie RM z
   ⚠️ Rada gminy MOŻE, w drodze uchwały, PODWYŻSZYĆ kwoty uprawniające
   do zasiłków okresowego i celowego (art. 8 ust. 2) — sprawdzić lokalną
   uchwałę przed odmową z powodu przekroczenia kryterium ustawowego
+  ⚠️ Przekroczenie kryterium nie zamyka drogi: specjalny zasiłek celowy albo zasiłek
+  okresowy/celowy pod warunkiem zwrotu (art. 41); zdarzenie losowe i klęska — zasiłek
+  celowy niezależnie od dochodu (art. 40)
 
-PRZESŁANKA MATERIALNA (art. 7): dochód poniżej kryterium ORAZ
-  wystąpienie co najmniej JEDNEGO z powodów wymienionych w art. 7 pkt
-  2-15 (⚠️ katalog powodów NIE wypisany w tej sesji — sprawdź ISAP przy
-  konkretnej sprawie) LUB innych okoliczności uzasadniających pomoc
+PRZESŁANKA MATERIALNA (art. 7 i 8): przy świadczeniach PIENIĘŻNYCH dochód nieprzekraczający
+kryterium (wyjątki m.in. art. 40 i 41; interwencja kryzysowa bez względu na dochód — art. 47 ust. 2) ORAZ
+wystąpienie co najmniej JEDNEGO z powodów z art. 7 pkt 2–15 lub innych okoliczności
+uzasadniających pomoc (m.in. sieroctwo, bezdomność, bezrobocie, niepełnosprawność, długotrwała
+lub ciężka choroba, przemoc domowa, bezradność, alkoholizm lub narkomania, zdarzenie losowe)
 
-ZASIŁEK STAŁY (dla osób trwale niezdolnych do pracy z powodu wieku lub
-  całkowicie niezdolnych do pracy):
+ZASIŁEK STAŁY (dla osób niezdolnych do pracy z powodu wieku lub
+  całkowicie niezdolnych do pracy; warunek wejścia: dochód NIŻSZY niż 100%
+  kryterium — 1010 / 823 zł; 130% służy tylko do obliczenia kwoty; nie przysługuje
+  m.in. przy rencie socjalnej i świadczeniu pielęgnacyjnym — art. 37 ust. 1 i 4):
   □ Osoba samotnie gospodarująca: różnica między 130% kryterium (1313 zł)
-    a dochodem tej osoby, MAX 1000 zł... ⚠️ ROZBIEŻNA maksymalna kwota
-    między źródłami: infor.pl (2 artykuły) podaje starą wartość max
-    1000 zł w jednym miejscu, ale w innym artykule (marzec 2026) oraz
-    gazetaprawna.pl (marzec 2026) i rynekzdrowia.pl (grudzień 2025)
-    ZGODNIE podają NOWY max: **1229,05 zł** (wzrost z 1000 zł) — NOWA
-    wartość jest nowsza czasowo i szerzej potwierdzona, przyjąć 1229,05
-    zł jako aktualną, ale ZWERYFIKOWAĆ w ISAP przed cytowaniem w piśmie
+  a dochodem tej osoby, MAX 1229 zł (rozp. RM z 12.07.2024, Dz.U. 2024 poz. 1044, § 1 pkt 2
+  lit. d; kwota 1000 zł w art. 37 ust. 2 ustawy jest zweryfikowana tym rozporządzeniem)
   □ Osoba w rodzinie: różnica między 130% kryterium na osobę w rodzinie
     (1069,90 zł) a dochodem na osobę w rodzinie
 
@@ -72,14 +73,16 @@ INNE KWOTY (podwyższone od 2025, potwierdzone stabilne w 2026):
   □ Pomoc na usamodzielnienie: wzrost do 2066 zł (z 1837 zł)
   □ Świadczenie na naukę języka polskiego dla cudzoziemców ze statusem
     uchodźcy/ochroną uzupełniającą/pobytem czasowym: wzrost do 950 zł
-    (z 721 zł) — minimalna kwota
+  (z 721 zł) — kwota minimalna; maksymalna 1679 zł
 
 DOCHÓD — SPOSÓB LICZENIA (art. 8 ust. 3 i n.): suma miesięcznych
   przychodów z miesiąca poprzedzającego wniosek (lub miesiąca złożenia
   wniosku przy utracie dochodu), pomniejszona o podatek PIT, koszty
-  uzyskania przychodu, składki na ubezpieczenie zdrowotne i społeczne
+  uzyskania przychodu, składki na ubezpieczenie zdrowotne i społeczne oraz
+  alimenty świadczone na rzecz innych osób; nie wlicza się świadczeń z ust. 4
+  (m.in. świadczenie wychowawcze, zasiłek celowy)
 
-FORMY POMOCY (art. 15-16): świadczenia PIENIĘŻNE (zasiłki stały,
+FORMY POMOCY (art. 36): świadczenia PIENIĘŻNE (zasiłki stały,
   okresowy, celowy — m.in. na żywność, leki, ogrzewanie, pogrzeb) oraz
   NIEPIENIĘŻNE (praca socjalna, usługi opiekuńcze, interwencja
   kryzysowa, schronienie, posiłki, poradnictwo specjalistyczne,
@@ -89,9 +92,11 @@ FORMY POMOCY (art. 15-16): świadczenia PIENIĘŻNE (zasiłki stały,
 
 ⚠️ KONTEKST DODATKOWY: t.j. 2026.639 uwzględnia m.in. ustawę z
   23.01.2026 r. o WYGASZENIU rozwiązań pomocy obywatelom Ukrainy
-  w związku z konfliktem zbrojnym (Dz.U. 2026 poz. 203) — WPŁYW na
-  krąg cudzoziemców uprawnionych do świadczeń NIE zbadany w tej sesji,
-  wymaga odrębnej weryfikacji przy sprawie dotyczącej obywatela Ukrainy.
+  w związku z konfliktem zbrojnym (Dz.U. 2026 poz. 203) — beneficjent
+  ochrony czasowej z numerem PESEL ze statusem UKR dostaje świadczenia na zasadach ustawy o pomocy
+  społecznej (art. 112a ustawy o udzielaniu cudzoziemcom ochrony na terytorium RP), a jej art. 5 pkt 2
+  określa zakres dla poszczególnych tytułów pobytu (dla części tylko schronienie, posiłek, niezbędne
+  ubranie i zasiłek celowy) — ustal tytuł pobytu przed oceną.
 ```
 
 ## WALIDACJA

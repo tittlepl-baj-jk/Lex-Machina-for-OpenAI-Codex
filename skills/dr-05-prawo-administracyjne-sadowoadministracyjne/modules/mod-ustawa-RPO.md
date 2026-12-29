@@ -1,5 +1,6 @@
 # Ustawa o Rzeczniku Praw Obywatelskich — RPO
 
+**Akt:** URPO (ustawa o Rzeczniku Praw Obywatelskich) — t.j. Dz.U. 2024 poz. 1264 (po t.j. bez zmian, ELI 2026-12-22).
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
@@ -68,7 +69,7 @@ Organy, organizacje i instytucje, do których zwraca się RPO, mają obowiązek 
 
 ## 8. Równe traktowanie / dane / sygnaliści
 
-Ustawa zawiera szczególne zadania RPO w obszarze równego traktowania oraz przetwarzania danych przy wykonywaniu zadań ustawowych. Jeżeli sprawa dotyczy zgłoszenia zewnętrznego sygnalisty, dołącz aktualną ustawę o ochronie sygnalistów i nie przenoś jej mechaniki do ustawy o RPO bez odczytu obu aktów.
+Ustawa zawiera szczególne zadania RPO w obszarze równego traktowania oraz przetwarzania danych przy wykonywaniu zadań ustawowych. W sporze o równe traktowanie między podmiotami prywatnymi (np. pracownik — pracodawca, klient — usługodawca) RPO może tylko wskazać wnioskodawcy przysługujące mu środki działania (art. 11 ust. 2 w zw. z ust. 1 pkt 2). Jeżeli sprawa dotyczy zgłoszenia zewnętrznego sygnalisty, dołącz aktualną ustawę o ochronie sygnalistów i nie przenoś jej mechaniki do ustawy o RPO bez odczytu obu aktów.
 
 ## 9. Strategia kancelaryjna
 

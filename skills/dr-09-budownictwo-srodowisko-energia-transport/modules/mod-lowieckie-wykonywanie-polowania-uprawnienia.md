@@ -1,11 +1,11 @@
 # mod-lowieckie-wykonywanie-polowania-uprawnienia
 
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
-**Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539.
+**Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres:** Prawo łowieckie (ustawa z 13.10.1995 r., t.j. Dz.U. 2025 poz. 539),
 Rozdział 8 — Wykonywanie polowania, art. 42, 42a, **42ab**, 42b–42e, 43, 44,
@@ -29,11 +29,13 @@ prawnej. T.j. potwierdzony: Dz.U. 2025 poz. 539.
 ## 1. UPRAWNIENIA DO WYKONYWANIA POLOWANIA (art. 42)
 
 **Trzy stopnie uprawnień (ust. 3):**
-1) **podstawowe** — warunek: staż roczny w kole łowieckim/ośrodku hodowli
+1) **podstawowe** (odstrzał zwierząt łownych **z wyjątkiem samców zwierzyny
+   płowej** — do nich potrzebne selekcjonerskie) — warunek: staż roczny w kole łowieckim/ośrodku hodowli
    zwierzyny + szkolenie PZŁ + egzamin przed komisją PZŁ (ust. 4);
-2) **selekcjonerskie** — warunek: posiadanie uprawnień podstawowych +
-   szkolenie PZŁ + egzamin (ust. 6, analogicznie);
-3) **sokolnicze** — warunek: analogicznie (ust. 7).
+2) **selekcjonerskie** — warunek: posiadanie uprawnień podstawowych **przez
+   co najmniej 3 lata** + szkolenie PZŁ + egzamin (ust. 6);
+3) **sokolnicze** — warunek: uprawnienia podstawowe (bez okresu 3 lat) +
+   szkolenie PZŁ + egzamin (ust. 7).
 
 **Zwolnienie ze stażu (ust. 5)** — m.in.: osoby z wykształceniem leśnym
 (wyższym/średnim/średnim branżowym), inne wyższe wykształcenie o
@@ -55,9 +57,8 @@ gospodarstwa rolne z problemem szkodników inwazyjnych.
 **5 lat** od nabycia uprawnień nie uzyskał członkostwa PZŁ, lub po upływie
 5 lat od ustania członkostwa PZŁ.
 
-**Bioasekuracja:** ustęp dot. przestrzegania zasad bioasekuracji podczas
-polowania/odstrzału sanitarnego — ⚠️ [NIEWERYFIKOWANE] pełna treść, do
-ustalenia przy sprawie związanej z ASF lub inną chorobą zakaźną zwierząt.
+**Bioasekuracja (art. 42 ust. 1b, 10a, 10b):** obowiązek przestrzegania zasad bioasekuracji
+przy polowaniu i odstrzale sanitarnym; dokładne obowiązki odczytaj z ELI na dzień zdarzenia.
 
 **Delegacja wykonawcza:** minister ds. środowiska w porozumieniu z MSWiA,
 po opinii PZŁ, określa w rozporządzeniu: sposób powoływania komisji
@@ -66,9 +67,9 @@ województwa, PGL Lasy Państwowe, Policji), wzory dokumentów potwierdzających
 uprawnienia.
 
 **Zakres egzaminu podstawowego** obejmuje m.in. znajomość: Prawa łowieckiego
-i aktów wykonawczych, ustawy o broni i amunicji — ⚠️ [NIEWERYFIKOWANE]
-pełny katalog tematów (rozporządzenie egzaminacyjne z 2005 r., może być
-nowelizowane — do zweryfikowania aktualności przy sprawie).
+i aktów wykonawczych, ustawy o broni i amunicji — pełny katalog
+w rozp. MŚ z 28.12.2009 r. w sprawie uprawnień do wykonywania polowania
+(Dz.U. 2010 nr 3 poz. 19).
 
 ---
 
@@ -85,12 +86,12 @@ posiadają również obywatele państw członkowskich UE, jeżeli:
 
 Uprawnienia z art. 42a **wygasają po upływie 5 lat** od dnia egzaminu.
 
-**Art. 43 — cudzoziemcy spoza UE / Polacy stale za granicą.**
-⚠️ [NIEWERYFIKOWANE] — tytuł artykułu potwierdzony ("Warunki wykonywania
-polowania przez cudzoziemca lub obywatela polskiego przebywającego stale
-za granicą"), pełna treść normatywna nie w pełni zweryfikowana w tej
-sesji — do ustalenia przy konkretnej sprawie z udziałem klienta
-zagranicznego spoza UE.
+**Art. 43 — cudzoziemcy (także z UE, jeśli nie spełniają art. 42a) / Polacy stale za granicą.** Osoba niebędąca członkiem PZŁ
+albo niespełniająca warunków z art. 42a może polować po **wykupieniu polowania u przedsiębiorcy
+z art. 18** albo na podstawie **zgody ministra właściwego do spraw środowiska** (na wniosek PZŁ,
+a w obwodach zarządzanych — zarządcy) (ust. 1). Cudzoziemiec poluje wyłącznie w obecności
+przedstawiciela dzierżawcy lub zarządcy będącego członkiem PZŁ, który wskazuje zwierzynę
+i odpowiada za wpis do książki ewidencji (ust. 1a).
 
 ---
 
@@ -121,7 +122,9 @@ przez obwieszczenie i na stronie internetowej urzędu gminy** (trzy kanały
 może — **w terminie nie krótszym niż 3 dni przed** planowanym terminem
 rozpoczęcia polowania zbiorowego — zgłosić **sprzeciw wraz z uzasadnieniem**
 do właściwego wójta (burmistrza, prezydenta miasta). Sprzeciw może dotyczyć
-polowania organizowanego w terminie wskazanym zgodnie z ust. 2.
+polowania organizowanego w terminie wskazanym zgodnie z ust. 2. W sprzeciwie
+należy **wskazać nieruchomość**: dokładny adres, a gdy go brak — numer działki
+ewidencyjnej i obręb.
 
 ✅ **ZWERYFIKOWANE (2026-08-18, F-93):** treść ust. 4 i 5 — **Ust. 4:**
 wójt (burmistrz, prezydent miasta) **niezwłocznie zawiadamia** dzierżawcę
@@ -147,7 +150,7 @@ obszar tego polowania tablicami ostrzegawczymi**.
 
 **Ust. 7 — delegacja.** Minister ds. środowiska określa w rozporządzeniu wzór
 tablicy (rozmiar, kształt, kolor, wielkość napisu) oraz sposób i miejsce
-rozmieszczenia tablic. ⚠️ [NIEWERYFIKOWANE] metryka tego rozporządzenia.
+rozmieszczenia tablic. Rozp. MŚ z 3.10.2018 r., Dz.U. 2018 poz. 1939.
 
 ⚠️ **Skutek naruszenia — SPORNY.** Źródła branżowe (prawo.pl, 2023)
 odnotowują rozbieżność stanowisk co do tego, czy niedopełnienie obowiązków
@@ -160,7 +163,7 @@ bezprawności przy szkodzie lub jako podstawa zawiadomienia nadzorczego.
 
 **Pochodzenie przepisu:** dodany ustawą z 22.03.2018 r. o zmianie ustawy —
 Prawo łowieckie (tekst ustawy dostępny w orka.sejm.gov.pl) — ta sama
-nowelizacja, która wprowadziła art. 42da (§ 4) i art. 27b (oświadczenie
+nowelizacja, która zmieniła art. 42da (§ 4) i wprowadziła art. 27b (oświadczenie
 o zakazie polowania, zob. `mod-lowieckie-obwody-dzierzawa-odszkodowania.md`).
 ⭐ Trzy przepisy z jednego pakietu tworzą **spójny mechanizm ochrony
 właściciela gruntu**: wyłączenie nieruchomości (27b), informacja i sprzeciw
@@ -171,10 +174,13 @@ przy polowaniu zbiorowym (42ab), dyscyplinowanie myśliwych (42da).
 ## 3. DOKUMENTACJA POLOWANIA (art. 42b, 42c)
 
 **Art. 42b — książka ewidencji pobytu na polowaniu indywidualnym.**
-Termin rozpoczęcia i zakończenia polowania indywidualnego oraz ilość i
-gatunek pozyskanej zwierzyny **podlega wpisowi** w książce ewidencji,
-którą **dzierżawcy i zarządcy obwodów** są zobowiązani posiadać dla
-każdego obwodu.
+Prowadzą ją dzierżawcy i zarządcy **w postaci elektronicznej** dla każdego obwodu. Wpisowi
+podlegają: termin rozpoczęcia i zakończenia, jednoznacznie określone miejsce polowania, imię
+i nazwisko myśliwego, numer upoważnienia, liczba i gatunek pozyskanej zwierzyny (także IGO) oraz
+liczba **wszystkich strzałów oddanych do zwierzyny grubej** (ust. 1). Wpisów dokonuje wyłącznie
+myśliwy, myśliwy przez niego upoważniony albo osoba upoważniona przez dzierżawcę lub zarządcę
+(ust. 1a). Wpis rozpoczęcia — przed polowaniem,
+nie wcześniej niż 24 godziny (ust. 1b).
 
 **Praktyczne znaczenie dowodowe:** w sprawach o naruszenie zasad
 wykonywania polowania (art. 53 Prawa łowieckiego — zob.
@@ -182,12 +188,12 @@ wykonywania polowania (art. 53 Prawa łowieckiego — zob.
 książce ewidencji są podstawowym dowodem ustalenia, czy dana osoba
 faktycznie polowała na danym terenie w danym czasie.
 
-**Art. 42c** — obowiązek oznakowania przez punkt skupu tusz zwierzyny
-łownej — ⚠️ [NIEWERYFIKOWANE] pełna treść, sygnalizowana tylko tytułem w
-źródłach.
+**Art. 42c** — prowadzący punkt skupu oznakowuje tusze łosi, jeleni, danieli,
+muflonów, saren i dzików bezpośrednio po dostarczeniu przez uprawnionego.
 
 **Art. 42e** — delegacja do rozporządzenia ws. sposobu wyceny i ewidencji
-trofeów łowieckich — ⚠️ [NIEWERYFIKOWANE] pełna treść.
+trofeów łowieckich — rozp. MŚ, Dz.U. 2005 nr 96 poz. 820 (zob.
+lista na końcu modułu, pkt 3).
 
 ---
 
@@ -229,15 +235,19 @@ rozbieżności źródeł — dalsze wyszukiwanie, nie wybór arbitralny).
 **Znaczenie praktyczne:** to JEDYNA droga sądowa opisana wprost w Rozdz. 8
 prowadząca do WSA — inaczej niż większość spraw łowieckich, które trafiają
 do sądu powszechnego (szkody łowieckie — zob.
-`mod-szkody-lowieckie-szacowanie-odszkodowanie.md`) lub mają charakter
-wewnątrzorganizacyjny (odpowiedzialność dyscyplinarna — Rozdz. 6a, wciąż
-otwarte w F-91).
+`mod-szkody-lowieckie-szacowanie-odszkodowanie.md`) lub do sądu
+okręgowego (odpowiedzialność dyscyplinarna — odwołanie od rozstrzygnięcia
+kończącego postępowanie w 14 dni, art. 33 ust. 6; zob.
+`mod-lowieckie-odpowiedzialnosc-dyscyplinarna-PZL.md`).
 
 ---
 
 ## 5. ZEZWOLENIA SZCZEGÓLNE NA ODSTRZAŁ/ODŁÓW (art. 44, 44a)
 
-**Art. 44 — cele naukowe, edukacyjne, odbudowa populacji.**
+**Art. 44 ust. 1–2 — okresy polowań:** określa je rozporządzenie ministra; sejmik województwa
+może je na swoim terenie skrócić.
+
+**Art. 44 ust. 3 i n. — cele naukowe, edukacyjne, odbudowa populacji.**
 - **Organ:** minister właściwy ds. środowiska, po zasięgnięciu opinii
   Państwowej Rady Ochrony Przyrody.
 - **Cel:** badania naukowe i edukacja, odbudowa populacji, zasiedlanie i
@@ -245,8 +255,8 @@ otwarte w F-91).
 - **Możliwe także w okresach ochronnych**, pod warunkiem braku innego
   zadowalającego rozwiązania i braku szkodliwości dla zachowania populacji
   danego gatunku we właściwym stanie ochrony.
-- Zezwolenie wydawane na wniosek zawierający m.in. wskazanie dozwolonych
-  środków/sposobów odstrzału lub odłowu i podmiotów wykonujących, oraz
+- Zezwolenie wydawane na wniosek (treść wniosku: ust. 3a) zawiera m.in. (ust. 3b)
+  wskazanie dozwolonych środków/sposobów odstrzału lub odłowu i podmiotów wykonujących, oraz
   warunki realizacji z uwzględnieniem potrzeb ochrony populacji i siedlisk.
 
 **Art. 44a — odłów drapieżników w pułapki żywołowne.**
@@ -280,13 +290,13 @@ Trzy odrębne podstawy i trzy różne organy — częsty punkt pomyłki:
 ### Ust. 2 — niezrealizowanie planu łowieckiego (odstrzał zastępczy)
 - **Organ:** ten sam nadleśniczy (z upoważnienia dyrektora RDLP).
 - **Forma:** postanowienie.
-- **Warunek:** dzierżawca **nieusprawiedliwienie** nie realizuje rocznego
-  planu łowieckiego w zakresie pozyskania zwierzyny.
+- **Warunek:** dzierżawca nie realizuje rocznego planu łowieckiego w zakresie pozyskania
+  zwierzyny (przepis nie wymaga tu „nieusprawiedliwienia”; to przesłanka z art. 30 ust. 1).
 - **Zasady:** wg umowy dzierżawy obwodu łowieckiego (cross-ref: art. 30
   Rozdz. 5, § 7 `mod-lowieckie-obwody-dzierzawa-odszkodowania.md` —
   możliwy zbieg z partycypacją w kosztach ochrony lasu).
 
-### Ust. 3 — zagrożenie funkcjonowania obiektów produkcyjnych/użyteczności publicznej
+### Ust. 3 — SZCZEGÓLNE zagrożenie funkcjonowania obiektów produkcyjnych/użyteczności publicznej
 - **Organ: STAROSTA**, **w porozumieniu** z PZŁ (nie tylko "po
   zasięgnięciu opinii" — wymóg silniejszy: zgodność stanowisk, zgodnie z
   orzecznictwem sądów administracyjnych dot. instytucji "porozumienia").
@@ -295,7 +305,8 @@ Trzy odrębne podstawy i trzy różne organy — częsty punkt pomyłki:
 - **Kwalifikacja jako zadanie zlecone:** potwierdzone postanowieniem
   **NSA z 24.11.2015 r., sygn. II OW 131/15** — kompetencja starosty z
   art. 45 ust. 3 to **zadanie zlecone z zakresu administracji rządowej**
-  (na podstawie art. 7 ustawy), nie zadanie własne powiatu — istotne dla
+  (na podstawie art. 7 ustawy), nie zadanie własne powiatu (odmiennie
+  Ministerstwo Klimatu i Środowiska, pismo z 12.08.2022) — istotne dla
   sporów o pokrycie kosztów wykonania decyzji między powiatem a
   Skarbem Państwa.
 - **Praktyczny problem sygnalizowany w doktrynie (Rząd 3, do
@@ -304,11 +315,15 @@ Trzy odrębne podstawy i trzy różne organy — częsty punkt pomyłki:
   wykonania odłowu/odstrzału — ustawa nie precyzuje trybu wejścia na
   cudzy grunt w tym kontekście. Istotne przy obronie właściciela
   nieruchomości, na której planowane jest wykonanie decyzji.
-- **Zastosowanie praktyczne:** najczęściej dziki, lisy, jenoty w
+- **Tryb:** odwołanie od decyzji starosty rozpoznaje SKO (art. 17 pkt 1 KPA; to samo
+  postanowienie NSA II OW 131/15).
+- **Zastosowanie praktyczne:** najczęściej dziki i lisy (tylko „zwierzyna”, czyli gatunki z listy
+  łownych; jenot nie jest łowny od 1.04.2022 — Dz.U. 2022 poz. 696) w
   granicach miast lub przy obiektach infrastruktury krytycznej (np.
-  lotniska) — **NIE może być podstawą** odstrzału ze względu na ochronę
-  zdrowia zwierząt gospodarskich/gospodarki hodowlanej (dobro chronione
-  przepisem to funkcjonowanie obiektu, nie stan sanitarny zwierząt).
+  lotniska). Sama ochrona zdrowia zwierząt gospodarskich nie wystarcza
+  według brzmienia przepisu (wymaga zagrożenia funkcjonowania obiektu
+  produkcyjnego albo użyteczności publicznej) — wniosek z wykładni
+  językowej, bez potwierdzenia w orzecznictwie.
 
 ### Ust. 4 — wykonawcy
 Odstrzały redukcyjne i zastępcze **mogą przeprowadzać wyłącznie osoby
@@ -316,11 +331,8 @@ uprawnione do wykonywania polowania** (zob. § 1 niniejszego modułu —
 art. 42).
 
 ### Opłata skarbowa
-Wniosek o zezwolenie z art. 45 ust. 3 — opłata skarbowa (wysokość zmienna
-w czasie wg BIP-ów urzędów; ⚠️ potwierdzić aktualną stawkę przy sprawie —
-różne źródła BIP podają 10 zł w różnych latach, ale to podustawowa
-opłata podlegająca zmianom tabeli opłat skarbowych, nie do przyjęcia
-automatycznie bez weryfikacji aktualności).
+Decyzja z art. 45 ust. 3 wydana na wniosek — 10 zł (część I poz. 53 załącznika do ustawy o opłacie
+skarbowej, t.j. Dz.U. 2026 poz. 1395: decyzja inna niż wymieniona w załączniku); stawka ustawowa, nie gminna.
 
 ---
 
@@ -372,7 +384,7 @@ z rejestru F-93/WARN-OTWARTE — **ZAMKNIĘTE**.
 - **Punkt styku międzydomenowy dr-05 (PPSA):** skarga do WSA na uchwałę
   Zarządu Głównego PZŁ ws. kar porządkowych (art. 42da ust. 3).
 - **Punkt styku międzydomenowy dr-10 (zdrowie/weterynaria):** ustawa z
-  21.11.2025 o zdrowiu zwierząt — metryka do ustalenia (§ 7 wyżej).
+  21.11.2025 o zdrowiu zwierząt, Dz.U. 2025 poz. 1795 (§ 7 wyżej).
 - **Pozostaje otwarte w F-91** (kolejność wg tablicy sterującej
   audyt-systemu-v4): Rozdz. 6a odpowiedzialność dyscyplinarna (35b-35t),
   Rozdz. 1-4, 6, 7, 11.
@@ -389,8 +401,9 @@ z rejestru F-93/WARN-OTWARTE — **ZAMKNIĘTE**.
    dzierżawcy/zarządcy będącego członkiem PZŁ, odpowiedzialnego za wpis do
    książki ewidencji (art. 42b). Delegacja rozporządzeniowa (szczegółowe
    warunki polowania, znakowanie z art. 42c, wzory upoważnienia i książki
-   ewidencji) — **metryka rozporządzenia NIE ustalona w tej sesji**.
-2. Pełna treść art. 42c (oznakowanie przez punkt skupu tusz).
+   ewidencji) — rozp. MŚ z 23.03.2005 r.,
+   Dz.U. 2005 nr 61 poz. 548 (ostatnia zmiana: Dz.U. 2025 poz. 1282, od 2.01.2026).
+2. ✅ Treść art. 42c — podana w § 3.
 3. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 12):** rozporządzenie z art. 42e
    (wycena i ewidencja trofeów łowieckich) — **rozp. MŚ, Dz.U. 2005 nr 96
    poz. 820** "w sprawie sposobu wyceny oraz ewidencji trofeów łowieckich"
@@ -398,17 +411,16 @@ z rejestru F-93/WARN-OTWARTE — **ZAMKNIĘTE**.
    pzlow.pl archiwalna strona). Mechanizm: wycena wstępna (komisje z art.
    42d, podczas oceny selekcji) i ostateczna (komisje PZŁ, min. 3 miesiące
    po pozyskaniu), Centralny Rejestr Trofeów prowadzony przez PZŁ.
-   **Aktualność na 2026 r. NIE potwierdzona** (ograniczenie ISAP).
+   Obowiązuje (ELI, 2026-12-23).
    ⭐ **Przy okazji potwierdzone (F-91 pkt 12, aktualność art. 42b):** treść
    art. 42b odczytana w tej sesji zawiera odniesienia do IGO (gatunki
    inwazyjne obce) — wskazuje na WSPÓŁCZESNĄ, znowelizowaną wersję
    przepisu, a nie archaiczną; opis modułu można traktować jako aktualny
    co do struktury (elektroniczna książka ewidencji), choć bez
    bezpośredniego potwierdzenia w ISAP.
-4. Pełny katalog tematów egzaminu podstawowego — aktualność rozporządzenia
-   egzaminacyjnego (źródło z 2005 r., możliwe nowelizacje).
-5. Treść przepisu o bioasekuracji w art. 42 (ostatnie ustępy artykułu).
+4. ✅ Katalog tematów egzaminu — rozp. MŚ z 28.12.2009 r. (Dz.U. 2010 nr 3
+   poz. 19), obowiązuje (ELI 2026-12-23).
+5. ✅ Bioasekuracja — art. 42 ust. 1b, 10a i 10b.
 6. ✅ Metryka Dz.U. ustawy z 21.11.2025 r. o zdrowiu zwierząt — **ZAMKNIĘTE
    2026-08-18** (Dz.U. 2025 poz. 1795, patrz § 7 wyżej, propagacja z F-93).
-7. Aktualna stawka opłaty skarbowej za wniosek z art. 45 ust. 3 (zmienna
-   w czasie, nie przyjmować automatycznie z BIP bez weryfikacji daty).
+7. ✅ Opłata skarbowa za decyzję z art. 45 ust. 3 — 10 zł (§ 6).

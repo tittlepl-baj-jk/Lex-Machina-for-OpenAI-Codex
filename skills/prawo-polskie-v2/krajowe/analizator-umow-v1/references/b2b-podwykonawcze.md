@@ -11,7 +11,8 @@
 > isap.sejm.gov.pl → Kodeks pracy (t.j. aktualny) → art. 22 §1, §1¹, §1² (test stosunku pracy
 >   + wprost wyrażony zakaz zastępowania umowy o pracę umową cywilnoprawną — patrz niżej)
 > isap.sejm.gov.pl → Kodeks cywilny → art. 66–70 (oferta i przyjęcie), 353¹, 734–751 (zlecenie), 627–646 (dzieło)
-> isap.sejm.gov.pl → ustawa o systemie ubezpieczeń społecznych → art. 8 ust. 2a (zbieg tytułów)
+> isap.sejm.gov.pl → ustawa o systemie ubezpieczeń społecznych → art. 6 ust. 1 pkt 1 i art. 8 ust. 1 (pracownik);
+>   art. 8 ust. 2a tylko przy umowie z własnym pracodawcą albo pracy na jego rzecz
 > Orzecznictwo SN dot. kwalifikacji: sn.pl / orzeczenia.ms.gov.pl — nie cytuj z pamięci.
 
 ## G.1 KWALIFIKACJA: B2B vs STOSUNEK PRACY
@@ -39,7 +40,7 @@ WYNIK TESTU:
   3–4 cechy → strefa szara — OSTRZEŻENIE; zidentyfikuj i rekomenduj korektę
   5–8 cech  → pseudosamozatrudnienie; ALERT KRYTYCZNY:
               → ryzyko: PIP/ZUS może zakwalifikować jako UoP
-              → skutki: zaległe składki ZUS za okres nieprzedawniony + odsetki + sankcje; termin przedawnienia weryfikuj w ustawie o SUS
+              → skutki: zaległe składki ZUS za okres nieprzedawniony + odsetki + sankcje; przedawnienie: 5 lat od wymagalności (art. 24 ust. 4 ustawy o SUS, z zastrzeżeniem ust. 5–6)
               → podstawa: art. 22 §1¹ KP (nazwa umowy nie decyduje o jej
                 charakterze) + art. 22 §1² KP (⭐ dodane 2026-09-27, FAZA
                 3E/F-205 — dotąd niecytowany w tym module mimo że to
@@ -48,7 +49,8 @@ WYNIK TESTU:
                 umowy o pracę umową cywilnoprawną przy zachowaniu
                 warunków wykonywania pracy, określonych w § 1” — ✅ [VER:
                 ELI (api.sejm.gov.pl), t.j. Dz.U. 2026 poz. 1245, art. 22
-                §1², 2026-09-27]) + art. 8 ust. 2a ustawy o SUS
+                §1², 2026-09-27]) + art. 6 ust. 1 pkt 1
+                i art. 8 ust. 1 ustawy o SUS (pracownik)
 
 ⭐⭐ AKTUALIZACJA STAWKI TESTU (od 08.07.2026, Dz.U. 2026 poz. 473) —
 dodane 2026-07-20: wynik ALERT KRYTYCZNY (5-8 cech) NIE OZNACZA już
@@ -72,6 +74,9 @@ BEZ POŚREDNICTWA sądu. Kluczowe dla OCENY RYZYKA w tym module:
     inspektora usunięcia nieprawidłowości — czyli podmiot DOSTAJE
     najpierw szansę na dobrowolną korektę (patrz G.1B niżej — jak
     faktycznie skorygować, nie deklaratywnie)
+  □ OKNO 12 MIESIĘCY (do 8.07.2027): kto dobrowolnie zawrze umowę o pracę z osobą zatrudnioną przed
+    8.07.2026 na umowie cywilnoprawnej, nie odpowiada z art. 281 § 1 pkt 1 KP (art. 16 ustawy z Dz.U.
+    2026 poz. 473) — dotyczy tylko tej odpowiedzialności, nie zaległych składek ani roszczeń
   □ TO OZNACZA: raport z tego testu, przy wyniku 5-8 cech, MUSI teraz
     informować klienta o RYZYKU ADMINISTRACYJNYM (szybszym, bez etapu
     sądowego) obok dotychczasowego ryzyka sądowego/ZUS-owego
@@ -80,7 +85,7 @@ BEZ POŚREDNICTWA sądu. Kluczowe dla OCENY RYZYKA w tym module:
 **Weryfikacja online obowiązkowa:**
 ```
 1. ELI (RZĄD 1) → Kodeks pracy → art. 22
-2. ELI (RZĄD 1) → ustawa z 13.10.1998 o systemie ubezpieczeń społecznych → art. 8 ust. 2a
+2. ELI (RZĄD 1) → ustawa z 13.10.1998 o systemie ubezpieczeń społecznych → art. 6 ust. 1 pkt 1, art. 8 ust. 1 i 2a, art. 24 ust. 4
 3. Oficjalnie: pip.gov.pl → aktualne stanowiska/komunikaty kontrolne; ISAP → art. 22 KP
 ```
 
@@ -158,10 +163,11 @@ PRECYZJA JĘZYKOWA (dotyczy też trybu LAIK):
 ```
 □ SN, postanowienie z 13.05.2020, I PK 121/19: podporządkowania NIE
   MOŻNA utożsamiać ze STAŁYM NADZOREM nad SPOSOBEM/TEMPEM wykonywania
-  czynności — WYSTARCZY wskazanie ZADANIA i TERMINU, a następnie
-  kontrola JAKOŚCI i TERMINOWOŚCI already wykonanej pracy — TO NIE
-  JEST jeszcze podporządkowanie pracownicze. Kluczowe dla cechy [B]/[H]:
-  sama kontrola REZULTATU (nie SPOSOBU) nie przesądza o stosunku pracy.
+  czynności, gdyż do podporządkowania pracowniczego (AUTONOMICZNEGO)
+  WYSTARCZY wskazanie ZADANIA i TERMINU, a następnie kontrola JAKOŚCI
+  i TERMINOWOŚCI wykonanej pracy. Kluczowe dla cechy [B]/[H]: sam brak
+  nadzoru nad SPOSOBEM pracy nie wyklucza stosunku pracy; istotne, czy
+  wykonawca ma samodzielność w określaniu bieżących zadań.
 □ SN, wyrok z 10.05.2018, I PK 60/17: JEDNOSTRONNE wyznaczanie MIEJSCA
   wykonywania pracy ORAZ GODZIN — wskazuje na cechę CHARAKTERYSTYCZNĄ
   dla umowy o pracę (cecha [B] testu G.1)
@@ -193,9 +199,10 @@ CECHA [B] PODPORZĄDKOWANIE (miejsce/godziny/sposób) → NAPRAW przez:
   □ Opisuj REZULTAT lub CZYNNOŚĆ do wykonania, NIE "bycie do
     dyspozycji" zlecającego
   □ NIE FORMUŁUJ zapisów o BIEŻĄCYM nadzorze typowym dla relacji
-    przełożony-pracownik — kontrola MOŻE dotyczyć TYLKO jakości i
-    terminowości REZULTATU (zgodnie z I PK 121/19), NIE sposobu/tempa
-    wykonywania
+    przełożony-pracownik — kontrola ograniczona do jakości i
+    terminowości REZULTATU zmniejsza ryzyko, ale go NIE USUWA (I PK
+    121/19: podporządkowanie autonomiczne) — wykonawca musi też realnie
+    zachować samodzielność w określaniu bieżących zadań
   □ Rozliczaj czynności BEZ odwoływania się do pojęcia "CZASU PRACY"
     ani sztywnych GRAFIKÓW — jeśli wymagane jest potwierdzanie liczby
     godzin (np. dla minimalnej stawki godzinowej przy zleceniu, art.
@@ -224,11 +231,11 @@ NIE JEST zakazane SAMO W SOBIE — ALE jeśli dodatkowa umowa obejmuje
 TE SAME obowiązki, wykonywane pod TYM SAMYM kierownictwem i wg TEJ
 SAMEJ organizacji pracy — istnieją PODSTAWY do zakwestionowania jako
 PRÓBY OBEJŚCIA przepisów o CZASIE PRACY/nadgodzinach (nie tylko
-przepisów o stosunku pracy jako takim) — SANKCJA: grzywna od 1000 zł
-do 30 000 zł (⚠️ zweryfikuj czy kwoty te zostały już zaktualizowane
-zgodnie z podwyższonymi widełkami z reformy 2026, patrz odesłanie
-wyżej do sekcji 6.3 mod-ustawa-PIP-inspekcja-pracy.md — MOŻLIWA
-NIESPÓJNOŚĆ między źródłami co do aktualnych kwot, zweryfikuj na ISAP).
+przepisów o stosunku pracy jako takim) — SANKCJA: grzywna od 2000 zł
+do 60 000 zł (art. 281 § 1 KP, t.j. Dz.U. 2026 poz. 1245; zob. sekcja 6.3
+mod-ustawa-PIP-inspekcja-pracy.md).
+SKŁADKI ZUS: wykonawca zlecenia lub dzieła zawartego z własnym pracodawcą (albo
+wykonywanego na jego rzecz) jest traktowany jak pracownik — art. 8 ust. 2a ustawy o SUS.
 ```
 
 ---
@@ -426,9 +433,12 @@ zakazu konkurencji — patrz Moduł I, Pułapka ZK-11):
 PROBLEM: "Wykonawca przenosi na Zamawiającego wszelkie majątkowe prawa autorskie
           do wszystkich utworów stworzonych w trakcie realizacji Umowy"
           → klauzula zbyt szeroka → może obejmować narzędzia, frameworki, open-source
-          → brak określenia pól eksploatacji → art. 41 ust. 2 PrAut: bez wskazania pól → nieważna!
-          → brak wynagrodzenia za przeniesienie → art. 43 PrAut: jeśli umowa o przeniesienie nie
-            określa wynagrodzenia, twórcy należy się "wynagrodzenie odpowiednie"
+          → brak określenia pól eksploatacji → art. 41 ust. 2 PrAut: umowa obejmuje tylko pola wyraźnie wymienione → prawa na niewskazanych polach zostają przy twórcy
+          → brak wynagrodzenia za przeniesienie → art. 43 PrAut: jeśli z umowy nie wynika
+            nieodpłatność, twórcy należy się wynagrodzenie "godziwe i odpowiednie" (ust. 1–2);
+            art. 43 nie stosuje się do programów komputerowych (art. 77 ust. 1 PrAut)
+          → umowa bez formy pisemnej (np. mailem) → przeniesienie praw NIEWAŻNE (art. 53 PrAut);
+            ta sama forma dla licencji wyłącznej (art. 67 ust. 5)
 
 WERYFIKUJ: ELI (RZĄD 1) → ustawa z 4.02.1994 o prawie autorskim → art. 41, 43, 45, 65
 
@@ -440,8 +450,8 @@ REKOMENDACJA:
   przed zawarciem Umowy, w tym oprogramowania open-source. Wynagrodzenie za
   przeniesienie praw zawarte jest w wynagrodzeniu określonym w §[Y]."
 
-PUŁAPKA: przeniesienie praw do "przyszłych utworów" nieznanych w chwili zawarcia umowy
-→ art. 41 ust. 3 PrAut → nieważne w zakresie przekraczającym specyfikację
+PUŁAPKA: przeniesienie praw do wszystkich (albo wszystkich określonego rodzaju) przyszłych
+utworów tego samego twórcy → art. 41 ust. 3 PrAut → umowa nieważna w tej części
 ```
 
 ### PUŁAPKA 3 — Termin płatności >60 dni (MEDIUM/HIGH RISK)
@@ -452,11 +462,14 @@ PROBLEM: Termin płatności powyżej 60 dni w transakcjach handlowych
          → TWARDY LIMIT 60 dni (bez wyjątku) gdy dłużnikiem jest DUŻE PRZEDSIĘBIORSTWO,
            a wierzycielem jest MŚP (art. 7 ust. 2a ustawy)
          → Strony B2B symetryczne mogą umówić >60 dni jeśli nie jest rażąco nieuczciwe
+         → DŁUŻNIK – PODMIOT PUBLICZNY: maks. 30 dni od doręczenia faktury,
+           podmiot leczniczy 60 dni (art. 8 ust. 2 ustawy)
 
 WERYFIKUJ:
   isap.sejm.gov.pl → ustawa 2013 przeciwdziałanie nadmiernym opóźnieniom (t.j. Dz.U.2023.1790) → art. 7, 8, 10
   Sprawdź aktualny próg odsetek ustawowych za opóźnienie w transakcjach handlowych
-  (M.P. 2025 poz. 602 — od 1.07.2025; wcześniej M.P. 2024 poz. 1106)
+  (M.P. 2026 poz. 642 — 1.07–31.12.2026: 13,75%, dłużnik – publiczny podmiot leczniczy 11,75%;
+  M.P. 2026 poz. 1231 — te same stawki 1.01–30.06.2027)
 
 AUTOMATYCZNE UPRAWNIENIA WIERZYCIELA (bez klauzuli w umowie!):
   → Odsetki ustawowe za opóźnienie w transakcjach handlowych (wyższe niż zwykłe)
@@ -465,7 +478,9 @@ AUTOMATYCZNE UPRAWNIENIA WIERZYCIELA (bez klauzuli w umowie!):
       • 70 EUR gdy wartość wierzytelności > 5 000 zł i < 50 000 zł
       • 100 EUR gdy wartość wierzytelności ≥ 50 000 zł
     (przeliczenie wg kursu NBP z ostatniego dnia roboczego miesiąca poprzedzającego wymagalność)
-  → Prawo do rozwiązania lub zmiany postanowień umowy rażąco niesprawiedliwych
+  → Prawo odstąpienia od umowy albo jej wypowiedzenia, gdy termin zapłaty przekracza 120 dni
+    i ustalono go z naruszeniem art. 7 ust. 2 (art. 7 ust. 3a); postanowienia naruszające limity
+    zastępuje termin ustawowy (art. 13 ust. 2)
 
 REKOMENDACJA:
   „§X Wynagrodzenie płatne będzie w terminie [14/30] dni od daty doręczenia
@@ -489,7 +504,7 @@ REKOMENDACJA DLA WYKONAWCY:
   netto Wykonawcy z ostatnich [3/12] miesięcy realizacji Umowy, chyba że szkoda
   wynikła z winy umyślnej lub rażącego niedbalstwa Wykonawcy."
 
-PUŁAPKA: Wyłączenie odpowiedzialności za winę umyślną → art. 473 §2 KC → bezskuteczne
+PUŁAPKA: Wyłączenie odpowiedzialności za winę umyślną → art. 473 §2 KC → nieważne
 ```
 
 ### PUŁAPKA 5 — Kara umowna od wynagrodzenia (CRITICAL)
@@ -515,8 +530,9 @@ PROBLEM: "Wykonawca nie może przelewać wierzytelności wynikających z Umowy
           → blokada faktoringu = realne utrudnienie cash flow
 
 UWAGA SZCZEGÓLNA: Weryfikuj czy Zamawiający jest dużym przedsiębiorcą —
-  ustawa o przeciwdziałaniu nadmiernym opóźnieniom zakazuje takich klauzul
-  w relacji: MŚP (wierzyciel) vs duże przedsiębiorstwo (dłużnik)
+  art. 9a ustawy o przeciwdziałaniu nadmiernym opóźnieniom: w relacji MŚP (wierzyciel)
+  vs duży przedsiębiorca (dłużnik) klauzula nie jest zakazana, ale staje się bezskuteczna,
+  gdy zapłata nie nastąpiła w terminie (nie dotyczy dłużnika – podmiotu publicznego)
 
 REKOMENDACJA:
   „§X. Cesja wierzytelności wymagać będzie uprzedniej pisemnej zgody Zamawiającego,
@@ -564,6 +580,7 @@ PROBLEM: "Zamawiający może rozwiązać Umowę ze skutkiem natychmiastowym
 
 WERYFIKUJ: ELI (RZĄD 1) → KC → art. 746 (umowa zlecenia) lub art. 644 (dzieło)
            Czy klauzula nie wyłącza prawa do wynagrodzenia za częściowe wykonanie?
+           Wypowiedzenia zlecenia z WAŻNYCH POWODÓW nie można się z góry zrzec (art. 746 § 3 KC)
 
 REKOMENDACJA:
   „§X. Zamawiający może rozwiązać Umowę ze skutkiem natychmiastowym wyłącznie
@@ -608,29 +625,39 @@ SKUTEK art. 647¹ KC:
   Inwestor odpowiada solidarnie z generalnym wykonawcą za zapłatę wynagrodzenia
   podwykonawcy — niezależnie od rozliczeń między inwestorem a GW.
 
+ZAMÓWIENIE PUBLICZNE — dodatkowo PZP (t.j. Dz.U. 2026 poz. 793) art. 463–465:
+  → kary umowne i warunki zapłaty nie mniej korzystne niż w umowie głównej (art. 463)
+  → projekt umowy na roboty do zamawiającego przed zawarciem; termin zapłaty maks. 30 dni
+    od doręczenia faktury (art. 464 ust. 1–2)
+  → bezpośrednia zapłata przez zamawiającego tylko przy umowie zaakceptowanej
+    (dostawy/usługi: przedłożonej), bez odsetek (art. 465 ust. 1–3)
+
 PUŁAPKI SPECYFICZNE DLA BUDOWNICTWA:
 ```
 
 **Pułapka B-1 — Brak pisemnego zgłoszenia podwykonawcy:**
 ```
-MECHANIZM (art. 647¹ KC — aktualne brzmienie po nowelizacji 2017):
+MECHANIZM (art. 647¹ KC — brzmienie od 2025-12-04, Dz.U. 2025 poz. 1508; stosuje się także do umów zawartych wcześniej — art. 2 tej ustawy) (KOREKTA 2026-12-16: było „aktualne brzmienie po nowelizacji 2017”; t.j. 2026/795):
   → Odpowiedzialność solidarna inwestora powstaje gdy:
-    (a) podwykonawca zgłoszony inwestorowi pisemnie PRZED przystąpieniem do robót,
-        inwestor nie złożył sprzeciwu w ciągu 30 dni (lub krócej gdy umowa skraca),
+    (a) szczegółowy przedmiot robót podwykonawcy zgłoszony inwestorowi pisemnie (przez wykonawcę lub podwykonawcę)
+        PRZED przystąpieniem do robót, a inwestor nie złożył podwykonawcy i wykonawcy sprzeciwu
+        w ciągu 30 dni od doręczenia zgłoszenia (art. 647¹ § 1¹ — umowa inwestor–GW może skrócić;
+        termin w umowach z (dalszymi) podwykonawcami nie krótszy niż w umowie inwestor–GW, § 1²),
     LUB
     (b) umowa GW z Inwestorem określa szczegółowy przedmiot robót podwykonawcy
         (art. 647¹ §2 KC)
   → Sprzeciw inwestora: forma pisemna pod rygorem nieważności (art. 647¹ §4 KC)
-  → Inwestor odpowiada tylko do wysokości wynagrodzenia GW (art. 647¹ §3 KC)
+  → Inwestor odpowiada za wynagrodzenie z umowy podwykonawca–wykonawca, najwyżej do wynagrodzenia
+    należnego wykonawcy za te same (zgłoszone / wskazane w umowie) roboty (art. 647¹ §3 KC)
   → Formularz sprzeciwu i zgłoszenia: wyłącznie forma pisemna!
 → ZAWSZE wymagaj pisemnego zgłoszenia podwykonawcy inwestorowi przed rozpoczęciem robót
-→ Dokumentuj brak sprzeciwu (brak odpowiedzi w 30 dniach = odpowiedzialność inwestora)
+→ Dokumentuj brak sprzeciwu (brak sprzeciwu w terminie z art. 647¹ § 1¹ KC = odpowiedzialność inwestora; termin: 30 dni od doręczenia zgłoszenia, chyba że umowa inwestora z wykonawcą zastrzega krótszy — sprawdź umowę)
 → Weryfikuj: ELI (RZĄD 1) → KC art. 647¹ (t.j. Dz.U. 2026 poz. 795)
 ```
 
 **Pułapka B-2 — Wynagrodzenie podwykonawcy > wynagrodzenie GW:**
 ```
-→ Inwestor odpowiada do wysokości wynagrodzenia GW (nie więcej)
+→ Inwestor odpowiada najwyżej do wynagrodzenia należnego GW za roboty objęte zgłoszeniem / umową (art. 647¹ §3 KC)
 → Jeśli PW wynegocjował niższe wynagrodzenie niż PdW → ryzyko niedoboru
 → Weryfikuj: harmonogram płatności GW vs harmonogram płatności PW
 ```
@@ -668,7 +695,7 @@ REKOMENDACJA:
 **Pułapka B-5 — Rozszerzony zakres rękojmi:**
 ```
 PROBLEM: Umowa wydłuża rękojmię do 5-10 lat dla robót budowlanych
-WERYFIKUJ: ELI (RZĄD 1) → KC art. 568 (rękojmia nieruchomości = 5 lat)
+WERYFIKUJ: ELI (RZĄD 1) → KC art. 656 § 1 i 638 § 1 w zw. z art. 568 (rękojmia nieruchomości = 5 lat)
            Strony mogą skrócić lub wydłużyć ten termin w B2B (art. 558 §1 KC)
 
 ALERT: Rękojmia B2B może być ograniczona lub wyłączona — sprawdź klauzulę
@@ -737,6 +764,8 @@ DODATKOWE DLA BUDOWLANYCH:
 □ Kaskada kar umownych (B-3)
 □ Kaucja gwarancyjna — warunki zwrotu (B-4)
 □ Rękojmia — termin i zakres (B-5)
+□ Gwarancja zapłaty od wykonawcy (art. 649¹–649⁵ KC): żądanie w każdym czasie, termin
+  min. 45 dni, brak gwarancji = prawo odstąpienia (art. 649⁴ § 1)
 
 DODATKOWE DLA IT:
   → OBOWIĄZKOWO wczytaj: view analizator-umow-v1/references/mod-J6-it-konsorcjum.md
@@ -748,8 +777,8 @@ DODATKOWE DLA IT:
 □ SLA / uptime → J6.3
 
 SCORING:
-□ Balans B2B — tabela D.1 (sekcja "MODUŁ D — BALANS DOKUMENTU" w SKILL.md)
-□ Raport końcowy — sekcja F.1 (sekcja "MODUŁ F — RAPORT KOŃCOWY" w SKILL.md)
+□ Balans B2B — D.1 (sekcja "MODUŁ D — OCENA BALANSU DOKUMENTU" w analizator-umow-v1/references/mod-core-checklist.md)
+□ Raport końcowy — F.1 (sekcja "MODUŁ F — RAPORT KOŃCOWY ANALIZY" w analizator-umow-v1/references/mod-core-checklist.md)
 ```
 
 ---
@@ -790,7 +819,9 @@ SCORING:
    c) materiałów chronionych prawem autorskim podmiotów trzecich.
 3. Wykonawca udziela Zamawiającemu nieodpłatnej, niewyłącznej licencji
    na elementy wymienione w ust. 2, w zakresie niezbędnym do korzystania
-   z Rezultatów zgodnie z ich przeznaczeniem.
+   z Rezultatów zgodnie z ich przeznaczeniem, na okres [okres] i na terytorium
+   [terytorium] (bez tego zapisu: 5 lat i państwo siedziby licencjobiorcy,
+   art. 66 ustawy o prawie autorskim).
 4. Wykonawca oświadcza, że Rezultaty nie naruszają praw osób trzecich.
    W razie naruszenia Wykonawca przejmie obronę prawną na swój koszt.
 ```
@@ -808,7 +839,7 @@ SCORING:
    c) szkody wynikające z działania lub zaniechania Zamawiającego
       lub osób trzecich niezwiązanych z Wykonawcą.
 3. Ograniczenia z ust. 1–2 nie stosuje się do szkód wyrządzonych umyślnie
-   lub wskutek rażącego niedbalstwa Wykonawcy (art. 473 §2 KC).
+   (art. 473 §2 KC) lub wskutek rażącego niedbalstwa Wykonawcy.
 ```
 
 ---
@@ -885,8 +916,8 @@ DODANE PO KONFRONTACJI Z PRAKTYKĄ KANCELARYJNĄ (2026-07-13n):
 2. Precyzja przedmiotu świadczenia zapobiega 80% sporów — większość
    sporów B2B to spory o zakres, nie o cenę.
 3. Każdy limit (kwotowy, czasowy, terytorialny) musi mieć wyraźnie
-   wskazaną wartość — brak limitu w klauzuli ryzyka = klauzula nieważna
-   lub bezskuteczna przy kontroli sądowej (patrz G.2, art. 58 KC).
+   wskazaną wartość — brak limitu odpowiedzialności nie unieważnia klauzuli,
+   lecz oznacza odpowiedzialność pełną (art. 361 § 2 KC; patrz G.2).
 4. Nie kopiuj klauzul z niepowiązanych umów bez dostosowania definicji
    stron i przedmiotu — najczęstsze źródło wewnętrznych sprzeczności.
 5. Jeśli klauzula brzmi dobrze dla obu stron — sprawdź, czy to

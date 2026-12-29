@@ -1,19 +1,19 @@
 # mod-BronAmunU-pozwolenia-cofniecie-strzelnice
 
-**Akt:** UBiA (ustawa o broni i amunicji) — t.j. Dz.U. 2024 poz. 485 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 10, 29; 2026/187 [OD 2028-05-19: 2026/187] — art. 15c).
+**Akt:** UBiA (ustawa o broni i amunicji) — t.j. Dz.U. 2024 poz. 485 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 10, 29; 2026/1646 od 2026-12-23 — art. 3; 2026/187 [OD 2028-05-19: 2026/187] — art. 15c).
 **Akt:** USPB (ustawa o środkach przymusu bezpośredniego i broni palnej) — t.j. Dz.U. 2026 poz. 244 (zm. po t.j.: 2026/737 od 2026-06-23 — art. 3; 2026/815 od 2026-07-04 — art. 4, 11, 12, 23, 33a, 33b, 33c, 47).
 **Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
 **Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
 **Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a, 88b, 89, 90, 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 3, 14b, 14c, 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15g, 15h; 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d, 25, 28a, 71a, 72, 94, 106, 145kc, 145ke; 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
-**Akt:** USGr (ustawa o Straży Granicznej) — t.j. Dz.U. 2026 poz. 367 (zm. po t.j.: 2026/646 od 2026-06-01 — art. 41i; 2026/821 od 2026-06-23 — art. 37b, 37c, 55, 90a; 2026/815 od 2026-07-04 — art. 10e, 23; 2026/864 od 2026-10-01 — art. 1, 20, 20a, 20c, 20e, 30, 30a, 30b, 34a, 75a, 76, 94, 106; 2026/1281 od 2026-10-31 — art. 9e; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 125b, 125e).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).
+**Akt:** USGr (ustawa o Straży Granicznej) — t.j. Dz.U. 2026 poz. 367 (zm. po t.j.: 2026/646 od 2026-06-01 — art. 41i; 2026/821 od 2026-06-23 — art. 37b, 37c, 55, 90a; 2026/815 od 2026-07-04 — art. 10e, 23; 2026/864 od 2026-10-01 — art. 20a–20n (dodane), 30, 30a, 30b (dodane), 34a, 76; 2026/1281 od 2026-10-31 — art. 9e; 2026/1646 od 2026-12-23 — art. 1, 3a, 5b, 10a, 20a, 40, 89d, 117a, 147o, 147p, 147pa–147pb (dodane), 147r; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 125b, 125e; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 31 ust. 20a i 20b (dodane), art. 39b ust. 3a (dodany)).
 **Akt:** UZW (ustawa o Żandarmerii Wojskowej i wojskowych organach porządkowych) — t.j. Dz.U. 2026 poz. 159 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 42, 51; 2026/1281 od 2026-10-31 — art. 31).
-**Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2025 poz. 34 (zm. po t.j.: 2025/179 od 2025-02-27 — art. 37; 2024/1871 od 2025-03-19 — art. 112, 174, 193; 2025/1366 od 2025-07-01 — art. 89, 152, 152a, 152b, 172, 172b, 178, 178a, 178c, 178d, 178g, 179, 182, 183, 184, 184a, 185, 186; 2025/1823 od 2025-07-01 — art. 1, 178g, 187a; 2025/718 od 2026-01-01 — art. 189; 2026/646 od 2026-06-01 — art. 98; 2026/821 od 2026-06-23 — art. 81, 119, 120, 157, 157a; 2026/815 od 2026-07-04 — art. 37, 39; 2026/1281 od 2026-10-31 — art. 42, 46, 49, 49a, 50, 53, 54; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
+**Akt:** USOP (ustawa o Służbie Ochrony Państwa) — t.j. Dz.U. 2026 poz. 1761 (stan prawny na 8.11.2026; przyszłe ujęte w t.j.: 2026/1123 [OD 2028-01-01: 2026/1123] — art. 194, 198).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607y, 607ya, 607zb; 2026/901 od 2026-07-21 — art. 87).
-**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.1 | **Dodano:** 2026-08-16 | **Zaktualizowano:** 2026-08-19 (F-92)
 **Akt:** ustawa z 21.05.1999 r. o broni i amunicji — **t.j. Dz.U. 2024 poz. 485**
@@ -30,7 +30,9 @@ trafiało na moduł KARNY i było obsługiwane niewłaściwym materiałem.
 > lexlege.pl/arslege.pl (stan prawny serwisu: 16.08.2026).
 >
 > ✅ **KONTROLA NOWELIZACJI WYKONANA (2026-08-19, F-92)** — po t.j. 2024.485
-> ogłoszono DWIE nowelizacje, obie potwierdzone niezależnie (inforlex —
+> ogłoszono do 23.12.2026 TRZY nowelizacje: dwie niżej oraz Dz.U. 2026 poz. 1646
+> (art. 5: nowy art. 3 pkt 2d — broń personelu Europejskiej Straży Granicznej
+> i Przybrzeżnej); dwie pierwsze potwierdzone niezależnie (inforlex —
 > oficjalna chronologia zmian aktu; ISAP-hosted PDF z nagłówkiem stan na
 > 30.03.2026 wprost wymieniający obie pozycje w podstawie prawnej):
 > 1. **Dz.U. 2025 poz. 1795** — ustawa z 21.11.2025 o zdrowiu zwierząt
@@ -46,14 +48,12 @@ trafiało na moduł KARNY i było obsługiwane niewłaściwym materiałem.
 >    psychologa. Potwierdzone bezpośrednio w tekście ustawy nowelizującej
 >    (przepisy.gofin.pl, cytujący dosłownie numerację "Art. 137. W ustawie
 >    (...) o broni i amunicji (...) w art. 15c w ust. 1 pkt 1 otrzymuje
->    brzmienie: (...)"). ⚠️ Dokładna NOWA treść pkt 1 (po podstawieniu)
->    NIE odczytana w tej sesji — do ustalenia przy sprawie dotyczącej
->    kwalifikacji psychologa upoważnionego. Ustawa nowelizująca wchodzi
->    w życie zasadniczo dopiero 19.05.2028 (co do zasady), ale zawiera
->    wyjątki dla części przepisów wchodzących wcześniej — **czy art. 137
->    jest objęty którymś z wcześniejszych terminów, NIE ustalone w tej
->    sesji**, wymaga sprawdzenia przy sprawie (ryzyko: przepis może jeszcze
->    nie obowiązywać pomimo publikacji).
+>    brzmienie: (...)"). Nowa treść pkt 1: „prawo wykonywania zawodu
+>    psychologa, o którym mowa w art. 5 ust. 1 ustawy z dnia 23 stycznia
+>    2026 r. o zawodzie psychologa oraz samorządzie zawodowym psychologów”. Ustawa nowelizująca wchodzi
+>    w życie zasadniczo dopiero 19.05.2028 (co do zasady), a wyjątki
+>    z art. 161 nie obejmują art. 137 — do 18.05.2028 obowiązuje
+>    dotychczasowe brzmienie art. 15c ust. 1 pkt 1.
 > **Przed użyciem w piśmie nadal potwierdź ręcznie w ISAP aktualny stan
 > art. 15c oraz czy w międzyczasie nie doszło do kolejnej nowelizacji.**
 
@@ -100,7 +100,9 @@ COFNIĘCIE (art. 20): również w drodze DECYZJI ADMINISTRACYJNEJ.
 **⭐ Konsekwencja proceduralna (ścieżka odwoławcza — brak przepisu szczególnego,
 stosuje się KPA/PPSA):**
 ```
-decyzja KWP → odwołanie do KOMENDANTA GŁÓWNEGO POLICJI (14 dni, art. 127-129 KPA)
+decyzja KWP (w Warszawie i okolicy: Komendanta Stołecznego) → odwołanie do KOMENDANTA GŁÓWNEGO POLICJI (14 dni, art. 127-129 KPA)
+decyzja komendanta POWIATOWEGO (miejskiego) → odwołanie do KWP; rejonowego → do Komendanta Stołecznego (art. 6a ust. 2 ustawy o Policji)
+decyzja komendanta oddziału ŻW → odwołanie do Komendanta Głównego ŻW (art. 6 ust. 1 ustawy o ŻW, art. 17 pkt 3 KPA)
            → skarga do WSA (30 dni od doręczenia decyzji ostatecznej, art. 53 §1 PPSA)
            → skarga kasacyjna do NSA (30 dni, przymus adwokacko-radcowski)
 Warstwa proceduralna → `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-KPA-decyzja-i-odwolanie.md`,
@@ -112,6 +114,8 @@ Warstwa proceduralna → `dr-05-prawo-administracyjne-sadowoadministracyjne/modu
 (uznanie administracyjne). Zarzut i strategia są RÓŻNE: przy związaniu atakuje
 się USTALENIE PRZESŁANKI, przy uznaniu — sposób jego wykonania (art. 7, 7a, 8,
 77 §1, 80, 107 §3 KPA: zupełność materiału, granice uznania, uzasadnienie).
+Art. 7a §2 KPA wyłącza rozstrzyganie wątpliwości na korzyść strony, gdy wymaga
+tego ważny interes publiczny, w tym bezpieczeństwo lub porządek publiczny.
 
 ---
 
@@ -144,7 +148,7 @@ art. 10 ust. 3 — CO JEST „WAŻNĄ PRZYCZYNĄ" dla danego celu:
   7) szkoleniowe → uprawnienia do prowadzenia szkoleń strzeleckich +
      zarejestrowana działalność gospodarcza w tym zakresie
 
-art. 10 ust. 3a — ODRĘBNA ważna przyczyna dla ochrony osobistej: zadeklarowana
+art. 10 ust. 3a — ODRĘBNA ważna przyczyna dla ochrony osobistej, osób i mienia: zadeklarowana
   chęć WZMOCNIENIA POTENCJAŁU OBRONNEGO RP przez funkcjonariusza formacji
   uzbrojonej / żołnierza zawodowego z bronią służbową, a także osobę pełniącą
   terytorialną służbę wojskową co najmniej 2 lata.
@@ -156,7 +160,8 @@ osobista — pistolety/rewolwery centralnego zapłonu 6–12 mm, paralizatory
 >10 mA, miotacze gazu; cele łowieckie — wyłącznie broń dopuszczona do polowań
 odrębnymi przepisami).
 
-**Broń szczególnie niebezpieczna (art. 10 ust. 5) — pozwolenia NIE WYDAJE SIĘ na:**
+**Broń szczególnie niebezpieczna (art. 10 ust. 5) — pozwolenia NIE WYDAJE SIĘ
+(wyjątek: świadectwo broni dla podmiotów z art. 29 ust. 2) na:**
 samoczynną broń palną; broń zatajającą przeznaczenie lub imitującą inne
 przedmioty; broń z tłumikiem huku **(wyjątek: pozwolenie do celów łowieckich,
 a użycie takiej broni ograniczone do odstrzału sanitarnego z nakazu — art. 10
@@ -206,8 +211,7 @@ naruszyła:
 ### ⭐⭐⭐ ORZECZNICTWO — linia dot. "ważnej przyczyny"/zagrożenia bezpieczeństwa
 publicznego przy zatarciu skazania — dodano 2026-08-19, naprawa F-92
 (zgodnie z PLAN MINIMUM: orzeczenia wspierające restrykcyjną linię NSA;
-BRAK zidentyfikowanej linii przeciwnej w tej sesji — ⚠️ nie oznacza,
-że nie istnieje, tylko że nie znaleziono jej przy tym wyszukiwaniu)
+orzeczenie przeciwne: II GSK 1952/22 — ustalono 2026-12-23)
 
 ```
 ⭐⭐⭐ NSA, wyrok z 9.09.2025 r., sygn. akt II GSK 491/22 — ✅ VER: 2026-08-19
@@ -217,13 +221,16 @@ BRAK zidentyfikowanej linii przeciwnej w tej sesji — ⚠️ nie oznacza,
   DOTYCHCZASOWE ŻYCIE i sposób postępowania — popełnione wcześniej
   przestępstwo "nie pozostaje faktem obojętnym" dla oceny zagrożenia
   porządku/bezpieczeństwa publicznego. UCHYLIŁ korzystny dla żołnierza
-  wyrok WSA w Warszawie z 16.11.2021 r. (VI SA/Wa 805/21) i ODDALIŁ
+  wyrok WSA w Warszawie z 16.11.2021 r. (VI SA/Wa 805/21; sentencja sprawdzona w dlajurysty.pl
+  2026-12-23, CBOSA niedostępna) i ODDALIŁ
   jego skargę — decyzja PRAWOMOCNA.
 
 ⭐⭐ NSA, wyrok z 11.10.2023 r., sygn. akt II GSK 1952/22 — ✅ VER:
   legeartis.org. Podobny stan faktyczny (żołnierz, broń kolekcjonerska).
-  TEZA: sama codzienna służba z bronią maszynową NIE daje automatycznego
-  prawa do pozwolenia cywilnego — przesłanki ocenia się indywidualnie.
+  Rozstrzygnięcie KORZYSTNE dla żołnierza (orzeczenie PRZECIWNE do linii
+  restrykcyjnej). TEZA: arbitralna odmowa żołnierzowi, który służy z bronią
+  palną, narusza zasadę zaufania i przekracza granice uznania; obok faktu
+  skazania trzeba ocenić upływ czasu i zachowanie po skazaniu.
 
 ⭐⭐ NSA, wyrok z 20.02.2015 r., sygn. akt II OSK 1683/13 — ✅ VER:
   prawo.pl. TEZA: odstąpienie sądu karnego od wymierzenia kary NIE daje
@@ -231,33 +238,39 @@ BRAK zidentyfikowanej linii przeciwnej w tej sesji — ⚠️ nie oznacza,
   sprzecznym z interesem społecznym.
 
 ⭐ WSA w Warszawie, wyrok z 5.11.2021 r., sygn. akt VI SA/Wa 2117/21 —
-  ✅ VER: prawo.pl (przywołany jako spójny z linią II OSK 1683/13).
+  potwierdzone wtórnie: legeartis.org, 2026-12-23; CBOSA niedostępna.
+  TEZA: zatarcie skazania nie wyklucza cofnięcia pozwolenia na broń
+  (w module przywołany jako spójny z linią II OSK 1683/13 za prawo.pl).
 
-⭐⭐ NSA, wyrok z 29.09.2019 r., sygn. akt II OSK 3223/14 — ⚠️ [POŚREDNIO
-  ZWERYFIKOWANE — cytat z artykułu branżowego legeartis.org, nie z
-  bezpośredniego źródła orzeczniczego]. TEZA: art. 10 ust. 5 pkt 1
+⭐⭐ NSA, wyrok z 29.09.2016 r., sygn. akt II OSK 3223/14 — potwierdzone
+  wtórnie: omówiony w uzasadnieniu wyroku NSA z 25.09.2018, II OSK 21/18
+  (tekst: trybun.org.pl), 2026-12-23; CBOSA niedostępna. TEZA: art. 10 ust. 5 pkt 1
   ustawy wprowadza WYJĄTEK od zasady ogólnej (art. 10 ust. 4) —
   zakaz udzielania pozwolenia na broń SZCZEGÓLNIE NIEBEZPIECZNĄ
-  (w tym samoczynną broń palną) w celach kolekcjonerskich; prawo do
-  broni jest prawem REGLAMENTOWANYM, nie konstytucyjnym — brak podstaw
-  do wykładni rozszerzającej.
+  (w tym samoczynną broń palną) w celach kolekcjonerskich. NSA w 3223/14 wprost: prawo do broni jest prawem
+  REGLAMENTOWANYM, nie konstytucyjnym — brak podstaw do wykładni
+  rozszerzającej.
 
-⚠️ [NIEWERYFIKOWANE — USZKODZONA SYGNATURA] NSA, wyrok z 2.12.2015 r. —
-  dotyczy niedopuszczalności odmowy pozwolenia kolekcjonerskiego
-  WYŁĄCZNIE z powodu żądanej DUŻEJ LICZBY sztuk broni; sygnatura
-  w źródle wyświetliła się USZKODZONA ("II OSK 847?14" — prawdopodobnie
-  II OSK 847/14, ale ZNAK ZAPYTANIA w miejscu ukośnika wskazuje na błąd
-  kodowania źródła). NIE cytować tej sygnatury w piśmie bez odrębnej
-  weryfikacji dokładnego numeru.
+⭐⭐ NSA, wyrok z 2.12.2015 r., sygn. akt II OSK 847/14 — pełny tekst na
+  trybun.org.pl, sygnatura i sentencja także na inforfk.pl (2026-12-23;
+  CBOSA niedostępna). TEZA: gdy wnioskodawca spełnia ustawowe kryteria,
+  NIE wolno odmówić pozwolenia kolekcjonerskiego WYŁĄCZNIE z powodu
+  żądanej DUŻEJ LICZBY sztuk broni; organ może natomiast określić
+  odpowiednią liczbę egzemplarzy. NSA uchylił wyrok WSA i obie decyzje.
 
 ⚠️ ZASYGNALIZOWANE, NIE ZWERYFIKOWANE TREŚCIOWO w tej sesji (tylko tytuły
   z OpenLEX, bez dostępu do treści):
-  □ NSA, II OSK 1097/11 — "zatarcie skazania jako okoliczność uzasadniająca
+  □ NSA, 16.10.2012, II OSK 1097/11 — "zatarcie skazania jako okoliczność uzasadniająca
     COFNIĘCIE pozwolenia na broń" (inny stan faktyczny niż wyżej — dot.
     COFNIĘCIA, nie ODMOWY wydania)
-  □ NSA, II OSK 497/20 — "zatarcie skazania a wydanie pozwolenia na broń"
+  □ NSA, 21.02.2023, II OSK 497/20 — "zatarcie skazania a wydanie pozwolenia
+    na broń": zatarcie nie zabrania organowi uwzględnić dawnego skazania przy
+    ocenie wnioskodawcy (art. 7, 77 § 1, 80 KPA);
+    potwierdzone wtórnie: kamildraga.pl, 2026-12-23; CBOSA niedostępna
 
-WNIOSEK PRAKTYCZNY: linia orzecznicza NSA jest SPÓJNA i RESTRYKCYJNA —
+WNIOSEK PRAKTYCZNY: w orzecznictwie NSA przeważa ujęcie RESTRYKCYJNE, ale
+nie jest ono jednolite (odmiennie II GSK 1952/22: odmowa musi uwzględniać
+upływ czasu i zachowanie po skazaniu) —
 zatarcie skazania NIE eliminuje możliwości odmowy/cofnięcia pozwolenia
 na broń, jeśli organ wykaże związek między przeszłym zachowaniem
 a oceną ryzyka na przyszłość. Dotyczy to RÓWNIEŻ żołnierzy zawodowych —
@@ -283,7 +296,7 @@ OBOWIĄZEK DENUNCJACYJNY LEKARZA/PSYCHOLOGA: przy orzeczeniu negatywnym —
 KOSZTY (art. 15 ust. 8, art. 15e): ponosi osoba badana; maksymalna opłata za
   badanie lekarskie i osobno psychologiczne — po 15% przeciętnego wynagrodzenia
   w gospodarce narodowej z roku poprzedniego (GUS/M.P.).
-WYŁĄCZENIA (ust. 6): funkcjonariusze Policji, ABW, AW, SKW, SWW, CBA, SOP, SG,
+WYŁĄCZENIA (ust. 6; tylko od badań z ust. 3 i 4 — badanie nadzwyczajne z ust. 5 ich obejmuje): funkcjonariusze Policji, ABW, AW, SKW, SWW, CBA, SOP, SG,
   Straży Marszałkowskiej, SCS, SW, innych formacji uzbrojonych i żołnierze
   zawodowi z przydzieloną bronią służbową.
 ```
@@ -400,26 +413,32 @@ EWIDENCJONOWANIE (art. 32 ust. 2) — dodano 2026-08-19, naprawa F-92
 
 ⭐⭐⭐ WYMÓG SEJFU/SZAFY (§5 ust. 1) — KLUCZOWY praktycznie:
   → urządzenie do przechowywania musi spełniać wymagania CO NAJMNIEJ
-    klasy S1 wg normy PN-EN 14450 (certyfikat Instytutu Mechaniki
-    Precyzyjnej + tabliczka znamionowa/hologram)
+    klasy S1 wg normy PN-EN 14450 (§ 7: deklaracja zgodności
+    z PN albo certyfikat jednostki akredytowanej przez PCA)
   → ZWYKŁE meble (szafa, komoda, szuflada) NIE SPEŁNIAJĄ wymogu —
-    konieczny specjalistyczny sejf/szafa na broń
+    konieczny specjalistyczny sejf/szafa na broń; broń kolekcjonerską
+    i pamiątkową można zamiast tego trzymać w gablotach spełniających
+    warunki § 6
   → broń MUSI być przechowywana ROZŁADOWANA, z ROZŁĄCZONYM magazynkiem
   → amunicja — w pojemnikach/pudełkach UNIEMOŻLIWIAJĄCYCH uderzenie
-    w spłonkę naboju; MOŻE być przechowywana W TYM SAMYM urządzeniu
-    co broń, JEŚLI jest fizycznie WYDZIELONA (osobna skrytka/pojemnik)
-  → dokumentacja (kopie dokumentów zakupu broni/amunicji) —
-    przechowywana W TYM SAMYM urządzeniu
+    w spłonkę naboju, NIGDY w magazynkach nabojowych (§ 3 ust. 3);
+    także w urządzeniu klasy S1 (§ 5 ust. 1) — może to być to samo
+    urządzenie co broń
+  → ewidencja z kopiami dokumentów zakupu — obowiązek PODMIOTÓW
+    posiadających broń, w magazynie broni (§ 9 ust. 1-2); osób fizycznych
+    nie dotyczy
+  → powyżej 50 egzemplarzy broni — dodatkowe zabezpieczenia (§ 5 ust. 2)
 
 ⭐ PRZEPIS PRZEJŚCIOWY (nadal aktualny mechanizm, choć z 2014 r.):
-  → posiadacze pozwolenia WYDANEGO PO 26.08.2014 — obowiązek stosowania
+  → posiadacze pozwolenia WYDANEGO PO WEJŚCIU ROZPORZĄDZENIA W ŻYCIE (1.10.2014) — obowiązek stosowania
     wymogów OD RAZU
-  → posiadacze pozwolenia WYDANEGO PRZED 26.08.2014 — mieli 5 LAT na
-    dostosowanie (termin 26.08.2019, już upłynął — obecnie WSZYSCY
+  → posiadacze pozwolenia WYDANEGO PRZED 1.10.2014 — mieli 5 LAT na
+    dostosowanie (do 1.10.2019, już upłynął — obecnie WSZYSCY
     posiadacze podlegają wymogom bez wyjątku)
 
 ⚠️ SANKCJA za niedostosowanie: możliwe COFNIĘCIE pozwolenia + fakultatywny
-  PRZEPADEK broni (art. 18 ust. 5 pkt 4 ustawy — patrz sekcja 6) oraz
+  PRZEPADEK broni (cofnięcie — art. 18 ust. 5 pkt 4, przepadek — art. 51
+  ust. 4 ustawy; patrz sekcje 6 i 9) oraz
   kara ARESZTU lub GRZYWNY w trybie wykroczeniowym (art. 51 — patrz
   sekcja 9, ⭐ NOSZENIE/przechowywanie umożliwiające dostęp osób
   nieuprawnionych jest tam wprost wymienione jako wykroczenie)
@@ -453,7 +472,7 @@ Pozwolenia NIE WYMAGA m.in.:
     STRZELNICY działającej na podstawie zezwolenia
   □ posiadanie broni palnej POZBAWIONEJ CECH UŻYTKOWYCH (ale karta rejestracyjna
     i wiek 18 lat — art. 13 ust. 6)
-  □ posiadanie BRONI PNEUMATYCZNEJ (karta rejestracyjna; 18 lat, orzeczenia
+  □ posiadanie BRONI PNEUMATYCZNEJ (energia pocisku ponad 17 J, art. 8; karta rejestracyjna; 18 lat, orzeczenia
     z art. 15 ust. 3 oraz zaświadczenie z KRK — art. 13 ust. 7)
   □ paralizatory o średnim prądzie ≤ 10 mA; ręczne miotacze gazu obezwładniającego
   □ broń palna rozdzielnego ładowania wytworzona PRZED 1885 r. i jej repliki
@@ -467,24 +486,26 @@ Pozwolenia NIE WYMAGA m.in.:
 
 ```
 ⭐ ZASADA OGÓLNA PRZEWOZU PRZEZ TERYTORIUM RP (art. 34):
-  → §1: przewóz broni i amunicji PRZEZ terytorium RP — na podstawie
+  → ust. 1: przewóz broni i amunicji PRZEZ terytorium RP — na podstawie
     ZAŚWIADCZENIA wydanego przez właściwego KONSULA RP
-  → §2: WYJĄTEK — obywatele państwa członkowskiego UE posiadający
+  → ust. 2: WYJĄTEK — obywatele państwa członkowskiego UE posiadający
     Europejską Kartę Broni Palnej (EKB) NIE potrzebują zaświadczenia
-    konsula (art. 34 §2)
-  → art. 35 — przewożenie środkami transportu PUBLICZNEGO — zasady
-    szczególne (⚠️ treść §2 i n. NIEUSTALONA w tej sesji)
+    konsula (art. 34 ust. 2)
+  → art. 35 — przewożenie środkami transportu PUBLICZNEGO: dopuszczalne,
+    gdy broń i amunicja są zabezpieczone przed zagrożeniem życia, zdrowia
+    lub mienia (ust. 1); w KABINACH PASAŻERSKICH statków powietrznych
+    ZAKAZANE dla osób nieupoważnionych odrębnymi przepisami (ust. 2)
 
 ⭐⭐ PRZYWÓZ/WYWÓZ PRZEZ CUDZOZIEMCÓW Z MISJI DYPLOMATYCZNYCH
   (art. 39-41, dot. osób z art. 39 [członkowie misji dyplomatycznych,
   urzędów konsularnych] i art. 40 [ochrona misji/delegacji]):
-  → art. 41 §1: wymaga UPRZEDNIEGO zaświadczenia KONSULA RP —
+  → art. 41 ust. 1: wymaga UPRZEDNIEGO zaświadczenia KONSULA RP —
     zaświadczenie ZASTĘPUJE pozwolenie na broń na okres DO 30 DNI
     od dnia przywozu
-  → §1a: po upływie terminu ważności — broń i amunicja podlegają
+  → ust. 2: po upływie terminu ważności — broń i amunicja podlegają
     NIEZWŁOCZNEMU złożeniu do DEPOZYTU organu Policji właściwego
     ze względu na miejsce pobytu cudzoziemca
-  → §3: w SZCZEGÓLNIE UZASADNIONYCH przypadkach właściwy organ
+  → ust. 3: w SZCZEGÓLNIE UZASADNIONYCH przypadkach właściwy organ
     POLICJI (nie konsul) może wydać zaświadczenie zastępcze +
     uprawniające do wywozu, na okres NIE DŁUŻSZY niż 14 DNI
   → zaświadczenia wydaje się PO uzyskaniu POZYTYWNEJ OPINII
@@ -492,16 +513,19 @@ Pozwolenia NIE WYMAGA m.in.:
 
 ⭐⭐ PRZYWÓZ/WYWÓZ PRZEZ CUDZOZIEMCÓW W CELACH ŁOWIECKICH/SPORTOWYCH
   (art. 42):
-  → §1-2: cudzoziemcy mogą przywozić/wywozić broń ODPOWIADAJĄCĄ
-    celom ŁOWIECKIM oraz amunicję
-  → §3: dla cudzoziemców SPOZA art. 39/40 — na podstawie ZAŚWIADCZENIA
+  → ust. 1-2: cudzoziemcy mogą przywozić/wywozić broń ODPOWIADAJĄCĄ
+    celom ŁOWIECKIM (amunicja łącznie do 100 sztuk) oraz SPORTOWYM lub
+    rekonstrukcji historycznej (amunicja w ilości z zaproszenia organizatora)
+  → ust. 3: dla cudzoziemców z ust. 1, 2 i 2a — na podstawie ZAŚWIADCZENIA
     konsula RP, zastępującego pozwolenie na DO 30 DNI od przywozu
-  → §5: OBYWATELE UE mogą pominąć tryb konsularny — wystarczy
+  → ust. 3a: OBYWATELE UE (cele z ust. 1-2) mogą pominąć tryb konsularny — wystarczy
     Europejska Karta Broni Palnej, JEŚLI broń jest w niej wpisana
     I cudzoziemiec uzasadni cel podróży z bronią
-  → §6: przywóz/wywóz broni w INNYCH celach niż łowieckie/sportowe
+  → ust. 3b: przywóz/wywóz broni w INNYCH celach niż łowieckie/sportowe
     przez obywateli UE — na podstawie WPISU w EKB dokonanego przez
-    właściwe władze
+    właściwego KONSULA RP (wpis zastępuje zaświadczenie z ust. 3)
+  → ust. 5: po upływie ważności zaświadczenia — niezwłocznie do DEPOZYTU
+    Policji; ust. 6: zaświadczenie zastępcze Policji, najwyżej 30 DNI
 
 ⭐⭐ NABYWANIE I WYWÓZ PRZEZ CUDZOZIEMCÓW SPOZA UE (art. 43) —
   cudzoziemcy NIEBĘDĄCY obywatelami UE i NIEWYMIENIENI w art. 39
@@ -510,12 +534,16 @@ Pozwolenia NIE WYMAGA m.in.:
      i liczby egzemplarzy broni/amunicji, ORAZ
   2) zgodę NA WYWÓZ z terytorium RP — obie wydawane przez
      KOMENDANTA WOJEWÓDZKIEGO POLICJI właściwego ze względu na
-     miejsce nabycia broni
+     miejsce nabycia broni; zgoda na wywóz jest ważna tylko 2 DNI od
+     nabycia (ust. 4), potem broń niezwłocznie do depozytu KWP (ust. 5)
+  → do wniosku: upoważnienie władz własnego państwa poświadczone przez
+     konsula RP (ust. 3); obywatele UE — zgoda przewozowa (ust. 6)
 
-⭐ REJESTR DANYCH OSOBOWYCH CUDZOZIEMCÓW (art. 43 §6, dot. osób
-  z art. 39, 40, 42 §1-2, 43 §1) — obejmuje: nazwisko, imię, miejsce
-  i datę urodzenia, adres — ⚠️ pełny katalog danych NIEUSTALONY
-  w tej sesji, wymaga odczytu przy sprawie
+⭐ REJESTR DANYCH OSOBOWYCH CUDZOZIEMCÓW (art. 43 ust. 13, prowadzi
+  Komendant Główny Policji; dot. osób z art. 39 ust. 1, 40, 42 ust. 1-2,
+  43 ust. 1 i 6) — obejmuje: nazwisko i imię, miejsce i datę urodzenia,
+  adres miejsca stałego pobytu, obywatelstwo oraz informacje o pozwoleniach,
+  zaświadczeniach, zatrzymaniu, depozycie i dokumencie granicznym
 
 ⭐ WZORY DOKUMENTÓW (art. 44) — ✅ ROZPORZĄDZENIE ZIDENTYFIKOWANE
   2026-08-19n (F-92): rozporządzenie Ministra Spraw Wewnętrznych
@@ -529,12 +557,10 @@ Pozwolenia NIE WYMAGA m.in.:
   ✅ VER: 2026-08-19 (infor.pl, prawo.pl — zgodne co do numeru Dz.U.
   i daty). ZASTĄPIŁO poprzednie rozporządzenie z 20.02.2012 (Dz.U.
   poz. 213), które utraciło moc.
-  ⚠️ Dokładna liczba i numeracja załączników (wzorów) W NOWYM
-  rozporządzeniu z 2024 r. NIEUSTALONA w tej sesji — poprzednie
-  rozporządzenie z 2000 r. miało 5 wzorów (przewóz przez RP; przywóz
-  własny obywateli PL; przywóz/wywóz cudzoziemców; zaświadczenie
-  zastępcze + wywóz; nabycie przez cudzoziemców) — struktura MOŻE,
-  ale nie musi być identyczna w wersji 2024.
+  Rozporządzenie zawiera 8 wzorów (§ 1): zał. 1 przewóz przez RP;
+  zał. 2 przywóz spoza UE przez obywateli PL; zał. 3 i 4 przywóz i wywóz
+  (zał. 3 — cudzoziemiec); zał. 5 i 6 zaświadczenie zastępujące pozwolenie
+  + wywóz (zał. 5 — cudzoziemiec); zał. 7 nabycie; zał. 8 zgoda na wywóz.
 
 ⭐ AMUNICJA MIĘDZY PAŃSTWAMI UE (art. 44a) — ODESŁANIE: przemieszczanie
   amunicji przez granice WEWNĘTRZNE państw UE i stowarzyszonych, przez
@@ -543,21 +569,21 @@ Pozwolenia NIE WYMAGA m.in.:
   użytku cywilnego (poza zakresem tego modułu)
 
 ⚠️ NIEOPRACOWANE w tej sesji, do rozwinięcia przy sprawie:
-  □ art. 36-38 (przywóz z państw UE / spoza UE — tryb dla OSÓB
-    FIZYCZNYCH niebędących cudzoziemcami uprzywilejowanymi wyżej)
+  □ art. 36 (przesyłanie broni przez operatorów pocztowych), art. 37 (przywóz
+    spoza UE przez OBYWATELI POLSKICH: uprzednie zaświadczenie konsula,
+    pisemne zgłoszenie celne, przy braku pozwolenia depozyt i wniosek w 14 dni),
+    art. 38 (wywóz przez obywateli polskich)
   □ art. 39-40 pełna treść definicyjna (kto dokładnie należy do
     kategorii misji dyplomatycznych/ochrony delegacji)
-  □ art. 35 §2 i n. (szczegóły przewozu środkami transportu publicznego)
+  □ rozporządzenie z art. 35 ust. 3 (szczegóły przewozu środkami transportu publicznego)
   □ Europejska Karta Broni Palnej — pełna procedura wydania w Polsce
     (odesłanie do art. 10a w Rozdz. 2, tu tylko przywołane)
 
 Źródła: lexlege.pl (art. 34, 41, 42, 43, 44, 44a — dosłowne brzmienie),
 granica.gov.pl (Straż Graniczna — potwierdza tryb dla cudzoziemców),
 klzeran.pl (koło łowieckie, tekst art. 34-35 zgodny) — 3+ źródła
-zgodne. ⚠️ Aktualny tekst jednolity ustawy o broni i amunicji NIE zweryfikowany
-w tej sesji — przed cytowaniem w piśmie potwierdzić numer Dz.U. na
-isap.sejm.gov.pl (moduł macierzysty MAPA-AKTOW dr-13 zawiera już
-weryfikowany numer z sesji 2026-08-16 — sprawdzić tam, nie zgadywać).
+zgodne. Tekst jednolity: Dz.U. 2024 poz. 485 ze zm. (zob. nagłówek modułu;
+art. 34-44a porównane z ELI 2026-12-23).
 ```
 
 ---
@@ -571,12 +597,15 @@ weryfikowany numer z sesji 2026-08-16 — sprawdzić tam, nie zgadywać).
   strzelnicy; MSWiA wydaje wzorcowy regulamin (rozporządzenie)
 □ art. 47 — ⭐ ZATWIERDZENIE REGULAMINU następuje w drodze DECYZJI
   ADMINISTRACYJNEJ wydawanej przez WÓJTA, BURMISTRZA (PREZYDENTA MIASTA);
-  do postępowania stosuje się dział II rozdz. 14 KPA
+  do postępowania stosuje się dział II rozdz. 14 KPA (MILCZĄCE załatwienie: brak decyzji
+  w miesiąc od doręczenia wniosku = uwzględnienie w całości, art. 122a §2 KPA; braki
+  podania przesuwają początek terminu — art. 122c §2; zaświadczenie na wniosek — art. 122f)
   → organ odwoławczy: SKO (nie Policja!) — patrz `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-ustawa-SKO.md`
 □ art. 48 — wymagania środowiskowe budowy i użytkowania strzelnic
   (rozporządzenie ministra klimatu w porozumieniu z ministrem środowiska)
   → hałas/emisje: `dr-09-budownictwo-srodowisko-energia-transport/modules/mod-POS-prawo-ochrony-srodowiska.md`
-□ art. 49 — strzelnice wyłączone spod stosowania przepisów ustawy
+□ art. 49 — strzelnice wojska, Policji i wymienionych służb wyłączone spod przepisów ROZDZIAŁU 4
+  (nie całej ustawy)
 ```
 
 ---
@@ -630,8 +659,8 @@ oba wątki równolegle — wynik sprawy wykroczeniowej nie wyczerpuje ryzyka.
 □ Czy podstawa jest ZWIĄZANA („cofa"/„odmawia") czy UZNANIOWA („może") —
   determinuje kierunek zarzutów
 □ Czy w sprawie są ORZECZENIA lekarskie/psychologiczne — czy wykorzystano
-  30-dniowe odwołanie z art. 15h (jest OSTATECZNE — po nim tylko atak
-  procesowy na ocenę dowodu w postępowaniu administracyjnym)
+  30-dniowe odwołanie z art. 15h (orzeczenie odwoławcze jest OSTATECZNE i wiąże organ
+  Policji — nie podważysz go w sprawie o pozwolenie, NSA II OSK 497/20; wszystkie zarzuty zgłoś w odwołaniu)
 □ Czy toczy się równoległe postępowanie KARNE (art. 263 KK) lub WYKROCZENIOWE
   (art. 51) — → `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art263-bron-nielegalna.md`
 □ Czy zachowano terminy własne klienta: 24 h (utrata), 5 dni (rejestracja),
@@ -672,22 +701,21 @@ oba wątki równolegle — wynik sprawy wykroczeniowej nie wyczerpuje ryzyka.
 
 ```
 □ ✅ CZĘŚCIOWO ZAMKNIĘTE (F-92, 2026-08-19): kontrola nowelizacji po t.j.
-  2024.485 wykonana — DWIE nowelizacje potwierdzone (Dz.U. 2025 poz. 1795,
-  Dz.U. 2026 poz. 187 art. 137 zmieniający art. 15c ust. 1 pkt 1). Pozostaje:
-  dokładna nowa treść art. 15c ust. 1 pkt 1 po podstawieniu; czy art. 137
-  ustawy 2026.187 wszedł już w życie (ustawa co do zasady wchodzi w życie
-  19.05.2028 z wyjątkami — objęcie art. 137 wyjątkiem NIE sprawdzone);
-  zakres zmian wniesionych przez Dz.U. 2025 poz. 1795 w treść samej ustawy
-  o broni i amunicji (tylko fakt objęcia potwierdzony, nie artykuły)
+  2024.485 wykonana — trzy nowelizacje (Dz.U. 2025 poz. 1795, Dz.U. 2026 poz. 1646 art. 5 — art. 3 pkt 2d,
+  Dz.U. 2026 poz. 187 art. 137 zmieniający art. 15c ust. 1 pkt 1). Art. 137
+  ustawy 2026.187 wchodzi w życie 19.05.2028 (treść wyżej);
+  Dz.U. 2025 poz. 1795 art. 109 zmienił tylko nazwę przywołanej ustawy
+  (teraz „o zdrowiu zwierząt”) w art. 10 ust. 5a oraz art. 29 ust. 1 pkt 8
+  i ust. 2 pkt 2
 □ Rozporządzenia wykonawcze: przechowywanie/noszenie/ewidencja (art. 32 ust. 2),
   wzory dokumentów (art. 31), tryb egzaminu (art. 16 ust. 3), wykaz stanów
   chorobowych (art. 15 ust. 9), wzorcowy regulamin strzelnic (art. 46 ust. 3)
 □ Rozdz. 3 (art. 34-44a) — ROZWINIĘTY 2026-08-19 (F-92, sekcja 7a); pozostaje
   wyłącznie: art. 36-38 (przywóz os. fizycznych spoza kategorii uprzywilejowanych),
-  art. 39-40 pełna treść, art. 35 §2+ (transport publiczny), pełna procedura EKB
+  art. 39-40 pełna treść, rozporządzenie z art. 35 ust. 3 (transport publiczny), pełna procedura EKB
 □ Rozdz. 6 (art. 52-56) — nieopracowany
 □ Orzecznictwo: art. 15 ma 295, art. 18 — 290, art. 10 — 76 odnotowanych
-  orzeczeń (lexlege). ⛔ ŻADNEJ sygnatury nie wpisano do tego modułu —
-  przed powołaniem linii orzeczniczej uruchom `orzeczenia-sadowe-v2`
+  orzeczeń (lexlege). Sygnatury podane w tym module pochodzą ze źródeł
+  wtórnych (stan przy każdej z nich) — przed powołaniem linii orzeczniczej uruchom `orzeczenia-sadowe-v2`
   (CBOSA/NSA — sprawy pozwoleń na broń to niemal wyłącznie WSA/NSA)
 ```

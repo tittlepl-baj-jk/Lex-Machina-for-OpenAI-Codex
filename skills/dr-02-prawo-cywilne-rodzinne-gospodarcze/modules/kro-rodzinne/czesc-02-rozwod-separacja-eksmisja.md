@@ -45,8 +45,8 @@ brak TRZECIEJ, ODRĘBNEJ przesłanki sprzeczności Z ZWS)
 
   2) ⭐⭐⭐ SPRZECZNOŚĆ Z ZASADAMI współżycia SPOŁECZNEGO — Z INNYCH
      względów NIŻ dobro DZIECI (art. 56 §2, DRUGA część, "IN FINE")
-     — ⭐⭐⭐ KLASYCZNA, autorytatywna WYKŁADNIA — uchwała SN (7
-     sędziów) sygn. III CZP 70/66: "PRZEPIS TEN ma NA uwadze
+     — ⭐⭐⭐ KLASYCZNA, autorytatywna WYKŁADNIA — uchwała pełnego
+     składu Izby Cywilnej SN z 18.03.1968, III CZP 70/66 (OSNCP 1968/5/77): "PRZEPIS TEN ma NA uwadze
      sytuacje SZCZEGÓLNE, w KTÓRYCH — mimo CAŁKOWITEJ i
      NIEODWRACALNEJ martwoty ZWIĄZKU małżeńskiego oraz MIMO braku
      innych PRZESŁANEK negatywnych — zasady WSPÓŁŻYCIA społecznego
@@ -100,12 +100,13 @@ brak TRZECIEJ, ODRĘBNEJ przesłanki sprzeczności Z ZWS)
 
 ⚠️ POJĘCIE "dobra DZIECKA" NIE MA legalnej DEFINICJI — NA jego treść
   SKŁADAJĄ się liczne UREGULOWANIA z Konwencji, KONSTYTUCJI i KRO —
-  ISTOTNĄ rolę W określeniu ODGRYWA doktryna I orzecznictwo SĄDÓW —
-  PRZYWOŁANE orzecznictwo: wyrok SA W Poznaniu z 12.02.2020, sygn.
-  I ACa 230/19
+  ISTOTNĄ rolę W określeniu ODGRYWA doktryna I orzecznictwo SĄDÓW.
+  Przesłanka dotyczy tylko MAŁOLETNICH dzieci: gdy dzieci są pełnoletnie,
+  nie zachodzi (SA w Poznaniu z 12.02.2020, I ACa 230/19, tekst w API
+  Portalu Orzeczeń)
 
-Potwierdzone w 8+ zgodnych źródeł, w tym CYTOWANA uchwała SN (7
-sędziów) III CZP 70/66, wyrok SA w Poznaniu I ACa 230/19,
+Potwierdzone w 8+ zgodnych źródeł, w tym CYTOWANA uchwała pełnego składu
+Izby Cywilnej SN III CZP 70/66, wyrok SA w Poznaniu I ACa 230/19,
 pomoc-prawna-rodzinie.pl [czerwiec 2024], adwokatmdp.pl [×2],
 plazaglab.pl [czerwiec 2025], kancelariapodgorska.pl, separacja.pl,
 adwokatszewczak.pl [październik 2023].
@@ -119,8 +120,9 @@ Na zgodny wniosek: sąd zaniecha orzekania o winie
 
 Skutki orzeczenia o winie:
   → wyłącznie winny NIE ma prawa do alimentów od drugiego małżonka
-  → niewinny może żądać alimentów niezależnie od pogorszenia sytuacji majątkowej
-    (art. 60 §2 KRO — weryfikuj w ELI (RZĄD 1))
+  → niewinny może żądać alimentów od wyłącznie winnego, gdy rozwód ISTOTNIE POGORSZYŁ jego sytuację
+    materialną — choćby nie był w niedostatku (art. 60 § 2 KRO); w pozostałych wypadkach wymagany
+    niedostatek (§ 1), a obowiązek małżonka niewinnego wygasa co do zasady po 5 latach (§ 3)
 ```
 
 ---
@@ -145,8 +147,10 @@ T2 — WINA ROZKŁADU POŻYCIA:
   dowodowe: świadkowie, korespondencja, nagrania), koszt psychologiczny stron.
   Zaradczo: rozważ z klientem realny bilans zysk/strata orzeczenia o winie
   (skutek: art. 60 §2 KRO) vs. czas/koszt/eskalacja. SN: obowiązek wszechstronnego
-  wyjaśnienia przyczyn rozkładu niezależnie od stanowiska stron co do winy
-  (uchwała SN z 18.03.1968 r., III CZP 70/66 — weryfikuj sn.pl) — nawet zgodny
+  wyjaśnienia przyczyn rozkładu niezależnie od stanowiska stron co do winy (ale przy uznaniu
+  pozwu i braku wspólnych małoletnich dzieci sąd może ograniczyć dowody do przesłuchania stron —
+  art. 442 KPC)
+  (uchwała SN z 18.03.1968 r., III CZP 70/66 — istnienie i datę potwierdza III CZP 72/11; brzmienie sprawdź w OSNCP 1968/5/77) — nawet zgodny
   wniosek bez orzekania o winie NIE zwalnia sądu z tego obowiązku dowodowego.
 
 T3 — DOBRO MAŁOLETNICH DZIECI / OPINIA OZSS:
@@ -156,15 +160,16 @@ T3 — DOBRO MAŁOLETNICH DZIECI / OPINIA OZSS:
 
 T4 — MAJĄTEK I ALIMENTY:
   Ryzyko: ukrywanie dochodów/majątku (działalność gospodarcza, praca nieformalna).
-  Zaradczo: wniosek o wyjawienie majątku (art. 913 KPC — weryfikuj ISAP),
-  dowód z dokumentów ZUS/US, świadkowie na okoliczność stylu życia.
+  Zaradczo: wniosek o zobowiązanie strony do złożenia dokumentów (art. 248 KPC), informacje z ZUS/US
+  i banków przez sąd, świadkowie na okoliczność stylu życia. Wyjawienie majątku (art. 913 KPC) to
+  narzędzie EGZEKUCJI — nie służy w toku sprawy rozwodowej.
 
 T5 — CZYNNIK EMOCJONALNY / ESKALACJA:
   Ryzyko: instrumentalne wykorzystywanie dzieci (konflikt lojalności, ryzyko
   alienacji rodzicielskiej), nadmiar wniosków dowodowych "na wszelki wypadek"
-  (w tym nadmiar świadków — osłabia wiarygodność całej strategii, zob. sekcję
-  ŚWIADKOWIE poniżej), angażowanie osób trzecich jako świadków.
-  Zaradczo: wczesna propozycja mediacji (zob. sekcję MEDIACJA poniżej) — zanim
+  (w tym nadmiar świadków — osłabia wiarygodność całej strategii, zob.
+  `czesc-07-procedura-dowody-zmiana-danych.md`, sekcja „ŚWIADKOWIE W SPRAWACH ROZWODOWYCH”), angażowanie osób trzecich jako świadków.
+  Zaradczo: wczesna propozycja mediacji (zob. `czesc-07-procedura-dowody-zmiana-danych.md`, sekcja „MEDIACJA W SPRAWACH ROZWODOWYCH — QUICK CHECK”) — zanim
   konflikt się utrwali.
 
 T6 — PRZEWLEKŁOŚĆ I KOSZTY:
@@ -239,7 +244,7 @@ ZNIESIENIE SEPARACJI (art. 61⁶ KRO):
     normalnego funkcjonowania)
   □ WYJĄTEK: sąd ROZSTRZYGA PRZY ZNOSZENIU o władzy rodzicielskiej nad
     wspólnym małoletnim dzieckiem — TO NIE ustaje automatycznie
-  □ Na ZGODNY wniosek małżonków, znosząc separację, sąd MOŻE orzec o
+  □ Na ZGODNY wniosek małżonków, znosząc separację, sąd ORZEKA o
     UTRZYMANIU rozdzielności majątkowej (mimo zniesienia separacji) —
     kolejny wyjątek od zasady automatycznego powrotu do stanu sprzed
     separacji
@@ -287,6 +292,8 @@ BEZPOŚREDNIO dosłowny tekst art. 567¹ KPC (sip.lex.pl, arslege.pl).
 □ Klient NIE JEST pewien, czy rozpad jest OSTATECZNY (możliwość pojednania)
 □ Klient ma powody RELIGIJNE/ŚWIATOPOGLĄDOWE przeciw rozwodowi, ale
   potrzebuje formalnego rozdzielenia majątkowego/uregulowania sytuacji
+  ⚠️ Pozew o separację nie chroni przed rozwodem: gdy drugi małżonek zażąda ROZWODU i żądanie jest
+  uzasadnione, sąd orzeka ROZWÓD (art. 61² § 1 KRO)
 □ Klient jest WYŁĄCZNIE WINNY rozkładu i obawia się, że przy rozwodzie
   drugi małżonek mógłby (choć to rzadkie) skutecznie się sprzeciwić —
   przy separacji ten dodatkowy "bufor" nie istnieje
@@ -312,9 +319,10 @@ PRZESŁANKA EKSMISJI (art. 58 §2 zd. 2, wąska/wyjątkowa):
   □ Gdy JEDEN z małżonków SWOIM RAŻĄCO NAGANNYM POSTĘPOWANIEM
     UNIEMOŻLIWIA wspólne zamieszkiwanie
 
-⭐ ZAKRES (SN, wyrok II CKN 670/2000): przepis obejmuje WSZYSTKIE
-przypadki takiego zachowania i NIE UZALEŻNIA eksmisji od TYTUŁU
-PRAWNEGO do lokalu — można eksmitować NAWET współwłaściciela mieszkania.
+⭐ ZAKRES: art. 58 § 2 KRO nie uzależnia eksmisji od TYTUŁU PRAWNEGO do
+WSPÓLNEGO mieszkania — można eksmitować także współwłaściciela, ale nie małżonka
+wyłącznie uprawnionego (III CZP 73/08, niżej). ⛔ Wyroku II CKN 670/2000, dawniej tu
+powołanego, nie ma w bazie sn.pl ani w SAOS (2026-12-24) — nie powołuj.
 
 DOWODY KLUCZOWE: Niebieska Karta, notatki policyjne, zeznania świadków
 — BEZ tego sąd zwykle uznaje sprawę za "słowo przeciwko słowu" i oddala
@@ -322,18 +330,29 @@ wniosek.
 
 DWIE ŚCIEŻKI:
   WOLNA — eksmisja W WYROKU ROZWODOWYM — trwa tyle co cały proces
-  SZYBKA — zabezpieczenie w toku sprawy LUB ustawa antyprzemocowa
+  SZYBKA — zabezpieczenie w toku sprawy LUB wniosek do sądu o zobowiązanie
+    do opuszczenia mieszkania (art. 11a ustawy o przeciwdziałaniu przemocy
+    domowej, t.j. Dz.U. 2024 poz. 1673; postępowanie nieprocesowe, także bez
+    sprawy rozwodowej; sąd orzeka w miesiąc, art. 560⁵ KPC) LUB droga policyjna
     (Policja/ŻW może wydać natychmiastowy nakaz opuszczenia + zakaz
-    zbliżania się na 14 dni, przy zagrożeniu życia/zdrowia)
+    zbliżania się na 14 dni, przy zagrożeniu życia/zdrowia; po 14 dniach
+    traci moc, chyba że sąd przedłuży go zabezpieczeniem — złóż wniosek
+    przed upływem terminu, art. 755² KPC)
 
 SKUTEK przy WSPÓŁWŁASNOŚCI lokalu: eksmisja NIE POZBAWIA wyeksmitowanego
 tytułu prawnego (nadal współwłaściciel) — dotyczy WYŁĄCZNIE fizycznego
 korzystania, nie własności.
 
-⚠️ ZASTRZEŻENIE ORZECZNICZE (SN I CSK 190/06; uchwała III CZP 73/08):
+⚠️ ZASTRZEŻENIE ORZECZNICZE (SN, wyrok z 27.10.2006, I CSK 190/06):
 eksmisja PO rozwodzie NIE POWINNA zastępować rozstrzygnięcia z
 ODRĘBNEGO postępowania o PODZIAŁ MAJĄTKU — inaczej grozi niespójność
 orzeczeń.
+W wyroku rozwodowym NIE MOŻNA orzec eksmisji małżonka WYŁĄCZNIE
+uprawnionego do mieszkania: ani wyłącznego WŁAŚCICIELA, ani tego, którego
+lokatorskie spółdzielcze prawo do lokalu jest MAJĄTKIEM OSOBISTYM
+(uchwała SN z 23.07.2008, III CZP 73/08) — wyjątek od zasady „bez względu
+na tytuł prawny” wyżej. Przy przemocy zostaje wniosek z art. 11a ustawy
+o przeciwdziałaniu przemocy domowej.
 
 ALTERNATYWA: na zgodny wniosek stron, sąd może zamiast eksmisji orzec o
 FIZYCZNYM PODZIALE mieszkania lub przyznaniu go jednemu małżonkowi

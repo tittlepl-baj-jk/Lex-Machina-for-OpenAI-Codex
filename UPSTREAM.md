@@ -10,10 +10,10 @@
 - Repozytorium: <https://github.com/michaleiatrak-star/Lex-Machina>
 - Bazowa gałąź: `main`
 - Ostatni zsynchronizowany commit:
-  `211b61797f96137701dc0941ca403771dcf4e4c6`
+  `34d87650cbe58f319492b6c99146f149b7c06f08`
 - Drzewo źródłowe: `Wersja rozwojowa rozpakowana`
-- Git tree źródła: `1db078b3627127f309ab9474efef1dfd0bdbbcd7`
-- Data synchronizacji pełnego drzewa: 2026-12-12
+- Git tree źródła: `9da0c68dbf98d6c8c80cb25766be7bc6a208c936`
+- Data synchronizacji pełnego drzewa: 2026-12-29
 - Data utworzenia portu: 2026-08-23
 
 ## Konfiguracja Git

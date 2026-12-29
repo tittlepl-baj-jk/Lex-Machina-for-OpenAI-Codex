@@ -19,7 +19,7 @@ Obejmuje: emitentow kryptoaktywow, dostawcow uslug kryptoaktywow (CASP).
 
 ## Typy kryptoaktywow wedlug MiCA
 ```
-ARTs (Asset-Referenced Tokens):  Powiazane z koszykiem aktywow (np. walut, towarow)
+ARTs (Asset-Referenced Tokens):  Stabilna wartosc przez powiazanie z inna wartoscia, prawem lub ich kombinacja (np. towar, kilka walut), nie EMT
 EMTs (E-Money Tokens):           Powiazane z jedna waluta fiat (np. EUR stablecoin)
 Inne kryptoaktywa:               Bitcoin, Ether, altcoiny (nie ART/EMT)
 Wylaczenia:                      NFT jako unikalne (oceniac indywidualnie), DeFi (monitoring)
@@ -27,7 +27,10 @@ Wylaczenia:                      NFT jako unikalne (oceniac indywidualnie), DeFi
 
 ## CASP (Crypto-Asset Service Provider)
 ```
-Wymagane zezwolenie: Od KNF (lub innego organu w UE - paszport regulacyjny)
+Wymagane zezwolenie: Od organu wlasciwego panstwa UE (paszport); w Polsce brak wyznaczonego organu — nizej.
+                     Wyjatek: bank, firma inwestycyjna, EMI, TFI/ZAFI itp. — zamiast zezwolenia powiadomienie
+                     co najmniej 40 dni roboczych przed startem (art. 59 ust. 1 lit. b, art. 60); poza bankiem tylko dla
+                     usług odpowiadających posiadanemu zezwoleniu, EMI: przechowywanie i transfer własnych EMT (art. 60 ust. 2–6)
 Uslugi:              Handel, przechowywanie, wymiana, doradztwo, transfer
 Kapital minimalny:   ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — było
   błędnie "12 500 - 150 000 EUR". Załącznik IV MiCA: TRZY klasy CASP,
@@ -37,28 +40,21 @@ Kapital minimalny:   ⚠️ POPRAWKA 2026-07-27 (FAZA 3E/ZASADA 14) — było
   kwota z zał. IV ALBO 1/4 stałych kosztów pośrednich z poprzedniego
   roku (art. 67 MiCA) — może więc być WYŻSZE niż same progi bazowe.
 
-⚠️ **SYTUACJA KRYTYCZNA, PILNA (potwierdzona 2026-07-27, źródło z
-7.05.2026, legalgeek.pl):** Polska NADAL NIE PRZYJĘŁA ustawy o
-kryptoaktywach implementującej MiCA — brak krajowych przepisów
-pozwalających na złożenie PEŁNEGO wniosku o zezwolenie CASP do KNF.
-Jednocześnie **maksymalny okres przejściowy (grandfathering) dla
-podmiotów z wpisem w rejestrze VASP upływa 1 LIPCA 2026 r. — TA DATA
-JUŻ MINĘŁA na dzień tego audytu (28.07.2026)**. Oznacza to potencjalną
-LUKĘ REGULACYJNĄ: podmioty działające dotąd na podstawie wpisu VASP
-mogą znaleźć się bez jasnej podstawy prawnej do dalszego działania,
-a nowe podmioty nie mają w Polsce żadnej ścieżki do uzyskania licencji
-CASP. **SPRAWDŹ NATYCHMIAST aktualny status ustawy i ewentualne
-przepisy przejściowe/interpretacje KNF przed jakąkolwiek poradą w
-tym temacie** — sytuacja mogła się zmienić po dacie źródła (maj 2026).
+⚠️ STAN 23.12.2026: w ELI nadal BRAK polskiej ustawy o rynku kryptoaktywów (są tylko rozp. MF
+2026/355–357). Według prasy kolejne ustawy zawetowano, a nowy projekt prezydencki trafił do Sejmu
+we wrześniu 2026 r. Skutek: brak krajowego organu z art. 93 MiCA i krajowej ścieżki zezwolenia CASP.
+Okres przejściowy z art. 143 ust. 3 MiCA skończył się najpóźniej 1.07.2026 — wpis do rejestru
+walut wirtualnych nie zastępuje zezwolenia. Przed poradą sprawdź ELI i komunikaty KNF.
 Ochrona klientow:    Segregacja aktywow, polityka refundacji, whitepaper
 ```
 
 ## Whitepaper (Biala Ksiega)
 ```
-Obowiazkowa:     Przy publicznej ofercie kryptoaktywow (poza wylaczeniami)
+Obowiazkowa:     Przy publicznej ofercie i dopuszczeniu do obrotu (wylaczenia tylko dla oferty publicznej innych kryptoaktywow niz ART/EMT, m.in.: <150 osob na panstwo, do 1 mln EUR w 12 mies., inwestorzy kwalifikowani — art. 4 ust. 2–3; nie dzialaja, gdy ogloszono zamiar dopuszczenia do obrotu — ust. 4)
 Zawartosc:       Opis projektu, ryzyko, prawa inwestorow
-Organ:           Powiadomienie organu (nie zatwierdzenie dla innych niz ART/EMT)
-Odpowiedzialnosc: Emitent za dokladnosc whitepaper
+Organ:           Zgloszenie organowi co najmniej 20 dni roboczych przed publikacja, bez zatwierdzania (inne kryptoaktywa — art. 8; takze EMT — art. 51 ust. 11); zatwierdzenie dotyczy tylko ART (art. 16–17, 21)
+Odpowiedzialnosc: Oferujacy, wnioskujacy o dopuszczenie albo operator platformy oraz czlonkowie ich organow (art. 15 — inne kryptoaktywa niz ART/EMT);
+                  ART i EMT: emitent i czlonkowie jego organow (art. 26, 52); ciezar dowodu — posiadacz
 ```
 
 ## Weryfikacja online

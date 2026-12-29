@@ -1,6 +1,6 @@
 ---
 name: dr-01-ustroj-konstytucyjny-i-zrodla-prawa
-version: "3.31"
+version: "3.49"
 description: "Prawo konstytucyjne i ustrojowe: Konstytucja, organy państwa, TK, źródła prawa, legislacja i skarga konstytucyjna; analiza z aktualną weryfikacją źródeł."
 dependencies:
   requires:
@@ -140,6 +140,7 @@ view dr-01-ustroj-konstytucyjny-i-zrodla-prawa/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-01-ustroj-konstytucyjny-i-zrodla-prawa/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-01-ustroj-konstytucyjny-i-zrodla-prawa/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 
@@ -193,7 +194,7 @@ prawo konstytucyjne / ustrojowe jest rzadko samodzielnym przedmiotem sprawy kanc
 
 **Brakujące akty — kandydaci do rozbudowy przy zwiększonym zapotrzebowaniu:**
 - Ustawa o dostępie do informacji publicznej (UDIP) — jest w DR-05 (mod-UDIP-...), tu niepotrzebna
-- Ordynacja wyborcza / Kodeks wyborczy — rozważyć mod-ustawa-kodeks-wyborczy.md jeśli pojawią się sprawy
+- Ordynacja wyborcza / Kodeks wyborczy — brak modułu, czytaj ELI: t.j. Dz.U. 2026 poz. 1261; korupcja wyborcza → `dr-03-prawo-karne-wykroczenia-egzekucja/modules/mod-KK-art250a-korupcja-wyborcza.md`
 - Ustawa o finansowaniu kampanii wyborczych (PKW, PKW-odwołania) — niszowa, brak modułu, dodać przy zapotrzebowaniu
 - Ustawa o ochronie danych osobowych w sprawach wyborczych — marginalnie
 

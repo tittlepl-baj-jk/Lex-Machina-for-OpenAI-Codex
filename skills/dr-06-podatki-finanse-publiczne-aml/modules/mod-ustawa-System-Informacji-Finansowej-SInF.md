@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # System Informacji Finansowej (SInF) — centralny rejestr rachunków
 
-**Akt:** ustawa o Systemie Informacji Finansowej — Dz.U. 2023 poz. 180 (akt pierwotny, bez t.j.; w życie 10.02.2023; zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 37: art. 3 pkt 2 lit. a, oddział z państwa trzeciego; ELI 2026-12-02). Akt wykonawczy: Dz.U. 2023 poz. 2774.
+**Akt:** ustawa o Systemie Informacji Finansowej — Dz.U. 2023 poz. 180 (akt pierwotny, bez t.j.; w życie 10.02.2023; zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3 pkt 2 lit. a (art. 37 ustawy 2026/1206: oddział z państwa trzeciego); ELI 2026-12-02). Akt wykonawczy: Dz.U. 2023 poz. 2774.
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2023/180 i DU/2026/1206 (2026-12-02).
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -20,7 +20,7 @@ source_policy: "RZĄD 1 only"
 ## 2. Co trafia do SInF (rozdział 3)
 
 - Informacja rejestrowana: informacja o rachunku oraz o umowach przechowywania przedmiotów i papierów wartościowych i udostępnienia skrytki sejfowej (art. 4; wyłączenia dla umów z sektorem publicznym).
-- Obowiązek instytucji zobowiązanych (art. 3 pkt 2: banki krajowe i oddziały instytucji kredytowych i banków zagranicznych, SKOK i Kasa Krajowa, instytucje płatnicze i pieniądza elektronicznego oraz pozostałe wymienione w przepisie) przy otwarciu, zmianie, zamknięciu (art. 10–11); zakres danych (art. 12); przekaz przez STIR (art. 13) w 3 dni (art. 14).
+- Obowiązek instytucji zobowiązanych (art. 3 pkt 2: banki krajowe i oddziały instytucji kredytowych i banków zagranicznych, SKOK i Kasa Krajowa, instytucje płatnicze i pieniądza elektronicznego oraz pozostałe wymienione w przepisie) przy otwarciu, zmianie, zamknięciu (art. 10–11); zakres danych (art. 12); przekaz przez STIR (art. 13) w 3 dni, bez sobót i dni ustawowo wolnych (art. 14).
 - Przechowywanie 5 lat od zamknięcia rachunku lub końca umowy, z możliwością przedłużenia o najwyżej 5 lat po ocenie konieczności (art. 16).
 
 ## 3. Kto ma dostęp (rozdział 4)
@@ -31,7 +31,7 @@ source_policy: "RZĄD 1 only"
 
 ## 4. Sankcje
 
-- Kara pieniężna do 1 500 000 zł dla instytucji zobowiązanej za nieprzekazanie w terminie, niekompletne lub niezgodne informacje; nakłada KNF albo inny organ według przepisu (art. 31); izba rozliczeniowa (art. 32).
+- Kara pieniężna do 1 500 000 zł dla instytucji zobowiązanej za nieprzekazanie w terminie, niekompletne lub niezgodne informacje; nakłada KNF albo naczelnik urzędu celno-skarbowego, zależnie od kontroli (art. 31 ust. 2); organ może odstąpić od kary, gdy informację przekazano w terminie 14 dni od zdarzenia (bez sobót i dni wolnych — art. 31 ust. 3–4); od decyzji naczelnika UCS odwołanie do Szefa KAS w 14 dni (ust. 6); izba rozliczeniowa (art. 32).
 - Przestępstwa: ujawnienie informacji z SInF osobom nieuprawnionym (art. 34), przetwarzanie bez uprawnienia (art. 35).
 
 ## 5. Praktyka

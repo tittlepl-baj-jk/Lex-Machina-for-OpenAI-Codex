@@ -27,9 +27,12 @@ jest niekompletne; oparte tylko na dochodach rodzica — również.
 ⚠️ „Możliwości zarobkowe" ≠ „dochód faktyczny": przepis obejmuje zdolność
 zarobkowania niewykorzystywaną.
 
-> **§ 2.** Wykonanie obowiązku […] może polegać **w całości lub w części na
-> osobistych staraniach** o utrzymanie lub wychowanie uprawnionego; w takim
-> wypadku świadczenie pozostałych zobowiązanych polega na pokrywaniu kosztów.
+> **§ 2.** Wykonanie obowiązku alimentacyjnego względem **dziecka, które nie jest
+> jeszcze w stanie utrzymać się samodzielnie albo wobec osoby niepełnosprawnej**
+> może polegać **w całości lub w części na osobistych staraniach** o utrzymanie lub
+> o wychowanie uprawnionego; w takim wypadku świadczenie alimentacyjne pozostałych
+> zobowiązanych polega na pokrywaniu w całości lub w części kosztów utrzymania
+> lub wychowania uprawnionego.
 
 ⛔ Osobiste starania to **forma wykonania obowiązku**, nie okoliczność
 łagodząca. Pominięcie § 2 zaniża żądanie strony sprawującej bieżącą pieczę.
@@ -67,11 +70,12 @@ alimentacyjnych oraz pozwaną w sprawie o **obniżenie** alimentów. Sprawdzić
 PRZED podaniem jakiejkolwiek kwoty opłaty. WPS (art. 22 KPC: suma świadczeń za
 rok) jest mimo to potrzebny — właściwość i koszty zastępstwa.
 
-⛔ **Koszty zastępstwa w sprawie o alimenty: stawka minimalna 240 zł,
-NIEZALEŻNIE OD WPS** — § 4 ust. 1 pkt 9 obu taks (adwokackiej
+⛔ **Koszty zastępstwa w sprawie o alimenty: stawka minimalna 240 zł, ALE
+gdy koszty zwraca ZOBOWIĄZANY do alimentów — stawka od WPS (§ 4 ust. 4 w zw.
+z § 2)** — § 4 ust. 1 pkt 9 obu taks (adwokackiej
 `Dz.U. 2026 poz. 215`, radcowskiej `Dz.U. 2026 poz. 118`), ✅ [VER] RZĄD 1
-2026-09-10v z odczytu treści. Tabela stawek od WPS (§ 2) **nie ma tu
-zastosowania** — policzenie z niej zawyża koszty blisko czterokrotnie.
+2026-09-10v z odczytu treści. Tabela stawek od WPS (§ 2) nie ma
+zastosowania **tylko wtedy**, gdy koszty obciążają stronę uprawnioną do alimentów.
 Pozostałe stawki rodzinne i pełne tabele: `prawo-polskie-v2/krajowe/shared/TABELE-OPLAT.md`.
 
 ### Zmiana / uchylenie (art. 138 KRO)
@@ -96,8 +100,10 @@ KRĄG ZOBOWIĄZANYCH (art. 128 KRO) NIE OGRANICZA SIĘ do rodziców i dzieci
 ORAZ RODZEŃSTWO.
 
 ZASADA POMOCNICZOŚCI: obowiązek DALSZYCH krewnych (np. dziadków)
-AKTUALIZUJE SIĘ dopiero, gdy BLIŻSI krewni (rodzice) NIE ISTNIEJĄ lub
-NIE SĄ W STANIE zaspokoić potrzeb uprawnionego — dziadkowie NIE
+AKTUALIZUJE SIĘ dopiero, gdy BLIŻSI krewni (rodzice) NIE ISTNIEJĄ,
+NIE SĄ W STANIE zaspokoić potrzeb uprawnionego albo uzyskanie od nich
+środków NA CZAS jest niemożliwe lub połączone z nadmiernymi trudnościami
+(art. 132 KRO) — dziadkowie NIE
 odpowiadają "równolegle" z rodzicami, lecz SUBSYDIARNIE.
 
 PRZYKŁAD: wnuk może dochodzić alimentów od dziadków, gdy rodzice są
@@ -105,6 +111,11 @@ niewypłacalni/nieznani z miejsca pobytu/bez środków.
 
 PRZESŁANKA OGÓLNA (jak w sekcji ALIMENTY): niedostatek uprawnionego +
 możliwości zarobkowe/majątkowe zobowiązanego.
+
+OBRONA ZOBOWIĄZANEGO: rodzeństwo może się uchylić, gdy świadczenie łączy się
+z nadmiernym uszczerbkiem dla niego lub jego najbliższej rodziny (art. 134);
+każdy zobowiązany — gdy żądanie jest sprzeczne z zasadami współżycia
+społecznego, z wyjątkiem rodziców wobec MAŁOLETNIEGO dziecka (art. 144¹).
 ```
 
 ---
@@ -133,13 +144,14 @@ DWIE PRZESŁANKI UCHYLENIA obowiązku (art. 133 §3 KRO — RODZIC MOŻE
 KRYTERIA OCENY "starań" — WYPRACOWANE W ORZECZNICTWIE SN (nie w
   samej ustawie):
   → Kontynuacja nauki W SPOSÓB RZETELNY I RZECZYWISTY — SN (III CRN
-    144/80, 8.08.1980): rodzice NIE MUSZĄ płacić, jeśli dziecko
-    "zaniedbuje się w studiach, nie robi postępów, z własnej winy
-    powtarza lata"
+    144/80, 8.08.1980, OSNCP 1981/1/20; tekstu brak w bazie SN, teza za:
+    VI RC 549/13, SAOS): rodzice NIE MUSZĄ płacić, jeśli dziecko pełnoletnie,
+    JUŻ PRZYGOTOWANE DO PRACY, zaniedbuje studia, z własnej winy nie zdaje
+    egzaminów w terminie, zwłaszcza gdy powtarza lata (parafraza, nie cytat)
   → Rzeczywista chęć + ZDOLNOŚCI/cechy charakteru pozwalające na
-    faktyczne kontynuowanie nauki — SN (III CKN 257/97, 14.11.1997):
+    faktyczne kontynuowanie nauki — SN (III CKN 257/97, 14.11.1997, OSNC 1998/4/70; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: X Ca 80/13 (SAOS), 2026-12-23):
     sama DEKLAROWANA chęć nauki NIE WYSTARCZY
-  → Uczelnia PRYWATNA + czesne: SN (III CKN 199/99, 30.06.1999) —
+  → Uczelnia PRYWATNA + czesne: SN (III CKN 199/99, 30.06.1999; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: III RC 283/15 (SAOS), 2026-12-23) —
     UWZGLĘDNIA SIĘ, czy na to pozwala STOPA ŻYCIOWA rodziców (nie
     automatyczne prawo do najdroższej opcji)
   → CHOROBA (w tym PSYCHICZNA) dziecka: NIE różni się od choroby
@@ -216,27 +228,32 @@ ART. 60 KRO — PO ROZWODZIE (między BYŁYMI małżonkami) — DWA WARIANTY:
     ⚠️ małżonek WYŁĄCZNIE winny NIE MA analogicznego roszczenia wobec
     niewinnego (brak "wzajemności" przy winie wyłącznej)
 
-⭐ "PUŁAPKA 5 LAT" — OGRANICZENIE CZASOWE, DOTYCZY TYLKO JEDNEJ
-  SYTUACJI: obowiązek z art. 60 §1 (a więc GDY sąd ZANIECHAŁ
-  orzekania o winie LUB uznał winę OBU stron) WYGASA z upływem 5 LAT
-  OD ORZECZENIA ROZWODU, chyba że sąd, ze względu na WYJĄTKOWE
-  okoliczności, PRZEDŁUŻY ten termin na żądanie uprawnionego
-  → ⚠️ TEN limit 5-LETNI NIE DOTYCZY małżonka WYŁĄCZNIE WINNEGO wobec
-    niewinnego (art. 60 §2) — TAM obowiązek trwa BEZTERMINOWO (dopóki
-    inne przesłanki nie ustaną)
+⭐ "PUŁAPKA 5 LAT" (art. 60 §3 zd. 2) — DECYDUJE WINA ZOBOWIĄZANEGO:
+  limit działa TYLKO, gdy ZOBOWIĄZANY NIE ZOSTAŁ UZNANY ZA WINNEGO
+  rozkładu pożycia → obowiązek WYGASA z upływem 5 LAT OD ORZECZENIA
+  ROZWODU, chyba że sąd, ze względu na WYJĄTKOWE okoliczności,
+  PRZEDŁUŻY ten termin na żądanie uprawnionego
+  → DZIAŁA: sąd ZANIECHAŁ orzekania o winie (art. 57 §2: skutki takie,
+    jak gdyby żaden z małżonków nie ponosił winy)
+  → ⚠️ NIE DZIAŁA: wina OBU stron (zobowiązany jest winny) oraz
+    wyłączna wina zobowiązanego (przy §1 i §2) — obowiązek trwa bez
+    limitu 5 lat, dopóki inne przesłanki nie ustaną
 
 WYGAŚNIĘCIE OBOWIĄZKU: zawarcie przez UPRAWNIONEGO małżonka NOWEGO
   MAŁŻEŃSTWA — obowiązek alimentacyjny "PRZECHODZI" wówczas na
   nowego małżonka (logika: nowy małżonek przejmuje odpowiedzialność
   za utrzymanie)
 
-SEPARACJA: analogiczne zasady jak przy rozwodzie — art. 61⁴ §1 KRO
-  odsyła WPROST do art. 60 (mimo że małżeństwo FORMALNIE nadal trwa)
+SEPARACJA: art. 61⁴ §4 KRO — odpowiednio art. 60 Z WYJĄTKIEM §3, więc
+  limit 5 lat i wygaśnięcie z §3 NIE działają (małżeństwo FORMALNIE
+  nadal trwa)
 
 Potwierdzone w 7+ zgodnych źródłach (prawo-porady.pl [z dosłownym
 cytatem uchwały SN], rozwod-i-podzial-majatku.pl [styczeń 2026],
 kancelaria-praga.pl, adwokatbajtek.pl, greda-kancelaria.pl [sierpień
 2025], tomczykowscy.pl [listopad 2025]).
+Limit 5 lat i separacja: odczyt art. 57 §2, 60 §3, 61⁴ §4 z t.j.
+Dz.U. 2026 poz. 236 (ELI, 2026-12-22).
 ```
 
 ---

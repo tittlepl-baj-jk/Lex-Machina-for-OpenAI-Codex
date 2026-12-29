@@ -1,9 +1,9 @@
 # Recydywa i powrót do przestępstwa (art. 64-65 KK) v1.0.0 (dodany 2026-07-16)
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ Do 2026-07-16 recydywa nie miała żadnego dedykowanego omówienia w
 > dr-03 (0 wystąpień "art. 64" w całym module) — mimo że jest przesłanką
@@ -19,7 +19,9 @@
 ```
 START: Czy sprawca był już wcześniej skazany?
 │
-├─ NIE → recydywa NIE zachodzi (pierwszy raz w konflikcie z prawem)
+├─ NIE → recydywa NIE zachodzi; sprawdź jednak art. 65 §1 KK: stałe źródło
+│  dochodu, zorganizowana grupa albo związek, przestępstwo terrorystyczne →
+│  wymiar kary i środki jak wobec sprawcy z art. 64 §2, BEZ uprzedniego skazania
 │
 └─ TAK → sprawdź WSZYSTKIE poniższe przesłanki ŁĄCZNIE:
    │
@@ -73,19 +75,17 @@ zwykle NIE są podobne (różny rodzaj, brak wspólnego kryterium z art. 115 §3
 ## DRZEWO R.2 — RECYDYWA WIELOKROTNA / MULTIRECYDYWA (art. 64 §2 KK)
 
 ```
-START: Czy sprawca spełnia przesłanki recydywy z §1 (patrz DRZEWO R.1)
-       ORAZ dodatkowo:
+START: Czy spełniono ŁĄCZNIE poniższe przesłanki (samodzielne wobec §1 —
+       nowy czyn nie musi być podobny; liczy się WCZEŚNIEJSZE skazanie w warunkach §1 lub art. 64a):
 │
-├─ Był już WCZEŚNIEJ skazany w warunkach recydywy z §1 (tj. to już
-│  DRUGI powrót do podobnego przestępstwa w warunkach art. 64)
+├─ Był już WCZEŚNIEJ skazany w warunkach §1 lub art. 64a
 │
-├─ Odbył ŁĄCZNIE co najmniej 1 ROK kary pozbawienia wolności
-│  (sumarycznie z poprzednich skazań objętych recydywą)
+├─ Odbył ŁĄCZNIE co najmniej 1 ROK kary pozbawienia wolności, a nowy czyn
+│  popełnił w ciągu 5 LAT po odbyciu (w całości lub części) OSTATNIEJ kary
 │
-└─ Nowy czyn: umyślne przestępstwo przeciwko życiu/zdrowiu, wolności,
-   wolności seksualnej, mieniu, obrotowi gospodarczemu, bezpieczeństwu
-   powszechnemu, przy użyciu przemocy lub groźby jej użycia (katalog
-   zamknięty rodzajowo — węższy niż w §1)
+└─ Nowy czyn: umyślne przestępstwo przeciwko ŻYCIU LUB ZDROWIU, ZGWAŁCENIE,
+   ROZBÓJ, KRADZIEŻ Z WŁAMANIEM lub inne przestępstwo przeciwko MIENIU z użyciem
+   przemocy albo groźby jej użycia (katalog zamknięty)
 
    → Jeśli spełnione → art. 64 §2 KK: sąd WYMIERZA karę W CAŁYM
      PRZEDZIALE OD dolnej granicy ustawowego zagrożenia ZWIĘKSZONEJ O
@@ -118,20 +118,27 @@ i dostępność innych instytucji w tym samym KK:
 
 | Instytucja | Wpływ recydywy | Moduł |
 |---|---|---|
-| Warunkowe zawieszenie wykonania kary | art. 64 §1 → zawieszenie WYŁĄCZONE (art. 69 §4), poza wyjątkiem szczególnie uzasadnionym | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.1 |
-| Warunkowe przedterminowe zwolnienie | próg z 1/2 → 2/3 kary (§1) lub 3/4 kary (§2) | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.2 |
-| Okres próby (zawieszenie/zwolnienie) | wydłużony do 2-5 lat zamiast standardowego | j.w. |
-| Dozór kuratora | obligatoryjny wobec recydywisty z §2 | `mod-KKW-kodeks-karny-wykonawczy.md` |
+| Warunkowe zawieszenie wykonania kary | wyłączone nie przez recydywę, lecz przez art. 69 §1: sprawca nie może być w chwili czynu skazany na karę pozbawienia wolności, a kara nie może przekraczać roku | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.1 |
+| Warunkowe przedterminowe zwolnienie | próg z 1/2 → 2/3 kary (§1) lub 3/4 kary (§2 i art. 64a) — art. 78 §2 | `mod-KK-art69-84-warunkowe-zawieszenie-zwolnienie.md` DRZEWO Z.2 |
+| Okres próby przy warunkowym zwolnieniu | co najmniej 3 lata dla §2 i art. 64a (art. 80 §2) | j.w. |
+| Dozór kuratora | przy zawieszeniu kary obligatoryjny wobec sprawcy z §2 i art. 64a (art. 73 §2); przy warunkowym zwolnieniu — z §1, §2 i art. 64a (art. 159 §1 KKW) | `mod-KKW-kodeks-karny-wykonawczy.md` |
 
 ---
 
-## 4. TERMIN PRZEDAWNIENIA SKAZANIA DLA POTRZEB RECYDYWY (art. 64 §3 KK)
+## 3a. RECYDYWA SEKSUALNA (art. 64a KK)
 
-Nie można powoływać się na poprzednie skazanie w ramach recydywy, jeśli
-od uprzedniego odbycia kary (w całości lub części, albo od
-darowania/przedawnienia jej wykonania) upłynęło **10 lat**. Praktyczna
-konsekwencja: recydywa "wygasa" jako przesłanka po dekadzie od odbycia
-poprzedniej kary, niezależnie od liczby wcześniejszych skazań.
+W ciągu 5 lat po odbyciu co najmniej 6 miesięcy kary pozbawienia wolności za zabójstwo
+w związku ze zgwałceniem lub za przestępstwo przeciwko wolności seksualnej zagrożone karą
+o górnej granicy co najmniej 8 lat ponownie taki czyn → sąd WYMIERZA karę od dolnej granicy
+zwiększonej o połowę do górnej zwiększonej o połowę (górna — nie przy zbrodni).
+
+---
+
+## 4. ZBRODNIE I TERMIN 5 LAT (art. 64 §3 KK)
+
+§ 3: podwyższenie GÓRNEJ granicy zagrożenia z §1 lub §2 nie dotyczy ZBRODNI. Kodeks nie
+zna 10-letniego terminu wygaśnięcia recydywy — czas wyznacza wymóg popełnienia nowego czynu
+w ciągu 5 lat po odbyciu kary (§1, §2) oraz zatarcie skazania (art. 106 KK).
 
 ---
 

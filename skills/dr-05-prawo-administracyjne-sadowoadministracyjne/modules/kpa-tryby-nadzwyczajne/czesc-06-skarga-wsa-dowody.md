@@ -1,7 +1,7 @@
 # KPA — część 6: skarga do WSA, dowody
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 
 > Część modułu `mod-KPA-tryby-nadzwyczajne-i-strategia.md` (podział
@@ -15,11 +15,16 @@
 ## 7. SKARGA DO WSA — WYMOGI FORMALNE
 
 ```
-□ Wyczerpanie toku instancji administracyjnych (warunek bezwzględny)
+□ Wyczerpanie toku instancji administracyjnych (art. 52 PPSA; NIE dotyczy prokuratora, RPO i
+  RPD; wniosek o ponowne rozpatrzenie sprawy nie jest konieczny — § 3,
+  poza sprawami cudzoziemców u ministra ds. zagranicznych i konsula)
 □ Składana ZA POŚREDNICTWEM organu II instancji (NIE bezpośrednio do WSA)
 □ Termin: 30 dni od doręczenia decyzji II inst. (art. 53 §1 PPSA)
+  WYJĄTEK: od decyzji kasacyjnej (art. 138 § 2 KPA) skarga NIE przysługuje — SPRZECIW w 14 dni
+  (art. 64a, 64c § 1 PPSA)
 □ WSA bada WYŁĄCZNIE zgodność z prawem — nie zastępuje organu merytoryczne
-□ Wpis sądowy: zależny od rodzaju sprawy — weryfikuj PPSA / KSCU w ELI (RZĄD 1)
+□ Wpis sądowy: zależny od rodzaju sprawy — art. 230–233 PPSA i rozp. RM wydane na
+  podstawie art. 233 (KSCU nie ma tu zastosowania) — weryfikuj w ELI
 □ Odpis skargi dla organu
 
 Zarzuty:
@@ -93,8 +98,8 @@ generalnym
 ⭐⭐⭐ ART. 152 PPSA — MOC obowiązująca aktu DO czasu uprawomocnienia
   wyroku (⭐ ISTOTNA, praktyczna RÓŻNICA między aktem indywidualnym
   a AKTEM prawa miejscowego):
-  §1: W przypadku, o KTÓRYM mowa W art. 145 §1 pkt 1 (uchylenie
-    decyzji/postanowienia) — akt LUB czynność NIE wywołują skutków
+  §1: W razie uwzględnienia skargi NA akt lub czynność (KAŻDY sposób
+    uwzględnienia, nie tylko uchylenie z art. 145 §1 pkt 1) — akt LUB czynność NIE wywołują skutków
     prawnych DO chwili uprawomocnienia SIĘ wyroku, chyba że SĄD
     postanowi INACZEJ
   ⭐⭐⭐ §2: przepisu §1 NIE stosuje się DO aktów prawa MIEJSCOWEGO
@@ -114,7 +119,9 @@ generalnym
     akt NADZORU nad JST (pkt 7) — RÓŻNE skutki uwzględnienia
     (147 vs 148 PPSA)
   □ Czy USTAWA przewiduje ODRĘBNY środek zaskarżenia — jeśli NIE,
-    skarga w każdym czasie (art. 53 § 2a PPSA), bez wezwania
+    skarga w każdym czasie (art. 53 § 2a PPSA), bez wezwania; NIE
+    dotyczy to aktu NADZORU — gmina ma 30 DNI od doręczenia (art. 98
+    ust. 1 ustawy o samorządzie gminnym)
   □ Dla aktu PRAWA miejscowego — pamiętaj o art. 152 §2: WYROK nie
     eliminuje skutków NATYCHMIAST, dopiero PO uprawomocnieniu
 

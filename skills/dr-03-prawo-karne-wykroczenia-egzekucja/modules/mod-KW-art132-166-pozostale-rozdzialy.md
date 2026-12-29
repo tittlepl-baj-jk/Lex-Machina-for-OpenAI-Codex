@@ -1,9 +1,9 @@
 # mod-KW-art132-166-pozostale-rozdzialy
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.1 | **Dodano:** 2026-07-17 | **Zaktualizowano:** 2026-08-14
 (F-67, część 2 — Rozdz. XIX art. 151-166 w pełni zweryfikowany, domykając
@@ -33,22 +33,32 @@ Ten moduł obejmuje 5 pozostałych rozdziałów: XV (konsumenci), XVI
       podżeganie/pomocnictwo KARALNE — "touting"/handel biletami)
 134 — kto przy sprzedaży towaru/świadczeniu usług OSZUKUJE nabywcę co do
       ILOŚCI/WAGI/MIARY/GATUNKU/RODZAJU/CENY, jeżeli szkoda ≤100 zł
+      (także oszukanie dostawcy produktów rolnych, § 2; usiłowanie karalne, § 3)
       → areszt, ograniczenie wolności albo grzywna (powyżej progu →
       przestępstwo z KK, patrz BLOK C kwalifikatora — oszustwo)
-137-138 — ⚠️ treść niepotwierdzona w tej sesji (dot. m.in. braku faktur/
-          odmowy wykonania usługi wg wcześniejszych ustaleń modułu
-          mediacyjnego — zweryfikuj na ISAP)
+135 — ukrywanie towaru lub nieuzasadniona odmowa sprzedaży w detalu/gastronomii → grzywna
+136 — usuwanie oznaczeń towaru (cena, termin przydatności, pochodzenie) → areszt,
+      ograniczenie wolności albo grzywna
+137 § 2 — kierownik punktu bez faktur/dowodów dostawy towarów → areszt albo grzywna
+138 — zawodowy usługodawca: zapłata wyższa od obowiązującej → grzywna.
+      ⛔ Część o nieuzasadnionej ODMOWIE świadczenia utraciła moc 4.07.2019
+      (wyrok TK K 16/17, Dz.U. 2019 poz. 1238) — nie stosować
+138a, 138b — UCHYLONE
+138c — kredyt konsumencki: rażące braki informacyjne lub brak dokumentu umowy (§ 1), brak
+       oceny zdolności kredytowej (§ 1a), reklama bez RRSO/kosztów (§ 2) → grzywna
 139 — UCHYLONY
-139a — WYKROCZENIA ZWIĄZANE Z UMOWAMI TIMESHARE i podobnymi produktami
-       wakacyjnymi — ochrona konsumentów przed nieuczciwymi praktykami
-       w sektorze nieruchomości wakacyjnych (⚠️ dokładna treść
-       niepotwierdzona, zweryfikuj na ISAP)
-139b-139c — ⚠️ treść niepotwierdzona w tej sesji
+139a — TIMESHARE i produkty wakacyjne: umowa bez wymaganej treści/formy, żądanie lub
+       przyjęcie świadczenia przed upływem terminu odstąpienia
+139b — naruszenie obowiązków informacyjnych z ustawy o prawach konsumenta → grzywna
+139c — przyjęcie płatności przed upływem terminu odstąpienia (art. 17a tej ustawy) → grzywna
 ```
 
 **Powiązanie:** przy naruszeniach zbiorowych interesów konsumentów
-(nie jednostkowych) sprawdź UOKiK/ustawę o przeciwdziałaniu nieuczciwym
-praktykom rynkowym — odrębny reżim administracyjny, nie wykroczeniowy.
+(nie jednostkowych) sprawdź ustawę o ochronie konkurencji i konsumentów
+(art. 24 — postępowanie przed Prezesem UOKiK, reżim administracyjny).
+Ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym daje roszczenia
+cywilne (art. 12), a agresywna praktyka rynkowa podlega grzywnie w trybie
+KPW (art. 15).
 
 ---
 
@@ -94,13 +104,13 @@ molestowania — dotyczy kontekstu prostytucji/nagabywania).
 ## 3. ROZDZIAŁ XVII — PRZECIWKO URZĄDZENIOM UŻYTKU PUBLICZNEGO (art. 143-145)
 
 ```
-143 — utrudnianie lub uniemożliwianie korzystania z urządzeń użytku
-      publicznego (⚠️ dokładna treść §1 i dalszych niepotwierdzona
-      w pełni w tej sesji — zweryfikuj na ISAP)
-144 — niszczenie lub uszkadzanie ROŚLINNOŚCI na terenach przeznaczonych
-      do użytku publicznego (np. zieleńce, parki miejskie)
-145 — zanieczyszczanie lub zaśmiecanie OBSZARU KOLEJOWEGO lub miejsc
-      publicznych
+143 — złośliwe/swawolne utrudnianie korzystania z urządzeń użytku publicznego (w tym
+      uszkodzenie lamp, ławek, oznaczeń) → areszt, ograniczenie wolności albo grzywna
+144 § 1 — niszczenie roślinności, deptanie trawnika poza miejscami rekreacji na terenach
+      publicznych → grzywna do 1000 zł albo nagana; § 2 — drzewa i krzewy przydrożne lub
+      ochronne → areszt, ograniczenie wolności albo grzywna
+145 — zanieczyszczanie lub zaśmiecanie obszaru kolejowego lub miejsc publicznych →
+      grzywna NIE NIŻSZA niż 500 zł; usiłowanie, podżeganie i pomocnictwo karalne
 ```
 
 **Powiązanie praktyczne:** art. 144-145 to typowa podstawa dla straży
@@ -114,11 +124,9 @@ plakaty/graffiti, patrz `mod-KW-art49-64-porzadek-publiczny.md`).
 
 ```
 146 — niedopełnienie W TERMINIE obowiązku zgłoszenia w URZĘDZIE STANU
-      CYWILNEGO faktu URODZENIA lub ZGONU
-147 — niedopełnienie OBOWIĄZKU MELDUNKOWEGO (⚠️ dokładna treść
-      niepotwierdzona w pełni w tej sesji, ale istnienie i przedmiot
-      potwierdzone — zweryfikuj aktualność, obowiązek meldunkowy był
-      przedmiotem częściowej liberalizacji w ostatnich latach)
+      CYWILNEGO faktu URODZENIA lub ZGONU → grzywna do 250 zł albo nagana;
+      bez odpowiedzialności, gdy akt mimo to sporządzono w porę (§ 2)
+147 — UCHYLONY (niedopełnienie obowiązku meldunkowego nie jest wykroczeniem z KW)
 147a — wykonywanie działalności LECZNICZEJ lub prowadzenie zakładu
        leczniczego DLA ZWIERZĄT bez wpisu do rejestru/ewidencji, lub
        reklamowanie takich usług (przepis stosunkowo nowy/wyspecjalizowany
@@ -153,7 +161,8 @@ ogólnego (art. 122 KW).
 
 Kto uszkadza NIENALEŻĄCY do niego ogród warzywny/owocowy/kwiatowy,
 drzewo owocowe lub krzew owocowy → ograniczenie wolności albo grzywna
-do 1500 zł.
+do 1500 zł. Ściganie na żądanie pokrzywdzonego (§ 2); nawiązka do 1500 zł
+OBLIGATORYJNA („orzeka się", § 3).
 
 ### Art. 151-166 — ✅ ZWERYFIKOWANE 2026-08-14 (F-67, część 2)
 
@@ -183,8 +192,10 @@ siedliska górskie/torfowiskowe.
 **Art. 153 — wydobywanie żywicy, zbieranie mchu/ściółki:** §1 kto w
 NIENALEŻĄCYM do niego lesie: (1) wydobywa żywicę lub sok brzozowy,
 obrywa szyszki, zdziera korę, NACINA drzewo lub w inny sposób je
-uszkadza; (2) zbiera MECH lub ŚCIÓŁKĘ; (3) zbiera dalsze leśne płody
-uboczne — pełną treść §1 pkt 3 zweryfikuj na ISAP przy konkretnej sprawie.
+uszkadza; (2) zbiera MECH lub ŚCIÓŁKĘ; (3) zbiera gałęzie, korę, wióry, trawę,
+wrzos, szyszki, zioła albo zdziera darń; (4) zbiera GRZYBY lub OWOCE LEŚNE w
+miejscach zabronionych albo sposobem niedozwolonym — grzywna do 250 zł albo nagana.
+§2: przy mieniu najbliższego — ściganie na żądanie.
 
 **Art. 154 — szkodnictwo gruntowe i zaśmiecanie (przepis dwuczłonowy):**
 §1: wydobywanie kopalin (piasek, margiel, żwir, glina, torf), niszczenie
@@ -213,7 +224,7 @@ nagana za nieopuszczenie lasu/pola/ogrodu/pastwiska/łąki/grobli wbrew
 **Art. 158 — wyrąb drzewa niezgodny z planem urządzenia lasu (przepis
 CENTRALNY rozdziału, priorytet praktyczny NAJWYŻSZY z całej grupy
 151-166):** §1 WŁAŚCICIEL lub POSIADACZ lasu, który wyrębuje drzewo w
-NALEŻĄCYM do niego lesie NIEZGODNIE z planem urządzenia lasu,
+NALEŻĄCYM do niego lesie albo w inny sposób pozyskuje z niego drewno NIEZGODNIE z planem urządzenia lasu,
 uproszczonym planem lub decyzją określającą zadania gospodarki leśnej,
 albo bez wymaganego pozwolenia — grzywna. §2: **OBLIGATORYJNY przepadek
 pozyskanego drewna** ("orzeka się", nie "można orzec"). ⭐ ODRÓŻNIJ od
@@ -235,14 +246,16 @@ przywrócenia stanu poprzedniego.
 
 **Art. 161 — bezprawny wjazd pojazdem do cudzego lasu:** kto bez
 uprawnienia/zgody właściciela wjeżdża pojazdem silnikowym, zaprzęgowym
-lub motorowerem do nienależącego mu lasu w miejscu niedozwolonym —
-sprawdź pełne brzmienie sankcji w ELI (RZĄD 1) przy konkretnej sprawie. ⭐
+lub motorowerem do nienależącego mu lasu w miejscu niedozwolonym albo
+pozostawia tam pojazd w miejscu do tego nieprzeznaczonym — grzywna.
 Przepis SZCZEGÓLNY wobec art. 151, gdy naruszenie polega na wjeździe
 POJAZDEM — stosuj 161 zamiast 151 w takim przypadku.
 
-**Art. 162 — zanieczyszczanie/zaśmiecanie lasu:** grzywna albo nagana za
-zanieczyszczanie gleby/wody w lasach lub wyrzucanie/zaśmiecanie lasu w
-inny sposób.
+Art. 162 — zaśmiecanie lasu: §1 zanieczyszczanie gleby/wody, wyrzucanie odpadów
+lub inne zaśmiecanie — ograniczenie wolności albo grzywna NIE NIŻSZA niż 500 zł;
+§2 zakopywanie, zatapianie lub składowanie odpadów w lesie — areszt, ograniczenie
+wolności albo grzywna nie niższa niż 1000 zł; §3 usiłowanie, podżeganie i
+pomocnictwo karalne; §4 możliwy obowiązek przywrócenia stanu poprzedniego.
 
 **Art. 163 — niszczenie grzybów/grzybni:** grzywna albo nagana za
 rozgarnianie ściółki i niszczenie grzybów/grzybni w lesie. Podmiot
@@ -284,9 +297,10 @@ Sprawa dot. zachowania publicznego o charakterze obyczajowym/seksualnym
   (bez elementu przemocy) → Rozdz. XVI (obyczajność)
 Sprawa dot. zniszczenia zieleni miejskiej/zaśmiecenia terenu publicznego/
   kolejowego → Rozdz. XVII
-Sprawa dot. niezgłoszenia urodzenia/zgonu/zameldowania → Rozdz. XVIII
-Sprawa dot. lasu/pola/ogrodu (kradzież drewna/gałęzi, uszkodzenie upraw,
-  kłusownictwo) → Rozdz. XIX — sprawdź NAJPIERW czy nie jest to raczej
+Sprawa dot. niezgłoszenia urodzenia/zgonu, działalności leczniczej bez wpisu → Rozdz. XVIII
+Sprawa dot. lasu/pola/ogrodu (zabór gałęzi, uszkodzenie upraw) → Rozdz. XIX;
+  wyrąb lub kradzież DRZEWA z lasu → art. 120 KW (Rozdz. XIV, do 800 zł; powyżej
+  KK); kłusownictwo → przestępstwo z art. 53 Prawa łowieckiego — sprawdź NAJPIERW czy nie jest to raczej
   Rozdz. XIV (mienie, art. 119-131) jeśli dotyczy zwykłej kradzieży
   RUCHOMOŚCI, nie specyficznie leśno-polno-ogrodowej materii
 ```

@@ -8,8 +8,8 @@ source_policy: "RZĄD 1 only"
 
 # Homologacja pojazdów i silników maszyn mobilnych
 
-**Akt:** ustawa o systemach homologacji pojazdów oraz ich wyposażenia — Dz.U. 2023 poz. 919 (akt pierwotny, bez t.j.; w życie 1.07.2023; bez zmian, ELI 2026-12-02; akty wykonawcze m.in. Dz.U. 2023 poz. 1651, 1715, 2001, 2023, 2081, 2385).
-**Akt:** ustawa o systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach — Dz.U. 2020 poz. 1339 (akt pierwotny, bez t.j.; w życie 4.09.2020; bez zmian, ELI 2026-12-02).
+**Akt:** PHom (ustawa o systemach homologacji pojazdów oraz ich wyposażenia) — akt pierwotny, bez t.j.: Dz.U. 2023 poz. 919 (w życie 1.07.2023; bez aktów zmieniających i bez t.j. — ELI 2026-12-16; akty wykonawcze m.in. poz. 1651, 1715, 2001, 2023, 2081, 2385 z 2023 r.).
+**Akt:** SHom (ustawa o systemach homologacji typu UE i nadzoru rynku silników spalinowych przeznaczonych do maszyn mobilnych nieporuszających się po drogach) — akt pierwotny, bez t.j.: Dz.U. 2020 poz. 1339 (w życie 4.09.2020; bez aktów zmieniających i bez t.j. — ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstami ELI DU/2023/919 i DU/2020/1339 (2026-12-02).
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -19,7 +19,7 @@ source_policy: "RZĄD 1 only"
 - Organ: Dyrektor Transportowego Dozoru Technicznego (TDT) — wyznacza służby techniczne (rozdział 2, art. 4 i nast.).
 - Nowy typ pojazdu, wyposażenia lub części wprowadzany do obrotu w RP spełnia wymagania UE, regulaminów ONZ albo krajowe (art. 12); procedury homologacji — rozdział 3.
 - Indywidualne dopuszczenie: świadectwo indywidualnego dopuszczenia; unijne (art. 44 rozporządzenia 2018/858) albo krajowe (art. 59).
-- Opłaty: stawka za godzinę pracy 3,75% przeciętnego wynagrodzenia × liczba godzin (art. 69).
+- Opłaty: stawka za godzinę pracy 3,75% przeciętnego wynagrodzenia × liczba godzin (art. 69 ust. 1), z górnymi granicami dla poszczególnych świadectw (ust. 2, np. homologacja typu 1600 zł, indywidualne dopuszczenie 800 zł).
 - Akcje serwisowe: producent niezwłocznie powiadamia Dyrektora TDT o poważnym zagrożeniu albo niezgodności i podejmuje działania (art. 70).
 - Zmiany Prawa o ruchu drogowym i innych ustaw (rozdział 7); przepisy przejściowe (art. 76 i nast.).
 
@@ -32,4 +32,4 @@ source_policy: "RZĄD 1 only"
 
 ## 3. Powiązania
 
-Rejestracja pojazdów i badania techniczne — Prawo o ruchu drogowym (moduły DR-09); nadzór rynku i bezpieczeństwo produktów — `mod-ustawa-ogolne-bezpieczenstwo-produktow` (DR-02).
+Rejestracja pojazdów — `mod-PRD-rejestracja-pojazdow`; nadzór rynku i bezpieczeństwo produktów — `mod-ustawa-ogolne-bezpieczenstwo-produktow` (DR-02).

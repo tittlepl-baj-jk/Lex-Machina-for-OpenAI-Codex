@@ -1,10 +1,10 @@
 # mod-lowieckie-przepisy-ogolne-organy-administracji
 
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres:** Prawo łowieckie (ustawa z 13.10.1995 r., t.j. Dz.U. 2025 poz. 539),
 Rozdział 1 — Przepisy ogólne (art. 1, 2, 3, **3a**, 4, 5) i Rozdział 2 —
@@ -29,7 +29,7 @@ izbowe (Zarząd Okręgowy PZŁ Włocławek, kpodr.pl).
 > wyszukiwania pojawiły się DWIE rozbieżne wersje art. 7:
 > - starsza: *"administrację w zakresie łowiectwa sprawują **wojewodowie**"*
 >   (źródło: gov.pl attachment — tekst o nieustalonej dacie stanu prawnego,
->   oraz cytowany archiwalny t.j. **Dz.U. 2023 poz. 1082**);
+>   sprzed 1.01.2006; t.j. **Dz.U. 2025 poz. 539** ma już brzmienie aktualne);
 > - aktualna: *"administrację w zakresie łowiectwa sprawuje **samorząd
 >   województwa** jako zadanie z zakresu administracji rządowej"*.
 >
@@ -41,10 +41,8 @@ izbowe (Zarząd Okręgowy PZŁ Włocławek, kpodr.pl).
 > Włocławek, PDF kpodr.pl, standardyprawa.pl. Wersja "wojewodowie" pochodzi
 > z tekstu SPRZED nowelizacji przenoszącej kompetencję na samorząd
 > województwa — **nie jest aktualnym stanem prawnym i NIE MOŻE być
-> stosowana**. Dokładna metryka i data nowelizacji przenoszącej kompetencję
-> z wojewody na samorząd województwa — ⚠️ NIEUSTALONA w tej sesji (do
-> ustalenia przy weryfikacji historii zmian art. 7, jeśli sprawa tego
-> wymaga — np. spór o legitymację organu za okres sprzed zmiany).
+> stosowana**. Kompetencję przeniósł art. 11 pkt 1 ustawy z 29.07.2005 r.
+> (Dz.U. 2005 nr 175 poz. 1462), od 1.01.2006.
 >
 > Ten incydent ilustruje ZASADĘ 13 w praktyce: gdyby moduł opierał się na
 > pierwszym trafionym źródle bez konfrontacji z conajmniej 2-3 innymi,
@@ -128,8 +126,7 @@ nowelizacją, odesłania do ustawy o gatunkach obcych z 11.08.2021):**
      rozporządzenia (UE) 1143/2014;
   2. **IGO stwarzające zagrożenie dla POLSKI** — umieszczone na krajowej
      liście wydanej na podstawie art. 23 ust. 1 ustawy o gatunkach obcych
-     (Dz.U. poz. 1718 — metryka ustawy o gatunkach obcych z 11.08.2021,
-     NIE nowelizacji tworzącej listę);
+     (ustawa z 11.08.2021 r., t.j. Dz.U. 2023 poz. 1589);
   3. **IGO "prawdopodobnie spełniające kryteria"** unijne — na liście
      z art. 30 ust. 1 tejże ustawy — **ust. 2: stosuje się do nich przepisy
      jak do kategorii 1** (rozszerzenie reżimu przez odesłanie).
@@ -182,7 +179,7 @@ inną formą naruszenia, np. z art. 9 ust. 1 pkt 2 Rozdz. 3, ale nie
 | Wariant | Opis | Przykład |
 |---|---|---|
 | **A. Sposób niebędący polowaniem w ogóle** | działanie, które nigdy nie mieściłoby się w katalogu z art. 4 ust. 2, niezależnie od uprawnień sprawcy | łowienie w sidła/wnyki, trucie, sieci elektryczne, pojazdy silnikowe do pościgu — metody poza dozwolonym katalogiem |
-| **B. Polowanie z naruszeniem warunków dopuszczalności** | działanie MIEŚCI SIĘ formalnie w katalogu z ust. 2 (np. strzelanie z broni myśliwskiej), ALE narusza warunki dopuszczalności określone gdzie indziej w ustawie | osoba bez uprawnień łowieckich strzela z broni myśliwskiej; polowanie poza okresem ochronnym; polowanie bez wymaganego upoważnienia z Rozdz. 8 |
+| **B. Polowanie z naruszeniem warunków dopuszczalności** | działanie MIEŚCI SIĘ formalnie w katalogu z ust. 2 (np. strzelanie z broni myśliwskiej), ALE narusza warunki dopuszczalności określone gdzie indziej w ustawie | osoba bez uprawnień łowieckich strzela z broni myśliwskiej; polowanie w okresie ochronnym; polowanie bez wymaganego upoważnienia z Rozdz. 8 |
 
 **⭐⭐ KLUCZOWE ZNACZENIE PRAKTYCZNE DLA OBRONY:** wariant B oznacza, że
 **każde naruszenie warunku formalnego** dopuszczalności polowania
@@ -208,10 +205,10 @@ Minister środowiska, po zasięgnięciu opinii ministra rolnictwa, PROP
 listę gatunków zwierząt łownych z podziałem na: zwierzynę płową, grubą,
 drobną oraz drapieżniki.
 
-**⚠️ NIEUSTALONE w tym module:** aktualna metryka rozporządzenia
-wykonawczego do art. 5 oraz pełny, aktualny katalog gatunków na liście
-(w tym czy któryś gatunek został ostatnio dodany/usunięty z listy —
-znaczenie dla kwalifikacji odstrzału danego gatunku jako polowania albo
+**✅ Metryka rozporządzenia z art. 5:** t.j. Dz.U. 2023 poz. 2454, zm. Dz.U.
+2025 poz. 1286 — jarząbek, głowienka, czernica, słonka i łyska poza listą
+od 2.01.2026 (szczegóły: „Punkty ⚠️ NIEUSTALONE", pkt 2). Pełny katalog
+odczytaj z § 1 rozporządzenia (znaczenie dla kwalifikacji odstrzału danego gatunku jako polowania albo
 jako naruszenia ochrony gatunkowej wg ustawy o ochronie przyrody).
 Do ustalenia przy konkretnej sprawie dot. konkretnego gatunku.
 
@@ -250,16 +247,17 @@ gospodarcza w zakresie łowiectwa, poza zakresem tego modułu).
 **⭐⭐⭐ Klauzula "jeżeli ustawa nie stanowi inaczej" — przepis SUBSYDIARNY:**
 art. 7 wyznacza kompetencję OGÓLNĄ/RESZTOWĄ. W wielu miejscach ustawa
 WYRAŹNIE przyznaje kompetencje innym organom (np. staroście — art. 10
-charty, art. 27a odszkodowanie za objęcie obwodem w module Rozdz. 5;
-nadleśniczemu PGL LP — art. 8a zatwierdzanie RPŁ w module Rozdz. 3;
+charty, art. 27b oświadczenie o zakazie polowania w module Rozdz. 5;
+nadleśniczemu PGL LP — art. 8a ust. 9 zatwierdzanie RPŁ w module Rozdz. 3,
+a w obwodach wyłączonych z wydzierżawiania dyrektorowi RDLP — ust. 10;
 wojewodzie — art. 36 Rozdz. 7, PSŁ). **Przy każdej wątpliwości co do
 organu właściwego trzeba najpierw sprawdzić, czy konkretny przepis
-szczególny nie wyłącza reguły ogólnej z art. 7** — poszukiwanie kompetencji
-"od końca" (przepis szczególny → dopiero potem reguła ogólna) jest błędem
-metodologicznym częstym w pismach kwestionujących właściwość organu.
+szczególny nie wyłącza reguły ogólnej z art. 7** — poprzestanie na
+regule ogólnej z art. 7 bez sprawdzenia przepisu szczególnego jest błędem
+metodologicznym w pismach kwestionujących właściwość organu.
 
-**⚠️ NIEUSTALONE:** dokładna data i metryka nowelizacji, która zastąpiła
-pierwotne brzmienie ("wojewodowie") aktualnym ("samorząd województwa") —
+**Zmiana brzmienia** z "wojewodowie" na "samorząd województwa" — art. 11 pkt 1
+ustawy z 29.07.2005 r. (Dz.U. 2005 nr 175 poz. 1462), od 1.01.2006 —
 istotne wyłącznie przy sporach dotyczących stanu prawnego SPRZED tej
 zmiany (np. ocena legalności działania organu w przeszłości). Dla spraw
 bieżących rozstrzygnięcie jest jednoznaczne: **samorząd województwa /
@@ -297,8 +295,8 @@ Sprawa dotyczy kwalifikacji czynu (polowanie legalne vs kłusownictwo)?
 
 ## Punkty ⚠️ NIEUSTALONE (3)
 
-1. Dokładna metryka i data nowelizacji Prawa łowieckiego, która zmieniła
-   art. 7 z "wojewodowie" na "samorząd województwa" — istotne wyłącznie
+1. ✅ Art. 7 z "wojewodowie" na "samorząd województwa" zmieniła ustawa
+   z 29.07.2005 r. (Dz.U. 2005 nr 175 poz. 1462), od 1.01.2006 — istotne wyłącznie
    przy sporach o stan prawny sprzed tej zmiany.
 2. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 14):** rozporządzenie z art. 5
    — **rozp. MŚ z 11.03.2005 r., Dz.U. 2005 poz. 433** "w sprawie
@@ -306,8 +304,8 @@ Sprawa dotyczy kwalifikacji czynu (polowanie legalne vs kłusownictwo)?
    Dz.U. 2023 poz. 2454** (obwieszczenie MKiŚ z 31.10.2023, uwzględnia
    zmiany z 2017 poz. 1484 i 2022 poz. 696); **ostatnia nowelizacja:
    rozp. z 22.09.2025 r., Dz.U. 2025 poz. 1286** (uchyla § 1 ust. 1 pkt 2
-   lit. l — jeden gatunek drapieżnika usunięty z listy, gatunek NIE
-   zidentyfikowany źródłowo w tej sesji). Łańcuch metryk **wyjątkowo dobrze
+   lit. l, u, w, y oraz z — jarząbek, głowienka, czernica, słonka i łyska
+   nie są zwierzętami łownymi od 2.01.2026). Łańcuch metryk **wyjątkowo dobrze
    udokumentowany** — kolejne obwieszczenia o t.j. i nowelizacje widoczne
    wprost w wynikach wyszukiwania isap.sejm.gov.pl (tytuły dokumentów), co
    daje wyższą pewność niż przy pozostałych punktach mimo braku
@@ -317,7 +315,7 @@ Sprawa dotyczy kwalifikacji czynu (polowanie legalne vs kłusownictwo)?
    obecnie gatunki istotne dla typowych sporów łowieckich (np. jenot,
    szop pracz) — pełny katalog listy krajowej poza zakresem tego modułu.
 
-## Zadanie propagacyjne (do wykonania w module kłusownictwo, Rozdz. 10)
+## Zadanie propagacyjne — ✅ WYKONANE 2026-08-18 (opis historyczny poniżej)
 
 `mod-lowiectwo-klusownictwo.md` opisuje kłusownictwo na podstawie art. 51-54
 (sankcje), ale nie odnosi się wprost do DWÓCH alternatywnych wariantów

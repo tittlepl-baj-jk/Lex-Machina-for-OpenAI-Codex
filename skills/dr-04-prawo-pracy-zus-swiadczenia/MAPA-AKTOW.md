@@ -6,7 +6,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 
 | Akt / zakres | Bieżąca podstawa | Moduł / routing | Status runtime |
 |---|---|---|---|
-| Kodeks pracy — indeks całego aktu; rozwiązanie umowy o pracę: wypowiedzenie, zwolnienie dyscyplinarne (rozwiązanie bez wypowiedzenia), odwołanie do sądu pracy | Dz.U. 2026 poz. 1245 t.j. ze zm. | `mod-KP-current-state-COV.md` + `mod-KP-prawo-pracy` | 🟢 B+/COV; fresh gate |
+| Kodeks pracy — indeks całego aktu; rozwiązanie umowy o pracę: wypowiedzenie (konkretna i rzeczywista przyczyna, np. utrata zaufania), zwolnienie dyscyplinarne (rozwiązanie bez wypowiedzenia), odwołanie do sądu pracy | Dz.U. 2026 poz. 1245 t.j. ze zm. | `mod-KP-current-state-COV.md` + `mod-KP-prawo-pracy` | 🟢 B+/COV; fresh gate |
 | KP — praca zdalna | jw. | `mod-KP-praca-zdalna` | ✅ aktywny |
 | KP — czas pracy | jw. | `mod-KP-dzial-VI-czas-pracy` | 🟢 B+/COV |
 | KP — urlopy pracownicze | jw. | `mod-KP-dzial-VII-urlopy-pracownicze` | 🟢 B+/COV |
@@ -30,12 +30,12 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Ustawa o układach zbiorowych pracy i porozumieniach zbiorowych + routing związkowy | Dz.U. 2025 poz. 1661 ze zm. + właściwe ustawy związkowe | `mod-ustawa-zwiazki-zawodowe-spory-zbiorowe` | ✅ aktywny |
 | Ustawa o związkach zawodowych; ustawa o informowaniu pracowników i przeprowadzaniu z nimi konsultacji | ZZ t.j. Dz.U. 2026 poz. 549 t.j.; informowanie pracowników Dz.U. 2006 poz. 550 ze zm. (bez t.j.); ✅ obie zm. Dz.U. 2026 poz. 1340 w mocy od 30.10.2026 (ZZ art. 32 ust. 9¹, art. 32¹; 2006/550 art. 5 ust. 1, art. 13) ✅ [VER] RZĄD 1 2026-10-17 | `mod-ustawa-zwiazki-zawodowe-spory-zbiorowe` | ✅ aktywny; temporal gate 30.10.2026 |
 | Karta Nauczyciela — aspekty pracownicze | Dz.U. 2026 poz. 515 t.j. ze zm. | `mod-ustawa-karta-nauczyciela-pracownicze` | ✅ aktywny; fresh gate |
-| Ustawa o rynku pracy i służbach zatrudnienia | Dz.U. 2025 poz. 620 ze zm. (m.in. 2026/507 art. 11 — CEIDG, w życie 14.10.2026) | `mod-ustawa-rynek-pracy-zatrudnienie` | ✅ aktywny |
-| Ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych / PFRON | Dz.U. 2026 poz. 884 t.j. ze zm. | `mod-ustawa-rehabilitacja-PFRON` | ✅ aktywny; ✅ VER 2026-09-01 RZĄD 1 (ELI DU/2026/884: obwieszczenie 19.06.2026, ogł. 1.07.2026, obowiązujący; DU/2025/913 — status wygaśnięcie aktu) |
-| Ustawa o systemie ubezpieczeń społecznych (SUS) — current-state | Dz.U. 2026 poz. 1474 t.j. (ELI 2026-11-11); ⏳ 2025/1413 od 1.11.2026; ⏳ 2026/734 art. 36 ust. 13a–13b od 6.12.2026; ⏳ 2026/507 art. 5 (art. 36b ust. 2, art. 43 ust. 5aa — zgłoszenia przez CEIDG, spółka cywilna) od 1.11.2028 | `mod-SUS-current-state-COV.md` + `mod-SUS-ZUS-ubezpieczenia-spoleczne` + rodzina modułów SUS | 🟢 B+/COV; fresh gate |
+| Ustawa o rynku pracy i służbach zatrudnienia | Dz.U. 2026 poz. 1575 t.j. (stan na 4.11.2026; akt pierwotny 2025/620) ✅ [VER] RZĄD 1 2026-12-23 | `mod-ustawa-rynek-pracy-zatrudnienie` | ✅ aktywny |
+| Ustawa o rehabilitacji zawodowej i społecznej oraz zatrudnianiu osób niepełnosprawnych / PFRON; orzeczenie o stopniu niepełnosprawności, odwołanie od orzeczenia zespołu do spraw orzekania o niepełnosprawności | Dz.U. 2026 poz. 884 t.j. ze zm. | `mod-ustawa-rehabilitacja-PFRON` | ✅ aktywny; ✅ VER 2026-09-01 RZĄD 1 (ELI DU/2026/884: obwieszczenie 19.06.2026, ogł. 1.07.2026, obowiązujący; DU/2025/913 — status wygaśnięcie aktu) |
+| Ustawa o systemie ubezpieczeń społecznych (SUS) — current-state | Dz.U. 2026 poz. 1474 t.j. (ELI 2026-11-11); 2025/1413 w mocy od 2026-11-01; 2026/734 art. 36 ust. 13a–13b w mocy od 2026-12-06; ⏳ 2026/507 art. 5 (art. 36b ust. 2, art. 43 ust. 5aa — zgłoszenia przez CEIDG, spółka cywilna) od 1.11.2028 | `mod-SUS-current-state-COV.md` + `mod-SUS-ZUS-ubezpieczenia-spoleczne` + rodzina modułów SUS | 🟢 B+/COV; fresh gate |
 | SUS — podstawa wymiaru składek / rozporządzenie składkowe | aktualne brzmienie SUS + właściwego rozporządzenia składkowego | `mod-ROZP-SKLADKOWE-podstawa-wymiaru` | ✅ aktywny; fresh gate kwot, wyłączeń i limitów |
 | SUS — pozostałe rozdziały | jw. | `mod-SUS-uzupelnienie-pokrycia-2026` | 🟡 B |
-| SUS — podleganie ubezpieczeniom | jw. | `mod-SUS-dzial-2-podleganie-ubezpieczeniom` | ✅ aktywny |
+| SUS — podleganie ubezpieczeniom (decyzja ZUS o podleganiu, umowa zlecenia lub umowa o dzieło jako tytuł ubezpieczenia, odwołanie od decyzji ZUS) | jw. | `mod-SUS-dzial-2-podleganie-ubezpieczeniom` | ✅ aktywny |
 | Ubezpieczenie społeczne rolników (KRUS) | Dz.U. 2025 poz. 1770 t.j. ze zm. | `mod-KRUS-rolnicze-ubezpieczenia` | ✅ aktywny |
 | Ustawa o świadczeniach pieniężnych z ubezpieczenia społecznego w razie choroby i macierzyństwa — current-state | Dz.U. 2026 poz. 854 t.j. ze zm. | `mod-ustawa-zasilkowa-current-state-COV.md` + `mod-ustawa-zasilkowa-choroba-macierzynstwo` | 🟢 B+/COV; fresh/temporal gate; ⏳ art. 17 ust. 1d–1e i art. 9 ust. 4 (zm. Dz.U. 2026 poz. 26) wchodzą **1.01.2027** — w t.j. oznaczone przypisem (F-193) |
 | Ustawa o emeryturach i rentach z FUS | Dz.U. 2026 poz. 1533 t.j. ze zm. | rodzina modułów FUS | 🟢/🟡 aktywny; fresh gate |
@@ -61,6 +61,12 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 | Osoby starsze, koordynacja opieki długoterminowej, bon senioralny | Dz.U. 2026 poz. 986 (akt pierwotny, w życie 7.08.2026); program: Dz.U. 2026 poz. 1277 ✅ [VER] ELI 2026-12-02 | `mod-ustawa-osoby-starsze-opieka-dlugoterminowa-bon-senioralny` | 🟢 B; fresh gate (kryterium dochodowe — M.P.) |
 | Kasy zapomogowo-pożyczkowe (KZP) | Dz.U. 2021 poz. 1666 (akt pierwotny, bez zmian) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-kasy-zapomogowo-pozyczkowe` | 🟢 B |
 | Sądy pracy i ubezpieczeń społecznych — ustawa z 1985 r. (historyczna) | Dz.U. 1985 poz. 85 (akt pierwotny; 8 nowelizacji do 2003 r.) ✅ [VER] ELI 2026-12-02 | `mod-ustawa-sady-pracy-1985-historyczna` | 🟡 historyczna; wykładnia odesłań |
+| Ustawa o pomocy państwa w wychowywaniu dzieci (800 plus) | Dz.U. 2026 poz. 508 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-swiadczenie-wychowawcze-800plus` | ✅ aktywny; kwalifikatory |
+| Ustawa o pomocy osobom uprawnionym do alimentów (fundusz alimentacyjny) | Dz.U. 2026 poz. 79 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-fundusz-alimentacyjny` | ✅ aktywny; kwalifikatory |
+| Ustawa o rodzicielskim świadczeniu uzupełniającym | Dz.U. 2025 poz. 1577 t.j. (zm. po t.j.: 2026/1542 [OD 2027-01-01]) ✅ [VER] ELI 2026-12-19 | `mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace` | ✅ aktywny; kwalifikatory |
+| Ustawa o rencie socjalnej | Dz.U. 2026 poz. 377 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-renta-socjalna` | ✅ aktywny; kwalifikatory |
+| Ustawa o Karcie Dużej Rodziny | Dz.U. 2024 poz. 1512 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-karta-duzej-rodziny` | ✅ aktywny; kwalifikatory |
+| Ustawa o emeryturach i rentach z FUS — renta z tytułu niezdolności do pracy, lekarz orzecznik, komisja lekarska, sprzeciw, staż rentowy (art. 12-14, 57-62) | Dz.U. 2026 poz. 1533 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-FUS-renta-niezdolnosc-do-pracy` | A; renta, niezdolność do pracy, komisja lekarska, sprzeciw |
 | Przepisy wprowadzające Kodeks pracy | Dz.U. 1974 poz. 142 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR04` | B; intertemporalne |
 
 
@@ -70,3 +76,61 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt / zakres → moduł
 - stan temporalny KP i innych ustaw ustala się na dzień zdarzenia; nieobowiązujące brzmienie nie może być aktywowane w runtime;
 - kwoty świadczeń, płace minimalne, składki, limity, okresy i terminy wymagają fresh gate do ELI/ISAP i właściwych obwieszczeń/rozporządzeń;
 - `COV` oznacza udokumentowaną strukturę i routing, nie `FULL` artykuł-po-artykule.
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/1974/142 | — (+10 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/1985/85 | — (+8 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2003/1650 | DU/2007/330 (od 2007-06-20), DU/2008/690 (od 2008-07-09), DU/2011/1034 (od 2011-09-06), DU/2021/2088 (od 2021-11-20), DU/2026/927 (od 2027-01-11) | — | 1 |
+| DU/2021/1666 | — | — | 1 |
+| DU/2023/1784 | — | — | 1 |
+| DU/2024/288 | DU/2026/25 (od 2026-01-27), DU/2026/1123 (od 2028-01-01) | — | 1 |
+| DU/2024/1135 | — | — | 1 |
+| DU/2024/1512 | — | — | 1 |
+| DU/2024/1696 | — | — | 1 |
+| DU/2024/1712 | DU/2025/321 (od 2025-03-15), DU/2025/368 (od 2025-04-09), DU/2025/620 (od 2025-06-01), DU/2025/769 (od 2026-01-01), DU/2026/160 (od 2026-02-27), DU/2026/473 (od 2026-07-08) | — | 1 |
+| DU/2024/1773 | — | — | 2 |
+| DU/2025/58 | — | — | 1 |
+| DU/2025/236 | — | — | 1 |
+| DU/2025/316 | — | — | 1 |
+| DU/2025/1459 | DU/2026/160 (od 2026-02-27), DU/2026/26 (od 2027-01-01) | — | 1 |
+| DU/2025/1577 | DU/2026/1542 (od 2027-01-01) | — | 1 |
+| DU/2025/1644 | DU/2026/26 (od 2027-01-01), DU/2026/1752 (od 2027-09-22) | — | 4 |
+| DU/2025/1661 | — | — | 1 |
+| DU/2025/1691 | — | — | 3 |
+| DU/2025/1714 | DU/2026/1296 (od 2026-11-06) | — | 1 |
+| DU/2025/1770 | — | — | 1 |
+| DU/2026/79 | — | — | 1 |
+| DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 2 |
+| DU/2026/377 | — | — | 1 |
+| DU/2026/437 | — | — | 1 |
+| DU/2026/468 | DU/2026/473 (od 2026-07-08), DU/2026/830 (od 2026-07-08), DU/2026/1003 (od 2026-10-28), DU/2026/1046 (od 2026-11-05), DU/2026/1296 (od 2026-11-06), DU/2026/1608 (od 2027-01-03) | — | 3 |
+| DU/2026/508 | — | — | 1 |
+| DU/2026/515 | DU/2026/1744 (od 2027-01-01), DU/2026/1527 (od 2028-01-01) | — | 1 |
+| DU/2026/532 | DU/2026/1123 (od 2028-01-01) | — | 1 |
+| DU/2026/549 | DU/2026/1340 (od 2026-10-30) | — | 1 |
+| DU/2026/590 | — | — | 1 |
+| DU/2026/639 | DU/2026/974 (od 2026-08-05), DU/2026/986 (od 2026-08-07) | — | 1 |
+| DU/2026/795 | — | — | 1 |
+| DU/2026/854 | DU/2026/1752 (od 2027-09-22), DU/2026/1123 (od 2028-01-01) | — | 8 |
+| DU/2026/873 | — | — | 1 |
+| DU/2026/884 | DU/2026/1556 (od 2026-12-10), DU/2026/1102 (od 2029-01-01) | — | 2 |
+| DU/2026/986 | — | — | 1 |
+| DU/2026/1195 | — | — | 2 |
+| DU/2026/1240 | DU/2026/1542 (od 2027-12-31) | — | 1 |
+| DU/2026/1244 | DU/2026/1353 (od 2027-09-27) | — | 1 |
+| DU/2026/1245 | — | — | 27 |
+| DU/2026/1277 | — | — | 1 |
+| DU/2026/1362 | DU/2026/1742 (od 2027-01-18), DU/2026/1733 (od 2027-06-19), DU/2026/1752 (od 2027-09-22) | — | 1 |
+| DU/2026/1474 | DU/2026/1556 (od 2026-12-10), DU/2026/1752 (od 2027-09-22), DU/2026/1713 (od 2027-12-17), DU/2026/1605 (od 2028-01-01) | — | 14 |
+| DU/2026/1484 | DU/2026/1542 (od 2027-01-01) | — | 1 |
+| DU/2026/1533 | DU/2026/1713 (od 2027-09-17) | — | 11 |
+| DU/2026/1556 | — | — | 1 |
+| DU/2026/1575 | DU/2026/1605 (od 2028-01-01), DU/2026/1728 (od 2028-01-01) | — | 1 |
+| DU/2026/1603 | — | — | 1 |
+<!-- migawka:koniec -->

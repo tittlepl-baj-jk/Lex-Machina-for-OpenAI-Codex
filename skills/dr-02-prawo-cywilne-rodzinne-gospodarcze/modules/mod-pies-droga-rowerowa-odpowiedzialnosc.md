@@ -4,6 +4,7 @@ v1.0.0 (dodany 2026-08-04, na żądanie użytkownika)
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (art. 77 — niezachowanie ostrożności przy trzymaniu zwierzęcia).
+**Akt:** rozporządzenie w sprawie znaków i sygnałów drogowych — t.j. Dz.U. 2019 poz. 2310 (zm. po t.j.: 2021/433, 2021/2065, 2022/2372, 2026/133 od 2026-02-19 — § 54, 62–64, 66, 67a, 77a–77b, 84, 86 i załącznik; nie dotyczy znaków C-13 i C-16, na których opiera się moduł).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -48,7 +49,11 @@ PODSTAWA: art. 431 §1 Kodeksu cywilnego — "Kto zwierzę chowa albo się
     indziej: w OCENIE, czy zachowano "należytą ostrożność" (patrz
     niżej, sekcja 3) I w ewentualnym PRZYCZYNIENIU SIĘ poszkodowanego
 
-JEDYNY SPOSÓB UWOLNIENIA SIĘ OD ODPOWIEDZIALNOŚCI: właściciel MUSI
+⚠️ ART. 431 § 2 KC: nawet przy braku winy poszkodowany może żądać całkowitego lub częściowego
+  naprawienia szkody, jeżeli z okoliczności (zwłaszcza z porównania stanu majątkowego stron)
+  wynika, że wymagają tego ZASADY WSPÓŁŻYCIA SPOŁECZNEGO
+
+UWOLNIENIE SIĘ OD ODPOWIEDZIALNOŚCI Z § 1: właściciel MUSI
   udowodnić, że ANI on, ANI osoba odpowiedzialna za zwierzę NIE
   PONOSI WINY — W PRAKTYCE bardzo TRUDNE do wykazania (np. pies
   wcześniej NIGDY nie wykazywał agresywnych/nieprzewidywalnych
@@ -79,6 +84,10 @@ ZAKRES ROSZCZEŃ poszkodowanego rowerzysty: zwrot KOSZTÓW LECZENIA,
   TO NIEZALEŻNY, równoległy tor odpowiedzialności (publicznoprawny,
   z możliwością mandatu/grzywny), NIEZALEŻNY od cywilnego
   odszkodowania na rzecz poszkodowanego
+  ŹRÓDŁO obowiązku kontroli psa: art. 10a ust. 3 ustawy o ochronie zwierząt (zakaz puszczania
+  psa bez możliwości kontroli i bez oznakowania; wyjątek — ust. 4) oraz regulamin utrzymania
+  czystości i porządku danej gminy (art. 4 ust. 2 pkt 6 ustawy o utrzymaniu czystości i porządku
+  w gminach) — sprawdź, czy nakazuje smycz lub kaganiec
 ```
 
 ## 2. PRZYCZYNIENIE SIĘ POSZKODOWANEGO — GDY DYSTANS/REAKCJA
@@ -157,15 +166,17 @@ to wyjaśniać dopiero po interwencji dziennikarskiej):
   → ⭐ GDY PIESZY MUSI PRZEKROCZYĆ pas rowerowy (np. by dotrzeć do
     sklepu/przystanku położonego po "rowerowej" stronie): MA
     OBOWIĄZEK zrobić to PROSTOPADLE do tej drogi, USTĘPUJĄC PRZY TYM
-    PIERWSZEŃSTWA rowerzystom — TO JEST WYJĄTEK od ogólnej zasady
+    PIERWSZEŃSTWA rowerzystom (poza przejściem dla pieszych; na przejściu
+    pierwszeństwo ma pieszy — art. 13 ust. 1a i 3 PRD; poza przejściem tylko na przejściu
+    sugerowanym albo dalej niż 100 m od przejścia — ust. 2) — TO JEST WYJĄTEK od ogólnej zasady
     pierwszeństwa pieszego — DOTYCZY KONKRETNIE momentu przekraczania
     "cudzego" pasa, NIE poruszania się w OBRĘBIE własnego wyznaczonego
     pasa
 
   ✅ ROZSTRZYGNIĘTE 2026-08-04 (na żądanie użytkownika, FLAGA F-15
     ZAMKNIĘTA) — na podstawie DOSŁOWNEGO TEKSTU rozporządzenia ws.
-    znaków i sygnałów drogowych (Dz.U. 2019 poz. 2310 t.j., § dot. znaków
-    nakazu, ust. 2, potwierdzone bezpośrednio przez arslege.pl):
+    znaków i sygnałów drogowych (Dz.U. 2019 poz. 2310 t.j., § 40
+    ust. 2, potwierdzone bezpośrednio przez arslege.pl):
     "Umieszczone na jednej tarczy symbole znaków C-13 i C-16
     oddzielone kreską PIONOWĄ oznaczają DROGĘ DLA ROWERÓW I DROGĘ DLA
     PIESZYCH POŁOŻONE OBOK SIEBIE, odpowiednio po stronach wskazanych
@@ -181,8 +192,8 @@ to wyjaśniać dopiero po interwencji dziennikarskiej):
       (część znaku po stronie rowerowej) OBOWIĄZUJĄ TE SAME zasady co
       na SAMODZIELNYM znaku C-13 (patrz "DLA PORÓWNANIA" niżej) —
       PIERWSZEŃSTWO MA ROWERZYSTA, piesi co do zasady NIE MAJĄ tam
-      prawa przebywać (poza wyjątkami: prowadzenie roweru/wózka,
-      brak alternatywy)
+      prawa przebywać (poza wyjątkiem z art. 11 ust. 4 PRD: brak drogi dla
+      pieszych lub pobocza albo niemożność korzystania z nich)
     → W OBRĘBIE strefy "droga dla pieszych" — zwykłe zasady chodnika,
       pierwszeństwo pieszego
     → INTERPRETACJA "auto-swiat.pl" ("każdy trzyma się swojej strony"
@@ -201,9 +212,10 @@ to wyjaśniać dopiero po interwencji dziennikarskiej):
 
 DLA PORÓWNANIA — DROGA WYŁĄCZNIE DLA ROWERÓW (sam znak C-13, BEZ
   C-16): pierwszeństwo ma ROWERZYSTA — piesi CO DO ZASADY NIE MAJĄ
-  prawa się tam poruszać, Z WYJĄTKIEM: osób PROWADZĄCYCH rower/wózek
-  dziecięcy/wózek inwalidzki, LUB w sytuacji BRAKU alternatywnego
-  chodnika — TU role są ODWRÓCONE względem ciągu pieszo-rowerowego
+  prawa się tam poruszać, Z WYJĄTKIEM sytuacji BRAKU drogi dla pieszych
+  lub pobocza albo niemożności korzystania z nich (art. 11 ust. 4 PRD, t.j. Dz.U. 2024
+  poz. 1251); wtedy ustępują miejsca rowerzyście (nie dotyczy osoby niepełnosprawnej).
+  Prowadzący rower lub wózek to też PIESZY (art. 2 pkt 18 PRD) — TU role są ODWRÓCONE względem ciągu pieszo-rowerowego
 
 ZNACZENIE DLA OCENY ODPOWIEDZIALNOŚCI PRZY KOLIZJI Z PSEM: JEŚLI
   kolizja z psem NASTĄPIŁA na WYZNACZONYM PASIE ROWEROWYM (część

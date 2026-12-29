@@ -1,9 +1,9 @@
 # mod-KK-art263-bron-nielegalna
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-18
 **Rola w systemie:** odpowiedź na pytanie użytkownika o "handel i
@@ -50,7 +50,9 @@ aktualne t.j. każdego z nich osobno):**
 ```
 WYRABIANIE = WSZELKIE formy wytwarzania broni — obejmuje zarówno
   produkcję na większą skalę, JAK I pojedyncze egzemplarze (w tym
-  działalność rusznikarska)
+  działalność rusznikarska); wyrobem jest też PRZERÓBKA broni zmieniająca
+  rodzaj, kaliber lub przeznaczenie, np. alarmowej lub gazowej na strzelającą
+  pociskiem (art. 6 BrońAmunU)
 HANDLOWANIE = wszelkie zachowania prowadzące do PRZENIESIENIA
   własności/posiadania w formie sprzedaży — WYSTARCZY JEDNORAZOWA
   transakcja co do JEDNEJ sztuki broni/amunicji, by uznać czyn za
@@ -67,8 +69,8 @@ CHARAKTER PRZESTĘPSTWA: FORMALNY/BEZSKUTKOWY — samo podjęcie
 ```
 POSIADANIE = FAKTYCZNE WŁADANIE rzeczą przez osobę BEZ wymaganego
   zezwolenia — pojęcie NIEZALEŻNE od cywilnoprawnego rozróżnienia
-  posiadania samoistnego/zależnego (patrz `mod-rzeczy-znalezione-
-  zasiedzenie.md` — to INNE pojęcie "posiadania", nie mylić reżimów)
+  posiadania samoistnego/zależnego (patrz `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/
+  mod-rzeczy-znalezione-zasiedzenie.md` — to INNE pojęcie "posiadania", nie mylić reżimów)
 CHARAKTER: przestępstwo POWSZECHNE (może je popełnić każdy) i FORMALNE
   (bezskutkowe)
 JEDEN CZYN, NIE WIELE: CAŁY, nawet WIELOLETNI okres posiadania TEJ
@@ -84,7 +86,7 @@ STRONA PODMIOTOWA: przestępstwo UMYŚLNE — możliwe w zamiarze
 
 ```
 ✅ BROŃ GAZOWA — JEST bronią palną w rozumieniu ustawy (uchwała 7
-   sędziów SN z 29.01.2004, sygn. I KZP 39/03) — posiadanie bez
+   sędziów SN z 29.01.2004, sygn. I KZP 39/03, OSNKW 2004/2/13; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: m.in. VIII Ka 1059/12 (SAOS), 2026-12-23) — posiadanie bez
    zezwolenia = przestępstwo. Stanowisko jednolicie akceptowane w
    orzecznictwie.
 ✅ BROŃ ALARMOWA — wprost wymieniona w art. 4 ust. 1 pkt 1 BrońAmunU
@@ -101,19 +103,25 @@ STRONA PODMIOTOWA: przestępstwo UMYŚLNE — możliwe w zamiarze
 ❌ NIE jest bronią palną w rozumieniu art. 263: broń PNEUMATYCZNA,
    miotacze gazu obezwładniającego, broń BIAŁA, broń CIĘCIWOWA (kusze),
    przedmioty do obezwładniania energią elektryczną (paralizatory) —
-   te mogą podlegać INNYM przepisom (np. KW), ale NIE art. 263 KK
-⚠️ POSIADANIE MIMO WAŻNEGO POZWOLENIA na INNY egzemplarz — SN, wyrok z
+   te mogą podlegać INNYM przepisom (art. 51 BrońAmunU: areszt albo
+   grzywna, np. broń pneumatyczna bez wymaganej rejestracji), ale NIE
+   art. 263 KK
+⚠️ AMUNICJA POZA CELEM POZWOLENIA na broń — SN, wyrok z
    16.12.2020, sygn. IV KK 420/19: penalizowane jest już samo posiadanie
-   AMUNICJI bez wymaganego zezwolenia, NIEZALEŻNIE od odrębnego
-   posiadania broni — oba (broń i amunicja) wymagają WŁASNEGO tytułu
-   prawnego, jedno pozwolenie nie legalizuje automatycznie drugiego
-   poza zakresem, na jaki zostało wydane
+   AMUNICJI bez wymaganego zezwolenia. Pozwolenie na broń obejmuje też
+   amunicję do niej, ale tylko dopuszczoną do celu pozwolenia: pozwolenie
+   łowieckie nie legalizuje nabojów zakazanych na polowaniu, choćby
+   pasowały do tej broni
 ```
 
 **Praktyczna pułapka dla kolekcjonerów militariów:** "znalazłem w domu
 po dziadku stary nabój/pistolet" — to NIE wyłącza odpowiedzialności.
 Zamiar EWENTUALNY (przewidywanie + godzenie się na to, że przedmiot
 może być bronią wymagającą zezwolenia) WYSTARCZA do przypisania winy.
+⚠️ NAJPIERW sprawdź, czy zezwolenie jest w ogóle wymagane: art. 11
+BrońAmunU zwalnia m.in. broń palną rozdzielnego ładowania wytworzoną przed
+1885 r. i jej repliki (pkt 10) oraz broń pozbawioną cech użytkowych (pkt 6;
+potrzebna karta rejestracyjna — art. 9 ust. 2).
 
 ---
 
@@ -126,21 +134,21 @@ może być bronią wymagającą zezwolenia) WYSTARCZA do przypisania winy.
 § 4 — WYŁĄCZNIE NIEUMYŚLNE spowodowanie utraty (np. kradzież broni na
       skutek niedbałego przechowywania) — najłagodniejszy z czterech
       typów, odzwierciedla mniejszą winę przy braku zamiaru
+⚠️ PORZUCENIE broni lub amunicji (umyślne pozbycie się) — odrębne przestępstwo z art. 50
+      BrońAmunU (do 2 lat); niezawiadomienie Policji o utracie — art. 51 ust. 2 pkt 2
 ```
 
 ---
 
-## 5. KONSEKWENCJE DODATKOWE — OBLIGATORYJNA GRZYWNA
+## 5. KONSEKWENCJE DODATKOWE — OBLIGATORYJNE ŚWIADCZENIE PIENIĘŻNE (art. 43a KK)
 
 ```
-Niezależnie od kary pozbawienia wolności (nawet przy WARUNKOWYM
-ZAWIESZENIU) — OBLIGATORYJNA kara finansowa:
-  □ CO NAJMNIEJ 5000 zł — za POSIADANIE (§2)
-  □ CO NAJMNIEJ 10000 zł — za HANDEL (§1)
-⚠️ Dokładna podstawa prawna tego obowiązku (czy to element samego art.
-263, czy odrębny przepis, np. art. 33 §2 KK w zw. z okolicznościami) —
-NIE potwierdzona w pełni w tej sesji, zweryfikuj na ISAP przed
-wyliczeniem konkretnej sprawy.
+W razie skazania sąd ORZEKA (także przy warunkowym zawieszeniu) świadczenie pieniężne
+na Fundusz Pomocy Pokrzywdzonym oraz Pomocy Postpenitencjarnej — to środek karny,
+nie grzywna:
+  □ art. 43a § 2 KK — za art. 263 § 2 (posiadanie): co najmniej 5000 zł
+  □ art. 43a § 3 KK — za art. 263 § 1 (wyrób, handel): co najmniej 10 000 zł
+  □ górna granica: 60 000 zł
 ```
 
 ---
@@ -156,9 +164,10 @@ wyliczeniem konkretnej sprawy.
   `mod-KK-art127-139-przeciwko-RP.md`
 □ Art. 171 KK (materiały wybuchowe) — jeśli przedmiotem są materiały
   wybuchowe, nie broń palna sensu stricto → sprawdź odrębną kwalifikację
-□ Art. 52 Prawa łowieckiego — posiadanie/wytwarzanie narzędzi/broni do
-  KŁUSOWNICTWA → `mod-lowiectwo-klusownictwo.md` (nowy moduł, ta sama
-  sesja) — to ODRĘBNY reżim od art. 263 KK, choć może dotyczyć tej
+□ Art. 52 pkt 1 Prawa łowieckiego — posiadanie/wytwarzanie narzędzi i
+  urządzeń do KŁUSOWNICTWA (do roku); art. 53 — polowanie bez uprawnień
+  lub bronią inną niż myśliwska (do 5 lat) →
+  `dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowiectwo-klusownictwo.md` — to ODRĘBNY reżim od art. 263 KK, choć może dotyczyć tej
   samej fizycznej broni myśliwskiej używanej bez uprawnień łowieckich
 ```
 
@@ -181,7 +190,7 @@ wyliczeniem konkretnej sprawy.
   zakres posiadanego zezwolenia (SN IV KK 420/19)
 □ Czy zachodzi zbieg z art. 258 KK (zorganizowana grupa) lub innymi
   przepisami z sekcji 6?
-□ Czy uwzględniono OBLIGATORYJNĄ karę finansową (min. 5000/10000 zł)
+□ Czy uwzględniono OBLIGATORYJNE świadczenie z art. 43a § 2–3 KK (min. 5000/10 000 zł)
   niezależnie od ewentualnego zawieszenia kary pozbawienia wolności?
 ```
 
@@ -191,11 +200,11 @@ wyliczeniem konkretnej sprawy.
 
 - **`mod-KK-kwalifikator-karnomaterialny.md`** BLOK H (przestępczość
   zorganizowana) — zbieg przy handlu bronią w ramach grupy/związku.
-- **`mod-lowiectwo-klusownictwo.md`** (nowy moduł, ta sama sesja) —
+- **`dr-09-budownictwo-srodowisko-energia-transport/modules/mod-lowiectwo-klusownictwo.md`** —
   odrębny reżim dla broni/narzędzi myśliwskich używanych do kłusownictwa.
 - **`mod-KK-art127-139-przeciwko-RP.md`** — zbieg z art. 130 §7
   (dywersja/sabotaż w kontekście wywiadowczym).
-- **`mod-rzeczy-znalezione-zasiedzenie.md`** — rozróżnienie pojęcia
+- **`dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-rzeczy-znalezione-zasiedzenie.md`** — rozróżnienie pojęcia
   "posiadania" w prawie karnym (art. 263 §2) od cywilnoprawnego
   posiadania samoistnego/zależnego — to RÓŻNE instytucje prawne.
 

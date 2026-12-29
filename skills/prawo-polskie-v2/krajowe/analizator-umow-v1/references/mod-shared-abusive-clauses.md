@@ -55,6 +55,9 @@ SKALA RYZYKA:
 > Weryfikuj: ELI (RZĄD 1) → KC Dz.U. 2026 poz. 795 t.j. ze zm.
 
 ### Definicja klauzuli abuzywnej (art. 385¹ §1 KC)
+> Art. 385¹–385³ KC stosuje się też do osoby fizycznej zawierającej umowę związaną z jej
+> działalnością gospodarczą, gdy z treści umowy wynika brak charakteru zawodowego (art. 385⁵ KC;
+> przepisy konsumenckie rozdz. 4, 5a i 5b u.p.k.: art. 7aa). Nie odrzucaj takiej umowy jako „B2B”.
 ```
 Postanowienie umowne nieuzgodnione indywidualnie = ABUZYWNE gdy:
   (1) kształtuje prawa i obowiązki konsumenta SPRZECZNIE Z DOBRYMI OBYCZAJAMI
@@ -71,13 +74,15 @@ SZARA LISTA (art. 385³ KC — 23 typy klauzul domniemanie abuzywnych):
   Weryfikuj aktualną listę w ELI (RZĄD 1) → KC → art. 385³
 
 Najczęstsze w SaaS/marketplace/e-commerce:
-  pkt 2  → prawo zmiany regulaminu bez prawa wypowiedzenia
-  pkt 4  → sąd właściwy dla siedziby przedsiębiorcy (nie konsumenta)
-  pkt 9  → wyłączenie odpowiedzialności za niewykonanie
+  pkt 14 → pozbawienie wyłącznie konsumenta prawa rozwiązania, odstąpienia lub wypowiedzenia
+  pkt 23 → sąd właściwy dla siedziby przedsiębiorcy (nie konsumenta)
+  pkt 2  → wyłączenie lub istotne ograniczenie odpowiedzialności za niewykonanie
   pkt 10 → prawo do jednostronnej zmiany bez ważnego powodu
-  pkt 12 → prawo do zmiany ceny bez prawa odstąpienia
-  pkt 16 → kary umowne tylko dla konsumenta, brak symetrii
-  pkt 21 → zastrzeżenie nieuzasadnionego terminu dla przedsiębiorcy
+  pkt 20 → prawo do podwyższenia ceny bez prawa odstąpienia
+  pkt 16 → zapłata przez wyłącznie konsumenta sumy na wypadek rezygnacji z umowy
+  pkt 17 → rażąco wygórowana kara umowna lub odstępne
+  pkt 21 → uzależnienie odpowiedzialności od osób trzecich lub uciążliwych formalności
+  pkt 18 → automatyczne przedłużenie umowy na czas oznaczony przy rażąco krótkim terminie na sprzeciw
   
 → Weryfikuj numery pkt. w aktualnym tekście KC!
 ```
@@ -91,14 +96,13 @@ Dyrektywa Rady 93/13/EWG z 5 kwietnia 1993 r.
   → eur-lex.europa.eu → CELEX:31993L0013
 
 Aneks 1: wzorcowa lista klauzul potencjalnie abuzywnych (nie wiążąca)
-Zasada skutku bezpośredniego: sąd MUSI badać abuzywność z urzędu (TSUE C-618/10)
+Obowiązek badania z urzędu: sąd MUSI badać abuzywność z urzędu (TSUE C-618/10)
 
 Kluczowe wyroki TSUE — weryfikuj na curia.europa.eu:
   C-618/10 Banco Español:   sąd bada abuzywność z urzędu
   C-26/13 Kásler:            klauzule indeksacyjne mogą dotyczyć świadczeń głównych
   C-260/18 Dziubak:          skutek abuzywności — nieważność umowy frankowej
   C-520/21 Bank M.:          bank bez prawa do wynagrodzenia za kap. po unieważnieniu
-  C-215/17 Nova Linea:       informacja przedkontraktowa — pełna przejrzystość
   
 ⚠️ Każda sygnatura: weryfikuj URL w curia.europa.eu przed powołaniem.
 ```
@@ -115,15 +119,20 @@ Dyrektywa 2019/2161 z 27.11.2019 r.
 
 NOWE OBOWIĄZKI INFORMACYJNE (klauzule ryzyka):
   □ Obowiązek podania NAJNIŻSZEJ CENY z ostatnich 30 dni przed obniżką
+     → podstawa: art. 4 ust. 2 ustawy o informowaniu o cenach towarów i usług (Dz.U. 2023 poz. 168); towar w ofercie
+       krócej niż 30 dni i szybko psujący się: art. 4 ust. 3–4; dotyczy też reklamy z ceną (ust. 5)
      → brak informacji = klauzula wprowadzająca w błąd
-  □ Zakaz FAŁSZYWYCH OPINII w marketplace: tylko od faktycznych nabywców
+  □ Zakaz FAŁSZYWYCH OPINII w marketplace: tylko od osób, które produktu używały lub go nabyły
   □ UJAWNIENIE PŁATNEGO PLASOWANIA wyników wyszukiwania
   □ Przejrzystość ALGORYTMÓW cenowych (dynamiczne ceny)
   □ Marketplace: ujawnienie czy sprzedawca jest przedsiębiorcą czy prywatną osobą
 
-SANKCJE (Omnibus — weryfikuj w ustawie o prawach konsumenta i PNPU):
-  → Kara dla przedsiębiorcy: do 2 mln EUR (organ krajowy: UOKiK)
-  → Naruszenia unijne (ECCP): do 4% rocznego obrotu UE
+SANKCJE (Omnibus — weryfikuj w ustawie o prawach konsumenta, PNPU i ustawie o informowaniu o cenach):
+  → Najniższa cena z 30 dni: kara do 20 000 zł, a przy co najmniej 3 naruszeniach w 12 miesięcy do 40 000 zł;
+    decyzja wojewódzkiego inspektora Inspekcji Handlowej (art. 6 ustawy o informowaniu o cenach)
+  → Kara dla przedsiębiorcy: do 10% obrotu z roku poprzedniego (art. 106 ustawy o ochronie konkurencji i konsumentów; Prezes UOKiK)
+  → Naruszenia unijne (CPC): dyrektywa wymaga, by maksymalna grzywna wynosiła CO NAJMNIEJ 4% rocznego obrotu w państwach,
+    których dotyczy naruszenie; w Polsce stosuje się pułap 10% z wiersza wyżej
   → Weryfikuj aktualne kwoty: web_search "Omnibus kara UOKiK 2024 2025 ustawa"
 
 KLAUZULE SZCZEGÓLNEGO RYZYKA (Omnibus × KC):
@@ -156,29 +165,32 @@ KLAUZULE SZCZEGÓLNEGO RYZYKA (Omnibus × KC):
         automatycznego przedłużenia BEZ odpowiedniego uprzedzenia
         MOŻE być RÓWNOLEGLE zakwalifikowana jako niedozwolone
         postanowienie umowne (sprzeczność z dobrymi obyczajami,
-        rażące naruszenie interesów konsumenta) — TO OGÓLNY
-        mechanizm, NIE przepis SZCZEGÓLNIE dedykowany subskrypcjom
+        rażące naruszenie interesów konsumenta) — a gdy umowa
+        na CZAS OZNACZONY przedłuża się, o ile konsument nie złoży sprzeciwu
+        w rażąco krótkim terminie — WPROST art. 385³ pkt 18 KC
+    (2a) INFORMACJA PRZED UMOWĄ NA ODLEGŁOŚĆ LUB POZA LOKALEM: art. 12 ust. 1 pkt 16 u.p.k. —
+        sposób i przesłanki wypowiedzenia umowy, która ma ulegać automatycznemu przedłużeniu
     (3) ⭐ PRAWO TELEKOMUNIKACYJNE — SPECYFICZNY, WĘŻSZY, ALE
         NAJMOCNIEJSZY reżim DLA USŁUG TELEKOMUNIKACYJNYCH: automatyczne
-        przedłużenie NA KOLEJNY CZAS OKREŚLONY jest WPROST ZAKAZANE,
-        CHYBA że abonent ŚWIADOMIE wyrazi na to ZGODĘ — BEZ takiej
-        zgody, przedłużenie NASTĘPUJE WYŁĄCZNIE na czas NIEOKREŚLONY,
-        BEZ dodatkowych zobowiązań/kar (potwierdzone źródłem z
-        listopada 2025/maja 2026) — TO SUROWSZY reżim niż ogólna
+        przedłużenie jest dopuszczalne, ale abonent może wtedy wypowiedzieć
+        umowę W KAŻDYM CZASIE z MIESIĘCZNYM okresem wypowiedzenia, płacąc
+        tylko za usługi (art. 302 ust. 1 PKE); dostawca MUSI uprzedzić o tym
+        na trwałym nośniku nie później niż 30 dni przed upływem okresu
+        umowy (art. 302 ust. 2 PKE, Dz.U. 2024 poz. 1221) — TO SUROWSZY reżim niż ogólna
         zasada UOKiK/KC, ALE OGRANICZONY do sektora TELEKOMUNIKACYJNEGO
     ⭐ WNIOSEK PRAKTYCZNY: PRZY OCENIE konkretnej klauzuli
       subskrypcyjnej — NAJPIERW sprawdź, czy dotyczy USŁUG
       TELEKOMUNIKACYJNYCH (wtedy stosuj SUROWSZY reżim z pkt 3) —
       DLA POZOSTAŁYCH branż (streaming, siłownie, prasa itd.) —
       OPIERAJ SIĘ na KOMBINACJI pkt 1 (ryzyko UOKiK) i pkt 2 (ryzyko
-      abuzywności) — NIE MA jednego "magicznego numeru artykułu" do
-      zacytowania
+      abuzywności; umowa na czas oznaczony i rażąco krótki termin na
+      sprzeciw: art. 385³ pkt 18 KC)
 
     Potwierdzone w 6+ zgodnych źródłach (poradnikprzedsiebiorcy.pl,
     czasopismo.legeartis.org, um.warszawa.pl [Rząd 1-adjacent —
     miejski portal konsumencki], panwybierak.pl [listopad 2025],
     twojefinanseonline.pl [maj 2026]).
-  ⚠️ Brak przejrzystości rankingów w marketplace → art. 6b PNPU
+  ⚠️ Brak przejrzystości rankingów w marketplace → art. 6 i art. 7 pkt 11a PNPU
 ```
 
 ---
@@ -189,11 +201,13 @@ KLAUZULE SZCZEGÓLNEGO RYZYKA (Omnibus × KC):
 Rozporządzenie (UE) 2022/2065 z 19.10.2022
   → eur-lex.europa.eu → CELEX:32022R2065
   → Pełne stosowanie od 17.02.2024
-  → Organ: Prezes UKE (Polska) + Komisja Europejska (VLOP/VLOSE)
+  → Organ: Prezes UKE (koordynator), Prezes UOKiK (m.in. platformy B2C, interesy konsumentów)
+    i Przewodniczący KRRiT (ustawa z 4.09.2026, Dz.U. poz. 1296) + Komisja Europejska (VLOP/VLOSE)
 
 DOTYCZY REGULAMINÓW I UMÓW:
   PLATFORMY POŚREDNIE (hosting, marketplace, sieci społecznościowe):
-  □ Warunki korzystania MUSZĄ być czytelne, jasne, dostępne dla nieletnich
+  □ Warunki korzystania MUSZĄ być jasne i zrozumiałe (art. 14 ust. 1 DSA); wyjaśnienie zrozumiałe dla małoletnich — gdy
+    usługa jest skierowana przede wszystkim do nich lub korzystają z niej głównie oni (ust. 3)
   □ OBOWIĄZEK UZASADNIENIA moderacji treści — klauzule "według uznania" → ryzyko
   □ System skarg i środków odwoławczych (art. 17–20 DSA) → brak = naruszenie
   □ Przejrzystość reklam: zakaz targetowania na nieletnych, zakaz profilowania danych wrażliwych
@@ -203,6 +217,8 @@ KLAUZULE RYZYKA W REGULAMINACH (DSA):
   ⚠️ Brak mechanizmu odwołania od decyzji moderacyjnej → naruszenie art. 20 DSA
   ⚠️ Reklama targetowana bez ujawnienia sponsora → naruszenie art. 26 DSA
   ⚠️ Brak systemu raportowania nielegalnych treści → naruszenie art. 16 DSA
+  WYJĄTEK: art. 20, 26 i 28 DSA nie dotyczą platform mikro- i małych przedsiębiorstw (art. 19);
+  art. 14, 16 i 17 stosuje się także do nich
   ⚠️ Klauzule "warunki mogą ulec zmianie bez powiadomienia" dla platform → DSA wymaga powiadomienia
 
 VLOP/VLOSE (platformy bardzo duże — >45 mln użytkowników UE):
@@ -217,21 +233,22 @@ VLOP/VLOSE (platformy bardzo duże — >45 mln użytkowników UE):
 ```
 Rozporządzenie (UE) 2022/1925 z 14.09.2022
   → eur-lex.europa.eu → CELEX:32022R1925
-  → Stosowanie od 06.03.2024 dla wyznaczonych gatekeeperów
+  → Stosowanie od 02.05.2023; pierwsi wyznaczeni gatekeeperzy — obowiązki od marca 2024
 
 KLAUZULE KONTRAKTOWE RYZYKA (kto zawiera umowę z gatekeeperem):
   □ Klauzule MFN (Most Favoured Nation) / parytet cenowy — ZAKAZANE (art. 5(3) DMA)
   → "Nie możesz oferować niższej ceny na innych platformach"
-  ⚠️ RYZYKO: 100/100 dla gatekeeperów + potencjalne dla wszystkich B2B
+  ⚠️ RYZYKO: 100/100 dla gatekeeperów (DMA wiąże tylko wyznaczonych); u pozostałych oceń
+     art. 6–8 ustawy o ochronie konkurencji i konsumentów
 
   □ Self-preferencing: gatekeeper nie może faworyzować własnych usług
-  □ Bundling: zakaz wiązania produktów/usług (art. 5(7) DMA)
+  □ Bundling: zakaz wiązania produktów/usług (art. 5(8) DMA)
   □ Interoperacyjność: użytkownik ma prawo instalować inne aplikacje/usługi
 
 KLAUZULE DO SPRAWDZENIA W UMOWACH Z PLATFORMAMI:
   ⚠️ "Obowiązujesz się oferować nas cenę nie niższą niż u innych dostawców" → DMA zakazane
   ⚠️ "Używasz wyłącznie naszych usług płatniczych" → art. 5(7) DMA
-  ⚠️ "Zakaz pobierania własnych danych po zakończeniu umowy" → art. 6(9) DMA
+  ⚠️ "Zakaz pobierania własnych danych po zakończeniu umowy" → art. 6(9) DMA (użytkownik końcowy), art. 6(10) (użytkownik biznesowy)
 
 Gatekeeperzy wyznaczeni (weryfikuj aktualną listę):
   → web_search: "DMA gatekeeper designated companies 2025 2026 list"
@@ -247,34 +264,44 @@ Gatekeeperzy wyznaczeni (weryfikuj aktualną listę):
 ```
 Rozporządzenie (UE) 2023/2854 z 13.12.2023
   → eur-lex.europa.eu → CELEX:32023R2854
-  → Stosowanie od: 12.09.2025 (nowe umowy zawarte po tej dacie)
+  → Stosowanie od: 12.09.2025, także do umów zawartych wcześniej; data umowy ma znaczenie
+    tylko dla rozdziału IV (art. 50)
   → Rozdział IV (nieuczciwe postanowienia B2B): umowy po 12.09.2025 lub od 12.09.2027
 
-KLUCZOWE ZAKAZY KONTRAKTOWE (art. 34–36 Data Act — klauzule B2B):
-  NIEUCZCIWE gdy:
-  □ Nakładają na słabszą stronę rażącą nierównowagę praw/obowiązków dot. danych
-  □ Wyłączają/ograniczają środki prawne przy niewykonaniu obowiązku dostępu do danych
-  □ Dają silniejszej stronie prawo jednostronnego ustalania warunków dostępu do danych
+KLUCZOWE ZAKAZY KONTRAKTOWE (art. 13 Data Act — postanowienia B2B narzucone jednostronnie):
+  NIEWIĄŻĄCE, gdy nieuczciwe (rażąco odbiegają od dobrej praktyki handlowej, ust. 3), w szczególności (ust. 4):
+  □ Wyłączają/ograniczają odpowiedzialność za winę umyślną lub rażące niedbalstwo
+  □ Wyłączają środki ochrony prawnej przy niewykonaniu zobowiązań
+  □ Dają stronie narzucającej wyłączne prawo oceny zgodności danych z umową lub wykładni umowy
+  Domniemanie nieuczciwości: ust. 5 lit. a–g (np. brak kopii własnych danych, brak rozwiązania umowy w rozsądnym terminie).
+  Ciężar wykazania, że postanowienie nie było narzucone — na proponującym (ust. 6).
+  (KOREKTA 2026-12-17: było „art. 34–36”; EUR-Lex 32023R2854)
 
-OBOWIĄZKI DOSTAWCÓW USŁUG CHMUROWYCH (rozdziały V–VI):
+OBOWIĄZKI DOSTAWCÓW USŁUG CHMUROWYCH (rozdział VI):
   □ Zapewnienie prawa do przenoszenia danych i usług (cloud switching)
   □ Zakaz klauzul vendor lock-in: nie można kontraktowo utrudniać zmiany dostawcy
-  □ Interoperacyjność: stosowanie otwartych standardów (art. 33–36)
+  □ Zmiana dostawcy: art. 23–31 (umowa: art. 25; opłaty: art. 29); interoperacyjność: art. 33–36
   □ Obowiązek udostępnienia danych na żądanie użytkownika (IoT, urządzenia skomunikowane)
 
 KLAUZULE RYZYKA DATA ACT (najczęstsze w SaaS/cloud/IoT):
   ⚠️ "Dane wytworzone przez urządzenie/usługę są własnością wyłącznie dostawcy" → art. 4 Data Act
-  ⚠️ "Zakaz przenoszenia danych do innego dostawcy" lub opłaty transferowe zaporowe → art. 25-26
+  ⚠️ "Zakaz przenoszenia danych do innego dostawcy" lub opłaty transferowe zaporowe → art. 23 i 25 (umowa o zmianie dostawcy), opłaty: art. 29
+     (do 12.01.2027 najwyżej koszty zmiany, od 12.01.2027 zakaz wszelkich opłat za zmianę)
   ⚠️ "Dostawca może zmienić format danych bez powiadomienia" → naruszenie interoperacyjności
   ⚠️ Brak klauzuli exit/switching w umowie chmurowej → niezgodność od 12.09.2025
   ⚠️ IoT: brak dostępu użytkownika do danych z własnego urządzenia → art. 4–5 Data Act
-  ⚠️ Klauzule poufności blokujące dostęp do danych generowanych przez użytkownika → art. 34
+  ⚠️ Klauzule poufności blokujące dostęp do danych generowanych przez użytkownika → art. 4 ust. 6–8 (tajemnica przedsiębiorstwa: środki ochrony, wstrzymanie lub odmowa tylko z uzasadnieniem i zawiadomieniem organu)
+    (KOREKTA 2026-12-17: było „art. 34” — art. 34 dotyczy interoperacyjności przy równoczesnym korzystaniu z usług przetwarzania danych; EUR-Lex 32023R2854)
 
-ORGAN NADZORU PL (planowany):
-  → Prezes UKE (planowany) — weryfikuj: web_search "Data Act organ nadzoru Polska 2025 2026"
+ORGAN NADZORU PL:
+  → Prezes UKE — ustawa o sprawiedliwym dostępie do danych i ich wykorzystywaniu (wdraża Data Act):
+    Sejm uchwalił 19.11.2026, Senat bez poprawek 8.12.2026 (doniesienia prasowe, np. prawo.pl);
+    stan na 2026-12-17: brak pozycji w ELI/ISAP. ⚠️ Przed powołaniem sprawdź publikację w Dz.U.,
+    numer pozycji i datę wejścia w życie (isap_lookup); do tego czasu organ podawaj jako „wskazany w uchwalonej ustawie”.
 
-NOTA: Data Act stosuje się do umów zawartych po 12.09.2025.
-Umowy starsze: od 12.09.2027 (gdy zawarte na czas nieokreślony lub po 11.01.2034).
+NOTA (art. 50 Data Act): rozporządzenie stosuje się od 12.09.2025; art. 3 ust. 1 — do produktów wprowadzonych po 12.09.2026.
+Rozdział IV (nieuczciwe warunki umowne B2B) — do umów zawartych po 12.09.2025; do umów zawartych do 12.09.2025 włącznie
+od 12.09.2027, gdy zawarte na czas nieokreślony albo wygasają co najmniej 10 lat po 11.01.2024.
 ```
 
 ---
@@ -284,13 +311,13 @@ Umowy starsze: od 12.09.2027 (gdy zawarte na czas nieokreślony lub po 11.01.203
 ```
 Dyrektywa 2019/770 (treść cyfrowa i usługi cyfrowe) + 2019/771 (towary):
   → Implementacja PL: ustawa z 4.11.2022, wejście w życie 01.01.2023
-  → Dz.U. 2022 poz. 2581 (weryfikuj: ELI (RZĄD 1))
+  → Dz.U. 2022 poz. 2337 (weryfikuj: ELI (RZĄD 1))
 
 KLAUZULE RYZYKA (treść cyfrowa / SaaS B2C):
   ⚠️ Brak informacji o aktualizacjach oprogramowania i ich czasie trwania
-  ⚠️ Prawo do zmiany treści cyfrowej bez uzasadnionego powodu → abuzywna (art. 46 u.p.k.)
+  ⚠️ Prawo do zmiany treści cyfrowej bez uzasadnionego powodu → sprzeczna z art. 43p ust. 1 u.p.k. (nieważna — art. 7)
   ⚠️ Brak prawa do zakończenia subskrypcji w każdym czasie (usługi ciągłe)
-  ⚠️ Wyłączenie prawa do niezgodności treści cyfrowej z umową (art. 43a–43n u.p.k.)
+  ⚠️ Wyłączenie prawa do niezgodności treści cyfrowej z umową (art. 43h–43q u.p.k.)
   ⚠️ Umowy na dane osobowe jako "wynagrodzenie": klauzule ograniczające prawa RODO
 ```
 
@@ -313,16 +340,17 @@ SEKWENCJA SKANOWANIA:
 TRIGGERY AUTOMATYCZNE (skanuj zawsze gdy wykryto):
   "według uznania" / "według naszej decyzji" → AB.3 + AB.5
   "możemy zmienić regulamin / cenę" → AB.2 (art. 385³ pkt 10) + AB.4
-  "nie odpowiadamy za" + ograniczenie odpowiedzialności → AB.2 (pkt 9)
+  "nie odpowiadamy za" + ograniczenie odpowiedzialności → AB.2 (pkt 2)
   "dane urządzenia / dane generowane" → AB.7 (Data Act)
-  "sąd właściwy: [miasto siedziby firmy]" → AB.2 (pkt 4)
+  "sąd właściwy: [miasto siedziby firmy]" → AB.2 (pkt 23)
   "zakaz transferu do konkurencji" → AB.6 (DMA pkt 3)
-  "automatyczne odnowienie" → AB.4 (Omnibus)
+  "automatyczne odnowienie" → AB.2 (art. 385³ pkt 18) + AB.4
   "opinie zweryfikowane" → AB.4 (Omnibus)
-  "wyłączny dostawca danych" → AB.7 (Data Act art. 34)
+  "wyłączny dostawca danych" → AB.7 (Data Act art. 4–5)
 
 WERYFIKACJA ONLINE — OBOWIĄZKOWA PRZY KAŻDYM WYNIKU:
-  → rejestr.uokik.gov.pl: szukaj fraz klauzuli (zakaz cytowania numeru z pamięci)
+  → uokik.gov.pl: decyzje Prezesa UOKiK o tej lub podobnej klauzuli (art. 23a–23d ustawy o ochronie konkurencji i konsumentów)
+  → rejestr.uokik.gov.pl: pomocniczo, jako analogia (materiał historyczny; zakaz cytowania numeru z pamięci)
   → eur-lex.europa.eu: weryfikuj przywołany artykuł dyrektywy
   → curia.europa.eu: weryfikuj sygnatury TSUE przed powołaniem
   → sn.pl + orzeczenia.ms.gov.pl: weryfikuj krajowe orzeczenia
@@ -334,7 +362,7 @@ WERYFIKACJA ONLINE — OBOWIĄZKOWA PRZY KAŻDYM WYNIKU:
 
 ```
 isap.sejm.gov.pl → KC → art. 385¹–385³ + ustawa o prawach konsumenta
-rejestr.uokik.gov.pl       → rejestr klauzul niedozwolonych (PL)
+rejestr.uokik.gov.pl       → dawny rejestr klauzul niedozwolonych (PL) — od 18.04.2026 tylko historyczny
 uokik.gov.pl/decyzje       → decyzje administracyjne UOKiK
 eur-lex.europa.eu          → dyrektywy 93/13, 2019/770, 2019/771, 2019/2161, 2022/2065, 2022/1925, 2023/2854
 curia.europa.eu            → orzeczenia TSUE (weryfikuj sygnatury)
@@ -351,4 +379,4 @@ web_search wygeneruj:
 
 *prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md · Analizator Umów v1 · Wczytaj: view prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-shared-abusive-clauses.md*
 *Podstawy: KC art. 385¹–385³ (isap) · 93/13/EWG · Omnibus 2019/2161 · DSA 2022/2065 · DMA 2022/1925 · Data Act 2023/2854 · Dir. 2019/770*
-*Weryfikuj zawsze przed użyciem: rejestr.uokik.gov.pl · eur-lex.europa.eu · curia.europa.eu*
+*Weryfikuj zawsze przed użyciem: ELI (RZĄD 1) · uokik.gov.pl (decyzje) · eur-lex.europa.eu · curia.europa.eu*

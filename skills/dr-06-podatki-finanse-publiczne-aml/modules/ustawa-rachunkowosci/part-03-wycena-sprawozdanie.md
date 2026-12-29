@@ -1,6 +1,6 @@
 # Ustawa o rachunkowości — część 3: wycena aktywów i pasywów, struktura sprawozdania finansowego
 
-**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 2, 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
+**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ustawa-rachunkowosci.md` (podział 2026-08-20,
@@ -28,9 +28,16 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
      przedsiębiorstw
   1a) NIERUCHOMOŚCI/WNiP zaliczane do INWESTYCJI: analogicznie jak
      środki trwałe (odesłanie do przepisów szczególnych — art. 31,
-     32 ust. 1-5, 33)
-  3-4) UDZIAŁY w jednostkach PODPORZĄDKOWANYCH zaliczone do aktywów
-     trwałych: wg zasad ANALOGICZNYCH LUB METODĄ PRAW WŁASNOŚCI —
+     32 ust. 1-5, 33) ALBO wg ceny rynkowej bądź inaczej określonej
+     wartości godziwej
+  2) ŚRODKI TRWAŁE W BUDOWIE: ogół kosztów nabycia/wytworzenia minus
+     odpisy z tytułu trwałej utraty wartości
+  3) UDZIAŁY w innych jednostkach i pozostałe INWESTYCJE
+     DŁUGOTERMINOWE: cena nabycia minus odpisy z tytułu trwałej utraty
+     wartości ALBO wartość godziwa ALBO skorygowana cena nabycia (gdy
+     określono termin wymagalności)
+  4) UDZIAŁY w jednostkach PODPORZĄDKOWANYCH zaliczone do aktywów
+     trwałych: wg zasad z pkt 3 LUB METODĄ PRAW WŁASNOŚCI —
      ⚠️ WARUNEK: metoda MUSI być stosowana JEDNOLICIE wobec
      WSZYSTKICH jednostek podporządkowanych (zakaz "wybiórczego"
      stosowania różnych metod dla różnych podmiotów w GRUPIE)
@@ -38,8 +45,8 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
      wg CENY NABYCIA lub RYNKOWEJ (NIŻSZA z dwóch — ⭐ ZASADA
      OSTROŻNOŚCI w działaniu praktycznym), ALBO wg SKORYGOWANEJ
      ceny nabycia (JEŚLI określono TERMIN WYMAGALNOŚCI) — DLA
-     inwestycji BEZ aktywnego rynku, gdy NIE można inaczej ustalić
-     wartości godziwej
+     inwestycji BEZ aktywnego rynku — w inny sposób określona
+     wartość godziwa
   6) RZECZOWE SKŁADNIKI AKTYWÓW OBROTOWYCH (np. zapasy, towary): wg
      CEN NABYCIA lub KOSZTÓW WYTWORZENIA — NIE WYŻSZYCH niż CENA
      SPRZEDAŻY NETTO na dzień bilansowy — ⭐ TO KLASYCZNA zasada
@@ -51,8 +58,16 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   7a) NIEKTÓRE należności/pożyczki ZALICZONE do AKTYWÓW FINANSOWYCH
      — MOGĄ (fakultatywnie) być wyceniane WEDŁUG SKORYGOWANEJ ceny
      nabycia — ODMIENNA od "zwykłej" metody z pkt 7
+  8) ZOBOWIĄZANIA: w kwocie wymagającej zapłaty (finansowe — także
+     skorygowana cena nabycia, pkt 8a)
+  9) REZERWY: w uzasadnionej, wiarygodnie oszacowanej wartości
+  10) KAPITAŁY własne oraz pozostałe aktywa i pasywa: wartość NOMINALNA;
+     WYJĄTKI: udziały (akcje) własne — cena nabycia (pkt 9a), kapitał akcyjny
+     P.S.A. — wysokość wpisana w rejestrze (pkt 9b)
+  WALUTY OBCE na dzień bilansowy: średni kurs NBP z tego dnia (art. 30
+  ust. 1 pkt 1)
 
-⭐⭐ DEFINICJA "SKORYGOWANEJ CENY NABYCIA" (ust. 8, dla aktywów/
+⭐⭐ DEFINICJA "SKORYGOWANEJ CENY NABYCIA" (ust. 8a, dla aktywów/
   zobowiązań FINANSOWYCH): cena nabycia (wartość), W JAKIEJ
   składnik ZOSTAŁ PO RAZ PIERWSZY wprowadzony DO ksiąg, POMNIEJSZONA
   o SPŁATY wartości NOMINALNEJ, ODPOWIEDNIO SKORYGOWANA o
@@ -62,7 +77,7 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   ODPISY AKTUALIZUJĄCE wartość — ⭐ TECHNICZNIE ZŁOŻONA metoda,
   stosowana GŁÓWNIE przez INSTYTUCJE FINANSOWE
 
-⭐⭐ ODPISY AKTUALIZUJĄCE Z TYTUŁU TRWAŁEJ UTRATY WARTOŚCI (ust. 2,
+⭐⭐ ODPISY AKTUALIZUJĄCE Z TYTUŁU TRWAŁEJ UTRATY WARTOŚCI (art. 35 ust. 2,
   inwestycje ZALICZONE do aktywów trwałych): DOKONUJE SIĘ ODPISU
   NIE PÓŹNIEJ niż NA KONIEC OKRESU SPRAWOZDAWCZEGO — ⚠️ TO WYMÓG
   CZASOWY (kiedy NAJPÓŹNIEJ trzeba dokonać odpisu), NIE reguła O
@@ -93,8 +108,8 @@ pokrycia, dodano 2026-08-11, na żądanie użytkownika)
 ⭐ POWIĄZANIE Z ZASADĄ OSTROŻNOŚCI: WIĘKSZOŚĆ metod wyceny opisanych
   wyżej ("niższa z dwóch wartości", odpisy z tytułu trwałej utraty
   wartości) jest KONKRETNĄ REALIZACJĄ ogólnej ZASADY OSTROŻNEJ
-  WYCENY — ⚠️ SAMA ta zasada (obok innych fundamentalnych zasad
-  rachunkowości) NADAL POZOSTAJE luką #3 tej mapy pokrycia — TA
+  WYCENY — sama zasada (art. 7) i pozostałe zasady: sekcja 3 w pliku
+  `part-01-zasady-terminy.md` — TA
   sekcja ZAJMUJE SIĘ tylko KONKRETNYMI, technicznymi metodami
   wyceny, NIE ogólną teorią zasad
 
@@ -109,7 +124,8 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
 
 ```
 ⭐⭐ PODSTAWOWY, MINIMALNY SKŁAD (art. 45 ust. 2) — DOTYCZY WSZYSTKICH
-  jednostek prowadzących pełne księgi, BEZ WYJĄTKU:
+  jednostek prowadzących pełne księgi (jednostka MIKRO może nie
+  sporządzać informacji dodatkowej — art. 48 ust. 3):
   1) BILANS — zestawienie AKTYWÓW i PASYWÓW jednostki NA DZIEŃ
      kończący bieżący ORAZ poprzedni rok obrotowy (ujęcie STATYCZNE
      — stan NA dany moment)
@@ -132,15 +148,17 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
 ⭐⭐⭐ ROZSZERZONY SKŁAD (art. 45 ust. 3) — DODATKOWE DWA ELEMENTY,
   WYMAGANE dla:
   1) jednostek INNYCH niż jednostka MIKRO i jednostka MAŁA (patrz
-     sekcja o uproszczeniach, ⚠️ NADAL brak w tym module — luka #13
-     z mapy pokrycia)
+     sekcja 4c w pliku `part-04-mikro-biegly-przechowywanie.md`)
   2) jednostek sektora finansów PUBLICZNYCH SPEŁNIAJĄCYCH co
      najmniej DWA warunki z art. 64 ust. 1 pkt 4 (⭐ TEN PRZEPIS
      JEST TAKŻE progiem OBOWIĄZKOWEGO BADANIA przez biegłego
-     rewidenta — luka #12 z mapy pokrycia POZOSTAJE, ALE
-     ZASYGNALIZOWANE JEST tu BEZPOŚREDNIE POWIĄZANIE strukturalne
+     rewidenta — sekcja 4d w pliku
+     `part-04-mikro-biegly-przechowywanie.md`; ZASYGNALIZOWANE JEST tu BEZPOŚREDNIE POWIĄZANIE strukturalne
      między "kto MUSI mieć rozszerzone sprawozdanie" a "kto MUSI
      poddać się badaniu" — TE progi SĄ ZE SOBĄ POWIĄZANE)
+  3) alternatywnej spółki inwestycyjnej (ASI) — NIEZALEŻNIE od wielkości
+     (art. 45 ust. 3 pkt 3), ponadto zestawienie lokat (ust. 3b) i zestawienie
+     informacji dodatkowych o spółce (ust. 3c)
   DODATKOWE ELEMENTY:
   4) ZESTAWIENIE ZMIAN W KAPITALE (FUNDUSZU) WŁASNYM
   5) RACHUNEK PRZEPŁYWÓW PIENIĘŻNYCH (RPP, "cash flow") — ⭐
@@ -156,19 +174,24 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
   → WALUTA: PLN
   → FORMA: WYŁĄCZNIE ELEKTRONICZNA (od 1.10.2018, wprowadzone
     ustawą z 26.01.2018 zmieniającą ustawę o KRS, Dz.U. poz. 398 ze
-    zm.) — z KWALIFIKOWANYM podpisem elektronicznym LUB PODPISEM
-    ZAUFANYM (profil zaufany) członków zarządu
+    zm.) — z KWALIFIKOWANYM podpisem elektronicznym, PODPISEM
+    ZAUFANYM (profil zaufany) albo OSOBISTYM; podpisują osoba prowadząca
+    księgi i kierownik jednostki (art. 52 ust. 2)
   → MOMENT sporządzenia: NA DZIEŃ BILANSOWY (zazwyczaj 31 grudnia,
     JEŚLI rok obrotowy = kalendarzowemu), PO ZAMKNIĘCIU ksiąg
     rachunkowych
-  → ODPOWIEDZIALNY za SPORZĄDZENIE (art. 69 ust. 1): KIEROWNIK
-    JEDNOSTKI (członkowie zarządu, wspólnicy, właściciele) — MOŻE
+  → ODPOWIEDZIALNY za SPORZĄDZENIE — w 3 MIESIĄCE od dnia bilansowego
+    (art. 52 ust. 1; złożenie w rejestrze sądowym — art. 69 ust. 1, 15 dni
+    od zatwierdzenia): KIEROWNIK JEDNOSTKI (członkowie zarządu, wspólnicy, właściciele) — MOŻE
     delegować FAKTYCZNE wykonanie zadania (np. głównej księgowej),
     ALE osoba DELEGOWANA powinna PODPISAĆ PRZYJĘCIE odpowiedzialności
     za sporządzenie (np. w treści umowy o pracę) — SAMA delegacja
     NIE zwalnia formalnie kierownika z odpowiedzialności
 
-⭐ FORMA USTRUKTURYZOWANA (XML, powiązana z systemem MF) —
+⭐ FORMA USTRUKTURYZOWANA (XML, powiązana z systemem MF) — jednostki
+  wpisane do rejestru przedsiębiorców KRS (art. 45 ust. 1g); emitenci z
+  rynku regulowanego — format ESEF z rozp. (UE) 2019/815 (ust. 1ga),
+  pozostali stosujący MSR — ESEF lub inny przeszukiwalny (ust. 1h) —
   DOTYCZY: wprowadzenia, bilansu, RZiS, zestawienia zmian w
   kapitale, RPP — WSZYSTKIE te elementy MAJĄ obligatoryjny format
   ustrukturyzowany — ⭐ WYJĄTEK: "DODATKOWE informacje i
@@ -186,14 +209,14 @@ z mapy pokrycia, dodano 2026-08-11, na żądanie użytkownika)
 ⭐ ELASTYCZNOŚĆ dla jednostek MIKRO/MAŁYCH/organizacji
   POZARZĄDOWYCH: MOŻLIWOŚĆ WYBORU poszczególnych elementów
   sprawozdania W RÓŻNYCH konfiguracjach (uproszczonych wariantach)
-  — SZCZEGÓŁY tych uproszczeń POZOSTAJĄ luką #13 tego modułu, NIE
-  rozwinięte w tej transzy
+  — SZCZEGÓŁY: sekcja 4c w pliku `part-04-mikro-biegly-przechowywanie.md`
 
-⭐ SZCZEGÓLNY REŻIM DLA EMITENTÓW GIEŁDOWYCH I DUŻYCH GRUP: sprawozdania
-  finansowe EMITENTÓW, których papiery wartościowe SĄ dopuszczone do
-  obrotu na RYNKU REGULOWANYM, sporządzane SĄ zgodnie Z
-  MIĘDZYNARODOWYMI STANDARDAMI RACHUNKOWOŚCI (MSSF UE), PODOBNIE jak
-  SKONSOLIDOWANE sprawozdania DUŻYCH grup kapitałowych — TEN reżim
+⭐ SZCZEGÓLNY REŻIM DLA EMITENTÓW GIEŁDOWYCH I BANKÓW: JEDNOSTKOWE
+  sprawozdania EMITENTÓW, których papiery wartościowe SĄ dopuszczone do
+  obrotu na RYNKU REGULOWANYM, MOGĄ być sporządzane zgodnie Z
+  MSR (art. 45 ust. 1a, decyzja organu zatwierdzającego); OBOWIĄZEK MSR
+  dotyczy SKONSOLIDOWANYCH sprawozdań emitentów i banków (art. 55 ust. 5),
+  nie „dużych grup” jako takich — TEN reżim
   jest ODRĘBNY od "zwykłej" ustawy o rachunkowości (choć u.o.r.
   ODSYŁA do MSSF w takich przypadkach)
 
@@ -204,3 +227,55 @@ organizacja branżowa], ifirma.pl, infakt.pl, sovaksiegowosc.pl,
 valuefinance.pl).
 ```
 
+
+---
+
+## 4f. Podpis, odmowa podpisu i zatwierdzenie sprawozdania (art. 52-53)
+
+Kwalifikatory sprawdzone z t.j. Dz.U. 2026 poz. 522 w ELI 2026-12-19; nowelizacje po t.j. (2026/640, 2026/644, 2026/1206) art. 52-53 nie zmieniają.
+
+| Przepis | Funkcja |
+|---|---|
+| art. 52 ust. 1 | Kierownik jednostki zapewnia sporządzenie rocznego sprawozdania w ciągu 3 miesięcy od dnia bilansowego |
+| art. 52 ust. 2 | Podpisują: osoba prowadząca księgi i kierownik jednostki (organ wieloosobowy: wszyscy członkowie albo jeden w trybie ust. 2b); odmowa podpisu wymaga pisemnego uzasadnienia dołączonego do sprawozdania |
+| art. 52 ust. 2a | Podpis = potwierdzenie, że sprawozdanie spełnia wymagania ustawy |
+| art. 52 ust. 2b-2e | Podpis jednego członka zarządu po oświadczeniach pozostałych; odmowa oświadczenia = odmowa podpisu; forma (kwalifikowany, zaufany, osobisty albo papier z kopią elektroniczną) |
+| art. 52 ust. 3 pkt 2 | Te same zasady dla sprawozdania z działalności, bez podpisu osoby prowadzącej księgi |
+| art. 53 ust. 1 | Zatwierdzenie przez organ zatwierdzający najpóźniej 6 miesięcy od dnia bilansowego |
+| art. 53 ust. 1a | Jednostki z art. 64: badanie przed zatwierdzeniem |
+| art. 53 ust. 2a, 2aa | Brak obowiązku zatwierdzenia i badania: upadłość, restrukturyzacja z zarządcą (chyba że zezwolenie); przedsiębiorstwo w spadku - tylko brak zatwierdzenia |
+| art. 53 ust. 3 | Jednostki badane: podział/pokrycie wyniku dopiero po zatwierdzeniu poprzedzonym opinią biegłego (bez zastrzeżeń lub z zastrzeżeniami); inaczej nieważny z mocy prawa |
+| art. 53 ust. 4 | Jednostki niebadane: podział wyniku po zatwierdzeniu |
+
+Praktyka: członek zarządu, który nie zgadza się ze sprawozdaniem, nie blokuje go milczeniem; składa odmowę podpisu z uzasadnieniem (art. 52 ust. 2). Opinia z zastrzeżeniem nie blokuje podziału zysku (art. 53 ust. 3); odmowa wydania opinii i opinia negatywna nie są wymienione. Sankcje za niesporządzenie, niepoddanie badaniu, niezłożenie - sekcja 5 (part-05); samego niezatwierdzenia art. 77 i 79 nie wymieniają (niezatwierdzone sprawozdanie i tak składa się w rejestrze - art. 69 ust. 2).
+
+## 4g. Zdarzenia po dniu bilansowym i błędy lat ubiegłych (art. 54)
+
+Kwalifikatory z t.j. Dz.U. 2026 poz. 522, ELI 2026-12-19; nowelizacje po t.j. art. 54 nie zmieniają.
+
+| Sytuacja | Przepis | Skutek |
+|---|---|---|
+| Informacja o istotnym zdarzeniu (albo braku podstaw kontynuacji działalności) po sporządzeniu, przed zatwierdzeniem | art. 54 ust. 1 zd. 1 | Zmiana sprawozdania + zapisy w księgach roku, którego dotyczy + powiadomienie biegłego |
+| Zdarzenie po dniu bilansowym, które nie zmienia stanu na dzień bilansowy | art. 54 ust. 1 zd. 2 | Tylko wyjaśnienie w informacji dodatkowej |
+| Informacja po zatwierdzeniu | art. 54 ust. 2 | Skutki w księgach roku, w którym otrzymano informację |
+| Błąd z poprzednich lat, przez który sprawozdanie nie spełnia art. 4 ust. 1 (rzetelność i jasność) | art. 54 ust. 3 | Korekta na kapitał (fundusz) własny jako „zysk (strata) z lat ubiegłych”, nie przez wynik bieżący |
+
+Kryterium błędu z ust. 3 jest jakościowe (sprawozdanie nie przedstawia rzetelnie i jasno sytuacji, art. 4 ust. 1); błąd nieistotny koryguje się w bieżącym roku. Skutki podatkowe korekty (korekta deklaracji, moment rozpoznania) ocenia się odrębnie według ustaw podatkowych - nie wynikają z art. 54. Błąd celowy lub uporczywy: sankcje z sekcji 5 (art. 77 u.o.r., art. 61 KKS).
+
+## 4h. Sprawozdanie z działalności (art. 49)
+
+Kwalifikatory z t.j. Dz.U. 2026 poz. 522, ELI 2026-12-19; nowelizacje po t.j. art. 49 nie zmieniają.
+
+| Przepis | Funkcja |
+|---|---|
+| art. 49 ust. 1 | Obowiązek: spółki kapitałowe, SKA, TUW, spółdzielnie, przedsiębiorstwa państwowe, spółki jawne i komandytowe, których wszystkimi wspólnikami o nieograniczonej odpowiedzialności są spółki kapitałowe/SKA (lub zagraniczne podobne), SFIO, FIZ, ASI; sporządza kierownik jednostki wraz z rocznym sprawozdaniem |
+| art. 49 ust. 2 pkt 1-7 | Treść minimalna: istotne zdarzenia (także po roku obrotowym do zatwierdzenia), przewidywany rozwój, B+R, sytuacja finansowa, udziały własne, oddziały, ryzyka instrumentów finansowych |
+| art. 49 ust. 2a | Emitent na rynku regulowanym EOG: oświadczenie o stosowaniu ładu korporacyjnego |
+| art. 49 ust. 3, 3a | Kluczowe wskaźniki finansowe i niefinansowe (o ile istotne), odniesienia do kwot sprawozdania |
+| art. 49 ust. 3b | Jednostka duża oraz mała/średnia emitent: kluczowe zasoby niematerialne i model biznesowy |
+| art. 49 ust. 4, 5 | Mikro i mała mogą nie sporządzać, jeżeli dane o nabyciu udziałów własnych podadzą w informacji dodatkowej (mikro: zał. nr 4, albo informacje uzupełniające do bilansu) |
+| art. 49 ust. 6 | Mikro i mała mogą pominąć wskaźniki niefinansowe |
+| art. 49 ust. 7 | Podmioty w rejestrze przedsiębiorców KRS: postać elektroniczna, podpis kwalifikowany, zaufany albo osobisty |
+| art. 49 ust. 8, 9 | Emitenci: format ESEF (rozp. 2019/815); niebędący emitentami stosujący MSR: ESEF albo inny przeszukiwalny |
+
+Sprawozdanie zrównoważonego rozwoju (CSRD) - sekcja 5c (part-06). Podpis sprawozdania z działalności - art. 52 ust. 3 pkt 2 (sekcja 4f).

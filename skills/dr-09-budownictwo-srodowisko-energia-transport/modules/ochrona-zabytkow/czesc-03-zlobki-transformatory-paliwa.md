@@ -1,7 +1,9 @@
 # Ochrona zabytków / obiekty użyteczności publicznej — część 3: żłobki/przedszkola, stacje transformatorowe, stacje paliw
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
+**Akt:** UOD3 (ustawa o opiece nad dziećmi w wieku do lat 3) — t.j. Dz.U. 2025 poz. 798 (zm. po t.j.: 2026/1123 [OD 2027-01-01: 2026/1123] — art. 7, 11, 13, 14, 15 ust. 3 i nast. (pkt 15 lit. a noweli), 16 ust. 1–4, 5 pkt 1, 6 i 7, 18a, 18ab, 18ac (dodane), 19, 20, 25 ust. 4–7 (dodane: plac zabaw, ust. 4 tylko dla żłobków utworzonych po 2026-12-31 — art. 35 noweli), 39, 40a i 40c (dodane), 48, 48a–48d (dodane, art. 48d bez danych o nauczycielach), 49, 51, rozdz. 6a (dodany), 64ba i 74c (dodane) — art. 48 pkt 3 ustawy 2026/1123; 2026/1123 [OD 2027-09-01: 2026/1123] — art. 6e, 9c (dodane), 12a ust. 4 pkt 3, 22 (uchylony), 74e (dodany): wyżywienie i dostęp do wody; 2026/1123 [OD 2028-01-01: 2026/1123] — przebudowa ustawy, m.in. art. 2, 2a (dodany), 25 ust. 2a–2c, 25b, rozdz. 3 (uchylony), 4, 4a, 4b (część rozdz. 4a i 4b później: art. 48 pkt 1 i 5 ustawy 2026/1123); pozostałe jednostki i daty: art. 48 noweli).
+**Akt:** RZlob (rozporządzenie w sprawie wymagań lokalowych i sanitarnych dotyczących żłobków i klubów dziecięcych) — t.j. Dz.U. 2019 poz. 72 (zm. po t.j.: 2026/1726 [OD 2027-06-01: 2026/1726] — § 2a–2d (dodane)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-24 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md`
 > (podział 2026-08-20, naprawa F-78 — plik źródłowy przekroczył 1000
@@ -18,57 +20,74 @@ typu obiektu z odrębnymi, szczegółowymi wymogami)
 ```
 ⭐ OFICJALNA BAZA: rozporządzenie ws. wymagań lokalowych i sanitarnych
   dotyczących żłobków i klubów dziecięcych (wykonawcze do ustawy z
-  4.02.2011 o opiece nad dziećmi w wieku do lat 3) — t.j. Dz.U. 2019
-  poz. 72, dostępny na isap.sejm.gov.pl; DLA PRZEDSZKOLI: Prawo
+  4.02.2011 o opiece nad dziećmi w wieku do lat 3) — t.j.
+  Dz.U. 2019 poz. 72 ([OD 2027-06-01: 2026/1726] § 2a–2d: temperatura w salach), dostępny na isap.sejm.gov.pl; DLA PRZEDSZKOLI: Prawo
   budowlane + rozp. ws. warunków technicznych budynków + rozp. MEN
-  ws. bezpieczeństwa i higieny w szkołach/placówkach (31.12.2022)
-  (rozp. WT budynków — stan od 20.09.2026: patrz alert w sekcji 7
+  ws. bezpieczeństwa i higieny w szkołach/placówkach (31.12.2002)
+  (rozp. WT budynków — stan od 21.09.2026: patrz alert w sekcji 7
   niżej)
 
 POTRÓJNA KONTROLA PRZED OTWARCIEM (silniejsza niż zwykły obiekt
-  użyteczności publicznej): lokal MUSI uzyskać OPINIE od:
-  1) Komendanta Państwowej Straży Pożarnej (właściwego terytorialnie)
-  2) Państwowego Inspektora Sanitarnego (sanepid)
-  3) Wpis do REJESTRU ŻŁOBKÓW prowadzonego przez wójta/burmistrza/
-     prezydenta miasta — DOPIERO po uzyskaniu obu powyższych opinii
-  ⚠️ Kontrola odbywa się PRZED faktycznym otwarciem — brak
-  którejkolwiek z opinii = brak możliwości rozpoczęcia działalności
+  użyteczności publicznej): żłobek/klub dziecięcy MUSI uzyskać
+  (art. 25 ust. 2–2b ustawy, t.j. Dz.U. 2025 poz. 798):
+  1) DECYZJĘ komendanta powiatowego (miejskiego) Państwowej Straży
+     Pożarnej
+  2) żłobek — DECYZJĘ państwowego inspektora sanitarnego (sanepid);
+     klub dziecięcy — pozytywną OPINIĘ wójta/burmistrza/prezydenta
+     miasta; obie określają maksymalną liczbę miejsc
+  3) Wpis do REJESTRU ŻŁOBKÓW I KLUBÓW DZIECIĘCYCH prowadzonego przez wójta/burmistrza/
+     prezydenta miasta — DOPIERO po uzyskaniu dokumentów z pkt 1–2
+  ⚠️ Decyzje/opinię wydaje się po zakończeniu robót i uzyskaniu
+  pozwolenia na użytkowanie (zawiadomieniu bez sprzeciwu); brak
+  któregokolwiek dokumentu = brak wpisu i możliwości działania
+  [OD 2027-01-01: 2026/1123] art. 25 ust. 4–6: żłobek utworzony po 31.12.2026 musi mieć plac zabaw na swoim
+  terenie; starszy żłobek i każdy klub — zapewnić dzieciom dostęp do placu zabaw (art. 35 noweli)
+  [OD 2028-01-01: 2026/1123] art. 25 ust. 2a: także klub dziecięcy potrzebuje DECYZJI sanepidu (dziś
+  opinia wójta) — w sprawach wszczętych po 31.12.2027 (art. 34 noweli); dziennego opiekuna zastępuje punkt opieki dziennej, wpis do nowego rejestru (art. 2a, 47i)
 
 POWIERZCHNIA: minimalna zależna od LICZBY DZIECI:
   → Dla 3-5 dzieci: min. **16 M²**
-  → Powyżej: powierzchnia WZRASTA proporcjonalnie wg wzoru z
-    rozporządzenia (dokładny przelicznik na dziecko ponad 5 — WYMAGA
-    weryfikacji dokładnej wartości w ELI (RZĄD 1) przed cytowaniem, nie
-    ustalono precyzyjnie w tej sesji)
+  → Powyżej: na KAŻDE kolejne dziecko min. **2 M²** przy pobycie do
+    5 godzin dziennie, min. **2,5 M²** przy pobycie dłuższym (§ 2 pkt 1)
 
 WYMOGI PRZECIWPOŻAROWE (szczegółowe, WYŻSZE niż przeciętny lokal
   usługowy):
-  → Lokal musi stanowić strefę pożarową klasy **ZL** (budynki
-    użyteczności publicznej wg klasyfikacji stref pożarowych)
-  → Jeśli w TEJ SAMEJ strefie pożarowej znajduje się INNY lokal
-    (np. inny żłobek/przedszkole) — MUSI być oddzielony elementami o
-    klasie odporności ogniowej MIN. **EI 30**, z NIEZALEŻNYMI drogami
-    ewakuacji
-  → OBOWIĄZKOWA gaśnica o skuteczności gaśniczej min. **21 A**
-    (NIEZALEŻNIE od gaśnic wymaganych ogólnie dla całej strefy
-    pożarowej budynku) — podwyższony, DODATKOWY wymóg specyficzny
-    dla tego typu placówki
+  → ZASADA (§ 1 ust. 1): budynek/część spełnia WT i wymagania ppoż.
+    dla kategorii **ZL II**; wymagania ppoż. można spełnić także przez
+    rozwiązania ZAMIENNE — zgoda komendanta wojewódzkiego PSP na wniosek
+    inwestora/właściciela z ekspertyzą techniczną (art. 6a ustawy o
+    ochronie przeciwpożarowej)
+  → UPROSZCZENIE (§ 1 ust. 2–8) — lokal NIESPEŁNIAJĄCY tej zasady
+    może działać, jeżeli ŁĄCZNIE: max **25 DZIECI**, pierwsza
+    kondygnacja nadziemna, strefa pożarowa ZL nierozprzestrzeniająca
+    ognia, co najmniej DWA wyjścia na zewnątrz, dodatkowa gaśnica min.
+    **21 A** (niezależnie od gaśnic strefy), dochowane warunki
+    przejść, wykończenia i dróg ewakuacyjnych
+  → W uproszczeniu INNY żłobek/klub/przedszkole w TEJ SAMEJ strefie:
+    wydzielenie elementami min. **EI 30** i NIEZALEŻNE warunki
+    ewakuacji (§ 1 ust. 6)
 
 PRZEDSZKOLE W BUDYNKU MIESZKALNYM: dopuszczalne w WYDZIELONEJ części
   budynku mieszkalnego — pod warunkiem spełnienia odrębnych wymogów
   wydzielenia (nie jest to zakazane, ale wymaga dodatkowego
   dostosowania)
 
-⚠️ ROZRÓŻNIENIE PRAWNE: pełne rygory (jak wyżej) dotyczą
-  ZAREJESTROWANYCH żłobków/klubów dziecięcych/przedszkoli —
-  ISTNIEJE odrębna, ŁAGODNIEJSZA kategoria "innych form wychowania
-  przedszkolnego" (rozp. MEN z 28.08.2017) z NIŻSZYMI wymogami
-  lokalowymi — NIE myl tych dwóch reżimów przy doradzaniu klientowi
+⚠️ ROZRÓŻNIENIE PRAWNE: rygory jak wyżej dotyczą ŻŁOBKÓW i KLUBÓW
+  DZIECIĘCYCH (przedszkola — patrz OFICJALNA BAZA). ODRĘBNA kategoria
+  to "inne formy wychowania przedszkolnego" — punkty i zespoły (rozp.
+  MEN z 28.08.2017, t.j. Dz.U. 2020 poz. 1520): łatwiejsze UTWORZENIE
+  (pozytywne opinie sanepidu i komendanta PSP, § 2 pkt 1), ale wymogi
+  lokalowe NIE są niższe — te same 16 M²/2 M²/2,5 M² (§ 5 pkt 1; 2,5 M² także
+  przy krótszym pobycie z leżakowaniem), ZL II
+  albo uproszczenie do 25 dzieci (§ 4); w uproszczeniu w strefie
+  pożarowej lokalu nie może być innego przedszkola, punktu, zespołu ani
+  oddziału przedszkolnego (§ 4 ust. 2 pkt 9)
 
-PRZEPISY PRZEJŚCIOWE: placówki UTWORZONE PRZED wejściem w życie
-  aktualnego rozporządzenia stosują PRZEPISY DOTYCHCZASOWE (ochrona
-  praw nabytych) — WAŻNE przy doradzaniu istniejącej, starszej
-  placówce, żeby nie żądać dostosowania do nowszych norm
+PRZEPISY PRZEJŚCIOWE (§ 2 rozp. Dz.U. 2017 poz. 2379): żłobki/kluby
+  UTWORZONE PRZED 1.01.2018 mogą działać na PRZEPISACH DOTYCHCZASOWYCH,
+  ALE do 1.01.2019 musiały dostosować się do § 1 ust. 2 pkt 5 (gaśnica
+  21 A), ust. 4 (wykończenie wnętrz) i ust. 8 (drogi ewakuacyjne EI 15)
+  — tych wymagań żąda się także od starszej placówki
 
 Potwierdzone w 6+ zgodnych źródłach 2024-2026 (infor.pl, auxilia-
 oswiata.pl, przedszkolezlobek.pl [marzec 2026], mod21.com,
@@ -81,9 +100,10 @@ prawo.pl — dosłowny tekst rozporządzenia).
 ```
 ⭐ OFICJALNA BAZA: § 96 i § 182 Rozporządzenia Ministra Infrastruktury
   z 12.04.2002 ws. warunków technicznych, jakim powinny odpowiadać
-  budynki i ich usytuowanie — TEN SAM akt co dla dostępności
+  budynki i ich usytuowanie (nowe WT: § 93 i § 186, odległość 2,8 m
+  bez zmian) — TEN SAM akt co dla dostępności
   niepełnosprawnych (sekcja 2) i wymogów apteki (sekcja 4)
-  ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 20.09.2026
+  ⛔ [2026-10-04] Rozp. WT z 12.04.2002 NIE OBOWIĄZUJE od 21.09.2026
   (art. 66 ustawy o dostępności, 84 mies.; ELI DU/2002/690 NOT_IN_FORCE);
   nowe WT: Dz.U. 2026 poz. 1579 (w mocy od 1.12.2026; sprawy sprzed 1.12.2026 – § 394: WT 2002 w brzmieniu z 20.09.2026, chyba że inwestor wnioskuje o nowe) [VER: ELI DU/2026/1579, 2026-12-08]; dawne WT tylko w trybie
   art. 102a–102c PrBud (Dz.U. 2026 poz. 1161, 18 mies., oświadczenie
@@ -118,8 +138,11 @@ STACJA SŁUPOWA NAPOWIETRZNA: ⚠️ NIE JEST traktowana jako "budynek" w
   popularności w zabudowie miejskiej (łatwiejsza lokalizacja)
 
 LINIE ŚREDNIEGO NAPIĘCIA (zasilające stacje, 1-60 kV, najpowszechniej
-  15 kV w Polsce): odległość budynku od linii regulowana TYM SAMYM
-  rozporządzeniem — SPRAWDŹ AKTUALNE dane na geoportalu lokalnego
+  15 kV w Polsce): WT NIE określają odległości budynku od linii w
+  metrach — zakazują tylko sytuowania budynku z pomieszczeniami na
+  pobyt ludzi w strefie przekroczenia dopuszczalnego pola
+  elektromagnetycznego (§ 314 WT 2002, § 342 nowych WT); odległości
+  wynikają z norm PN i MPZP/WZ → część 4 — SPRAWDŹ AKTUALNE dane na geoportalu lokalnego
   Operatora Systemu Dystrybucyjnego (OSD) PRZED zakupem/budową
   działki — NIE polegaj na "plotkach" (cytat ze źródła: "zamiast
   ufać plotkom z grupy Budujemy się 2025, lepiej sprawdzić dane z
@@ -141,11 +164,13 @@ niepoparte konkretnym przepisem.
 2026-07-30, na żądanie użytkownika)
 
 ```
-⭐ OFICJALNA BAZA: Rozporządzenie Ministra Gospodarki z 21.11.2005 ws.
-  warunków technicznych, jakim powinny odpowiadać bazy i stacje
-  paliw płynnych — t.j. Dz.U. 2014 poz. 1853 — ⚠️ SPRAWDŹ NOWSZY
-  t.j. na ISAP przed cytowaniem (ten akt bywa nowelizowany, weryfikacja
-  w tej sesji NIE potwierdziła najnowszego stanu)
+⭐ OFICJALNA BAZA: Rozporządzenie Ministra Klimatu i Środowiska z
+  24.07.2023 ws. warunków technicznych, jakim powinny odpowiadać bazy
+  i stacje paliw płynnych oraz gazu płynnego i rurociągi przesyłowe —
+  **Dz.U. 2023 poz. 1707** (w mocy od 9.09.2023; zastąpiło rozp. MG z
+  21.11.2005, t.j. Dz.U. 2014 poz. 1853); stosuje się przy BUDOWIE i
+  PRZEBUDOWIE (§ 3 ust. 1) — odległości nie przenoś automatycznie na
+  stację istniejącą
 
 DEFINICJA: stacja paliw płynnych = obiekt budowlany OBEJMUJĄCY:
   budynek/pawilon, podziemne zbiorniki magazynowe, podziemne/
@@ -163,9 +188,11 @@ WYMOGI DOTYCZĄCE ZBIORNIKÓW PALIW PŁYNNYCH:
   → Odległość od kanalizacji/kabli/wodociągów/innych gazociągów:
     min. **2 M**
   → Odległość MIĘDZY zbiornikami: min. **0,5 M**
-  → Przykrycie warstwą ziemi: min. **1 M**
+  → Zbiornik podziemny: przykrycie/obsypanie warstwą ziemi min.
+    **0,5 M** (§ 1 pkt 15)
 
-ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
+ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy), a także przyłącze
+  spustowe, króciec pomiarowy i przewód oddechowy — § 98 rozp.:
   → Pawilon stacji do 50 osób, bez usług hotelarskich: o metr więcej
     niż zasięg strefy zagrożenia wybuchem
   → Budynki o konstrukcji NIEPALNEJ: min. **10 M**
@@ -176,7 +203,7 @@ ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
     ściany oddzielenia przeciwpożarowego klasy REI 120
 
 ✅ ROZSTRZYGNIĘTE 2026-07-30 (poprzednia "rozbieżność źródeł" z tej
-  samej sesji WYJAŚNIONA): odmierzacze/magazyny GAZU PŁYNNEGO (LPG)
+  samej sesji WYJAŚNIONA): odmierzacze, zbiorniki i magazyny butli GAZU PŁYNNEGO (LPG)
   — TO ODRĘBNY, INNY paragraf tego samego rozporządzenia (nie
   sprzeczność, tylko INNY rodzaj paliwa), z WYŻSZYMI odległościami:
   → Od budynków mieszkalnych JEDNORODZINNYCH: min. **30 M**
@@ -184,31 +211,38 @@ ODMIERZACZE PALIW PŁYNNYCH (benzyna/olej napędowy) — § 98 rozp.:
     WIELORODZINNYCH i zamieszkania zbiorowego: min. **60 M**
   → Od innych budynków (niewymienionych wyżej): **20 M**
   → Od budynku samej stacji paliw: **10 M**
-  → Od miejsc postojowych/granicy działki: **10 M**
-  → WYJĄTEK zwalniający z powyższych, WYŻSZYCH progów LPG: stacje o
-    rocznej sprzedaży ≤1500 m³ ORAZ usytuowane poza obszarem
-    zabudowanym w odległości min. 50 m od budynków — WTEDY rygor
-    złagodzony
+  → Od miejsc postojowych/granicy działki/krawędzi jezdni: **10 M**
+  → Od granicy lasu: **20 M** (bez zmniejszenia z § 124 ust. 2);
+    od linii elektroenergetycznych — § 124 ust. 1 pkt 8–9
+  → ZMNIEJSZENIE O POŁOWĘ (§ 124 ust. 2): ściana REI 120 zasłaniająca
+    zbiornik (NIE dotyczy progów 30 m i 60 m), butle do 440 kg w
+    kontenerach ażurowych LUB zbiorniki podziemne
   ⭐ WNIOSEK: gaz płynny (LPG) ma ZNACZĄCO SUROWSZE wymogi
   odległościowe niż zwykłe paliwo płynne — logiczne z uwagi na wyższe
   ryzyko wybuchowe LPG. Rozbieżność WCZEŚNIEJ odnotowana w tej sesji
   jako "nierozstrzygnięta" wynikała z NIEPOROZUMIENIA które źródło
   opisywało który rodzaj paliwa — TERAZ jednoznacznie wyjaśnione.
 
-✅ ZAKTUALIZOWANY t.j.: aktualny tekst jednolity rozporządzenia to
-  **Dz.U. 2023 poz. 1707** (nowszy niż poprzednio wskazany 2014.1853,
-  poprawiono przy tej weryfikacji) — sprawdź w ELI (RZĄD 1), czy nie ma
-  jeszcze nowszego przed cytowaniem w piśmie
+✅ AKT OBOWIĄZUJĄCY: **Dz.U. 2023 poz. 1707** to NOWE rozporządzenie z
+  24.07.2023, a nie tekst jednolity poprzedniego (2005 r., t.j.
+  2014/1853) — sprawdź w ELI (RZĄD 1), czy nie było zmian, przed
+  cytowaniem w piśmie
 
 DODATKOWE WYMOGI OPERACYJNE:
-  → Podczas napełniania zbiornika ze stacji: wydawanie paliwa
-    WSTRZYMANE, pojazdy czekające min. 10 m od cysterny (wyjątek przy
-    odpowiednim rozstawieniu dystrybutorów)
+  → Podczas napełniania zbiornika stacji: strefa 2 zagrożenia
+    wybuchem 1,5 m od włazu i płaszcza cysterny, gdy właz jest otwarty
+    (załącznik, ust. 1 pkt 9); rozp. 2023/1707 NIE zawiera zakazu
+    wydawania paliwa ani odległości 10 m od cysterny — sprawdź
+    instrukcję stacji
   → Przeglądy środków gaśniczych: MIN. RAZ W ROKU (brak = odpowiedzialność
     prawna)
-  → Szkolenia ppoż. personelu: NIE RZADZIEJ niż co **2 LATA**
-  → Zadaszenie stanowiska tankowania LPG: wysokość w świetle min.
-    **2,5 M**, wyposażone w instalację odgromową
+  → Personel: zapoznanie z przepisami przeciwpożarowymi (art. 4 ust. 1
+    pkt 6 ustawy o ochronie przeciwpożarowej) — bez ustawowego cyklu;
+    raz na **2 LATA** aktualizuje się instrukcję bezpieczeństwa
+    pożarowego (§ 6 ust. 7 rozp. MSWiA, t.j. Dz.U. 2023 poz. 822)
+  → Zadaszenie na stacji: wysokość w świetle min. **4,5 M**; min. **2,5 M**
+    tylko nad wydzielonym stanowiskiem wyłącznie do tankowania LPG
+    samochodów osobowych (§ 106); wyposażone w instalację odgromową
 
 Potwierdzone w 8+ zgodnych źródłach, w tym bezpośrednio dosłownym
 tekstem aktualnego rozporządzenia (sip.lex.pl — Dz.U. 2023 poz. 1707,

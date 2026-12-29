@@ -52,8 +52,10 @@ KROK 0 (strukturalny — sygnatura ZNANA → od razu baza urzędowa po repertori
   orzeczenia.ms.gov.pl / `sp_*`; NSA/WSA → KROK 0A; KIO → UZP / `kio_*`; TK → IPO/OTK ZU / `tk_*`).
   Bez web_search i bez SAOS na tym etapie (orzeczenia-sadowe-v2, Faza 1-0 A).
   SAOS (`saos_search` z `sygnatura` / `caseNumber=`) — WYŁĄCZNIE zastępczo, gdy baza urzędowa
-  nie działa (np. sn.pl 403 WAF), i tylko w zasięgu: SP bieżąco, SN do 2016, TK do 2015,
+  nie działa (np. SN: ani API repozytorium, ani sn.pl), i tylko w zasięgu: SP bieżąco, SN do 2016, TK do 2015,
   KIO do 2018; NSA/WSA nigdy. Poza zasięgiem → OUT_OF_SCOPE.
+  Baza chce weryfikacji człowieka → zaproponuj weryfikację przez użytkownika
+  (shared/DOSTEP-MASZYNOWY-API.md §0A: okno konektora albo wklejony tekst), potem wznów krok.
   → Wynik interpretuj wg kontraktu FOUND / NOT_FOUND / AMBIGUOUS / OUT_OF_SCOPE
     (pełny kontrakt: prawo-polskie-v2/krajowe/shared/SYGNATURY.md, sekcja "KONTRAKT WYNIKU WERYFIKACJI")
   → FOUND (dokładnie 1 trafienie) → znacznik ✅ [VER: <baza urzędowa>, data]
@@ -128,9 +130,13 @@ KROK 1: Wyszukaj sygnaturę WYŁĄCZNIE w oficjalnej bazie:
     Kasacja / odwołanie → publiczna baza wg zawodu:
       adwokat, radca prawny, lekarz, notariusz, rzecznik patentowy, sędzia →
         sn.pl (Sąd Najwyższy, Izba Odpowiedzialności Zawodowej — dawniej Izba
-        Dyscyplinarna; sygnatury SDI dla notariusza/rzecznika patentowego)
+        Dyscyplinarna; kasacje obecnie sygn. ZK, SDI to sygnatura dawna). Sędzia:
+        kasacja nie przysługuje (art. 122 § 1 USP) — SN rozpoznaje odwołanie jako
+        II instancja, a część spraw także w I instancji (art. 110 § 1 USP)
       komornik sądowy → orzeczenia.ms.gov.pl (JEDYNY z tej grupy, gdzie
-        II instancja to sąd apelacyjny, nie sąd korporacyjny)
+        II instancja to sąd apelacyjny, nie sąd korporacyjny); kasację do SN może
+        wnieść wyłącznie Prokurator Generalny i RPO (art. 253 ustawy o komornikach
+        sądowych)
     Pełny opis, tabela i zastrzeżenia: dr-12 →
       mod-ustawa-odpowiedzialnosc-dyscyplinarna-zawodow.md, sekcja
       "Orzecznictwo dyscyplinarne — instancje i bazy".
@@ -283,8 +289,8 @@ z jawną etykietą stanu weryfikacji:
 > Dodano: 2026-06-14 (na podstawie AUDYT-2026-06-13, korekta TK P 10/19).
 > Od marca 2024 r. (formalizowane uchwałą RM nr 162 z 18.12.2024) rząd nie
 > publikuje wyroków TK w Dz.U., argumentując niewłaściwym składem TK.
-> TK utrzymuje (m.in. wyrok 23.09.2025, postanowienie SK 34/24, wyrok P 3/25),
-> że publikacja jest "czynnością techniczną" i wyroki wiążą od ogłoszenia.
+> TK utrzymuje, że publikacja jest "czynnością techniczną" (wyrok z 23.09.2025, P 3/25), a wyrok wiąże i obala domniemanie
+> konstytucyjności od publicznego ogłoszenia na sali (postanowienie z 15.07.2025, SK 34/24).
 > Skutek: orzeczenia TK z tego okresu formalnie NIE SĄ w Dz.U., a ich
 > "obowiązywanie" jest przedmiotem spornej oceny — część sądów je stosuje,
 > część ignoruje.
@@ -406,7 +412,7 @@ mimo to WPROWADZAĆ W BŁĄD co do tego, KTO faktycznie tak twierdzi.
 
 > ⭐⭐⭐ PRECEDENS UZASADNIAJĄCY SCENARIUSZ C (dodano 2026-08-14, na
 > żądanie użytkownika) — postanowienie NSA z 23.06.2026, sygn.
-> **I FZ 104/26** (skład: SSNSA Sylwester Marciniak), ✅ zweryfikowane
+> **I FZ 104/26**, ✅ zweryfikowane
 > 8+ zgodnych źródeł (rp.pl, infor.pl, inforlex.pl [pełny tekst],
 > gazetaprawna.pl, lex.media.pl, forsal.pl, taxbooster.pl, telko.in).
 >

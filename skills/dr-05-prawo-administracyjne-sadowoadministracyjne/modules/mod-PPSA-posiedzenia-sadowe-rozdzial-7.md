@@ -1,9 +1,9 @@
 # mod-PPSA-posiedzenia-sadowe-rozdzial-7.md — PPSA, Dział III Rozdz. 7
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy i progi porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0.0 | **Dodano:** 2026-08-22 (F-83, priorytet **#6** mapy
 pokrycia dr-05 — „Dział III, Rozdz. 7 — posiedzenia sądowe (art. 90–114)
@@ -27,7 +27,7 @@ temidium.pl (Okręgowa Izba Radców Prawnych, orzecznictwo do art. 106 §3
 i 113). RZĄD 3 potwierdzająco — i-kancelaria.pl, dlajurysty.pl.
 Minimum 2–3 źródła niezależne przy każdym cytowanym artykule.
 
-**Zmiana od 1.10.2026:** Dz.U. 2026 poz. 846 zmienia wyłącznie art. 53 §1
+**Zmiana od 26.06.2026:** Dz.U. 2026 poz. 846 zmienia wyłącznie art. 53 §1
 i art. 264 §2 PPSA; nie zmienia przepisów rozdziału 7 o posiedzeniach.
 Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 
@@ -52,8 +52,10 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
   jej na rozprawę — a sąd ma do tego kompetencję wprost z art. 90 § 2.
   ⭐ WNIOSEK PRAKTYCZNY: gdy sprawa jest faktycznie sporna, a trafiła
   do trybu niejawnego, wniosek o rozpoznanie na rozprawie z powołaniem
-  art. 90 § 2 jest tanim, często pomijanym narzędziem — jedyną drogą
-  do ustnego przedstawienia argumentacji przed składem orzekającym.
+  art. 90 § 2 jest tanim, często pomijanym narzędziem; o skierowaniu
+  decyduje jednak sąd. ⛔ Gdy to INNA strona wniosła o tryb uproszczony
+  (art. 119 pkt 2), ŻĄDANIE przeprowadzenia rozprawy zgłoszone w 14 dni od
+  zawiadomienia o wniosku wyłącza ten tryb na tej podstawie — nie przegap terminu.
 
 ⭐ RELACJA DO TRYBU UPROSZCZONEGO: sprzeciw od decyzji (art. 3 § 2a)
   jest rozpoznawany na posiedzeniu niejawnym, ale sąd MOŻE przekazać
@@ -109,6 +111,8 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
   nim tylko wtedy — z zachowaniem wymagań bezpieczeństwa — gdy czynności
   muszą być wykonane w innym miejscu albo gdy odbycie posiedzenia poza
   budynkiem ułatwia przeprowadzenie sprawy lub znacznie oszczędza koszty.
+  § 2: przewodniczący MOŻE zarządzić posiedzenie jawne NA ODLEGŁOŚĆ —
+  uczestnik jest wtedy w budynku innego sądu albo w zakładzie karnym/areszcie.
 
 ⭐ ART. 95 § 1 — WSTĘP na posiedzenia jawne: poza stronami i osobami
   wezwanymi — tylko osoby PEŁNOLETNIE. Przewodniczący MOŻE zezwolić na
@@ -201,13 +205,14 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
   ODPOWIEDNIO przepisy KPC (⭐ styk z dr-02: dokumenty urzędowe i
   prywatne, domniemania — `mod-KPC-*`).
 
-⚠️ [DO WERYFIKACJI PRZY SPRAWIE] W art. 106 występuje również
-  uprawnienie sądu do zwrócenia się z urzędu do ORGANIZACJI SPOŁECZNEJ
-  lub organu administracji publicznej o przedstawienie istotnego dla
-  sprawy POGLĄDU (przesłanki analogiczne: przydatność do wyjaśnienia
-  istotnych wątpliwości + brak nadmiernego przedłużenia). Numer
-  jednostki redakcyjnej (§) NIE został jednoznacznie ustalony w tej
-  sesji — ustal w t.j. przed powołaniem.
+⭐ ART. 106 § 3a (od 5.11.2025 — Dz.U. 2025 poz. 1427): sąd może z
+  urzędu zwrócić się do ORGANIZACJI SPOŁECZNEJ lub organu administracji
+  publicznej o przedstawienie istotnego dla sprawy POGLĄDU (przydatność
+  do wyjaśnienia istotnych wątpliwości + brak nadmiernego przedłużenia).
+  Sprawy wszczęte przed 5.11.2025 — przepisy dotychczasowe (art. 2
+  ustawy 2025/1427). (KOREKTA 2026-12-16: było „[DO WERYFIKACJI] …
+  Numer jednostki redakcyjnej (§) NIE został jednoznacznie ustalony”;
+  t.j. 2026/143)
 ```
 
 ---
@@ -275,10 +280,10 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
      WINY**.
 
 ⭐⭐ ODPOWIEDNIK W PROCEDURZE CYWILNEJ: art. 162 KPC (⛔ nie mylić z
-  art. 162 KK). Konstrukcja i skutek analogiczne — obie procedury karzą
-  milczenie na sali utratą zarzutu. ⚠️ Odnotowane w mapie pokrycia
-  dr-02: art. 162 KPC to **nadal luka** w systemie, mimo że mechanizm
-  jest bliźniaczy.
+  art. 162 KK). Konstrukcja podobna, skutek NIE ten sam: w KPC utrata
+  zarzutu dotyczy tylko strony zastępowanej przez zawodowego pełnomocnika
+  (art. 162 § 2 KPC), a w PPSA — KAŻDEJ strony, także działającej sama.
+  Moduł: dr-02 `mod-KPC-art162-zastrzezenie-protokol.md`.
 
 ⭐⭐⭐ LISTA KONTROLNA — CO ZGŁASZAĆ DO PROTOKOŁU NA ROZPRAWIE PRZED WSA:
   □ sprawozdanie sędziego pominęło zarzut skargi albo zniekształciło go
@@ -302,8 +307,8 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 ⭐ ART. 100 — z przebiegu posiedzenia JAWNEGO protokolant pod kierunkiem
   przewodniczącego spisuje PROTOKÓŁ. Z posiedzenia NIEJAWNEGO sporządza
   się NOTATKĘ URZĘDOWĄ, jeżeli NIE WYDANO orzeczenia; notatka może być
-  utrwalona w systemie teleinformatycznym sądu i opatrzona podpisem
-  elektronicznym.
+  utrwalona w systemie teleinformatycznym sądu i opatrzona kwalifikowanym
+  podpisem elektronicznym.
 ⭐ ART. 101 — elementy protokołu (oznaczenie sądu, sprawy, uczestników,
   przebieg czynności, wnioski i twierdzenia stron — pełne wyliczenie
   sprawdź w t.j.).
@@ -314,6 +319,8 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 ⭐⭐ ART. 103 — SPROSTOWANIE LUB UZUPEŁNIENIE PROTOKOŁU: strony mogą
   żądać na następnym posiedzeniu, **nie później jednak niż w terminie
   30 DNI** od dnia posiedzenia, z którego sporządzono protokół.
+  Od zarządzenia przewodniczącego — odwołanie do sądu w 7 dni od
+  doręczenia.
   ⭐ Termin łatwy do przegapienia, a protokół bywa jedynym dowodem, że
   zastrzeżenie z art. 105 w ogóle padło. **Kolejność czynności: zgłoś
   zastrzeżenie → odbierz protokół → sprawdź, czy zastrzeżenie zostało
@@ -337,10 +344,14 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 ## 9. POŁĄCZENIE SPRAW, GRZYWNA DLA ORGANU, ZAMKNIĘCIE (art. 111–114)
 
 ```
-⭐ ART. 111 — POŁĄCZENIE SPRAW w celu ich łącznego rozpoznania (⛔ pełne
-  przesłanki sprawdź w t.j.). Praktycznie istotne przy serii
+⭐ ART. 111 § 1 — POŁĄCZENIE SPRAW w celu łącznego rozpoznania lub
+  także rozstrzygnięcia: sąd ZARZĄDZA (obligatoryjnie), jeżeli sprawy
+  mogły być objęte jedną skargą i nie spowoduje to nadmiernego
+  przedłużenia postępowania (brzmienie od 5.11.2025 — Dz.U. 2025
+  poz. 1427; KOREKTA 2026-12-16: brak wskazania brzmienia; t.j. 2026/143). § 2: sąd MOŻE połączyć sprawy, które
+  pozostają ze sobą w związku. Praktycznie istotne przy serii
   jednorodnych decyzji wobec tego samego adresata — wniosek o połączenie
-  bywa w interesie skarżącego (jeden wpis, jedna rozprawa), ale ⚠️ może
+  bywa w interesie skarżącego (jedna rozprawa; wpis pobiera się od każdej skargi, art. 230), ale ⚠️ może
   też rozmyć najmocniejszą sprawę w słabszych.
 
 ⭐⭐ ART. 112 — GRZYWNA DLA ORGANU: w razie UCHYLANIA SIĘ organu od
@@ -349,9 +360,10 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
   rozpoznaniem sprawy, sąd MOŻE orzec o wymierzeniu organowi GRZYWNY
   w wysokości określonej w **art. 154 § 6**. Postanowienie może być
   wydane na posiedzeniu niejawnym; art. 55 § 3 stosuje się odpowiednio.
-  ⭐ Typowe zastosowanie: organ nie nadsyła akt albo nie wykonuje
-  zarządzenia o uzupełnieniu dokumentacji. Wniosek strony o grzywnę
-  bywa skuteczniejszy niż ponaglenia.
+  ⭐ Typowe zastosowanie: organ nie wykonuje zarządzenia o uzupełnieniu
+  dokumentacji. ⛔ Nieprzekazanie skargi z aktami i odpowiedzią w terminie
+  z art. 54 § 2 to INNA podstawa: grzywna na wniosek SKARŻĄCEGO z art. 55
+  § 1 (przy sprzeciwie — art. 64c § 6).
   ⛔ Wysokość ustalana przez odesłanie do art. 154 § 6 — **nie cytuj
   kwoty z pamięci**, przelicznik jest powiązany z przeciętnym
   wynagrodzeniem i zmienny; sprawdź aktualne brzmienie art. 154 § 6.
@@ -428,7 +440,7 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 | Terminy, przywrócenie terminu, skarga kasacyjna, prawo pomocy | `mod-PPSA-terminy-kasacja-prawo-pomocy.md` (dr-05) |
 | Skarga do WSA, kwalifikacja aktu, wyczerpanie środków | `mod-KPA-postepowanie-administracyjne.md`, `mod-KPA-tryby-nadzwyczajne-i-strategia.md` (dr-05) |
 | Dowód z dokumentu, domniemania (odesłanie z art. 106 § 5) | `mod-KPC-*` (dr-02) |
-| Zastrzeżenie do protokołu w procedurze cywilnej (art. 162 KPC) | ⚠️ **luka systemowa** — patrz `dr-02/MAPA-POKRYCIA.md` |
+| Zastrzeżenie do protokołu w procedurze cywilnej (art. 162 KPC) | `mod-KPC-art162-zastrzezenie-protokol.md` (dr-02) |
 | Informacje niejawne przy drzwiach zamkniętych (art. 96 § 1) | dr-13 |
 | Redagowanie skargi kasacyjnej z zarzutem procesowym | `pisma-procesowe-v3` (`appellate-engine-v8`) |
 
@@ -438,9 +450,6 @@ Dokładny zakres opisuje `mod-PPSA-terminy-kasacja-prawo-pomocy.md`, sekcja 7.
 
 - art. 93 — pełne wyliczenie elementów zawiadomienia (⚠️ do odczytania z t.j.)
 - art. 101 — pełne wyliczenie elementów protokołu
-- art. 111 — przesłanki połączenia spraw
-- art. 106 — jednostka redakcyjna uprawnienia do zwrócenia się o pogląd
-  organizacji społecznej (sekcja 5, ⚠️ [NIEWERYFIKOWANE])
 - art. 154 § 6 — aktualna wysokość grzywny (odesłanie z art. 112)
 - orzecznictwo do art. 105 — granica „uchybień branych pod rozwagę z urzędu"
 - zmiany Dz.U. 2026 poz. 846 nie obejmują rozdziału 7 (zweryfikowane w art. 10 nowelizacji)

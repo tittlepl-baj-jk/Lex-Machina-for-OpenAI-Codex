@@ -100,8 +100,9 @@ NIE AKTYWUJ gdy:
 │ E02 │ Pełna nazwa rejestrowa (firma)   │ ★★★★   │ Z KRS — nie skrót handlowy   │
 │ E03 │ KRS (Numer Rej. Sądowy)          │ ★★★    │ Silny, ale podatny na błąd   │
 │     │                                  │        │ kopiowania z wzorca           │
-│ E04 │ REGON                            │ ★★★    │ 9 cyfr dla sp.; błąd formatu │
-│     │                                  │        │ (14 cyfr) = anomalia Klasy I  │
+│ E04 │ REGON                            │ ★★★    │ 9 cyfr = podmiot; 14 cyfr =  │
+│     │                                  │        │ jednostka lokalna (9 pierwszych│
+│     │                                  │        │ = REGON podmiotu), nie anomalia│
 │ E05 │ Adres siedziby rejestrowej       │ ★★★    │ Z KRS; zmiana bez aktualizacji│
 │     │                                  │        │ = wskazówka na "stary wzorzec"│
 │ E06 │ Imię i nazwisko podpisującego    │ ★★     │ Kto podpisał — czy Prezes     │
@@ -114,7 +115,7 @@ NIE AKTYWUJ gdy:
 │     │                                  │        │ NIP? (sprawdź IBAN → NIP)     │
 └─────┴──────────────────────────────────┴────────┴──────────────────────────────┘
 
-Łącznie: 10 elementów (E01–E10) | Wagi: ★★★★=4, ★★★=3, ★★=2, ★=1 | Max: 28 pkt
+Łącznie: 10 elementów (E01–E10) | Wagi: ★★★★=4, ★★★=3, ★★=2, ★=1 | Max: 26 pkt
 Próg większościowy: podmiot z ≥ 60% sumy ważonej dostępnych elementów = PODMIOT WSKAZANY
 ```
 
@@ -173,7 +174,7 @@ KROK P2 — DEKODOWANIE DATY URODZENIA
   DATA_PESEL = ROK-MIESIĄC-DZIEŃ
 
   Przykład PESEL YYMMDDSSSSC:
-    P1P2=84, P3P4=03, P5P6=15 → M=03 ∈ [1-12] → ROK=1984, MIE=03, DZIEŃ=15
+    P1P2=84, P3P4=03, P5P6=03 → M=03 ∈ [1-12] → ROK=1984, MIE=03, DZIEŃ=03
     DATA_PESEL = [ROK]-[MIESIĄC]-[DZIEŃ]
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
@@ -249,7 +250,7 @@ KLASYFIKACJA BŁĘDÓW PESEL → ANOMALIE MOD-DOKUMENT-ANOMALIE
   ERR-CK (błąd sumy kontrolnej) → ANOMALIA KLASA III
     → PESEL statystycznie nie może być przypadkowo błędny na P11
     → Wniosek: przepisanie z błędem lub podanie nieprawidłowego PESEL
-    → Rozważ wniosek o weryfikację tożsamości przez organ (art. 212 KPC)
+    → Numer PESEL pozwanego (osoby fizycznej) ustala sąd z urzędu (art. 208¹ KPC); podaj mu dane, które to umożliwią
 
   ERR-F (błąd formatu) → ANOMALIA KLASA I
     → Braki cyfr, spacje, litery = błąd maszynowy/edycyjny
@@ -319,8 +320,8 @@ python3 shared/tools/adapter_krs_vat.py krs {numer_KRS}
 python3 shared/tools/adapter_krs_vat.py wl {NIP} --data {data_dokumentu_lub_transakcji}
 ```
 
-- **FOUND, zgodne z dokumentem** → dodaj do karty ISU-1 wiersz `E09 |
-  Rejestr (KRS/WL) | zgodny | A/B` i podnieś pewność elementów E01-E03 dla
+- **FOUND, zgodne z dokumentem** → dodaj do karty ISU-1 wiersz `Rejestr |
+  KRS albo wykaz podatników VAT | zgodny | A/B` i podnieś pewność elementów E01-E03 dla
   wskazanego podmiotu — nie zmienia to progu 60% z ISU-2, tylko wzmacnia
   ocenę, którego elementu dotyczy REGUŁA-BŁĄD-PISARSKI (ISU-3).
 - **FOUND, NIEZGODNE z dokumentem** (np. NIP z dokumentu istnieje w
@@ -391,6 +392,12 @@ REGUŁA-FAKTUROWA-NIP:
   → BŁĄD PISARSKI; PODMIOT WSKAZANY = ten z prawidłowej nazwy/adresu
   → Efekt VAT: faktura z oczywistą omyłką pisarską nie pozbawia prawa do
     odliczenia podatku — WERYFIKUJ w orzecznictwie NSA/TSUE przed powołaniem.
+  → Naprawa: faktura korygująca wystawcy (art. 106j ust. 1 pkt 5 ustawy o VAT);
+    noty korygującej nabywcy już nie ma (art. 106k uchylony).
+    ⛔ Faktura w KSeF z błędnym NIP nabywcy: nie korektą NIP na inny, lecz korektą „do zera”
+    z tym błędnym NIP i nową fakturą z prawidłowymi danymi (Podręcznik KSeF 2.0 cz. II MF, 6.08.2026,
+    s. 19–20); obie ujmuje się w okresie faktury pierwotnej (interpretacja DKIS
+    z 30.09.2026, 0114-KDIP1-1.4012.668.2026.1.AWY; wiąże tylko w sprawie wnioskodawcy).
 ```
 
 ### ISU-4 — ROZSTRZYGANIE UZUPEŁNIAJĄCE (gdy ISU-2 niejednoznaczny lub E01/E02 niezgodne)
@@ -489,7 +496,7 @@ KWALIFIKACJA: błąd pisarski jednej cyfry NIP nabywcy przy prawidłowej nazwie 
 
 ARGUMENT: faktura identyfikuje nabywcę przez nazwę i adres; błąd jednej cyfry NIP
 nie pozbawia prawa do odliczenia VAT gdy transakcja jest rzeczywista i nabywca
-jednoznacznie zidentyfikowalny (WERYFIKUJ: orzecznictwo TSUE C-563/11, NSA).
+jednoznacznie zidentyfikowalny (TSUE, wyrok C-516/14 Barlis 06, pkt 42–44; orzecznictwo NSA — WERYFIKUJ).
 ```
 
 ### SYTUACJA-2: Umowa B2B z błędną firmą na nagłówku
@@ -509,8 +516,8 @@ Analiza ISU:
   E08 (Pieczęć) → podmiot_B (córka)
 
 WYNIK ISU-2:
-  Podmiot_A (matka): 1 element (E02 — nazwa w nagłówku) = 4 pkt = 14%
-  Podmiot_B (córka): 7 elementów = 24 pkt = 86%
+  Podmiot_A (matka): 1 element (E02 — nazwa w nagłówku) = 4 pkt = 17%
+  Podmiot_B (córka): 7 elementów = 19 pkt = 83%
 
 KWALIFIKACJA: PODMIOT WSKAZANY = podmiot_B (spółka-córka).
   Nazwa w nagłówku = błąd pisarski (skopiowany z wzorca matki).
@@ -545,7 +552,7 @@ WYNIK ISU-2 per umowę:
 ⚠️ OGRANICZENIE: ISU ustala STRONĘ każdej umowy z osobna.
    Scalenie do jednego pracodawcy / jednej strony zobowiązania dla celów
    art. 25¹ KP lub odpowiedzialności solidarnej → DALEJ stosuj:
-   view prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
+   view prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
    (warstwy W1–W4: pracodawca rzeczywisty, obejście prawa, venire, dowody operacyjne)
 ```
 
@@ -573,6 +580,10 @@ WYNIK ISU-2 per umowę:
 ├───────────────────────┼──────────────────────────────┼───────────────────────┤
 │ Postępowanie          │ Błędna firma dłużnika        │ Właściwy dłużnik z    │
 │ egzekucyjne           │ w tytule egzekucyjnym        │ danych większościowych│
+│                       │                              │ — ale komornik związa-│
+│                       │                              │ ny tytułem; najpierw  │
+│                       │                              │ sprostowanie orzecze- │
+│                       │                              │ nia (art. 350 KPC)    │
 ├───────────────────────┼──────────────────────────────┼───────────────────────┤
 │ Spór o dostawę        │ Błędny adres dostawy         │ Odbiorca z całości    │
 │ (zamówienie)          │ przy prawidłowym NIP         │ dokumentu i zachowania│
@@ -598,12 +609,12 @@ NORMY KRAJOWE:
 PRAWO PODATKOWE (faktury):
   □ Art. 106e USTAWY o VAT — elementy obowiązkowe faktury
   □ Art. 88 USTAWY o VAT — zakaz odliczenia (weryfikuj czy błąd formalny mieści się)
-  □ Orzecznictwo TSUE: C-563/11, C-250/21 (błędy formalne ≠ nieuczciwa transakcja)
+  □ Orzecznictwo TSUE: C-516/14 Barlis 06 (same braki formalne faktury nie odbierają prawa do odliczenia, gdy organ ma dane o przesłankach materialnych)
     → WERYFIKUJ AKTUALNOŚĆ na curia.europa.eu
   □ Orzecznictwo NSA: sygnatur NIE cytuj z pamięci → web_search "NSA błąd NIP faktura VAT"
 
 INTERPRETACJE MF / KIS:
-  □ Nie cytuj z pamięci; sprawdź: interpretacje.podatki.gov.pl
+  □ Nie cytuj z pamięci; sprawdź: eureka.mf.gov.pl (system EUREKA)
 ```
 
 ---
@@ -625,7 +636,7 @@ Po MOD-DOKUMENT-ANOMALIE DA-3 (klasyfikacja anomalii), gdy wykryto Klasę I lub 
 ```
 Po PRE-W2.C/D gdy wykryto T1/T2/T3 (rozbieżność podmiotowa):
   → view prawo-polskie-v2/krajowe/shared/MOD-IDENTYFIKACJA-STRONY-UMOWY.md (ISU-1 → ISU-5)
-  → view prawo-polskie-v2/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
+  → view prawo-polskie-moduly-v1/krajowe/pisma-procesowe-v3/modules/MOD-PRACODAWCA-RZECZYWISTY.md
     (R1→R5, warstwy W0→W4 — dla scalenia pracodawców)
   Kolejność: ISU PRZED MOD-PRACODAWCA-RZECZYWISTY
   (ISU ustala stronę każdej umowy → MOD-PR-RZECZ scal je w jednego pracodawcę)

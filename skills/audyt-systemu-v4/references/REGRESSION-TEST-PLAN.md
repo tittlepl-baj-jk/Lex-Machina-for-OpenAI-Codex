@@ -1153,8 +1153,8 @@ Kody: 0 = czysto (WARN dopuszczalne), 1 = FAIL, 2 = błąd wywołania.
 ### Wynik pierwszego przebiegu (2026-09-12f)
 
 410 plików. **31 trafień FAIL**, z czego **8 to realne, nienaprawione usterki**:
-`prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPF-SPG.md` ×2 (zabezpieczenie z art. 69 zamiast art. 68 pkt 1),
-`prawo-polskie-v2/krajowe/pisma-proste-v2/references/SPB-zarzuty.md` ×2 i `pisma-proste-v2/SKILL.md` ×1 (opłata od zarzutów
+`prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPF-SPG.md` ×2 (zabezpieczenie z art. 69 zamiast art. 68 pkt 1),
+`prawo-polskie-moduly-v1/krajowe/pisma-proste-v2/references/SPB-zarzuty.md` ×2 i `pisma-proste-v2/SKILL.md` ×1 (opłata od zarzutów
 z „art. 19 § 3" oraz termin 7 dni zamiast miesiąca), `dr-03` ×3
 (`art. 94 KPSW` bez odesłania do art. 506 § 1 KPK). Wszystkie naprawione
 w tej samej sesji; po naprawie **FAIL: brak**.
@@ -1429,3 +1429,13 @@ z nazwą wiersza i modułu. Pilot E2: `analizator-dowodow-v3/modules/MD5-terminy
 Zachowania modelu nie da się sprawdzić offline; test pilnuje kontraktu i pokazuje listę luk w każdym przebiegu.
 Stan 2026-11-11 po E6: pokryte 35, częściowo 3, luka 0. Izolację recenzenta (T16/T17) w aplikacji sprawdza
 lex-runtime `independent-review.test.ts`. Mutacja w T49: usunięta reguła „nigdy pytanie w starej sesji”.
+
+## T61 — pakiety prawa innych krajów `jurysdykcje/<kraj>/` (dodany 2026-12-23, pakiet Rwandy)
+
+| Test | Co sprawdza | Waga | Uruchomienie |
+|---|---|---|---|
+| T61 | (A) fasada z `JURYSDYKCJA.md`: pola dostawcy, klucze o nazwach z manifestu PL, moduły na dysku, prefiks dziedzin; (B) każdy skill: frontmatter i do 200 plików; (C) dziedzina: mapa aktów, rejestr modułów zgodny z katalogiem, moduł do 1000 wierszy; (D) moduł: tabela „Akty” z adresem źródła i skrót każdego odwołania; (E) brak polskich źródeł i skilli `dr-NN` w pakiecie innego kraju; (F) istniejące ścieżki do modułów; (G) schemat sekcji: nagłówek dla każdej sekcji, do której odsyłają skille wykonawcze (`JUR:klucz`, sekcja „X”) | WYSOKI (BLOKER) | `python3 scripts/check_jurysdykcje_krajow.py [katalog_skilli]` |
+
+(E) mapa aktów dziedziny w układzie polskim i zgodna z modułami (`mapy_aktow_kraju.py`; zapis map: `--kraj <kraj> --baza law.sqlite`).
+
+Kontrola jest offline: nie porównuje przepisów ze źródłem. Mutacje w T49: odwołanie do aktu spoza tabeli, klucz `JUR:` bez modułu i usunięta sekcja wywoływana przez narzędzia.

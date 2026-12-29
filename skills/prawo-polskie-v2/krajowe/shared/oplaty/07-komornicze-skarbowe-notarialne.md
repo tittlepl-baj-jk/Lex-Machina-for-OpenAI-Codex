@@ -25,7 +25,7 @@ ust. 1 KSCU**, bo to opłata sądowa, nie komornicza.
 | zasada | **10 %** wartości wyegzekwowanego świadczenia, **od dłużnika** | art. 27 ust. 1 |
 | ⛔ dłużnik wpłaca komornikowi w **terminie miesiąca** od doręczenia zawiadomienia o wszczęciu egzekucji | **3 %** od kwoty wpłaconej w ten sposób | art. 27 ust. 2 |
 | kwota wpłacona **wierzycielowi** przez dłużnika | **nie jest** świadczeniem wyegzekwowanym | art. 27 ust. 3 |
-| umorzenie na wniosek wierzyciela albo z art. 824 § 1 pkt 4 KPC | **5 %** pozostałego świadczenia — **obciąża wierzyciela**; obciąża **dłużnika**, jeżeli wierzyciel wykaże, że przyczyną było spełnienie świadczenia lub porozumienie **w terminie miesiąca**; po tym terminie dłużnika obciąża **10 %** | art. 29 ust. 1 |
+| umorzenie na wniosek wierzyciela albo z art. 824 § 1 pkt 4 KPC | **5 %** pozostałego świadczenia — **obciąża wierzyciela**; obciąża **dłużnika**, jeżeli wierzyciel wykaże, że przyczyną było spełnienie świadczenia lub porozumienie **w terminie miesiąca**; po tym terminie dłużnika obciąża **10 %**. ⛔ **Świadczenia powtarzające się** (np. alimenty): 5 % obciąża **dłużnika**, nie wierzyciela (ust. 3). ⛔ Wierzyciela będącego **jednostką samorządu terytorialnego** opłata 5 % nie obciąża (ust. 6) | art. 29 ust. 1, 3 i 6 |
 | wniosek o umorzenie **przed** doręczeniem dłużnikowi zawiadomienia o wszczęciu | **100 zł** | art. 29 ust. 2 |
 | umorzenie z innych przyczyn (m.in. bezskuteczność) | **150 zł** od wierzyciela, pomniejszone o opłaty ściągnięte od dłużnika | art. 29 ust. 4 |
 | ⛔ **oczywiście niecelowe wszczęcie** egzekucji albo wskazanie osoby **niebędącej dłużnikiem** | **10 % od WIERZYCIELA**; opłatę pobraną od dłużnika komornik zwraca | art. 30 |
@@ -45,6 +45,7 @@ egzekucyjnego**. Ten warunek czasowy jest pomijany najczęściej.
 | dłużnik zapłacił w trybie art. 27 ust. 2 | minimum **150 zł** | art. 28 ust. 1 |
 | egzekucja wyłącznie z wierzytelności, rachunku bankowego, wynagrodzenia lub świadczeń z zabezpieczenia społecznego, albo wpłata po terminie miesiąca | minimum **200 zł** | art. 28 ust. 2 |
 | inny sposób wyegzekwowania | minimum **300 zł** | art. 28 ust. 3 |
+| umorzenie z art. 29 ust. 1 | minimum **200 zł** | art. 28 ust. 4 |
 | obniżenie opłaty na wniosek dłużnika (albo wierzyciela w wypadkach art. 29/30) | nie niżej niż **1/3** opłaty należnej i nie niżej niż **200 zł**; wniosek w **7 dni** od doręczenia postanowienia; **wniosek, zażalenie i skarga nie podlegają opłacie sądowej** | art. 48 |
 
 ### Opłaty stałe — świadczenia niepieniężne i pozostałe czynności
@@ -97,7 +98,7 @@ przed kosztami wykładanymi, nie przed opłatą ściąganą z wyegzekwowanej kwo
 
 **Akt:** ustawa z 16.11.2006 r. o opłacie skarbowej, t.j.
 **`Dz.U. 2026 poz. 1395`** ✅ [VER] RZĄD 1 2026-10-31 (t.j. z 9.10.2026; cz. IV: 17 zł od pełnomocnictwa bez zmian; poprzednio t.j. 2025 poz. 1154) — status ELI
-`obowiązujący`.
+`obowiązujący`. Zm. po t.j.: 2026/1556 od 2026-12-10 — art. 2 ust. 1 pkt 10 (ELI 2026-12-16).
 
 ⛔ **Przedmiot opłaty jest wąski i łatwo go rozciągnąć za daleko.** Podlega jej
 (art. 1 ust. 1): w sprawach indywidualnych z zakresu administracji publicznej —
@@ -121,7 +122,9 @@ i przysposobienia**; ubezpieczenia społecznego i zdrowotnego oraz uprawnień os
 niepełnosprawnych i kombatantów; świadczeń socjalnych i pomocy społecznej,
 pieczy zastępczej, pomocy państwa w wychowywaniu dzieci; wyborcze i referendalne;
 obowiązku obrony Ojczyzny; **zatrudnienia i wynagrodzeń za pracę**; nauki,
-szkolnictwa i ochrony zdrowia; gospodarki nieruchomościami. ⛔ Katalog art. 2
+szkolnictwa i ochrony zdrowia; gospodarki nieruchomościami; od 2026-12-10 także **wydanie zaświadczenia
+potwierdzającego pełnienie funkcji asystenta osobistego** (art. 2 ust. 1 pkt 10,
+dodany przez 2026/1556). ⛔ Katalog art. 2
 jest dłuższy niż ten wyciąg, a art. 7 dodaje zwolnienia **podmiotowe** —
 odczytać oba przy sprawie.
 
@@ -130,7 +133,7 @@ odczytać oba przy sprawie.
 sądowych (art. 96 ust. 1 pkt 2 KSCU). To dwa niezależne zwolnienia z dwóch
 ustaw — żadne nie wynika z drugiego.
 
-⚠️ Załącznik przewiduje też obniżone lub zerowe stawki dla pełnomocnictw
+⚠️ Załącznik (część IV, kolumna 4) **zwalnia** też z opłaty dokumenty pełnomocnictw
 poświadczonych notarialnie upoważniających do odbioru dokumentów, w sprawach
 **karnych, karnoskarbowych, dyscyplinarnych i o wykroczenia**, w sprawach
 cywilnych, w których mocodawcy przysługuje **zwolnienie od kosztów sądowych**,
@@ -144,8 +147,8 @@ Dziedzina: `dr-06-podatki-finanse-publiczne-aml`.
 ## 6d. TAKSA NOTARIALNA — stawki MAKSYMALNE, nie minimalne
 
 **Akt:** rozporządzenie MS z 28.06.2004 r. w sprawie maksymalnych stawek taksy
-notarialnej, t.j. **`Dz.U. 2024 poz. 1566`** ✅ [VER] RZĄD 1 2026-09-12c —
-status ELI `obowiązujący`.
+notarialnej, t.j. **`Dz.U. 2024 poz. 1566`**, zm. `Dz.U. 2026 poz. 1370` od 2026-11-05
+(m.in. § 3 pkt 7–8, § 8–10b, § 12–13) ✅ [VER] RZĄD 1 2026-12-23.
 
 ⛔ **Odwrotna logika niż w taksach adwokackiej i radcowskiej.** Tam § 2 podaje
 stawki **minimalne** (podłoga zasądzenia). Tu § 3 podaje **maksimum** — notariusz
@@ -160,10 +163,15 @@ prowadzi do podawania klientowi ceny jako „stawki należnej".
 | ponad 30 000 do 60 000 zł | 710 zł + **1 %** od nadwyżki ponad 30 000 zł | § 3 pkt 4 |
 | ponad 60 000 do 1 000 000 zł | 1 010 zł + **0,4 %** od nadwyżki ponad 60 000 zł | § 3 pkt 5 |
 | ponad 1 000 000 do 2 000 000 zł | 4 770 zł + **0,2 %** od nadwyżki ponad 1 000 000 zł | § 3 pkt 6 |
-| ponad 2 000 000 zł | 6 770 zł + **0,25 %** od nadwyżki ponad 2 000 000 zł, **nie więcej niż 10 000 zł**, a między osobami z **I grupy podatkowej** — **nie więcej niż 7 500 zł** | § 3 pkt 7 |
+| ponad 2 000 000 do 5 000 000 zł | 6 770 zł + **0,25 %** od nadwyżki ponad 2 000 000 zł | § 3 pkt 7 (od 2026-11-05) |
+| ponad 5 000 000 zł | 14 270 zł + **0,15 %** od nadwyżki ponad 5 000 000 zł, **nie więcej niż 25 000 zł**, a między osobami z **I grupy podatkowej** — **nie więcej niż 15 000 zł** | § 3 pkt 8 (od 2026-11-05) |
 
 ⚠️ § 4: przy obliczaniu wartości przedmiotu czynności **nie odlicza się obciążeń
 ani bonifikat** — hipoteka obciążająca nieruchomość nie obniża podstawy.
+⛔ **§ 6: połowa stawki z § 3** — m.in. umowa sprzedaży lokalu mieszkalnego
+(pkt 19), działki budowlanej (pkt 17), deweloperska (pkt 15a), zobowiązująca
+(pkt 1), zbycie spółdzielczego własnościowego prawa do lokalu (pkt 5); przy
+sprawie odczytać cały katalog.
 ⚠️ § 7 ust. 1: za projekt aktu oraz za akt dokumentujący m.in. **ustanowienie
 hipoteki zabezpieczającej kredyt** na cele mieszkaniowe lub gospodarcze —
 maksymalna stawka wynosi **1/4** stawki z § 3.

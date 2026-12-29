@@ -1,8 +1,8 @@
 # Akcyza — część 1: wyroby węglowe/gazowe, wyroby nikotynowe/e-papierosy
 
-**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
+**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
 **Akt:** UTyt (ustawa o ochronie zdrowia przed następstwami używania tytoniu) — t.j. Dz.U. 2026 poz. 1214.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. — W-2/W-5; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
 
 > Część modułu `mod-ustawa-akcyzowa-i-clo-UCC.md` (podział 2026-08-20,
 > naprawa F-78, priorytet 5). Akty prawne — zobacz plik nadrzędny
@@ -26,15 +26,20 @@ tematu akcyzy)
 ⭐⭐ KLUCZOWE ZWOLNIENIE (dotyczy WIĘKSZOŚCI zwykłych obywateli):
   gospodarstwa domowe NABYWAJĄCE i ZUŻYWAJĄCE wyroby węglowe/gazowe
   NA WŁASNE cele opałowe — ZWOLNIONE Z AKCYZY CAŁKOWICIE (art. 31a
-  ust. 1 pkt 3 dla węgla, art. 31b ust. 1 dla gazu) — RÓWNIEŻ
+  ust. 1 pkt 3 dla węgla, art. 31b ust. 2 pkt 1 dla gazu) — RÓWNIEŻ
   zwolnione: organy administracji publicznej, jednostki Sił
   Zbrojnych RP, podmioty systemu oświaty, żłobki/kluby dziecięce
 
 ⭐ WARUNKI FORMALNE zwolnienia (WAŻNE dla osób fizycznych):
-  → przy zakupie WĘGLA: obowiązek OKAZANIA sprzedawcy dowodu
-    osobistego/innego dokumentu tożsamości — ODMOWA okazania
-    dokumentu = sprzedawca MUSI doliczyć akcyzę
-  → przy zakupie GAZU: wymagane OŚWIADCZENIE nabywcy, że NIE używa
+  → przy zakupie WĘGLA: OŚWIADCZENIE nabywcy o przeznaczeniu do celów
+    zwolnionych (dane, PESEL, ilość i rodzaj wyrobu — art. 31a ust. 3
+    pkt 1 i ust. 3c) + faktura sprzedawcy + OKAZANIE dokumentu
+    tożsamości (ust. 3g). ODMOWA okazania, oświadczenie niekompletne,
+    nieczytelne lub niezgodne z dokumentem albo inna ilość lub rodzaj
+    wyrobu = sprzedawca MUSI zastosować stawkę akcyzy (ust. 3j)
+  → przy zakupie GAZU: do limitów z art. 31b (grupa E: 10 m³/h i 8000 m³
+    rocznie; zaazotowany: 25 m³/h i 10 650 m³) oświadczenie nie jest
+    potrzebne; POWYŻEJ limitów wymagane OŚWIADCZENIE nabywcy, że NIE używa
     wyrobów na inne cele niż prowadzenie gospodarstwa domowego
     (w tym NIE na działalność gospodarczą) — LUB oświadczenie o
     PROPORCJI zużycia na inne cele (dla lokali MIESZANYCH,
@@ -63,9 +68,13 @@ TERMIN POWSTANIA OBOWIĄZKU PODATKOWEGO (gdy akcyza JEST należna, bo
 ⭐ ZAKŁAD ENERGOCHŁONNY (odrębna kategoria zwolnienia
   PRZEDSIĘBIORCÓW, NIE gospodarstw domowych): podmiot wykorzystujący
   wyroby gazowe MOŻE kwalifikować się do zwolnienia jako "zakład
-  energochłonny" — z WYMOGIEM osiągnięcia określonego PROCENTOWEGO
-  udziału kosztów wyrobów gazowych w wartości produkcji — PRZY
-  NIEOSIĄGNIĘCIU progu na koniec PIERWSZEGO roku działalności —
+  energochłonny" — z WYMOGIEM, aby zakup wyrobów gazowych
+  stanowił co najmniej 5% wartości produkcji sprzedanej w roku poprzednim
+  (art. 31b ust. 10; dla wyrobów WĘGLOWYCH próg to 10% — art. 31a ust. 7), oraz wdrożonego
+  systemu ochrony środowiska lub efektywności energetycznej; warunek przy
+  sprzedaży gazu: umowa sprzedawcy z nabywcą określa użycie do celów zwolnionych
+  (art. 31b ust. 5); podmiot ROZPOCZYNAJĄCY działalność (lub uruchamiający nową
+  instalację) składa naczelnikowi US oświadczenie (ust. 10a), a gdy nie osiągnie progu na koniec roku —
   obowiązek ZAPŁATY akcyzy w I KWARTALE KOLEJNEGO roku, WRAZ Z
   ODSETKAMI
 
@@ -87,7 +96,7 @@ badania pełnego pokrycia akcyzy)
   wprowadzaną ETAPOWO na przestrzeni 2025-2027 ("mapa akcyzowa"),
   BYŁA CAŁKOWICIE NIEOBECNA
 
-PODSTAWA PRAWNA: art. 99ca-99cc ustawy akcyzowej (nowe przepisy,
+PODSTAWA PRAWNA: art. 99b-99cd ustawy akcyzowej (nowe przepisy,
   Dz.U. 2026 poz. 412 t.j., Dział 4 rozdz. 3) — potwierdzone BEZPOŚREDNIO
   dosłownym tekstem (OpenLEX/sip.lex.pl)
 
@@ -95,48 +104,54 @@ PODSTAWA PRAWNA: art. 99ca-99cc ustawy akcyzowej (nowe przepisy,
   aktualnego stanu):
   → Urządzenia do waporyzacji + płyn w JEDNORAZOWYCH e-papierosach:
     obowiązek oznaczania znakami akcyzy OD 1.07.2025 r., z okresem
-    PRZEJŚCIOWYM na wyprzedaż zapasów NIEOZNACZONYCH do **31.08.2025**
+    PRZEJŚCIOWYM na wyprzedaż zapasów NIEOZNACZONYCH URZĄDZEŃ do **31.08.2025**
+    (potem znaki legalizacyjne); płyn w jednorazowych: znaki z rokiem 2025 naniesione
+    przed 1.07.2025 ważne do 31.08.2025 (Dz.U. 2025 poz. 340, art. 6 ust. 6 i 9)
   → Saszetki nikotynowe + inne wyroby nikotynowe + BEZTYTONIOWE
-    wyroby nowatorskie: okres przejściowy do **30.04.2026** — TA
-    KATEGORIA MIAŁA więc DŁUŻSZY czas na dostosowanie
+    wyroby nowatorskie: akcyza i oznaczanie OD 1.08.2025 r.; okres
+    przejściowy na zapasy sprzed tej daty do **30.04.2026** — po nim
+    sprzedaż tylko z legalizacyjnymi znakami akcyzy (Dz.U. 2025
+    poz. 340, art. 7 ust. 1 i 6)
 
-⭐⭐ STAWKI (mapa akcyzowa 2025→2026→2027, wzrost stopniowy —
-POTWIERDZONE w 6+ zgodnych źródłach dla WIĘKSZOŚCI pozycji):
-  → PŁYN do e-papierosów: 0,96 zł/ml (2025) → **1,44 zł/ml (2026)**
-    → 1,80 zł/ml (2027) — wzrost potwierdzony JEDNOGŁOŚNIE, wysoka
-    pewność
-  → JEDNORAZOWE e-papierosy: DODATKOWA, RYCZAŁTOWA stawka ~40 zł ZA
-    SZTUKĘ urządzenia (NIEZALEŻNIE/OBOK stawki za zawarty płyn —
-    OBIE stawki SUMUJĄ SIĘ)
-  → URZĄDZENIA do waporyzacji (WIELORAZOWE — podgrzewacze,
-    urządzenia wielofunkcyjne): **40,00 zł/sztukę** — art. 99ca ust.
-    4/5, potwierdzone BEZPOŚREDNIO dosłownym tekstem przepisu
-  → ZESTAWY CZĘŚCI do urządzeń do waporyzacji: **40,00 zł/sztukę**
-    (art. 99cb ust. 2) — potwierdzone BEZPOŚREDNIO dosłownym
-    tekstem przepisu — TA SAMA stawka co całe urządzenie
-  → SASZETKI NIKOTYNOWE: ⚠️ ROZBIEŻNOŚĆ ŹRÓDEŁ, NIE ROZSTRZYGNIĘTA —
-    część źródeł podaje mapę 150→200→250 zł/kg (2025-2027), INNE
-    100→150(?)→300 zł/kg — ALE ⭐ dosłowny tekst przepisu (OpenLEX,
-    art. 99cc ust. 5) POTWIERDZA RELACJĘ, NIE kwotę absolutną:
-    "stawka akcyzy na saszetki nikotynowe wynosi DWUKROTNOŚĆ stawki,
-    o której mowa w ust. 4" [ust. 4 = stawka urządzeń do
-    waporyzacji, 40 zł] — SUGERUJE to WYLICZENIE relatywne, nie
-    zapamiętaną kwotę — ⚠️ PRZED cytowaniem KONKRETNEJ kwoty w zł/kg
-    dla saszetek, ZAWSZE zweryfikuj NA ISAP art. 99cc w AKTUALNYM
-    brzmieniu, ZAMIAST polegać na medialnych "mapach akcyzowych",
-    które WZAJEMNIE SIĘ NIE ZGADZAJĄ
-  → WYROBY NOWATORSKIE (podgrzewane wyroby tytoniowe, np. IQOS):
-    565,52 zł/kg (2025) + **20% podwyżka w 2026 r.** (razem z
-    papierosami tradycyjnymi +20%, tytoniem do palenia +30%, cygara/
-    cygaretki +20%, płynem do e-papierosów +50% w skali roku —
-    OBWIESZCZENIE Ministerstwa Finansów, potwierdzone w 4+ zgodnych
-    źródłach z grudnia 2025)
+STAWKI (odczyt ELI 2026-12-22: u.p.a. t.j. Dz.U. 2026 poz. 412 i nowelizacja 2026/1398; dla 2026 r.
+stosuj art. 165a–165c, nie samą stawkę z art. 99b–99cd):
+  → PŁYN do e-papierosów: 2025 (od 1.03) 0,96 zł/ml → 2026: **1,44 zł/ml** (art. 165a
+    ust. 8) → od 1.01.2027: **2,20 zł/ml** — art. 99b ust. 4 [OD 2027-01-01: 2026/1398]
+    (nie 1,80 zł/ml z t.j.)
+  → JEDNORAZOWE e-papierosy: do akcyzy od płynu dolicza się **40 zł** za sztukę, od
+    8.02.2027 **50 zł** — art. 99b ust. 4a [OD 2027-02-08: 2026/1398]
+  → URZĄDZENIA do waporyzacji: **40,00 zł/szt.** — art. 99ca ust. 3; od 8.02.2027
+    **50,00 zł** [OD 2027-02-08: 2026/1398]. Produkcja poza składem (art. 47) lub obrót
+    bez zapłaconej akcyzy: dwukrotność (ust. 4–5)
+  → ZESTAWY CZĘŚCI do urządzeń: **40,00 zł/szt.** — art. 99cb ust. 2; od 8.02.2027
+    **50,00 zł** [OD 2027-02-08: 2026/1398]
+  → SASZETKI NIKOTYNOWE: 2026: **200,00 zł/kg** (art. 165b pkt 2; 1.08–31.12.2025: 150 zł/kg),
+    od 1.01.2027: **250,00 zł/kg** (art. 99cc ust. 4). Ust. 5 — dwukrotność tej stawki
+    przy produkcji niezgodnej z art. 47, a przez ust. 7 także w dalszych
+    przypadkach (m.in. nabycie lub posiadanie bez zapłaconej akcyzy)
+  → INNE WYROBY NIKOTYNOWE: 2026: **200,00 zł/kg** (art. 165c pkt 2), od 1.01.2027:
+    **250,00 zł/kg** (art. 99cd ust. 4)
+  → WYROBY NOWATORSKIE: 2026: **678,62 zł/kg** + 32,05% średniej ważonej detalicznej ceny
+    sprzedaży tytoniu do palenia (art. 165a ust. 6 pkt 5), od 1.01.2027: **780,41 zł/kg**
+    + 32,05% (art. 99c ust. 4)
+  ⛔ KOREKTA 2026-12-22: poprzednio 1,80 zł/ml od 2027 oraz błędny opis art. 99cc ust. 5
+    (rzekoma dwukrotność stawki urządzeń); ust. 4 podaje stawkę saszetek wprost.
+
+NOWELIZACJA 2026/1398 (w życie 7.11.2026, ale stosowana po upływie 3 miesięcy — art. 2 ust. 1,
+z wyjątkiem stawki płynu od 1.01.2027): nowe definicje papierosów elektronicznych (art. 2 ust. 1
+pkt 34–34bb, 34e) — „wielorazowe na wymienne wkłady”, „pozostałe”, „wkłady”; skutki dla
+urządzeń, które przestają być urządzeniami do waporyzacji: art. 2 ust. 3 i n. noweli.
+⛔ Od 8.02.2027 takich urządzeń oznaczonych dotychczasowymi znakami NIE WOLNO wprowadzać do
+sprzedaży (ust. 12). Kto zaczyna obrót urządzeniami dopiero teraz objętymi — zgłoszenie
+rejestracyjne albo jego zmiana najpóźniej 7.02.2027 (ust. 4–5); nieoznaczone zapasy do sprzedaży
+po upływie 2 miesięcy — legalizacyjne znaki akcyzy (ust. 9).
 
 ⭐ DEFINICJA "WYROBÓW NOWATORSKICH" — ROZSZERZONA nowelizacją: NIE
-  TYLKO wyroby ZAWIERAJĄCE tytoń (jak w poprzednim stanie prawnym) —
-  TERAZ OBEJMUJE również produkty dostarczające AEROZOL powstający z
-  PODGRZEWANIA tytoniu BEZ spalania w specjalnie dostosowanych
-  urządzeniach — ROZSZERZENIE miało na celu OBJĄĆ nowe produkty
+  TYLKO mieszaniny ZAWIERAJĄCE tytoń lub susz (lit. a) — TERAZ OBEJMUJE
+  również mieszaniny BEZ tytoniu, z nikotyną lub bez niej (lit. b), poza
+  płynem do e-papierosów i wyrobami wyłącznie medycznymi; lit. c to te
+  mieszaniny z odrębnym płynem. Warunek wspólny: po PODGRZANIU dostarczają
+  AEROZOL bez spalania mieszaniny (art. 2 ust. 1 pkt 36) — ROZSZERZENIE miało na celu OBJĄĆ nowe produkty
   rynkowe, które WCZEŚNIEJ mogły UMYKAĆ dotychczasowej, węższej
   definicji
 
@@ -146,10 +161,10 @@ POTWIERDZONE w 6+ zgodnych źródłach dla WIĘKSZOŚCI pozycji):
   RETORYKA analogiczna do uzasadnienia wcześniej opisanych w tym
   systemie regulacji zdrowia publicznego
 
-⭐ OBOWIĄZEK SKŁADU PODATKOWEGO: dla NIEKTÓRYCH podmiotów
-  (SZCZEGÓLNIE producentów wyrobów nowatorskich i innych NOWYCH
-  kategorii) wprowadzono WYMÓG prowadzenia działalności W SKŁADZIE
-  PODATKOWYM — dodatkowy, ISTOTNY obowiązek organizacyjny/
+⭐ OBOWIĄZEK SKŁADU PODATKOWEGO: PRODUKCJA wszystkich tych wyrobów co do
+  zasady WYŁĄCZNIE W SKŁADZIE PODATKOWYM (art. 47 ust. 1); wyjątki m.in.:
+  wyroby, od których zapłacono przedpłatę akcyzy (pkt 5), i zestawy
+  części do urządzeń do waporyzacji (pkt 10) — dodatkowy, ISTOTNY obowiązek organizacyjny/
   proceduralny dla przedsiębiorców z tej branży
 
 Potwierdzone w 8+ zgodnych źródłach 2025-2026 (OpenLEX/sip.lex.pl

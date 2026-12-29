@@ -2,9 +2,9 @@
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
 **Akt:** KRO — t.j. Dz.U. 2026 poz. 236 (po t.j. bez zmian).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j., wszystkie w mocy: 2026/473, 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06 — zakres: nagłówek mod-KPC-art162-zastrzezenie-protokol; z przepisów powołanych w module zmieniony tylko art. 17 — dodany pkt 4⁶).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-19
 **Rola w systemie:** odpowiedź na pytanie użytkownika o ubezwłasnowolnienie
@@ -46,10 +46,11 @@ MOMENT OCENY: stan uzasadniający ubezwłasnowolnienie musi ISTNIEĆ W
 ## 2. KTO MOŻE ZŁOŻYĆ WNIOSEK
 
 ```
-□ Wniosek o ubezwłasnowolnienie CAŁKOWITE: małżonek, krewni W LINII
-  PROSTEJ, RODZEŃSTWO, przedstawiciel ustawowy
-□ Wniosek o ubezwłasnowolnienie CZĘŚCIOWE: małżonek, krewni w linii
-  prostej, PROKURATOR
+□ Wniosek o ubezwłasnowolnienie CAŁKOWITE i CZĘŚCIOWE — TEN SAM KRĄG (art. 545 § 1 KPC): małżonek,
+  krewni w linii prostej i rodzeństwo, przedstawiciel ustawowy; ponadto PROKURATOR (art. 7 KPC)
+  □ Krewni NIE mogą, jeżeli osoba ma przedstawiciela ustawowego (§ 2)
+  □ Częściowe — już na rok przed pełnoletnością (§ 3)
+  □ Wniosek w złej wierze lub lekkomyślny → grzywna (§ 4)
 ⭐ ZASADA NADRZĘDNA: ubezwłasnowolnienie orzeka się ZAWSZE W INTERESIE
   osoby, której dotyczy — NIE MOŻE być stosowane wyłącznie dla WYGODY
   rodziny/opiekunów faktycznych ani ze względu na CUDZY interes
@@ -65,7 +66,12 @@ MOMENT OCENY: stan uzasadniający ubezwłasnowolnienie musi ISTNIEĆ W
   właściwości sądów rodzinnych)
 □ W POSTĘPOWANIU UCZESTNICZY Z URZĘDU PROKURATOR — dba o bezstronność
   i legalność procesu
-□ DOWODY: opinia BIEGŁYCH (psychiatra/psycholog), dokumentacja
+□ ZAŁĄCZNIK KONIECZNY: świadectwo lekarza PSYCHIATRY o stanie psychicznym albo opinia PSYCHOLOGA
+  o stopniu niepełnosprawności umysłowej (przy pijaństwie lub narkomanii — zaświadczenie z poradni);
+  jego niezłożenie na żądanie sądu → ODRZUCENIE wniosku, chyba że złożenie nie jest możliwe
+  (art. 552 KPC)
+□ DOWODY: badanie przez BIEGŁYCH — obowiązkowo psychiatra lub neurolog, A TAKŻE
+  psycholog (art. 553 § 1 KPC), dokumentacja
   MEDYCZNA, zeznania członków rodziny, ewentualnie organizacje
   społeczne działające na rzecz osób z niepełnosprawnościami
 □ Po UPRAWOMOCNIENIU orzeczenia (art. 558 KPC) — sąd okręgowy Z URZĘDU
@@ -85,19 +91,20 @@ CAŁKOWITE:
     MOŻE samodzielnie: sprzedać/podarować majątku, kupić czegoś
     wartościowego, wynająć mieszkania, zaciągnąć zobowiązania,
     przyjąć darowizny, sporządzić testamentu
-  □ WYJĄTEK: może samodzielnie dokonywać DROBNYCH czynności ŻYCIA
-    CODZIENNEGO (bieżące zakupy, drobne usługi — fryzjerskie, szewskie)
+  □ WYJĄTEK (art. 14 § 2 KC): umowa powszechnie zawierana w DROBNYCH bieżących sprawach życia
+    codziennego staje się ważna z chwilą wykonania, chyba że rażąco krzywdzi osobę niezdolną
   □ NIE MOŻE zawrzeć MAŁŻEŃSTWA (patrz `mod-KRO-zawarcie-malzenstwa-
     bigamia-transgraniczne.md` Część A — przeszkoda bezwzględna)
-  □ Utrata CZYNNEGO prawa wyborczego
+  □ Utrata CZYNNEGO prawa wyborczego i prawa udziału w referendum (także przy ubezwłasnowolnieniu
+    CZĘŚCIOWYM — art. 62 ust. 2 Konstytucji, art. 10 § 2 pkt 3 Kodeksu wyborczego)
 
 CZĘŚCIOWE:
-  □ OGRANICZONA (nie zniesiona) zdolność do czynności prawnych —
-    czynności PRZEKRACZAJĄCE zwykły zarząd WYMAGAJĄ zgody kuratora,
-    by być SKUTECZNE
-  □ Może samodzielnie dokonywać czynności NIEWYMAGAJĄCYCH zgody
-    przedstawiciela (rozporządzanie własnym zarobkiem w pewnym
-    zakresie, drobne bieżące sprawy)
+  □ OGRANICZONA zdolność do czynności prawnych — do ważności czynności, przez którą osoba zaciąga
+    zobowiązanie lub rozporządza prawem, potrzebna jest ZGODA kuratora (art. 17 KC); kurator
+    reprezentuje osobę i zarządza jej majątkiem tylko, gdy sąd tak postanowi (art. 181 § 1 KRO)
+  □ NIE MOŻE sporządzić ani odwołać testamentu (art. 944 § 1 KC — wymagana PEŁNA zdolność)
+  □ Samodzielnie: umowy w drobnych bieżących sprawach życia codziennego (art. 20) i rozporządzanie
+    własnym ZAROBKIEM, chyba że sąd z ważnych powodów postanowi inaczej (art. 21)
 ```
 
 ---
@@ -112,6 +119,8 @@ przeszkodzie, opiekunem ubezwłasnowolnionego CAŁKOWICIE powinien
 zostać ustanowiony PRZEDE WSZYSTKIM:
   1) MAŁŻONEK
   2) W BRAKU małżonka — OJCIEC lub MATKA
+  3) Dalej: krewni lub inne osoby bliskie, a w ich braku osoba wskazana przez pomoc społeczną
+     (art. 149 § 2–3 w zw. z art. 175 KRO)
 ```
 
 ### ⭐⭐⭐ SYTUACJA BEZ RODZINY — bezpośrednia odpowiedź na pytanie użytkownika
@@ -147,25 +156,18 @@ krewnych gotowych się podjąć) — mechanizm działa NASTĘPUJĄCO:
   □ PEŁNA zdolność do czynności prawnych (pełnoletność, brak własnego
     ubezwłasnowolnienia)
   □ KORZYSTANIE z pełni praw PUBLICZNYCH
-  □ NIEPOSZLAKOWANA opinia
-  □ STAN ZDROWIA pozwalający na pełnienie funkcji
-  □ NIEKARALNOŚĆ za przestępstwo UMYŚLNE
+  □ BRAK prawdopodobieństwa, że nie wywiąże się należycie z obowiązków (art. 148 § 2 KRO);
+    odrębnego wymogu „nieposzlakowanej opinii” ani stanu zdrowia ustawa nie stawia
+  □ Brak przeszkód z art. 148 KRO (m.in. brak pełnej zdolności, pozbawienie praw publicznych lub
+    władzy rodzicielskiej, skazanie za wskazane tam przestępstwa)
 
-□ ⚠️ WYNAGRODZENIE: sąd rodzinny MOŻE przyznać opiekunowi/kuratorowi,
-  NA JEGO ŻĄDANIE, stosowne WYNAGRODZENIE — POKRYWANE Z DOCHODÓW LUB
-  MAJĄTKU osoby, dla której opiekun jest ustanowiony (NIE z budżetu
-  publicznego wprost — choć jeśli podopieczny NIE MA środków, kwestia
-  finansowania bywa PRAKTYCZNIE PROBLEMATYCZNA — sprawdź aktualne
-  zasady przy konkretnej sprawie)
+□ WYNAGRODZENIE opiekuna (art. 162 KRO): na jego żądanie, z dochodów lub majątku podopiecznego, a gdy
+  ich nie ma — ze ŚRODKÓW PUBLICZNYCH na podstawie przepisów o pomocy społecznej (§ 3)
 
-□ CZY PRACOWNIK OŚRODKA MOŻE BYĆ ZMUSZONY przez pracodawcę do pełnienia
-  tej funkcji DODATKOWO do swoich obowiązków zawodowych? NIE —
-  obowiązki opiekuna PRZEKRACZAJĄ znacząco zakres typowych obowiązków
-  pracownika socjalnego (wykonywane o KAŻDEJ porze dnia i nocy,
-  odpowiedzialność osobista) — pracodawca NIE MOŻE skutecznie tego
-  wymusić, choć w praktyce bywa to źródłem napięć między pracownikiem
-  a kadrą kierowniczą ośrodka. Pracownik MOŻE dobrowolnie się zgłosić
-  jako kandydat, ale nie jest to jego obowiązek służbowy.
+□ CZY MOŻNA ODMÓWIĆ? Osoba USTANOWIONA przez sąd opiekunem ma obowiązek objąć opiekę; z ważnych
+  powodów sąd może z niego ZWOLNIĆ (art. 152 KRO). ⛔ TERMIN: wniosek o zwolnienie w ciągu TYGODNIA od
+  doręczenia postanowienia (art. 592 KPC); za uchylanie się od objęcia opieki grozi grzywna (art. 598 § 1 KPC). Pracodawca (ośrodek) nie może sam narzucić
+  pracownikowi funkcji opiekuna — ustanawia ją wyłącznie sąd opiekuńczy.
 
 □ NADZÓR: praca opiekuna prawnego osoby CAŁKOWICIE ubezwłasnowolnionej
   PODLEGA NADZOROWI sądu rodzinnego — nie jest to funkcja bez kontroli
@@ -202,7 +204,20 @@ funkcjonowanie → droga proceduralna:
   przedstawicielstwa ustawowego, lecz UŁATWIENIE załatwiania spraw
   wobec trudności FAKTYCZNYCH wynikających z niepełnosprawności
 □ Osoba objęta tą kuratelą ZACHOWUJE PEŁNĄ zdolność do czynności
-  prawnych — kurator jedynie WSPIERA, nie ZASTĘPUJE
+  prawnych — kurator WSPIERA, a reprezentuje tylko, gdy sąd tak postanowi (§ 1¹)
+□ Brzmienie od 15.02.2024 (Dz.U. 2023 poz. 1606; t.j. KRO 2026/236):
+  → przesłanka: pełnoletnia osoba niepełnosprawna „potrzebuje wsparcia”
+    w prowadzeniu wszelkich spraw, spraw określonego rodzaju albo określonej
+    sprawy; zakres obowiązków i uprawnień określa sąd (art. 183 § 1)
+  → REPREZENTACJA tylko gdy sąd tak postanowi, w sprawach wskazanych
+    w postanowieniu (§ 1¹)
+  → osoba niepełnosprawna może wskazać kandydata (§ 1²); kurator uzgadnia
+    z nią sposób prowadzenia spraw i informuje o działaniach (§ 1⁴)
+  → kuratelę uchyla się na żądanie tej osoby (§ 2)
+  → KPC art. 600 § 3–6: obowiązkowe wysłuchanie (odstąpienie tylko gdy brak
+    porozumienia potwierdzi lekarz); wywiad kuratora sądowego (sąd MOŻE zlecić) i biegły
+    (w razie potrzeby) są fakultatywne; wniosek składa sama osoba albo — za jej zgodą —
+    organizacja pozarządowa, a gdy stan ją wyłącza, sąd może działać z urzędu (§ 1–2)
 ```
 
 ---
@@ -212,10 +227,8 @@ funkcjonowanie → droga proceduralna:
 ```
 □ Czy przesłanki wskazują na CAŁKOWITE czy CZĘŚCIOWE ubezwłasnowolnienie
   — sprawdź stopień niemożności kierowania postępowaniem
-□ Kto ma LEGITYMACJĘ do złożenia wniosku — różni się dla całkowitego
-  (szerszy krąg: małżonek, krewni w linii prostej, rodzeństwo,
-  przedstawiciel ustawowy) i częściowego (węższy: małżonek, krewni w
-  linii prostej, prokurator)
+□ Kto ma LEGITYMACJĘ — krąg jest TAKI SAM dla całkowitego i częściowego (art. 545 § 1 KPC); sprawdź
+  wyłączenie krewnych, gdy osoba ma przedstawiciela ustawowego (§ 2)
 □ Czy istnieje MAŁŻONEK lub RODZICE — jeśli TAK, oni mają PIERWSZEŃSTWO
   jako opiekunowie (chyba że dobro podopiecznego przemawia inaczej)
 □ Jeśli BRAK rodziny — skontaktuj się z WŁAŚCIWYM OPS/MOPS/GOPS w celu

@@ -1,9 +1,9 @@
 # mod-KK-art255b-patostreaming
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 2.0 | **Dodano:** 2026-07-18 | **Zaktualizowano:** 2026-08-25
 **Stan prawny modułu:** art. 255b KK obowiązuje od **23.08.2026 r.**
@@ -25,8 +25,9 @@ poz. 1342 — brzmienie § 1–4 zgodne z modułem ✅ [VER: ELI DU/2026/1342 te
   30 dni od ogłoszenia, czyli **23.08.2026 r.** (dzień ogłoszenia nie jest
   wliczany do terminu; metadane ELI: `entryIntoForce: 2026-08-23`).
 - Do czynów sprzed tej daty nie wolno stosować nowego, surowszego typu
-  retroaktywnie. Zastosuj art. 4 § 1 KK i zbadaj przepisy obowiązujące w
-  czasie czynu oraz ewentualne klasyczne typy (np. art. 207, 255–257,
+  retroaktywnie: karze podlega tylko czyn zabroniony przez ustawę obowiązującą
+  w czasie jego popełnienia (art. 1 § 1 KK). Art. 4 § 1 KK stosuj tylko do czynów,
+  które już wtedy były zabronione; zbadaj ewentualne klasyczne typy (np. art. 207, 255–257,
   190a KK).
 
 ---

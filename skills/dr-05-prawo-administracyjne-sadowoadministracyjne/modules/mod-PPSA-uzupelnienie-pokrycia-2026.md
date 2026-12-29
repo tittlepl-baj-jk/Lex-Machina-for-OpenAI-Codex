@@ -8,15 +8,15 @@ source_policy: "RZĄD 1 only"
 
 # PPSA — uzupełnienie pozostałego pokrycia
 
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło
 
 Prawo o postępowaniu przed sądami administracyjnymi — aktualny tekst
-jednolity **Dz.U. 2026 poz. 143**. ELI wskazuje późniejsze zmiany, więc przy
-każdym terminie i środku zaskarżenia wykonaj kontrolę temporalną.
+jednolity **Dz.U. 2026 poz. 143**. Zmiany po t.j. sprawdź w ELI — m.in. Dz.U. 2026 poz. 846
+(art. 53 § 1 i art. 264 § 2); przy każdym terminie i środku zaskarżenia wykonaj kontrolę temporalną.
 
 - https://eli.gov.pl/eli/DU/2026/143/ogl
 
@@ -132,7 +132,7 @@ To środek nadzwyczajny. Ustal:
 - termin i przymus profesjonalny;
 - relację do innych środków.
 
-## 14. Wykonywanie orzeczeń — art. 286–287
+## 14. Wykonywanie orzeczeń — art. 286 (art. 287 uchylony)
 
 Po prawomocnym orzeczeniu sprawdź obowiązki organu, zwrot akt i sposób
 wykonania. Dla niewykonania orzeczenia uruchom również właściwe przepisy

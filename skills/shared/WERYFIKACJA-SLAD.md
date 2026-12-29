@@ -76,7 +76,7 @@ z normalnymi warunkami ✅ [VER].
 ```
 art. 190 §1 KK ✅ [VER: isap.gov.pl]
 art. 190a §4 KK — tryb na wniosek ✅ [VER: orka.sejm.gov.pl, 25.05.2026]
-Termin: 2 tygodnie na sprzeciw od nakazu zapłaty (art. 502 §1 KPC) ✅ [VER: isap.gov.pl]
+Termin na sprzeciw od nakazu zapłaty (art. 480² § 2 KPC; wartość: `view JUR:terminy-procesowe`) ✅ [VER: isap.gov.pl]
 ```
 
 ### Poziom pełny (sekcja na końcu analizy / pisma)
@@ -379,13 +379,14 @@ PROCEDURA:
 KROK W-1: Zidentyfikuj wszystkie artykuły / liczby / terminy / orzeczenia w planowanej odpowiedzi.
 
 KROK W-2: Dla każdego elementu → wywołaj narzędzie:
-  Przepis KK/KPC/KPA/KC/KP → publikator RZĘDU 1 wg shared/HIERARCHIA-ZRODEL.md.
+  Przepis KK/KPC/KPA/KC/KP → publikator RZĘDU 1 wg `JUR:hierarchia-zrodel`.
       ⛔ isap.sejm.gov.pl: pętla 302 w obu kanałach — NIE używaj jako pierwszego wyboru.
       Kanał kodu (curl): api.sejm.gov.pl/eli/... lub eli.gov.pl — zmierzone HTTP 200.
       Kanał web_fetch: URL konstruowany na api.sejm.gov.pl jest odrzucany
       (PERMISSIONS_ERROR) → sekwencja dwukrokowa B-1/B-2 wg PRAWO-HARDGATE.md.
   Orzeczenie SN/SA → web_search: "[sygnatura]" + web_fetch: sn.pl lub orzeczenia.ms.gov.pl
-  Rejestr UOKiK → web_fetch: rejestr.uokik.gov.pl
+  Klauzula niedozwolona → decyzje Prezesa UOKiK (uokik.gov.pl); rejestr.uokik.gov.pl —
+      od 18.04.2026 tylko materiał historyczny (art. 9 i 12 ustawy Dz.U. 2015 poz. 1634)
 
 KROK W-3: Przypisz znacznik do każdego elementu:
   Narzędzie zwróciło wynik → ✅ [VER: URL, data]

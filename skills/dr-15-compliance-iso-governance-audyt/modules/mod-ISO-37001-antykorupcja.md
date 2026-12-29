@@ -1,12 +1,12 @@
 # mod-ISO-37001-antykorupcja.md — ISO 37001: System Zarządzania Antykorupcyjnego (ABMS)
 
-**Akt:** UOPZ (ustawa o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary) — t.j. Dz.U. 2024 poz. 1822 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 7a, 7b, 16).
+**Akt:** UOPZ (ustawa o odpowiedzialności podmiotów zbiorowych za czyny zabronione pod groźbą kary) — t.j. Dz.U. 2024 poz. 1822 (zm. po t.j.: 2026/516 od 2026-04-30 — art. 7b (dodany), 16).
 **Akt:** UOS (ustawa o ochronie sygnalistów) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 928.
-**Akt:** UAnt (ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne) — t.j. Dz.U. 2025 poz. 499 (zm. po t.j.: 2026/160 od 2026-02-27 — art. 12; 2026/177 od 2026-03-04 — art. 1, 8, 10; 2026/1003 od 2026-10-28 — art. 2, 5, 10).
-**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 [OD 2026-12-01: 2026/1347] — art. 214, 364).
-**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UAnt (ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby pełniące funkcje publiczne) — t.j. Dz.U. 2026 poz. 1705 (stan prawny 2026-11-25; obejmuje zm. 2026/160 — art. 12, 2026/177 — art. 8, 10, 2026/1003 — art. 2, 5, 10; brak zmian po t.j., ELI 2026-12-18).
+**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł norm ISO klasy wzorcowej. Stan metodyczny: 2026-06-07.
 Normy ISO są standardami dobrowolnymi — nie aktami prawnymi. Weryfikuj ich aktualność
@@ -14,15 +14,17 @@ na iso.org lub PKN (pkn.pl). Powiązane akty prawne weryfikuj w ELI (RZĄD 1).
 
 ## 1. Akty i źródła do weryfikacji
 
-- ISO 37001:2016 — Anti-bribery management systems. Requirements with guidance for use
-  [VER: iso.org/standard/65034.html — norma obowiązująca; sprawdź czy nie wydano rewizji]
-  Certyfikacja przez jednostki akredytowane przy PCA (pca.gov.pl)
+- ISO 37001:2025 — Anti-bribery management systems. Requirements with guidance for use
+  (wyd. 2, luty 2025; zastąpiła ISO 37001:2016 — certyfikaty na wydanie 2016 wymagają przejścia,
+  termin potwierdź w jednostce certyfikującej)
+  Zmiany: „anti-bribery function” zamiast „anti-bribery compliance function”, kultura
+  antykorupcyjna, konflikt interesów, układ zgodny z ISO 37301
 - Ustawa o ochronie sygnalistów — Dz.U. 2024 poz. 928 ze zm.
   [WYMAGA WERYFIKACJI RZĄD 1: isap.sejm.gov.pl — kanał zgłoszeń jako element ABMS]
-- Kodeks karny — art. 228–231 (łapownictwo, płatna protekcja, nadużycie funkcji)
-  Dz.U. 2025 poz. 383 (obecny t.j. Dz.U. 2026 poz. 1342) ze zm. [WYMAGA WERYFIKACJI RZĄD 1]
-- Ustawa o odpowiedzialności podmiotów zbiorowych — Dz.U. 2002 poz. 1661 ze zm.
-  [WYMAGA WERYFIKACJI RZĄD 1 — reforma planowana/w toku; weryfikuj aktualny stan]
+- Kodeks karny — art. 228–231 (łapownictwo, płatna protekcja, nadużycie funkcji) oraz art. 296a
+  (łapownictwo gospodarcze: sektor prywatny, czynne i bierne)
+  t.j. Dz.U. 2026 poz. 1342
+- Ustawa o odpowiedzialności podmiotów zbiorowych — t.j. Dz.U. 2024 poz. 1822
 - Ustawa o ograniczeniu prowadzenia działalności gospodarczej przez osoby
   pełniące funkcje publiczne (1997) — pełne omówienie zakresu podmiotowego,
   zakazów i sankcji: `mod-ustawa-antykorupcyjna-1997-ograniczenia.md`
@@ -42,7 +44,7 @@ Dla norm ISO: sprawdź aktualną wersję i datę publikacji na iso.org lub pkn.p
 - Ocena ryzyka łapówkarstwa (bribery risk assessment) w organizacji
 - Due diligence kontrahentów i partnerów biznesowych (third-party due diligence)
 - Polityki, procedury i kontrole antykorupcyjne
-- Anonimowy kanał zgłoszeń naruszeń (whistleblowing) — element ABMS + ustawa o sygnalistach
+- Poufny kanał zgłoszeń naruszeń (whistleblowing; przyjmowanie zgłoszeń anonimowych fakultatywne, art. 7 ustawy o sygnalistach; w instytucji obowiązanej AML procedura anonimowa jest OBOWIĄZKOWA, art. 53 ustawy AML, Dz.U. 2025 poz. 644) — element ABMS + ustawa o sygnalistach
 - Dochodzenia wewnętrzne (internal investigations) w przypadku podejrzenia korupcji
 - Obrona w postępowaniu karnym lub regulacyjnym — ABMS jako evidence of compliance
 - Wymagania przetargowe / inwestorskie dotyczące certyfikacji ISO 37001
@@ -56,7 +58,8 @@ Dla norm ISO: sprawdź aktualną wersję i datę publikacji na iso.org lub pkn.p
 2. Jaki jest sektor i wielkość organizacji? Czy działa transgranicznie (ryzyka międzynarodowe)?
 3. Czy organizacja jest już certyfikowana ISO 37001 lub ISO 37301?
 4. Czy posiada dział compliance / CCO / Anti-Bribery Compliance Officer?
-5. Czy istnieje lub jest wymagany kanał zgłoszeń (ustawa o sygnalistach ≥ 50 pracowników)?
+5. Czy istnieje lub jest wymagany kanał zgłoszeń (ustawa o sygnalistach, art. 23: ≥ 50 osób wykonujących pracę
+   zarobkową na 1 stycznia lub 1 lipca, nie tylko pracowników; bez progu m.in. w usługach finansowych i AML)?
 6. Czy toczy się lub grozi postępowanie karne / regulacyjne za korupcję?
 7. Czy kontrahent lub partner wymaga certyfikacji ISO 37001 (PZP, przetarg, umowa)?
 8. Czy ABMS jest certifikowany przez jednostkę akredytowaną przez PCA?
@@ -103,7 +106,7 @@ Due diligence kontrahentów i partnerów biznesowych
 Kontrole finansowe (przegląd transakcji, limity zatwierdzeń)
 Prezenty, gościnność, darowizny, sponsoring — polityki i rejestry
 Konflikty interesów — deklaracje i zarządzanie
-Kanał zgłoszeń (whistleblowing) — anonimowy, chroniony
+Kanał zgłoszeń (whistleblowing) — poufny, chroniony (anonimowość opcjonalna, poza instytucjami obowiązanymi AML)
 Dochodzenia wewnętrzne — procedura i niezależność
 Działania naprawcze i korygujące
 ```
@@ -138,7 +141,8 @@ Zgłoszenie (kanał whistleblowing / bezpośrednie) →
 → Decyzja o wszczęciu dochodzenia wewnętrznego →
 → Dochodzenie (niezależne, poufne, udokumentowane) →
 → Raport do zarządu i rady nadzorczej →
-→ [jeśli uzasadnione] Dobrowolne zawiadomienie prokuratury →
+→ [RÓWNOLEGLE, nie na końcu] Decyzja o zawiadomieniu organów ścigania: niekaralność wręczającego (art. 229 § 6,
+   art. 230a § 3, art. 296a § 5 KK) działa tylko, gdy zawiadomi i ujawni wszystkie istotne okoliczności, ZANIM organ dowiedział się o czynie →
 → Działania dyscyplinarne / naprawcze →
 → Aktualizacja oceny ryzyka i kontroli
 ```
@@ -147,7 +151,8 @@ Zgłoszenie (kanał whistleblowing / bezpośrednie) →
 ```
 Zarzuty → ABMS jako dowód należytej staranności (due diligence defence) →
 → Wykazanie: polityka + szkolenia + kontrole + dochodzenie →
-→ Ocena odpowiedzialności podmiotów zbiorowych →
+→ Ocena odpowiedzialności podmiotów zbiorowych: przesłanki to prawomocne orzeczenie wobec osoby fizycznej (art. 4 UOPZ)
+   oraz brak należytej staranności w wyborze lub nadzorze albo wadliwa organizacja (art. 5 UOPZ) — tu działa ABMS →
 → Obrona / negocjacja porozumienia (jeśli prawo krajowe dopuszcza)
 ```
 
@@ -170,7 +175,7 @@ Sprawdź:
 | Ocena ryzyka przeprowadzona | Raport bribery risk assessment | Wewnętrzny / zewnętrzny | Wysoka | Niepokrycie sektorów wysokiego ryzyka | Luka w defensie |
 | Due diligence kontrahentów | Raporty DD, rejestry weryfikacji | Dział compliance | Średnia | Brak DD dla starszych kontrahentów | Ryzyko retroaktywne |
 | Szkolenia przeprowadzone | Rejestry szkoleń + testy | HR / Compliance | Wysoka | Brak szkolenia zarządu | Luka tone-from-top |
-| Kanał zgłoszeń funkcjonuje | Procedura + rejestr zgłoszeń | Compliance | Wysoka | Brak anonimowości | Naruszenie ustawy sygnaliści |
+| Kanał zgłoszeń funkcjonuje | Procedura + rejestr zgłoszeń | Compliance | Wysoka | Brak poufności tożsamości sygnalisty | Naruszenie art. 8 ustawy o sygnalistach |
 | Certyfikat ISO 37001 | Certyfikat + raporty nadzorcze | Jednostka certyfikująca | Wysoka | Certyfikat wygasły | Brak obrony |
 
 ## 8. Typowe zarzuty i kontrargumenty
@@ -222,7 +227,7 @@ Brak orzecznictwa sądowego wprost do ISO 37001. Szukaj w:
 Przed odpowiedzią lub dokumentem stosuj:
 - `shared/HYBRID-VALIDATION.md`
 - `shared/ISAP-AUDIT-PROTOCOL.md` — dla powiązanych aktów ustawowych (KK, sygnaliści)
-- `shared/TEMPORAL-LAW-CHECK.md` — ustawa o odpowiedzialności podmiotów zbiorowych: reforma w toku
+- `shared/TEMPORAL-LAW-CHECK.md` — ustawa o odpowiedzialności podmiotów zbiorowych: brzmienie na datę czynu
 - `shared/RISK-ASSESSMENT.md`
 - `prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md` jeśli sporządzane pismo lub raport
 

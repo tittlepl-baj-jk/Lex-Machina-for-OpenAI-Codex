@@ -1,14 +1,15 @@
 # mod-EH-akty-porzadkowe-bezpieczenstwo-lokalne — Akty porządkowe i bezpieczeństwo lokalne
 
-**Akt:** USG (ustawa o samorządzie gminnym) — t.j. Dz.U. 2026 poz. 662 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10b; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 1, 36, 37, 37d, 37e).
+**Akt:** USG (ustawa o samorządzie gminnym) — t.j. Dz.U. 2026 poz. 662 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10b; 2026/1273 [OD 2027-03-30: 2026/1273] — art. 36, 37, 37e (dodany)).
 **Akt:** UWoj (ustawa o wojewodzie i administracji rządowej w województwie) — t.j. Dz.U. 2025 poz. 428.
-**Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 1, 2, 3, 4, 4c, 5, 6, 6d, 6e, 6g, 6j, 6k, 6l, 6p, 6r, 6s, 6t, 6u, 6v, 6z; 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
-**Akt:** UOLOC (ustawa o ochronie ludności i obronie cywilnej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1907.
+**Akt:** UZK (ustawa o zarządzaniu kryzysowym) — t.j. Dz.U. 2026 poz. 574 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 1, 3, 4, 5–6d (uchylone), 6e–6zzx (dodane), 7a, 9, 10, 11, 11b (dodany), 12, 14, 25, 26, 26a (dodany), załącznik (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — zakres: tekst nowelizacji w ELI).
+**Akt:** UOLOC (ustawa o ochronie ludności i obronie cywilnej) — akt pierwotny, bez t.j.: Dz.U. 2024 poz. 1907 (zm.: 2026/646 od 2026-05-29 — art. 16 ust. 3, 17, 19, 30, 50, 52, 62, 69, 79, 79a (dodany), 82, 84a (dodany: punkty schronienia), 87, 91a, 92a (dodane), 93, 94, 95a, 103a (dodane), 108, 109, 114, 125–131, 130a (dodany), 132 (uchylony), 133, 135–137, 139, 140, 142, 145, 146a (dodany), 151–153, 153a (dodany), 155, 156, 156a, 157a (dodane), 201, 202, 206 ust. 2 (z mocą od 2026-01-01), 207, 207a (dodany); 2026/815 od 2026-07-04 — art. 5 ust. 2, 15 ust. 1 pkt 6, 38, 40, 44; 2025/1705 [OD 2027-01-01: 2025/1705] — art. 30 ust. 3 pkt 1 lit. c, ust. 4 pkt 3).
 **Akt:** UOAN (ustawa o ogłaszaniu aktów normatywnych) — t.j. Dz.U. 2019 poz. 1461 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 13).
 **Akt:** UDIP (ustawa o dostępie do informacji publicznej) — t.j. Dz.U. 2022 poz. 902 (zm. po t.j.: 2025/1844 od 2026-07-01 — art. 10).
 **Akt:** URIO (ustawa o regionalnych izbach obrachunkowych) — t.j. Dz.U. 2025 poz. 7.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** USP (ustawa o samorządzie powiatowym) — t.j. Dz.U. 2025 poz. 1684 (zm. po t.j.: 2026/252 od 2026-04-03 — art. 6a, 6b; 2026/912 od 2026-07-31 — art. 6b).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## Status modułu
 Moduł ekspercki prawa polskiego. Budowany do poziomu funkcjonalnego prawa pracy i prawa karnego: pełny intake, kwalifikacja, procedura, dowody, strategia, ryzyka, orzecznictwo, quality gate i źródła.
@@ -31,12 +32,12 @@ Ustal:
 
 ## Procedura
 1. Zweryfikuj akt nadrzędny w ISAP.
-2. Ustal delegację ustawową.
+2. Ustal delegację ustawową. Przepisy porządkowe wolno wydać tylko w zakresie nieuregulowanym i gdy są niezbędne do ochrony dóbr wskazanych w ustawie: gmina — USG art. 40 ust. 3; powiat — USP art. 41 ust. 1 (przyczyny na obszarze więcej niż jednej gminy); wojewoda — rozporządzenie porządkowe, UWoj art. 60 ust. 1.
 3. Pobierz akt lokalny z dziennika wojewódzkiego lub BIP.
-4. Sprawdź publikację, vacatio legis i datę obowiązywania.
+4. Sprawdź publikację, vacatio legis i datę obowiązywania. Przepisy porządkowe: ogłoszenie obwieszczeniem i w dzienniku wojewódzkim, wejście w życie co do zasady po 3 dniach (UOAN art. 4 ust. 3, art. 14); wydane przez wójta (USG art. 41) albo zarząd powiatu (USP art. 42, t.j. Dz.U. 2025 poz. 1684) wymagają zatwierdzenia na najbliższej sesji rady, inaczej tracą moc.
 5. Sprawdź rozstrzygnięcia nadzorcze wojewody/RIO.
 6. Sprawdź orzecznictwo WSA/NSA dla podobnych aktów i tej samej delegacji.
-7. Oceń środek: wezwanie, skarga, wniosek do organu, skarga do WSA, zawiadomienie nadzorcze, skarga na bezczynność.
+7. Oceń środek: skarga na uchwałę lub zarządzenie wprost do WSA, bez uprzedniego wezwania do usunięcia naruszenia (USG art. 101; powiat — USP art. 87; akt wojewody lub organu niezespolonego — UWoj art. 63, a uchyla go też Prezes Rady Ministrów w nadzorze — art. 61; PPSA art. 53 § 2a — w każdym czasie), wniosek do organu, skarga do WSA, zawiadomienie nadzorcze, skarga na bezczynność.
 
 ## Dowody
 - tekst aktu z publikatora,

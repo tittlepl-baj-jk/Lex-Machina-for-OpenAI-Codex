@@ -1,8 +1,8 @@
 # Upadłość — układ w postępowaniu upadłościowym (PrUp art. 266a–266f)
 **Akt:** PrUp — t.j. Dz.U. 2026 poz. 913 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 452, 456).
-**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i wartości zgodne z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 214 (dokumenty i informacje z art. 37 ustawy o pomocy publicznej; przejściowy art. 23), poza zakresem modułu).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i wartości zgodne z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — poziom A / COV-ART (każdy obowiązujący artykuł z zakresu omówiony)
 **Źródło:** Prawo upadłościowe — t.j. [Dz.U. 2026 poz. 913](https://api.sejm.gov.pl/eli/acts/DU/2026/913/text.pdf) (ELI DU/2026/913); odesłania do Prawa restrukturyzacyjnego — t.j. [Dz.U. 2026 poz. 533](https://api.sejm.gov.pl/eli/acts/DU/2026/533/text.pdf) (ELI DU/2026/533)
@@ -61,7 +61,7 @@ Zakres — wyłącznie niezbędny do wykonania układu (ust. 6)
 ## D. Zakończenie i wynagrodzenie syndyka (art. 266d–266e)
 
 - **Art. 266d:** po **prawomocnym zatwierdzeniu** układu sąd wydaje postanowienie o **zakończeniu postępowania**; art. 362–367 odpowiednio (obwieszczenia, wykreślenie wpisów, odzyskanie zarządu, wydanie majątku i dokumentów, umorzenie procesów syndyka o bezskuteczność) → `mod-PrUpad-zakonczenie-zakaz-karne`.
-- **Art. 266e:** wynagrodzenie ostateczne syndyka **może** zostać ustalone wg art. 55 i 58–61 PrRestr (zasady wynagrodzenia zarządcy), jeżeli jest to **korzystne dla syndyka** i **uzasadnione jego zaangażowaniem** w skuteczne zawarcie układu. Elementy z PrRestr (t.j. DU/2026/533): art. 55 — suma pięciu części składowych w granicach od 3- do 208-krotności podstawy wynagrodzenia; art. 58 — wniosek o wynagrodzenie ostateczne w terminie **tygodnia** (spóźnienie → wynagrodzenie w wysokości pobranych zaliczek, możliwe przywrócenie terminu); art. 59 — przy prawomocnym zatwierdzeniu układu kwota nie wyższa niż z art. 55, wypłata do 85% po uprawomocnieniu, reszta po stwierdzeniu wykonania układu; art. 60 — podział między kilku; art. 61 — możliwość ustalenia uchwałą zgromadzenia wraz z uchwałą o układzie. Odpowiednie stosowanie wymaga odczytu tych przepisów na dzień sprawy.
+- **Art. 266e:** wynagrodzenie ostateczne syndyka **może** zostać ustalone wg art. 55 i 58–61 PrRestr (zasady wynagrodzenia zarządcy), jeżeli jest to **korzystne dla syndyka** i **uzasadnione jego zaangażowaniem** w skuteczne zawarcie układu. Elementy z PrRestr (t.j. DU/2026/533): art. 55 — suma pięciu części składowych w granicach od 3- do 208-krotności podstawy wynagrodzenia; art. 58 — wniosek o wynagrodzenie ostateczne w terminie **tygodnia** od złożenia opinii o możliwości wykonania układu albo doręczenia postanowienia o odwołaniu/zmianie albo umorzeniu (spóźnienie → wynagrodzenie w wysokości pobranych zaliczek, możliwe przywrócenie terminu); art. 59 — przy prawomocnym zatwierdzeniu układu kwota nie wyższa niż z art. 55, wypłata do 85% po uprawomocnieniu, reszta po stwierdzeniu wykonania układu; art. 60 — podział między kilku; art. 61 — możliwość ustalenia uchwałą zgromadzenia wraz z uchwałą o układzie (powyżej 150% kwoty z art. 55 — tylko po oświadczeniu dłużnika o poparciu; uchwałę zatwierdza sąd). Odpowiednie stosowanie wymaga odczytu tych przepisów na dzień sprawy.
 
 ## E. Odesłanie do PrRestr (art. 266f)
 

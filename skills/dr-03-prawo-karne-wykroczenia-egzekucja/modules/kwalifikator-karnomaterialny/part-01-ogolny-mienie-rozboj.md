@@ -1,7 +1,7 @@
 # Kwalifikator karnomaterialny — część 1: przepisy ogólne, mienie/rozbój
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
 
 > Część modułu `mod-KK-kwalifikator-karnomaterialny.md` (podział 2026-08-20,
 > naprawa F-78 — plik źródłowy przekroczył 2000 linii). Pełny indeks i
@@ -110,7 +110,8 @@ duplikacji treści w tym module.
 Art. 27 KK — eksperyment (poznawczy, medyczny, techniczny, ekonomiczny) —
   dopuszczalny gdy spodziewana korzyść ma istotne znaczenie, a przewidywane
   osiągnięcie wyniku i celowość oraz sposób przeprowadzenia są zasadne w
-  świetle aktualnego stanu wiedzy
+  świetle aktualnego stanu wiedzy; bez zgody należycie poinformowanego
+  uczestnika eksperyment jest niedopuszczalny (§ 2)
 Zgoda pokrzywdzonego — kontratyp pozaustawowy (nieskodyfikowany wprost),
   uznawany w doktrynie/orzecznictwie dla dóbr, którymi dysponent może
   swobodnie rozporządzać (np. mienie) — NIE działa dla życia (zgoda na
@@ -120,14 +121,19 @@ Ryzyko sportowe/nowatorskie — kontratyp pozaustawowy, dla czynności
   wykonywanych zgodnie z regułami danej dyscypliny/dziedziny
 
 ### FORMY WINY WYŁĄCZAJĄCE ODPOWIEDZIALNOŚĆ (art. 28-31 KK) ###
-Art. 28 — błąd co do faktu (nieświadomość okoliczności stanowiącej
-  znamię czynu) — wyłącza umyślność
+Art. 28 — błąd co do okoliczności stanowiącej znamię czynu — sprawca nie
+  popełnia przestępstwa, jeśli błąd jest usprawiedliwiony
+Art. 29 — usprawiedliwione błędne przekonanie, że zachodzi okoliczność
+  wyłączająca bezprawność albo winę — nie popełnia przestępstwa; przy błędzie
+  nieusprawiedliwionym sąd MOŻE nadzwyczajnie złagodzić karę
 Art. 30 — błąd co do bezprawności (usprawiedliwiona nieświadomość, że
   czyn jest zabroniony) — wyłącza winę, jeśli błąd usprawiedliwiony
 Art. 31 — niepoczytalność (§1, całkowite zniesienie zdolności rozpoznania
   znaczenia czynu/pokierowania postępowaniem — wyłącza winę CAŁKOWICIE) lub
   poczytalność ograniczona w stopniu znacznym (§2 — sąd MOŻE zastosować
-  nadzwyczajne złagodzenie) — ZAWSZE wymaga opinii biegłego psychiatry
+  nadzwyczajne złagodzenie) — ZAWSZE wymaga opinii co najmniej dwóch
+  biegłych psychiatrów (art. 202 § 1 KPK); § 1–2 nie stosuje się przy zawinionym
+  wprawieniu się w stan nietrzeźwości lub odurzenia (§ 3)
 ```
 
 ---
@@ -147,11 +153,14 @@ Art. 31 — niepoczytalność (§1, całkowite zniesienie zdolności rozpoznania
 ```
 START: Czy doszło do zaboru cudzej rzeczy ruchomej?
 │
-├─ NIE → Nie ma kradzieży jako podstawy. Sprawdź inne bloki.
+├─ NIE → Nie ma kradzieży jako podstawy. Wymuszenie wydania mienia przemocą lub
+│        groźbą → ART. 282 KK (poniżej); poza tym sprawdź inne bloki.
 │
 └─ TAK ↓
 
-CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
+CZY UŻYTO PRZEMOCY WOBEC OSOBY, GROŹBY JEJ NATYCHMIASTOWEGO UŻYCIA ALBO
+DOPROWADZONO CZŁOWIEKA DO STANU NIEPRZYTOMNOŚCI LUB BEZBRONNOŚCI?
+(sam podstęp to nie rozbój — sprawdź art. 286 KK)
 │
 ├─ NIE → przejdź do WĘZŁA WARTOŚCI [A.1-W]
 │
@@ -163,12 +172,15 @@ CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
 │   (przemoc = narzędzie do kradzieży)
 │   └─ → ART. 280 §1 KK — ROZBÓJ
 │        Kara: 2–15 lat pozbawienia wolności
-│        Czy użyto broni / noża / działania zagrażającego życiu?
+│        Czy użyto broni palnej / noża / podobnie niebezpiecznego przedmiotu / środka
+│        obezwładniającego albo działania bezpośrednio zagrażającego życiu — także przez
+│        inną osobę, z którą sprawca działa wspólnie?
 │        ├─ TAK → ART. 280 §2 KK — ROZBÓJ KWALIFIKOWANY
 │        │   ⚠️ „inne podobnie niebezpieczne narzędzie" — ocenia sąd
 │        │   Weryfikuj aktualną linię SN: sn.pl
 │        │   Kara: 3–20 lat pozbawienia wolności
-│        └─ NIE → pozostaje §1 (2–15 lat)
+│        └─ NIE → pozostaje §1 (2–15 lat); wypadek mniejszej wagi (art. 283 KK,
+│            także przy §1): 3 miesiące – 5 lat PW
 │
 ├─ PO zaborze, cel: UTRZYMANIE SIĘ W POSIADANIU zabranej rzeczy
 │   (przemoc = reakcja na próbę odebrania / zatrzymania)
@@ -178,16 +190,20 @@ CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
 │        Przerwa czasowa (np. pościg 20 min) → spór doktrynalny — weryfikuj sn.pl
 │        Wypadek mniejszej wagi (art. 283 KK)?
 │        ├─ TAK (niska wartość, minimalna przemoc, mienie odzyskane)
-│        │   → Kara: do 2 lat PW
+│        │   → Kara: 3 miesiące – 5 lat PW
 │        └─ NIE → pozostaje 1–10 lat
 │
-└─ PO zaborze, cel: WYMUSZENIE rozporządzenia mieniem / zaprzestania działalności
+└─ Cel: WYMUSZENIE rozporządzenia mieniem / zaprzestania lub ograniczenia
+    działalności (zabór rzeczy NIE jest wymagany)
     └─ → ART. 282 KK — WYMUSZENIE ROZBÓJNICZE
-         Kara: 1–10 lat pozbawienia wolności
+         Kara: 1–10 lat pozbawienia wolności; wypadek mniejszej wagi
+         (art. 283 KK): 3 miesiące – 5 lat PW
          ⚠️ Źródło: Dz.U. 2026 poz. 1342 t.j. — weryfikuj w ELI (RZĄD 1)
          ⚠️ WĘZEŁ GRANICZNY 282 vs 191 §2 KK:
          → 282: żądanie mienia + przemoc/groźba
-         → 191 §2: zmuszanie do zaprzestania działalności gospodarczej
+         → 191 §2: przemoc/groźba w celu wymuszenia zwrotu wierzytelności
+         → zmuszenie do zaprzestania/ograniczenia działalności gospodarczej
+           w celu korzyści majątkowej to art. 282, nie 191 §2
 ```
 
 ---
@@ -195,6 +211,10 @@ CZY UŻYTO PRZEMOCY, GROŹBY LUB PODSTĘPU?
 ### WĘZEŁ WARTOŚCI [A.1-W] — Kradzież bez przemocy
 
 ```
+NAJPIERW: czy kradzież była SZCZEGÓLNIE ZUCHWAŁA (art. 278 § 3a KK: 6 miesięcy –
+8 lat) albo przedmiotem była broń, amunicja, materiały lub przyrządy wybuchowe?
+→ TAK: art. 119 KW nie stosuje się bez względu na wartość (art. 130 § 1 pkt 2 i § 2 KW)
+
 JAKA JEST WARTOŚĆ SKRADZIONEGO MIENIA?
 ⚠️ Aktualny próg 800 zł obowiązuje od 01.10.2023 — re-ver F-135: ELI/API Sejmu, Dz.U. 2025 poz. 734, 2026-08-28; aktualny t.j. Dz.U. 2026 poz. 1372 — art. 119 § 1 (800 zł) potwierdzony 2026-10-31
 ⚠️ UWAGA art. 115 §5–6 KK: mienie znacznej wartości (>200 000 zł) i wielkiej wartości (>1 000 000 zł) — kwoty zamrożone od 2010 r., niezmienione w Dz.U. 2026 poz. 1342 — jednak realna siła nabywcza dramatycznie spadła (200k = 42x min. wynagrodzenie 2026 vs 152x w 2010). Przy sprawach granicznych zawsze weryfikuj w aktualnym t.j. KK.
@@ -206,13 +226,14 @@ JAKA JEST WARTOŚĆ SKRADZIONEGO MIENIA?
 │
 ├─ > 800 zł → ART. 278 §1 KK — PRZESTĘPSTWO KRADZIEŻY
 │              Kara: 3 miesiące – 5 lat pozbawienia wolności
-│              Wypadek mniejszej wagi (art. 283 KK)?
-│              ├─ TAK → kara: do 2 lat PW
+│              Wypadek mniejszej wagi (art. 278 § 3 KK)?
+│              ├─ TAK → grzywna, ograniczenie wolności albo PW do roku
 │              └─ NIE → kara standardowa
 │
 └─ Kradzież z włamaniem (przełamano zabezpieczenie)?
     └─ → ART. 279 §1 KK — bez względu na wartość mienia
          Kara: 1–10 lat pozbawienia wolności
+         Wypadek mniejszej wagi (art. 283 KK): 3 miesiące – 5 lat PW
          BRAK PROGU PRZEPOŁOWIENIA — wartość mienia nieistotna dla kwalifikacji
 ```
 
@@ -229,14 +250,18 @@ Sprawdź WSZYSTKIE jednocześnie:
   □ Wielość zachowań (≥2 epizody lub wielość ruchów w jednym zdarzeniu)
   □ Krótkie odstępy czasu między zachowaniami
   □ Z góry powzięty zamiar (plan, premedytacja, powtarzalność)
-  □ Ten sam przedmiot zamachu (to samo dobro prawne)
+  □ Tożsamość pokrzywdzonego — tylko gdy przedmiotem zamachu jest dobro
+    osobiste (przy mieniu niewymagana)
 │
 ├─ WSZYSTKIE TAK → SUMUJ WARTOŚCI
 │   Suma > 800 zł → art. 278 §1 KK (PRZESTĘPSTWO)
-│   Suma ≤ 800 zł → art. 119 §1 KW (WYKROCZENIE, choć ciągłe)
+│   Suma ≤ 800 zł → art. 119 §1 KW (WYKROCZENIE; czyn ciągły z art. 12 KK nie dotyczy wykroczeń — zbieg: art. 9 KW)
 │
-└─ KTÓRAKOLWIEK NIE → brak czynu ciągłego
-    Każdy epizod oceniaj osobno
+└─ KTÓRAKOLWIEK NIE → brak czynu ciągłego z § 1; sprawdź art. 12 § 2 KK:
+    ≥2 umyślne wykroczenia przeciwko mieniu w krótkich odstępach czasu,
+    ta sama/taka sama sposobność lub podobny sposób, łączna wartość ponad
+    próg → odpowiedzialność za jedno przestępstwo BEZ z góry powziętego zamiaru.
+    Dopiero gdy odpada także § 2 — każdy epizod oceniaj osobno
 
 DOWODY Z GÓRY POWZIĘTEGO ZAMIARU — szukaj aktywnie:
   → Kartka z listą / obliczeniami wartości (klasyczny przypadek)
@@ -261,10 +286,10 @@ UWAGA KLUCZOWA:
 | Próg wartości | >800 zł | ≤800 zł | BRAK | BRAK | BRAK |
 | Przemoc | Brak | Brak | Przed/podczas zaboru | Po zaborze | W celu wymuszenia |
 | Cel przemocy | — | — | Dokonanie kradzieży | Utrzymanie mienia | Wymuszenie rozporządzenia |
-| Min. kara | 3 miesiące | brak (grzywna) | 2 lata | 1 rok | 2 lata |
-| Max. kara | 5 lat | areszt 30 dni | 15 lat | 10 lat | 15 lat |
-| KRK | TAK | NIE | TAK | TAK | TAK |
-| Czyn ciągły | TAK (art. 12 §1) | TAK (sumowanie) | NIE dotyczy | NIE dotyczy | NIE dotyczy |
+| Min. kara | 3 miesiące | brak (grzywna) | 2 lata | 1 rok | 1 rok |
+| Max. kara | 5 lat | areszt 30 dni | 15 lat | 10 lat | 10 lat |
+| KRK | TAK | NIE (chyba że skazanie na areszt) | TAK | TAK | TAK |
+| Czyn ciągły | TAK (art. 12 §1) | TAK (sumowanie) | możliwy; bez sumowania wartości (brak progu); przy zamachu na dobro osobiste — tylko ten sam pokrzywdzony | jak art. 280 | jak art. 280 |
 
 ---
 
@@ -295,7 +320,7 @@ integralność/funkcjonalność CUDZEJ rzeczy?
    │  ⛔ ZAWSZE weryfikuj aktualny próg w ELI (RZĄD 1) przed sprawą, to "czyn
    │  przepołowiony" o historycznie zmiennej granicy)
    │   → WYKROCZENIE — ART. 124 §1 KW — areszt, ograniczenie wolności
-   │     albo grzywna. Ściganie NA WNIOSEK pokrzywdzonego. Karalne też
+   │     albo grzywna. Ściganie na ŻĄDANIE pokrzywdzonego (§ 3). Karalne też
    │     usiłowanie, podżeganie, pomocnictwo.
    │
    └─ Szkoda PRZEKRACZA 800 zł
@@ -310,8 +335,9 @@ integralność/funkcjonalność CUDZEJ rzeczy?
        └─ CZYN O CHARAKTERZE CHULIGAŃSKIM (art. 115 §21 KK — sprawca
           działał PUBLICZNIE i BEZ POWODU lub z oczywiście błahego powodu,
           okazując rażące lekceważenie porządku prawnego, np. graffiti na
-          elewacji) → kara może być wymierzona w wysokości do górnej
-          granicy ustawowego zagrożenia zwiększonego o połowę
+          elewacji) → kara nie niższa od dolnej granicy ustawowego
+          zagrożenia zwiększonego o połowę (art. 57a §1 KK); z reguły także
+          nawiązka (art. 57a §2 KK)
 
 TRZY CZYNNOŚCI SPRAWCZE (rozróżnienie istotne dla opisu czynu):
   NISZCZY — całkowite unicestwienie rzeczy lub jej właściwości
@@ -337,7 +363,7 @@ USTALANIE WARTOŚCI SZKODY (⛔ kluczowe dla kwalifikacji przestępstwo/wykrocze
     rzeczoznawcę (mechanik, konserwator, inżynier budownictwa — zależnie
     od rodzaju rzeczy)
   Kryterium to WYSOKOŚĆ SZKODY, nie WARTOŚĆ RZECZY jako takiej (SN,
-    22.10.1998, III KKN 146/97) — zniszczenie drogiej rzeczy w niewielkim
+    22.10.1998, III KKN 146/97; tekstu brak w bazie SN; data i teza potwierdzone cytowaniem: IV Ka 671/13 (SAOS), 2026-12-23) — zniszczenie drogiej rzeczy w niewielkim
     stopniu może dać niską szkodę i pozostać wykroczeniem
   JEDEN CZYN, WIELE PRZEDMIOTÓW: liczy się ŁĄCZNA wartość szkody z
     jednego zdarzenia (np. porysowanie 3 samochodów jednej nocy — suma
@@ -351,9 +377,9 @@ ZBIEG Z INNYMI PRZEPISAMI:
     ODWRÓCENIA dysproporcji dóbr — szkoda ze zniszczenia ZNACZNIE wyższa
     niż wartość skradzionego mienia (orzecznictwo)
   Mienie ZNACZNEJ WARTOŚCI lub dobro o SZCZEGÓLNYM ZNACZENIU DLA KULTURY
-    (art. 288 §1/3 w takich przypadkach) → zaostrzona odpowiedzialność —
-    ⛔ weryfikuj aktualny próg "znacznej wartości" w ELI (RZĄD 1) (powiązany z
-    wielokrotnością minimalnego wynagrodzenia, zmienia się co roku)
+    (art. 294 § 1–2 KK) → 1–10 lat PW; znaczna wartość to kwota stała,
+    ponad 200 000 zł w czasie czynu (art. 115 § 5 KK), a nie wielokrotność
+    minimalnego wynagrodzenia
 
 ŚRODKI KOMPENSACYJNE:
   Przy przestępstwie (art. 288 KK): sąd MOŻE orzec, a NA WNIOSEK

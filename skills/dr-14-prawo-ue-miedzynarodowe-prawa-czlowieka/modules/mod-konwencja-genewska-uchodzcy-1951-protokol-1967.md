@@ -1,10 +1,10 @@
 # mod-konwencja-genewska-uchodzcy-1951-protokol-1967
 
-**Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483.
-**Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. po t.j.: 2025/1794 od 2026-01-01 — art. 2, 3, 7, 13, 24, 58, 58a, 58b, 64a, 99, 104, 105, 144, 144a; 2026/203 od 2026-03-05 — art. 25, 25a, 60, 77c, 77d, 87, 87a, 113b, 113c, 120b, 120c, 207a, 207b, 223, 223a, 299, 334, 449, 450, 451).
+**Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (zm.: 2006/1471 od 2006-11-07 — art. 55; 2009/946 od 2009-10-21 — art. 99).
+**Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. po t.j.: 2025/1794 od 2026-01-01 — art. 2, 24, 58a–58b (dodane), 299, 300, 302, 303, 314a (dodany), 334a, 397, 428 ust. 1 pkt 6a, ust. 2, 429 ust. 1 pkt 4, 430 ust. 8a, 449; 2025/1794 od 2026-04-01 — art. 226, 227, 228 pkt 1 lit. a, 229, 231, 235, 237, 281a–281c (dodane), 428 ust. 1 pkt 2 lit. ia, 429 ust. 1 pkt 3a, 430 ust. 2 pkt 3a, 464; 2025/1794 od 2026-04-27 — art. 3, 7, 13, 64a, 99, 104, 105, 106, 106a, 106b–106l (dodane), 107, 108, 112a, 114, 120a, 131, 139i (uchylony), 139l, 139t, 139u, 144, 148a (uchylony), 148b, 168, 168a, 196, 202, 203, 203a–203i (dodane), 204, 206, 210, 213, 218a (dodany), 219, 219a–219i (dodane), 222, 222a–222g (dodane), 223 (uchylony), 225a–225i (dodane, dział VIA), 228 pkt 2, 244, 246, 248, 279, 282; 2026/203 od 2026-03-05 — art. 25a (dodany), 60, 77d (dodany), 87a (dodany), 113c (dodany), 120c (dodany), 207b (dodany), 223a (dodany), 299, 334, 449, 450, 451; 2026/1646 od 2026-12-23 — art. 3, 329b (dodany)).
 **Akt:** UOchr (ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP) — t.j. Dz.U. 2026 poz. 862.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0.0 | **Dodano:** 2026-08-20 (NAPRAWA — F-61: Konwencja
 genewska o statusie uchodźców [1951] i Protokół nowojorski [1967] miały
@@ -33,8 +33,10 @@ ochrony międzynarodowej. Polska ustawa o udzielaniu cudzoziemcom ochrony
 na terytorium RP (opisana ogólnie w dr-05, `mod-ustawa-cudzoziemcy.md`)
 IMPLEMENTUJE definicję i zasady tej Konwencji — TEN moduł dostarcza
 WARSTWĘ ŹRÓDŁOWĄ (numery artykułów traktatu), potrzebną przy powoływaniu
-się na prawo międzynarodowe wprost (np. w kontekście art. 91 Konstytucji
-— pierwszeństwo umowy międzynarodowej ratyfikowanej przed ustawą) lub
+się na prawo międzynarodowe wprost (np. w kontekście art. 91 ust. 2
+Konstytucji — pierwszeństwo przed ustawą ma umowa ratyfikowana za zgodą
+wyrażoną w ustawie; dla Konwencji z 1951 r., ratyfikowanej przed 1997 r.,
+podstawą jest art. 241 ust. 1 Konstytucji) lub
 przy interpretacji przepisu krajowego w świetle jego traktatowego źródła.
 
 ---
@@ -55,27 +57,29 @@ przy interpretacji przepisu krajowego w świetle jego traktatowego źródła.
   (⭐⭐ katalog 5 przesłanek prześladowania jest ZAMKNIĘTY — NIE obejmuje
   wprost np. prześladowania z powodu orientacji seksualnej czy płci,
   choć praktyka orzecznicza [w tym UE] rozwija te kategorie w ramach
-  pojęcia "przynależności do określonej grupy społecznej" — ⚠️
-  [NIEWERYFIKOWANE RZĄD 1] rozwinięcie interpretacyjne nie potwierdzone
-  źródłowo w tej sesji, punkt startowy)
+  pojęcia "przynależności do określonej grupy społecznej" — w prawie
+  krajowym wspólną orientację seksualną jako cechę grupy przewiduje art. 14
+  ust. 2 ustawy o udzielaniu cudzoziemcom ochrony na terytorium RP, t.j.
+  Dz.U. 2026 poz. 862)
 
 ⭐⭐ ART. 1 lit. C — KLAUZULE USTANIA statusu uchodźcy (⭐ okoliczności,
   w których osoba PRZESTAJE korzystać z ochrony Konwencji — np.
   dobrowolne ponowne skorzystanie z ochrony państwa pochodzenia,
-  dobrowolne ponowne osiedlenie się, ustanie okoliczności uzasadniających
-  prześladowanie) [⚠️ pełny katalog pkt 1-6 nie w pełni wyczerpany w
-  tej sesji — punkt startowy]
+  dobrowolne ponowne przyjęcie utraconego obywatelstwa, przyjęcie nowego
+  obywatelstwa i ochrona tego państwa, dobrowolne ponowne osiedlenie się,
+  ustanie warunków uznania za uchodźcę — pkt 1-6)
+⭐⭐ ART. 1 lit. D i E — Konwencja nie ma zastosowania do osób korzystających
+  z ochrony lub pomocy innych niż UNHCR organów/agencji ONZ (do czasu jej
+  wstrzymania) oraz do osób, którym państwo osiedlenia przyznaje prawa
+  i obowiązki związane z posiadaniem jego obywatelstwa
 
 ⭐⭐⭐ ART. 1 lit. F — KLAUZULE WYŁĄCZAJĄCE (⭐⭐⭐ osoby, WOBEC KTÓRYCH
   istnieją POWAŻNE PODSTAWY, by sądzić, że — konwencja NIE MA
   zastosowania mimo spełnienia definicji z lit. A): m.in. popełnienie
   ZBRODNI PRZECIWKO POKOJOWI, ZBRODNI WOJENNEJ lub ZBRODNI PRZECIWKO
-  LUDZKOŚCI [⚠️ pełna treść lit. F pkt a-c nie w pełni zbadana w tej
-  sesji — punkt startowy, ale KIERUNEK jednoznaczny: Konwencja NIE
-  CHRONI zbrodniarzy wojennych ani osób, które popełniły poważne
-  zbrodnie pospolite poza państwem schronienia PRZED przyjęciem tam
-  jako uchodźcy, oraz osób winnych czynów sprzecznych z celami/
-  zasadami ONZ]
+  LUDZKOŚCI (lit. a), poważnej zbrodni o charakterze NIEPOLITYCZNYM poza
+  państwem przyjmującym PRZED uznaniem za uchodźcę (lit. b), wina za czyny
+  sprzeczne z celami i zasadami ONZ (lit. c)
 ```
 
 ---
@@ -94,15 +98,19 @@ przy interpretacji przepisu krajowego w świetle jego traktatowego źródła.
 
 ⭐⭐⭐ ART. 33 ust. 2 — DWA WYJĄTKI od zakazu refoulement (⭐⭐⭐ zamknięty
   katalog, KAŻDY wymaga INDYWIDUALNEJ oceny, NIE działa automatycznie):
-  (a) istnieją UZASADNIONE OBAWY, że uchodźca MOŻE być uznany za
-      ZAGROŻENIE dla BEZPIECZEŃSTWA państwa (w którym się znajduje)
+  (a) istnieją PODSTAWY, aby uznać uchodźcę za GROŹNEGO dla
+      BEZPIECZEŃSTWA państwa (w którym się znajduje)
   (b) uchodźca jest osobą SKAZANĄ PRAWOMOCNYM wyrokiem za SZCZEGÓLNIE
       POWAŻNE ZBRODNIE i STANOWI niebezpieczeństwo dla SPOŁECZEŃSTWA
       tego państwa
+  ⚠️ Wyjątki z ust. 2 nie otwierają drogi do wydalenia, gdy grozi śmierć,
+      tortury lub nieludzkie traktowanie w rozumieniu EKPC: wtedy udziela
+      się zgody na pobyt tolerowany także osobie groźnej dla bezpieczeństwa
+      (art. 351 pkt 1 w zw. z art. 349 UCudz)
   ⭐⭐ TRZECI wyjątek — WYNIKA z art. 1 lit. F (klauzula wyłączająca,
   patrz pkt 1 wyżej) — osoba wyłączona z możliwości uzyskania statusu
   uchodźcy z powodu poważnych zbrodni NIE korzysta z ochrony art. 33
-  w ogóle (⭐ różnica konstrukcyjna: art. 33 ust. 2 dotyczy osoby, która
+  w ogóle, ale nadal chroni ją EKPC: pobyt tolerowany, art. 351 pkt 1 UCudz (⭐ różnica konstrukcyjna: art. 33 ust. 2 dotyczy osoby, która
   JEST uchodźcą, ale wyjątkowo można ją wydalić; art. 1 lit. F dotyczy
   osoby, która OD POCZĄTKU nie kwalifikuje się jako uchodźca)
 
@@ -110,7 +118,9 @@ przy interpretacji przepisu krajowego w świetle jego traktatowego źródła.
   JEST możliwe z powodu zasady non-refoulement, ale osoba NIE SPEŁNIA
   (lub przestała spełniać) przesłanek pełnego statusu uchodźcy —
   powstaje potrzeba ALTERNATYWNEJ formy ochrony (w polskim systemie:
-  OCHRONA UZUPEŁNIAJĄCA lub POBYT TOLEROWANY, patrz dr-05 `mod-ustawa-
+  OCHRONA UZUPEŁNIAJĄCA, POBYT ZE WZGLĘDÓW HUMANITARNYCH [art. 348 UCudz]
+  albo POBYT TOLEROWANY [art. 351 UCudz — m.in. gdy zgody humanitarnej
+  odmówiono z przyczyn z art. 349], patrz dr-05 `mod-ustawa-
   cudzoziemcy.md` — ROZGRANICZENIE poniżej)
 ```
 
@@ -147,7 +157,9 @@ SPRAWACH KARNYCH/WYKROCZENIOWYCH DOT. PRZEKROCZENIA GRANICY
   uregulowania statusu)
 
 ⭐⭐⭐ ZNACZENIE PRAKTYCZNE dla dr-03: przy zarzucie nielegalnego
-  przekroczenia granicy (np. z KK lub ustawy o cudzoziemcach) wobec
+  przekroczenia granicy (art. 49a KW, a przy przemocy, groźbie, podstępie
+  lub współdziałaniu z innymi osobami — art. 264 § 2 KK; pobyt bez tytułu —
+  art. 465 ust. 1 pkt 1 UCudz) wobec
   osoby deklarującej zamiar ubiegania się o ochronę międzynarodową —
   art. 31 Konwencji jest POTENCJALNĄ podstawą wyłączenia
   odpowiedzialności karnej/wykroczeniowej, JEŚLI spełnione są warunki
@@ -171,9 +183,11 @@ SPRAWACH KARNYCH/WYKROCZENIOWYCH DOT. PRZEKROCZENIA GRANICY
   wydaleniem NIEZALEŻNIE od kierunku [dokąd], podczas gdy art. 33
   dotyczy KONKRETNIE zakazu odesłania do miejsca zagrożenia, bez
   względu na legalność pobytu)
-  [⚠️ dalsze ustępy 2-3 dot. procedury wydalenia — gwarancje procesowe,
-  prawo do przedstawienia dowodów, rozsądny termin na poszukanie
-  przyjęcia w innym kraju — NIE zbadane w pełni w tej sesji]
+  ust. 2 — wydalenie tylko na podstawie decyzji podjętej zgodnie z procedurą
+  prawną; uchodźcy zezwala się (chyba że ważne powody bezpieczeństwa państwowego
+  przemawiają przeciwko) na przedstawienie dowodów, złożenie ODWOŁANIA
+  i posiadanie przedstawiciela
+  ust. 3 — rozsądny okres na staranie o legalne przyjęcie w innym państwie
 ```
 
 ---
@@ -183,13 +197,14 @@ SPRAWACH KARNYCH/WYKROCZENIOWYCH DOT. PRZEKROCZENIA GRANICY
 ```
 ⭐⭐⭐ GENEZA: Konwencja z 1951 r. w PIERWOTNYM brzmieniu obejmowała
   WYŁĄCZNIE osoby, które stały się uchodźcami NA SKUTEK zdarzeń SPRZED
-  1 STYCZNIA 1951 R. — dodatkowo, część państw (w tym pierwotnie
-  Polska? — ⚠️ [NIEWERYFIKOWANE] status zastrzeżenia geograficznego
-  Polski nie potwierdzony w tej sesji) mogła ograniczyć stosowanie do
-  zdarzeń W EUROPIE (art. 1 lit. B ust. 1 lit. a-b — wybór między
+  1 STYCZNIA 1951 R. — dodatkowo państwa mogły ograniczyć stosowanie do
+  zdarzeń W EUROPIE; Protokół stosuje się bez ograniczeń geograficznych, poza
+  oświadczeniami państw będących już stronami Konwencji (art. I ust. 3);
+  dokument przystąpienia Polski zawiera tylko zastrzeżenie do art. 24 ust. 2
+  Konwencji (Dz.U. 1991 nr 119 poz. 515) (art. 1 lit. B ust. 1 lit. a-b — wybór między
   "zdarzenia w Europie" a "zdarzenia w Europie lub gdzie indziej")
 
-⭐⭐⭐ ART. I PROTOKOŁU ust. 2 — Państwa-Strony Protokołu ZOBOWIĄZUJĄ
+⭐⭐⭐ ART. I PROTOKOŁU ust. 1-2 — Państwa-Strony Protokołu ZOBOWIĄZUJĄ
   SIĘ stosować do uchodźców OKREŚLONYCH w Protokole artykuły 2-34
   Konwencji WŁĄCZNIE — definicja "uchodźcy" w rozumieniu Protokołu
   oznacza KAŻDĄ osobę odpowiadającą definicji z art. 1 Konwencji, TAK
@@ -213,9 +228,9 @@ SPRAWACH KARNYCH/WYKROCZENIOWYCH DOT. PRZEKROCZENIA GRANICY
 
 | Temat | Gdzie |
 |---|---|
-| Polska ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP — procedura krajowa (UdSC, wniosek, odwołanie, ochrona uzupełniająca, pobyt tolerowany) | dr-05, `mod-ustawa-cudzoziemcy.md` — TEN moduł dostarcza WYŁĄCZNIE warstwę traktatową (art. 1, 31-33 Konwencji), NIE duplikować procedury administracyjnej |
-| Ścieżka odwoławcza UW → SZUSC → WSA → NSA w sprawach cudzoziemców | dr-05, `mod-ustawa-cudzoziemcy.md` |
-| Ochrona uzupełniająca (gdy ktoś NIE spełnia definicji uchodźcy z art. 1, ale non-refoulement wciąż wyklucza wydalenie) | dr-05, `mod-ustawa-cudzoziemcy.md` — konstrukcja UNIJNA (dyrektywa kwalifikacyjna), NIE wprost z Konwencji genewskiej, ale FUNKCJONALNIE wypełnia lukę pozostawioną przez wąski katalog przesłanek z art. 1 |
+| Polska ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP — procedura krajowa (UdSC, wniosek, odwołanie, ochrona uzupełniająca; pobyt humanitarny i tolerowany są w ustawie o cudzoziemcach) | dr-05, `mod-ustawa-cudzoziemcy.md` — TEN moduł dostarcza WYŁĄCZNIE warstwę traktatową (art. 1, 31-33 Konwencji), NIE duplikować procedury administracyjnej |
+| Ścieżka odwoławcza UW → SZUSC → WSA → NSA w sprawach pobytowych; w sprawach o ochronę międzynarodową: Szef UdSC → **Rada do Spraw Uchodźców** (art. 89p UOchr) → WSA → NSA; wnioski złożone po 12.06.2026 — procedura z rozporządzenia (UE) 2024/1348 stosowanego bezpośrednio (terminy odwołań wg ram art. 67 ust. 7), wcześniejsze — dyrektywa 2013/32/UE (art. 79 ust. 3) | dr-05, `mod-ustawa-cudzoziemcy.md` |
+| Ochrona uzupełniająca (gdy ktoś NIE spełnia definicji uchodźcy z art. 1, ale non-refoulement wciąż wyklucza wydalenie) | dr-05, `mod-ustawa-cudzoziemcy.md` — konstrukcja UNIJNA (od 12.06.2026 rozporządzenie (UE) 2024/1347, art. 42, stosowane bezpośrednio; dyrektywa 2011/95/UE utraciła moc 12.06.2026, art. 41), NIE wprost z Konwencji genewskiej, ale FUNKCJONALNIE wypełnia lukę pozostawioną przez wąski katalog przesłanek z art. 1 |
 | Immunitety dyplomatyczne/konsularne (konwencje wiedeńskie) | `mod-konwencje-wiedenskie-dyplomatyczne-konsularne.md` — INNA rodzina traktatów ONZ z podobnego okresu, BRAK związku merytorycznego mimo obu dotyczących prawa międzynarodowego publicznego |
 
 ## ŁĄCZ Z

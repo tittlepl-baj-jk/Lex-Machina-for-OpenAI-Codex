@@ -27,7 +27,9 @@ DEFINICJA USTAWOWA (art. 28 KPA):
   postępowanie albo kto żąda czynności organu ze względu na swój interes
   prawny lub obowiązek."
 
-INTERES PRAWNY (definicja orzecznicza, NSA II GSK 163/06):
+INTERES PRAWNY (NSA II GSK 163/06: realne, rzeczywiste i aktualne powiązanie sytuacji prawnej
+  podmiotu z przedmiotem postępowania, oparte na normie prawa materialnego; zamiary i zdarzenia
+  przyszłe nie wystarczą). Cechy przyjmowane w orzecznictwie (wtórnie: lexspace.com, 2026-12-23):
   Musi być: OSOBISTY, WŁASNY, INDYWIDUALNY, KONKRETNY, AKTUALNY i dający
   się OBIEKTYWNIE STWIERDZIĆ.
   Wymaga wskazania KONKRETNEGO PRZEPISU PRAWA MATERIALNEGO, z którego
@@ -73,14 +75,18 @@ WYŁĄCZENIE Z MOCY USTAWY (art. 48 KPC, "iudex inhabilis") — 6 przesłanek:
   2. Sprawy małżonka, krewnych/powinowatych w linii prostej, krewnych
      bocznych do 4. stopnia, powinowatych bocznych do 2. stopnia
   3. Osoby związane przysposobieniem, opieką, kuratelą
-  4. Sprawy, w których sędzia BYŁ LUB JEST PEŁNOMOCNIKIEM jednej ze stron
-  5. Udział w wydaniu zaskarżonego orzeczenia w niższej instancji
+  4. Sprawy, w których sędzia BYŁ LUB JEST PEŁNOMOCNIKIEM albo był RADCĄ PRAWNYM jednej ze stron
+  5. Udział w wydaniu zaskarżonego orzeczenia w niższej instancji, sprawy o ważność aktu
+     prawnego sporządzonego z jego udziałem lub przez niego rozpoznanego oraz sprawy,
+     w których występował jako prokurator
   6. Sprawy o odszkodowanie za szkodę z wydania prawomocnego orzeczenia,
      jeśli sędzia brał udział w jego wydaniu
+  Ponadto (art. 48 § 3): sędzia, który brał udział w wydaniu orzeczenia objętego skargą o wznowienie
+  lub skargą nadzwyczajną, nie może orzekać co do tej skargi
 
   → Wyłączenie z mocy ustawy = AUTOMATYCZNE, nie wymaga wniosku;
-    rozstrzygnięcie przez sędziego podlegającego wyłączeniu = WADA
-    (podstawa apelacji/skargi kasacyjnej)
+    rozpoznanie sprawy przez sędziego podlegającego wyłączeniu = NIEWAŻNOŚĆ POSTĘPOWANIA
+    (art. 379 pkt 4 KPC), nie zwykłe uchybienie
 
 WYŁĄCZENIE NA WNIOSEK (art. 49 KPC, "iudex suspectus"):
   "Jeżeli istnieje okoliczność tego rodzaju, że mogłaby wywołać UZASADNIONĄ
@@ -90,8 +96,8 @@ WYŁĄCZENIE NA WNIOSEK (art. 49 KPC, "iudex suspectus"):
   ⚠️⚠️ ZAKTUALIZOWANO 2026-06-13 — LINIA ORZECZNICZA TK JEST SZERSZA NIŻ
   JEDEN WYROK, A JEJ OBOWIĄZYWANIE JEST PRZEDMIOTEM SPORU KONSTYTUCYJNEGO:
 
-  WYROK TK P 10/19 (23.02.2022, ogłoszony — status publikacji w Dz.U. SPORNY,
-  patrz niżej; ZWERYFIKOWANO ONLINE: trybunal.gov.pl, rzeczpospolita.pl):
+  WYROK TK P 10/19 (23.02.2022, opublikowany: Dz.U. 2022 poz. 480;
+  ZWERYFIKOWANO ONLINE: trybunal.gov.pl, api.sejm.gov.pl):
   Dotyczył pytania prawnego SN (Izba Kontroli Nadzwyczajnej) ws. art. 49 §1 KPC.
   TK: rozumienie art. 49 §1 KPC jako dopuszczające wyłączenie sędziego
   WYŁĄCZNIE z powodu okoliczności powołania go przez Prezydenta na wniosek
@@ -106,8 +112,8 @@ WYŁĄCZENIE NA WNIOSEK (art. 49 KPC, "iudex suspectus"):
   powołania przez Prezydenta na wniosek KRS (post-2017) — RÓWNIEŻ NIEZGODNY
   Z KONSTYTUCJĄ (narusza art. 179 w zw. z art. 144 ust.3 pkt 17 Konstytucji —
   nienaruszalność statusu sędziego powołanego przez Prezydenta).
-  Sprawa zainicjowana pytaniem prawnym sędziego SN dr. Kamila Zaradkiewicza
-  (Izba Cywilna) w 2023 r., wyrok ogłoszony 25.11.2025.
+  Sprawa zainicjowana pytaniem prawnym SN przedstawionym postanowieniem z 5.04.2023,
+  wyrok ogłoszony 25.11.2025.
 
   ŁĄCZNY SKUTEK P 10/19 + P 7/23: ZARÓWNO art. 48 §1 pkt 1 (z mocy ustawy),
   JAK I art. 49 §1 KPC (na wniosek) — NIE MOGĄ stanowić podstawy wyłączenia
@@ -119,28 +125,29 @@ WYŁĄCZENIE NA WNIOSEK (art. 49 KPC, "iudex suspectus"):
   Uchwała RM nr 162 z 18.12.2024 r. FORMALIZUJE tę praktykę (uzasadnienie:
   RM uznaje obecny skład TK za "niezdolny do wykonywania zadań" — kryzys
   konstytucyjny dot. statusu samego TK).
-  TK (wyrok 23.09.2025 + postanowienie SK 34/24 z 15.07.2025 + wyrok P 3/25):
+  TK (postanowienie SK 34/24 z 15.07.2025 + wyrok P 3/25 z 23.09.2025):
   publikacja w Dz.U. to czynność TECHNICZNA — wyrok wiąże OD OGŁOSZENIA na
   sali rozpraw, niezależnie od (nie)publikacji. TK: "sententia non existens"
   nie istnieje w polskim porządku — żaden organ nie może "unieważnić" wyroku
   przez niepublikowanie.
   → Rząd: praktycznie IGNORUJE tę argumentację (nie publikuje).
-  → SKUTEK DLA PRAKTYKI: P 10/19 i P 7/23 NIE SĄ opublikowane w Dz.U.
-    (stan na 06.2026). Czy "obowiązują" zależy od tego, czy sąd/organ uznaje
+  → SKUTEK DLA PRAKTYKI: P 13/19 (Dz.U. 2020 poz. 1017) i P 10/19 (Dz.U. 2022
+    poz. 480) SĄ opublikowane; P 7/23 NIE jest (stan na 23.12.2026; tylko OTK ZU
+    A/2026, poz. 39). Czy P 7/23 "obowiązuje", zależy od tego, czy sąd/organ uznaje
     autorytet TK w obecnym składzie — SYTUACJA JEST DYNAMICZNA I POLITYCZNIE
     SPORNA. Część sądów powszechnych (zwłaszcza "starego nadania") w praktyce
     NADAL uwzględnia wnioski o wyłączenie neosędziów, powołując się
     bezpośrednio na Konstytucję/EKPCz, IGNORUJĄC linię TK z 2020/2022/2025.
 
   ⚠️ ETPCz — NADAL W NAPIĘCIU z linią TK: Dolińska-Ficek i Ozimek p. Polsce
-    (8.11.2021) oraz orzecznictwo TSUE (C-791/19 "ustawa kagańcowa" 15.07.2021,
+    (8.11.2021) oraz orzecznictwo TSUE (C-791/19 — system odpowiedzialności dyscyplinarnej sędziów, 15.07.2021,
     C-718/21 KRS 21.12.2023) idą w kierunku PRZECIWNYM — kwestionują status
     "neosędziów" i KRS jako "sądu ustanowionego na mocy ustawy".
 
   REGUŁA PRAKTYCZNA: argument "neoKRS jako podstawa wyłączenia sędziego"
   ma DZIŚ status PODWÓJNIE niejednoznaczny: (1) merytorycznie — TK (P 10/19,
-  P 7/23) mówi NIE, ETPCz/TSUE sugerują inaczej; (2) formalnie — czy wyroki
-  TK w ogóle "obowiązują" przy niepublikowaniu, to spór konstytucyjny sam
+  P 7/23) mówi NIE, ETPCz/TSUE sugerują inaczej; (2) formalnie — czy P 7/23
+  "obowiązuje" mimo niepublikowania, to spór konstytucyjny sam
   w sobie. PRZED powołaniem się na którąkolwiek linię — web_search:
   "wyłączenie sędziego neoKRS [aktualny miesiąc/rok] orzecznictwo SN ETPCz status"
   i sprawdź NAJNOWSZE orzeczenie SĄDU, przed którym sprawa się toczy —
@@ -166,15 +173,18 @@ Weryfikacja: KPC art. 261-266 + KPK art. 182-186 (Dz.U. 2026 poz. 468, 490)
 
 PRAWO ODMOWY ZEZNAŃ (art. 261 KPC) — wyłącznie dla:
   → Małżonków stron, ich wstępnych/zstępnych/rodzeństwa, powinowatych
-    pierwszego stopnia, osób przysposobionych
-  → Trwa nawet po ustaniu małżeństwa/przysposobienia
+    w tej samej linii lub stopniu, osób pozostających ze stronami w stosunku przysposobienia
+  → Trwa nawet po ustaniu małżeństwa/rozwiązaniu przysposobienia
+  ⚠️ WYJĄTEK: w sprawach o prawa stanu odmowa zeznań jest NIEDOPUSZCZALNA (nie dotyczy rozwodu)
   ⚠️ NIE jest to wyłączenie z powodu "interesu" w sprawie — wyłącznie
   z powodu RELACJI OSOBISTEJ ze stroną.
 
-PRAWO ODMOWY ODPOWIEDZI NA KONKRETNE PYTANIE (art. 261 §2 KPC, analog
-  KPK art. 183): gdy odpowiedź mogłaby narazić świadka (lub bliskich) na
-  ODPOWIEDZIALNOŚĆ KARNĄ, dotkliwą i bezpośrednią szkodę majątkową, lub
-  pociągać za sobą ZNIEWAŻENIE świadka/bliskich
+PRAWO ODMOWY ODPOWIEDZI NA KONKRETNE PYTANIE (art. 261 § 2 KPC): gdy odpowiedź mogłaby
+  narazić świadka (lub bliskich) na ODPOWIEDZIALNOŚĆ KARNĄ, dotkliwą i bezpośrednią szkodę
+  majątkową lub HAŃBĘ, albo gdy zeznanie łączyłoby się z pogwałceniem istotnej tajemnicy
+  zawodowej
+  ⚠️ KPK art. 183 jest WĘŻSZY: tylko odpowiedzialność za przestępstwo lub przestępstwo skarbowe
+  (§ 1); przy hańbie świadek może jedynie żądać przesłuchania z wyłączeniem jawności (§ 2)
   → To JEST forma uwzględnienia "interesu własnego" świadka — ale ograniczona
     do KONKRETNEGO PYTANIA, nie całości zeznań
 
@@ -253,7 +263,7 @@ Weryfikacja: KC art. 83 (Dz.U. 2026 poz. 795 t.j.)
 
 PRZEPIS (art. 83 §1 KC):
   "Nieważne jest oświadczenie woli złożone drugiej stronie za jej zgodą
-  dla ukrycia innej czynności prawnej. Jeżeli oświadczenie takie zostało
+  dla pozoru. Jeżeli oświadczenie takie zostało
   złożone dla ukrycia innej czynności prawnej, ważność oświadczenia ocenia
   się według właściwości tej czynności."
 
@@ -302,6 +312,9 @@ REGUŁA PROCESOWA: ciężar dowodu pozorności = na stronie, która się na nią
   powołuje (zwykle wierzyciel/spadkobierca pomijany). Dowód z zeznań
   świadków jest dopuszczalny (mimo formy aktu notarialnego czynności
   ujawnionej) — art. 247 KPC nie wyłącza dowodu na okoliczność POZORNOŚCI.
+  ⚠️ GRANICA: strona umowy nie wykaże w ten sposób, że cena była inna niż w akcie — zaniżenie ceny
+  nie oznacza pozorności umowy (SN V CSK 540/17 z 21.09.2018); zakaz z art. 247 KPC nie dotyczy
+  osoby, która nie była stroną czynności
 ```
 
 ---
@@ -309,7 +322,7 @@ REGUŁA PROCESOWA: ciężar dowodu pozorności = na stronie, która się na nią
 ## 6. RZECZYWISTY BENEFICJENT / UBO — "STRONA UKRYTA" W STRUKTURACH WŁASNOŚCIOWYCH — DR-06/15
 
 ```
-Weryfikacja: ustawa AML z 1.03.2018 r. (**Dz.U. 2025 poz. 644 t.j.** ✅ [VER] RZĄD 1 2026-09-10n ⛔ KROK 2C: 1 nowelizacji po tekście jednolitym — weryfikuj)
+Weryfikacja: ustawa AML z 1.03.2018 r. (**Dz.U. 2025 poz. 644 t.j.** ✅ [VER] RZĄD 1 2026-12-24; zm. po t.j.: 2025/1669 od 2026-06-30, 2026/875 od 2027-01-01, 2026/1206 od 2027-01-11)
   art. 2 ust. 2 pkt 1) + Centralny Rejestr Beneficjentów Rzeczywistych (CRBR)
 
 DEFINICJA USTAWOWA (art. 2 ust. 2 pkt 1 ustawy AML):
@@ -327,8 +340,10 @@ PRÓG KONTROLI (dla osób prawnych — domniemanie):
     WYŻSZE STANOWISKO KIEROWNICZE (beneficjent "z urzędu")
 
 OBOWIĄZEK REJESTRACJI W CRBR:
-  → Spółki handlowe (z wyłączeniem spółek publicznych) — obowiązek
-    zgłoszenia w terminie 7 dni od wpisu do KRS / zmiany danych
+  → Spółki handlowe (z wyłączeniem spółek publicznych), a także m.in. trusty, EZIG, spółdzielnie,
+    stowarzyszenia wpisane do KRS i fundacje (art. 58) — obowiązek
+    zgłoszenia w terminie 14 dni od wpisu do KRS / zmiany danych; bez sobót i dni
+    ustawowo wolnych od pracy (art. 60 ust. 1, 1a i 2)
   → Sankcja za niezgłoszenie: kara pieniężna do 1 000 000 zł (art. 153
     ustawy AML)
 
@@ -349,7 +364,7 @@ OBOWIĄZEK REJESTRACJI W CRBR:
      dla celów podatku u źródła, INNE kryteria (m.in. samodzielne
      decydowanie o przeznaczeniu należności, brak obowiązku przekazania
      dalej)
-  3. KSH — "podmiot dominujący" (art. 4 §1 pkt 4 KSH) — relacje
+  3. KSH — "spółka dominująca" (art. 4 § 1 pkt 4 KSH) — relacje
      kapitałowe/personalne w grupach kapitałowych, INNY próg i kryteria
 
   web_search: "rzeczywisty właściciel CIT WHT art 4a pkt 29 definicja 2025
@@ -367,7 +382,7 @@ w ciągu ostatnich 3 lat) opisany w:
 ```
 view dr-07-zamowienia-publiczne-fundusze-ue/modules/mod-PZP-dzial-I-podstawy-wylaczenia-szacowanie.md
 ```
-sekcja 6.1 (art. 56-57 PZP) — NIE myl zakresów pokrewieństwa między
+sekcja 6.1 (art. 56 PZP) — NIE myl zakresów pokrewieństwa między
 tymi dwoma odrębnymi reżimami proceduralnymi.
 
 ## QUALITY GATE

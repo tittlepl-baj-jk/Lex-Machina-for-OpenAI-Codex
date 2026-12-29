@@ -96,12 +96,42 @@ Potwierdź: „tak, generuj" — lub wskaż co poprawić.
 5. Przed eksportem do `.docx` → zastosuj standard typografii/layoutu z
    `view references/generator/legal-design-produkcyjny.md` (v1.17 — czcionka,
    bordery, ew. tabela „Kluczowe warunki" i spis treści wg progów LD-P.4),
-   następnie `view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE`
+   następnie `view shared/POST-VALIDATION.md`: znalezione wady popraw w tekście, zanim powstanie plik,
+   potem `view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE`
    oraz uruchom skill `docx` do formatowania pliku wynikowego.
-6. Po wygenerowaniu → `view shared/POST-VALIDATION.md`.
+6. Po wygenerowaniu otwórz plik i sprawdź, czy są w nim wszystkie poprawki z pkt 5.
 
 Wyjątek: „tryb express" / „zrób bez pytania" → generuj, ale dodaj nagłówek
 `[DRAFT — DO WERYFIKACJI]`.
+
+### KROK 6 — NOTATKA DO PROJEKTU (osobny dokument wewnętrzny)
+
+Gdy klient podał założenia lub życzenia, do umowy dołącz krótką notatkę (1–2 strony), której nie
+przekazuje się drugiej stronie. Pisz językiem klienta: bez nazw kroków, bramek i modułów, bez wyników kontroli aplikacji i bez odsyłania
+do „poprzedniej wiadomości”. Podstawę prawną podaj przy powodzie, którego dotyczy. Rejestr kroków i ślad
+weryfikacji stoją osobno, pod notatką.
+
+1. **Życzenia klienta:** tabela `Życzenie | Co jest w umowie | Dlaczego i podstawa prawna`. Wiersz dla KAŻDEGO życzenia,
+   także spełnionego dosłownie. Życzenia, którego prawo nie pozwala zapisać, nie wpisuj do umowy
+   i nie pomijaj milcząco: wpisz **skuteczny odpowiednik o tym samym celu** i w jednym–dwóch
+   zdaniach wyjaśnij, dlaczego dosłowny zapis nie zadziała.
+2. **Założenia do potwierdzenia:** wartości i rozwiązania, których klient nie podał, a które stoją
+   w umowie.
+3. **Przed podpisaniem:** dane do uzupełnienia, wymagana forma i załączniki, zgody osób trzecich
+   (np. małżonka, właściciela, organu spółki), zabezpieczenia do ustanowienia, kwestie podatkowe.
+
+Zanim zamkniesz umowę, sprawdź sześć miejsc, w których projekty najczęściej mają lukę:
+- **Koniec z winy drugiej strony:** co klient dostaje poza samym rozwiązaniem (np. czynsz do czasu ponownego wynajęcia).
+- **Zmiana właściciela albo strony:** kto przejmuje uprawnienia z umowy, zabezpieczenie i podstawy wypowiedzenia.
+- **Zabezpieczenie w czasie:** czy rośnie razem z ceną i czy obejmuje każdy sposób zakończenia umowy.
+- **Wymagany dokument lub zgoda bez skutku:** gdy umowa czegoś żąda, wskaż, co się dzieje przy braku (np. brak wydania).
+- **Wypowiedzenie oparte na samym zamiarze:** opisz zdarzenie, które da się wykazać dokumentem.
+- **Ustępstwo, o które nikt nie prosił:** limit odszkodowania, dodatkowe dni, obowiązek dołączania dowodów, krótki termin
+  na skorzystanie z prawa. Nie wpisuj ich przeciw klientowi; możliwe ustępstwo opisz w notatce.
+
+W treści umowy nie ma śladu notatki: żadnych uzasadnień, wariantów ani uwag dla klienta. Wynik CAL-GATE wpisz
+w punkty notatki, bez osobnej tabeli relacji. Rejestr kroków i ślad weryfikacji stoją pod notatką, pod nagłówkiem
+`# KONTROLA (dla prawnika)`.
 
 ### Disclaimer
 

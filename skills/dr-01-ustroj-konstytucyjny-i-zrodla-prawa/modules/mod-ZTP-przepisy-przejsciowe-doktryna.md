@@ -1,9 +1,9 @@
 # MOD-ZTP — Zasady Techniki Prawodawczej: Przepisy Przejściowe (warstwa doktrynalna)
 
 **Akt:** ZTP (rozporządzenie w sprawie „Zasad techniki prawodawczej”) — t.j. Dz.U. 2026 poz. 300 (obejmuje 2026/100; § 29a–29c przepisy epizodyczne, § 30–35 przejściowe i dostosowujące).
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — nie dotyczy art. 4).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2; nie dotyczy art. 4).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j., W-2/W-4/W-6; pełny W-1: 2026-11-14).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Wersja:** 1.0 | **Dodano:** 2026-07-17
 **Rola w systemie:** ten moduł dostarcza WARSTWĘ DOKTRYNALNĄ I KONSTYTUCYJNĄ prawa
 międzyczasowego (dlaczego ustawodawca wybrał daną technikę, jaka jest jej podstawa
@@ -24,10 +24,8 @@ prawna i konstytucyjna, jak ją zakwalifikować w argumentacji).
 
 **Rozporządzenie Prezesa Rady Ministrów z dnia 20 czerwca 2002 r. w sprawie
 „Zasad techniki prawodawczej” (ZTP)**
-Dz.U. 2002 nr 100 poz. 908 → t.j. Dz.U. 2026 poz. 300 → ze zm. Dz.U. 2026
-poz. 100 → **t.j. Dz.U. 2026 poz. 300** (obwieszczenie konsolidujące
-nowelizację z 26.01.2026, opublikowane przez RCL, "szeroki zakres
-wprowadzanych zmian" — luty 2026)
+Dz.U. 2002 nr 100 poz. 908 → nowelizacja Dz.U. 2026 poz. 100 → **t.j. Dz.U. 2026
+poz. 300** (obwieszczenie konsolidujące nowelizację z 26.01.2026, luty 2026)
 ✅ VER: portaloswiatowy.pl (cytuje bezpośrednio "tekst jedn.: Dz.U. z 2026 r.,
 poz. 300"), rcl.gov.pl (komunikat RCL o nowym tekście ujednoliconym) —
 2026-08-14 (F-77). ⚠️ przy każdym powołaniu i tak sprawdź w ELI (RZĄD 1), czy nie
@@ -80,7 +78,7 @@ trwale zachowane, ewentualnie z korzystniejszą procedurą dostosowawczą.
 | Orzeczenia o niepełnosprawności (nowelizacja 2024/2025) | C (+ rozszerzenie ochronne) | przepisy przejściowe objęły też sprawy w toku, na korzyść strony |
 | Bezterminowe prawo jazdy (nowelizacja 2013) | B, ograniczone do formy dokumentu | uprawnienie materialne zachowane, zmienia się tylko nośnik/termin dokumentu |
 | Kara śmierci (amnestia 1989 + KK 1997) | Wyjątek szczególny — favor rei (pkt 4) | ustawodawca świadomie złamał kontynuację na korzyść skazanego |
-| Postępowania w toku (reguła ogólna) | A (reguła domyślna w praktyce legislacyjnej) | wyraźna klauzula w przepisach końcowych ustawy zmieniającej |
+| Postępowania w toku (reguła ogólna) | A — tylko gdy ustawodawca wyraźnie to zastrzegł (§ 31 ust. 1 ZTP); przy milczeniu B | wyraźna klauzula w przepisach końcowych ustawy zmieniającej |
 
 ---
 
@@ -103,8 +101,8 @@ zamknięty katalog; przy użyciu w piśmie potwierdź aktualność na trybunal.g
 
 | Orzeczenie | Teza |
 |---|---|
-| TK, wyrok z 1.07.2003, sygn. P 31/02 (ISAP, isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20031191120/T/D20031120TK.pdf) | Definicja ekspektatywy maksymalnie ukształtowanej: taka, która spełnia zasadniczo wszystkie przesłanki ustawowe jej nabycia pod rządami danej ustawy — dopuszczalna ochrona nawet bez pełnego powstania prawa podmiotowego |
-| TK, wyrok z 12.04.2000, sygn. K 8/98, OTK ZU nr 3/2000, poz. 87 (potwierdzone via SAOS, saos.org.pl/judgments/110313) | Art. 2 Konstytucji obejmuje ochroną już nabyte, maksymalnie ukształtowane ekspektatywy prawa własności — na przykładzie przekształcenia użytkowania wieczystego; nie jest konieczne pełne rozstrzygnięcie charakteru prawa, wystarczy spełnienie warunków ustawowych umożliwiających racjonalne oczekiwanie działania organu |
+| TK, wyrok z 1.07.2003, sygn. P 31/02 (ISAP, isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20031191120/T/D20031120TK.pdf) | Definicja ekspektatywy maksymalnie ukształtowanej (spełnia zasadniczo wszystkie przesłanki ustawowe nabycia prawa) pada tu w relacji pytania sądu, z powołaniem na orzecznictwo TK; sam TK w tej sprawie istnienia prawnie chronionej ekspektatywy NIE przyjął (wstąpienie w stosunek najmu, pkt 5.7–5.9 uzasadnienia) |
+| TK, wyrok z 12.04.2000, sygn. K 8/98, OTK ZU nr 3/2000, poz. 87 (SAOS, saos.org.pl/judgments/206009) | Przekształcenie użytkowania wieczystego osób fizycznych we własność: art. 1 ust. 2a ustawy z 4.09.1997 r. niezgodny z art. 2 Konstytucji, art. 5, 5a i 6 ust. 1 pkt 4–5 — także z art. 165 ust. 1 i art. 167 ust. 1–2; w pozostałej części zgodność. O ekspektatywie nabycia własności mowa tylko w zdaniu odrębnym — nie powołuj wyroku jako źródła ochrony ekspektatyw |
 
 ⛔ Każde KOLEJNE powołanie wyroku TK spoza tej tabeli (np. przy innym stanie
 faktycznym) wymaga odrębnej weryfikacji online — HARDGATE, zero cytowań z
@@ -120,7 +118,7 @@ obowiązująca jest względniejsza dla sprawcy — wtedy stosuje się tę poprze
 
 Art. 4 KK zawiera też mechanizmy następcze, gdy nowa ustawa złagodziła
 odpowiedzialność już PO prawomocnym wyroku: obniżenie wymierzonej kary do
-górnej granicy przewidzianej w nowej ustawie (§ 2), zamianę kary pozbawienia
+wysokości najsurowszej kary możliwej do orzeczenia na podstawie nowej ustawy (§ 2), zamianę kary pozbawienia
 wolności na grzywnę/ograniczenie wolności, gdy nowa ustawa nie przewiduje już
 pozbawienia wolności za dany czyn (§ 3), oraz zatarcie skazania z mocy prawa,
 gdy czyn przestał być zabroniony (§ 4).
@@ -145,19 +143,24 @@ KROK 1 — Czy ustawa nowelizująca ma WŁASNE przepisy przejściowe (przepisy
 
 KROK 2 — Czy sprawa/postępowanie było wszczęte i niezakończone przed wejściem
          w życie nowego prawa?
-  TAK → domniemanie Techniki A (kontynuacja) — ale sprawdź, czy nowy przepis
-        nie zawiera klauzuli "stosuje się również do spraw wszczętych i
-        niezakończonych" (czyli w istocie Technika B).
+  TAK → nie zakładaj Techniki A (kontynuacji): zamiar czasowego stosowania
+        przepisów dotychczasowych prawodawca zaznacza wyraźnie (§ 31 ust. 1
+        ZTP), więc przy milczeniu punktem wyjścia jest Technika B (pkt 2);
+        sprawdź orzecznictwo dla danej dziedziny; dalej KROK 3.
   NIE → KROK 3.
 
 KROK 3 — Czy sprawa dotyczy odpowiedzialności karnej / sankcji?
-  TAK → zbadaj art. 4 KK (favor rei) — jeśli nowe prawo jest względniejsze,
-        stosuje się WSTECZ mimo ogólnej zasady nieretroakcji. → STOP.
+  TAK → zbadaj właściwą regułę ustawy względniejszej: przestępstwo — art. 4 KK,
+        wykroczenie — art. 2 KW, przestępstwo lub wykroczenie skarbowe — art. 2
+        § 2–6 KKS, administracyjna kara pieniężna — art. 189c KPA (nie art. 4 KK).
+        Jeśli nowe prawo jest względniejsze, stosuje się WSTECZ mimo ogólnej
+        zasady nieretroakcji. → STOP.
   NIE → KROK 4.
 
 KROK 4 — Czy chodzi o uprawnienie/ekspektatywę już nabytą (dokument,
          świadczenie, prawo majątkowe)?
-  TAK → sprawdź orzecznictwo TK nt. ochrony praw nabytych / ekspektatywy
+  TAK → milczenie ustawy oznacza co do zasady zachowanie uprawnień (§ 30
+        ust. 2 pkt 3 ZTP); sprawdź orzecznictwo TK nt. ochrony praw nabytych / ekspektatywy
         maksymalnie ukształtowanej (art. 2 Konstytucji) — zweryfikuj online.
   NIE → KROK 5.
 

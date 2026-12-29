@@ -1,10 +1,10 @@
 # mod-KRO-zawarcie-malzenstwa-bigamia-transgraniczne
 
-**Akt:** KRO — t.j. Dz.U. 2026 poz. 236 (brak zmian po t.j. w ELI na 2026-11-13).
-**Inne akty:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — nie dotyczy art. 109–111, 206) | Prawo prywatne międzynarodowe (PPM) — t.j. Dz.U. 2023 poz. 503 | Prawo o aktach stanu cywilnego (PASC) — t.j. Dz.U. 2026 poz. 393 | Konstytucja RP — Dz.U. 1997 nr 78 poz. 483.
+**Akt:** KRO — t.j. Dz.U. 2026 poz. 236 (brak zmian po t.j. w ELI na 2026-12-16).
+**Inne akty:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2; art. 84 § 2; nie dotyczy art. 109–111, 206) | Prawo prywatne międzynarodowe (PPM) — t.j. Dz.U. 2023 poz. 503 | Prawo o aktach stanu cywilnego (PASC) — t.j. Dz.U. 2026 poz. 393 | Konstytucja RP — Dz.U. 1997 nr 78 poz. 483.
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2026/236/text.pdf` (KK `.../DU/2026/1342/...`, PPM `.../DU/2023/503/...`, PASC `.../DU/2026/393/...`) kanałem hosta; zmiany po t.j. — ELI, „Akty zmieniające”.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
-**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-13).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Powiązane: rozwód, alimenty, władza rodzicielska — `mod-KRO-rodzinne`; przysposobienie — `mod-KRO-przysposobienie-adopcja-miedzynarodowa`; kwalifikacja karna — DR-03.
 
@@ -34,7 +34,7 @@ Powiązane: rozwód, alimenty, władza rodzicielska — `mod-KRO-rodzinne`; przy
 | art. 5 | kierownik USC odmawia przy przeszkodzie; w razie wątpliwości — wniosek do sądu | |
 | art. 6 | pełnomocnik do złożenia oświadczenia — tylko za zezwoleniem sądu z ważnych powodów; pełnomocnictwo pisemne z podpisem urzędowo poświadczonym, z oznaczeniem drugiej osoby | sankcja — art. 16 |
 | art. 7 | publicznie, dwóch pełnoletnich świadków; treść oświadczenia | |
-| art. 8 § 1–2 | duchowny przyjmuje oświadczenia tylko po przedstawieniu zaświadczenia USC o braku przeszkód; sporządza zaświadczenie podpisane przez małżonków i dwóch świadków | |
+| art. 8 § 1–2 | duchowny przyjmuje oświadczenia tylko po przedstawieniu zaświadczenia USC o braku przeszkód (ważne **6 miesięcy** od wydania — art. 4¹ § 2); sporządza zaświadczenie podpisane przez małżonków i dwóch świadków | |
 | art. 8 § 3 | zaświadczenia do USC przed upływem **5 dni** od zawarcia; nadanie przesyłką poleconą w polskiej placówce **operatora wyznaczonego** = przekazanie; siła wyższa zawiesza bieg; nie liczy się dni ustawowo wolnych od pracy | sobota nie jest dniem ustawowo wolnym — to nie „5 dni roboczych” |
 | art. 9 | niebezpieczeństwo dla życia — oświadczenia bez dokumentów (przed USC) lub bez zaświadczenia (przed duchownym), z zapewnieniem o braku przeszkód | |
 
@@ -52,6 +52,7 @@ Konstytucja art. 18 — ochrona małżeństwa jako związku kobiety i mężczyzn
 | art. 13 | pozostawanie w związku małżeńskim (bigamia) | nie | **każdy, kto ma interes prawny** (§ 2) | poprzednie małżeństwo ustało lub unieważnione — chyba że ustało przez śmierć osoby, która zawarła ponowne małżeństwo (§ 3) |
 | art. 14 | pokrewieństwo w linii prostej, rodzeństwo; powinowactwo w linii prostej | tylko przy powinowactwie (§ 1 zd. 2) | pokrewieństwo — każdy z interesem prawnym (§ 2); powinowactwo — każdy z małżonków (§ 3) | |
 | art. 15 | przysposobienie | nie | każdy z małżonków | stosunek przysposobienia ustał (§ 3) |
+| art. 15¹ | wady oświadczenia: stan wyłączający świadome wyrażenie woli, błąd co do tożsamości drugiej strony, bezprawna groźba (§ 1) | — | małżonek, który złożył oświadczenie dotknięte wadą (§ 2) | po **6 miesiącach** od ustania stanu, wykrycia błędu lub ustania obawy, w każdym wypadku po **3 latach** od zawarcia małżeństwa (§ 3) |
 | art. 16 | pełnomocnik bez zezwolenia sądu / pełnomocnictwo nieważne lub odwołane | — | mocodawca | podjęcie wspólnego pożycia |
 
 Pułapki:
@@ -97,7 +98,7 @@ Kwalifikacja i proces karny — DR-03.
 | PASC art. 107 | odmowa transkrypcji: pkt 1 wady dokumentu lub zdarzenie inne niż urodzenie/małżeństwo/zgon; pkt 2 dokument z transkrypcji w państwie trzecim; pkt 3 sprzeczność z podstawowymi zasadami porządku prawnego RP | podstawa odmowy transkrypcji to art. 107 pkt 3, nie art. 103 (art. 103 dotyczy rejestracji zdarzenia) |
 | PASC art. 103 | odmowa rejestracji zdarzenia zagranicznego (brak dokumentu albo sprzeczność z podstawowymi zasadami porządku prawnego) | |
 
-Bigamia za granicą (obywatel polski już w związku małżeńskim): przeszkoda z art. 13 KRO przez PPM art. 48; transkrypcja — odmowa (PASC art. 107 pkt 3); pierwsze małżeństwo trwa; drugie podlega unieważnieniu na żądanie każdego z interesem prawnym (także po śmierci — art. 18); odpowiedzialność karna — zwykle wyłączona przez KK art. 111 § 1.
+Bigamia za granicą (obywatel polski już w związku małżeńskim): przeszkoda z art. 13 KRO przez PPM art. 48; transkrypcja — odmowa (PASC art. 107 pkt 3); pierwsze małżeństwo trwa; drugie podlega unieważnieniu na żądanie każdego z interesem prawnym (także po śmierci — art. 18); odpowiedzialność karna — istnieje, gdy bigamia jest przestępstwem także w miejscu zawarcia (sprawdź prawo miejscowe); wyłączona tylko tam, gdzie czyn nie jest przestępstwem (KK art. 111 § 1).
 
 ---
 
@@ -105,14 +106,14 @@ Bigamia za granicą (obywatel polski już w związku małżeńskim): przeszkoda 
 
 Stan prawa krajowego: KRO art. 1 i Konstytucja art. 18 — w Polsce brak formy zawarcia małżeństwa osób tej samej płci i brak ustawy o związkach partnerskich (sprawdź ELI przed opinią — temat legislacyjnie aktywny).
 
-**Orzecznictwo — snapshot, NIE zweryfikowany w tej sesji (sprawdź w curia.europa.eu i CBOSA przed powołaniem; nie awansuj do rangi ustalonego stanu prawnego):**
-- TSUE, wyrok z 25.11.2025, C-713/23 — według źródeł wtórnych: obowiązek uznania (transkrypcji) małżeństwa obywateli UE zawartego w innym państwie członkowskim w związku ze swobodą przemieszczania się (art. 21 TFUE); bez obowiązku wprowadzenia takiego małżeństwa do prawa krajowego.
-- NSA, wyrok z 20.03.2026 (sygnatura do ustalenia w CBOSA) — według źródeł wtórnych: uchylenie odmów i nakaz transkrypcji. Brak trafienia w CBOSA = nie powołuj.
+**Orzecznictwo:**
+- TSUE (wielka izba), wyrok z 25.11.2025, C-713/23 (tekst sprawdzony w EUR-Lex 2026-12-23): art. 20 i art. 21 ust. 1 TFUE w świetle art. 7 i 21 Karty stoją na przeszkodzie odmowie uznania małżeństwa dwóch obywateli danego państwa, legalnie zawartego przy korzystaniu ze swobody przemieszczania się i pobytu w innym państwie członkowskim, w którym rozwinęli lub umocnili życie rodzinne — oraz odmowie transkrypcji w tym celu, gdy jest ona jedynym przewidzianym środkiem uznania.
+- NSA, wyrok z 20.03.2026, II OSK 216/21 (kopia tekstu w anylawyer.com; przed powołaniem potwierdź w CBOSA): uchylił wyrok WSA w Warszawie i decyzje obu instancji oraz zobowiązał kierownika USC do transkrypcji w 30 dni od zwrotu akt; klauzula porządku publicznego (art. 107 pkt 3 PASC) nie uzasadnia odmowy z powodu tej samej płci małżonków przy małżeństwie legalnie zawartym w innym państwie UE.
 
 Praktyka do czasu weryfikacji:
 - Zakres: pary obywateli UE, małżeństwo zawarte w innym państwie UE, element swobody przemieszczania. Małżeństwa spoza UE — nie zakładaj tego samego skutku.
 - Transkrypcja ≠ pełnia skutków materialnych (wspólność, dziedziczenie, nazwisko) — każdy skutek wymaga odrębnej analizy i aktualnego orzecznictwa.
-- Odmowa USC oparta na PASC art. 107 pkt 3 — forma decyzji administracyjnej (PASC art. 2 ust. 6), organ odwoławczy wojewoda (PASC art. 11 ust. 2), dalej skarga do WSA (PPSA — brzmienie z ELI).
+- Odmowa USC oparta na PASC art. 107 pkt 3 wyłącznie z powodu tej samej płci małżonków jest w zakresie wyroku C-713/23 sprzeczna z prawem UE — zarzut w odwołaniu i skardze; forma decyzji administracyjnej (PASC art. 2 ust. 6), organ odwoławczy wojewoda (PASC art. 11 ust. 2), dalej skarga do WSA (PPSA — brzmienie z ELI).
 
 ---
 

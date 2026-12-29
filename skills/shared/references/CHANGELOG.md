@@ -1,5 +1,34 @@
 # CHANGELOG — Biblioteka shared
 
+- 3.102.3 (2026-12-29): PESEL w piśmie tylko, gdy wymaga go przepis lub formularz; bez PESEL w pismach do organów i funduszy, wezwaniach i dalszych pismach w sprawie (KPC, PPSA, KPA, POŚ; ELI 2026-12-29)
+- 3.102.2 (2026-12-29): Indeks górny w numerze przepisu zawsze jako ¹²³ (np. art. 385¹, § 1¹) zamiast ^1, [1], (1); bez zmian treści
+- 3.102.1 (2026-12-27): eli_art_extract.py: „nie znaleziono” z api.sejm.gov.pl potwierdza drugi urzędowy host ELI (akt DU/1997/517 bywał uznany za nieistniejący)
+- 3.102.0 (2026-12-27): MOD-PEER-REVIEW R-21…R-23: uwaga recenzenta to wada ze skutkiem, zarzut z przepisu tylko po jego odczycie, kontrola własnych uwag przed oddaniem raportu
+- 3.101.0 (2026-12-27): MOD-PEER-REVIEW R-20: poprawka recenzenta nie dokłada warunków do żądania ani ustępstw do pisma
+- 3.100.2 (2026-12-26): Kompletność żądań (ET-2K, JUR:pisma-zadania-uboczne), test potrzeby pustego pola, R-18 i R-19, PA-9…PA-11: druga runda recenzji na ostatecznym tekście
+- 3.100.1 (2026-12-26): shared/tools/zgodnosc_pliku.py: kolumna tabeli „Załącznik” nie jest spisem załączników (zgodny plik był odrzucany: „w projekcie 7, w pliku 0”)
+- 3.100.0 (2026-12-25): drugi i trzeci przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
+- 3.99.99 (2026-12-25): zgodnosc_pliku.py: spis załączników pod nagłówkiem markdown (## ZAŁĄCZNIKI) liczony; zgodny plik nie jest odrzucany
+- 3.99.98 (2026-12-24): Moduł dziedzinowy innego kraju: ścieżka dr-NN prowadzi do dziedziny o tym samym numerze w pakiecie wybranego kraju, brak odpowiednika oznacza „nie dotyczy”
+- 3.99.97 (2026-12-23): Klucze JUR: wybierają prawo według jurysdykcji ustawionej przez użytkownika (Polska albo Rwanda); zakaz sięgania do modułu innego kraju
+- 3.99.96 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
+- 3.99.95 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
+- 3.99.94 (2026-12-23): walidator_odczytu.py: jeden wątek na proces OCR (strony idą równolegle), krótszy odczyt skanów przy obciążeniu, tekst bez zmian
+- 3.99.93 (2026-12-22): Orzeczenia SN przez API repozytorium SN (konektor sn 1.8.0): bez weryfikacji czlowieka, wiersze tekstu w kolejnosci strony
+- 3.99.92 (2026-12-22): shared: widget weryfikacji zrodla w oknie czatu (strony z ochrona przed botami)
+- 3.99.91 (2026-12-22): Weryfikacja źródła przez użytkownika także w czacie: okno gov.pl/sn.pl w konektorze sn (zrodlo_okno_otworz, zrodlo_okno_odczytaj), bez konektora wklejony tekst z kontrolą sygnatury, daty i cytatu, potem wznowienie kroku
+- 3.99.90 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
+- 3.99.89 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
+- 3.99.88 (2026-12-22): F-250: MOD-KONTROLA-MERYTORYCZNA 1.1.0 (KM-1…KM-9: instrumenty przeciwnika, symulacja wniosków, pokrycie dowodami, autoszkoda, obrona trzypoziomowa, ofensywa, test skutku zmian, kontrola poprawki), W2.5, PA-8, lint_pisma.py, kontrola_poprawki.py; test M 1/8→7/8, test O 10→16,5/18
+- 3.99.87 (2026-12-20): F-249: MOD-AUDYT-AKT 1.2.0 (E1 lektura partiami z ALARM, E2 walidator_odczytu.py z OCR strony i pętlą doczytywania, E3 synteza AA-1…AA-6, E4 pismo etapami), W1.2c-AA, R-17 manifest wejścia recenzji, test A/B/C 14,25/18,4/21 z 23
+- 3.99.86 (2026-12-19): F-248: przeciwnik rzeczywisty (PP-0 profil z jego pism, PP-3 komunikacja pozaprocesowa strony, ustępstwa i koordynacja), R-16, wejście 5 komunikacja strony, test wsteczny w §7
+- 3.99.85 (2026-12-19): F-247: recenzenci wg metod europejskich (Relationstechnik, CCJE nr 11, CCBE 4.4, ELI-UNIDROIT, DCDC Red Teaming Handbook), rejestr atrybucji we wszystkich rolach, R-9…R-15, dossier sprawy (wejście 5), test mutacyjny §7
+- 3.99.84 (2026-12-19): F-246 MOD-PEER-REVIEW 2.1.0: trzecia rola przeciwnik-procesowy (pełnomocnik drugiej strony; PP-1 rejestr atrybucji, PP-2..PP-6); reguła R-8 - twierdzenie przypisane przeciwnikowi bez źródła w jego pismach = KRYTYCZNA; rejestr_twierdzen.py: flaga ATRYBUCJA łapie formy rzeczownikowe (Zastrzeżenie, że / stanowisko, iż), test
+- 3.99.83 (2026-12-19): F-245 MOD-PEER-REVIEW 2.0.0: recenzent-niezalezny zastąpiony dwiema izolowanymi rolami - sedzia-referent (organ i procedura właściwe dla sprawy, SR-1..SR-7) i red-team-strony (pre-mortem Klein 2007, steelman, RT-1..RT-6); reguły R-1..R-7 z testu na sprawie pracy; PEER-APPLY PA-6, PA-7
+- 3.99.82 (2026-12-18): F-244: RT-9 weryfikacja rozlozona twierdzen ryzykownych (rejestr_twierdzen.py lista/werdykty, kontrola dowodu weryfikatora w aktach, aktualnosc werdyktow); inicjaly nie dziela zdan; pomiar na historii pisma i czystej probie
+- 3.99.81 (2026-12-18): F-243: MOD-REJESTR-TWIERDZEN RT-0..RT-8 i narzedzie rejestr_twierdzen.py (cytaty, regresja wersji, przyznania w sprawach rownoleglych, pochodzenie faktow, role); karta orzeczenia, wiersz RT w ST-FINAL, recenzja kazdej wersji
+- 3.99.80 (2026-12-16): Migracja PL (E4) shared i audyt: normy do prawo-polskie-moduly-v1 (klucze JUR), korekty wg t.j. ELI 2026-12-16; linie archiwum w raportach audytu
+- 3.99.79 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
 - 3.99.78 (2026-12-09): eurlex_tekst: wyrok TSUE po urzedowych punktach i sentencja; saos_pobierz: wyrok z osobnym uzasadnieniem; isap_tekst spis: dzialy z zakresem artykulow i klucze jednostek (wzor Leksio)
 - 3.99.77 (2026-12-09): sn_pobierz, cbosa_pobierz: uzasadnienie wedlug autora (wlasne_rozwazania, relacja_innej_instancji, argumenty_stron, bez_granicy) i zakres_rozstrzygniecia; isap_tekst historia zmian przepisu z okresami (wzor Leksio)
 - 3.99.76 (2026-12-08): konektory zus, knf, uokik we wtyczce (wzor aplikacji): interpretacje ZUS z BIP (skan jako obrazy stron), KNF/UKNF w pelnym zakresie dat, rejestr klauzul UOKiK z eksportu CSV; przypisanie do dr-02/04/06/15 i analizator-umow-v1

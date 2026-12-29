@@ -8,11 +8,11 @@ source_policy: "RZĄD 1 only"
 
 # Przepisy wprowadzające — KAS, finanse publiczne, prawo celne
 
-**Akt:** Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej — Dz.U. 2016 poz. 1948 (akt pierwotny, bez t.j.; 6 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę o finansach publicznych — Dz.U. 2009 poz. 1241 (akt pierwotny, bez t.j.; 14 zmian; ELI 2026-12-02).
-**Akt:** Przepisy wprowadzające ustawę — Prawo celne — Dz.U. 2004 poz. 623 (akt pierwotny, bez t.j.; ELI 2026-12-02).
+**Akt:** PwUKAS (Przepisy wprowadzające ustawę o Krajowej Administracji Skarbowej) — akt pierwotny, bez t.j.: Dz.U. 2016 poz. 1948 (6 zmian, ostatnia ogłoszona w 2018 r.; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwUFP (Przepisy wprowadzające ustawę o finansach publicznych) — akt pierwotny, bez t.j.: Dz.U. 2009 poz. 1241 (14 zmian; bez t.j. i bez nowych zmian w ELI 2026-12-16).
+**Akt:** PwPC (Przepisy wprowadzające ustawę — Prawo celne) — akt pierwotny, bez t.j.: Dz.U. 2004 poz. 623 (zm. 2005/214; bez t.j. i bez nowych zmian w ELI 2026-12-16).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Odczyt z tekstów ELI (tekst pierwotny); po zmianach potwierdź brzmienie.
-**Stan prawny na dzień:** 2026-12-02 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja w ELI (verified_on); zmiany późniejsze sprawdź w ELI).
 
 ## 1. KAS (2016) — reforma od 1.03.2017
 
@@ -24,7 +24,7 @@ source_policy: "RZĄD 1 only"
 ## 2. Finanse publiczne (2009)
 
 - Ustawa o finansach publicznych w życie 1.01.2010 (art. 1); uchylenie ustawy z 2005 r. (art. 85).
-- Likwidacja funduszy motywacyjnych, państwowych zakładów budżetowych i gospodarstw pomocniczych oraz wskazanych funduszy celowych do końca 2010 r. (art. 86–90); agencje wykonawcze od 1.01.2012 (art. 92); PFRON i FGŚP (art. 98–99).
+- Likwidacja funduszy motywacyjnych, państwowych zakładów budżetowych i gospodarstw pomocniczych oraz wskazanych funduszy celowych do końca 2010 r. (art. 86–90); agencje wykonawcze od 1.01.2012 (art. 92); FGŚP (art. 99; art. 98 o PFRON uchylony — Dz.U. 2014 poz. 1457, art. 3 pkt 3).
 - Dotacje udzielone przed wejściem w życie — zwrot na zasadach dotychczasowych (art. 113); należności niepodatkowe (art. 115); odesłania do gospodarki pozabudżetowej (art. 118); przepisy wykonawcze (art. 119); art. 242 UFP do uchwał budżetowych JST — od wskazanego roku (art. 121).
 
 ## 3. Prawo celne (2004) — akcesja do UE

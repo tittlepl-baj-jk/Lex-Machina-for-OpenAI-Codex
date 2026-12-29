@@ -38,8 +38,8 @@ DZIAŁ III: Kuratela (178-184)
 ```
 ⭐⭐ ART. 145: opiekę USTANAWIA się DLA małoletniego W wypadkach
   PRZEWIDZIANYCH w TYTULE II Kodeksu (⭐ czyli GDY władza
-  rodzicielska OBOJGA rodziców USTAŁA/została ZAWIESZONA/
-  ograniczona W sposób WYŁĄCZAJĄCY jej WYKONYWANIE — np. ŚMIERĆ
+  rodzicielska NIE przysługuje ŻADNEMU z rodziców albo rodzice są
+  NIEZNANI (art. 94 § 3); samo OGRANICZENIE władzy nie wystarcza — np. ŚMIERĆ
   obojga rodziców, POZBAWIENIE władzy rodzicielskiej OBOJGA,
   nieznani RODZICE) — §2: OPIEKĘ ustanawia SĄD opiekuńczy Z URZĘDU,
   "SKORO tylko poweźmie wiadomość, że ZACHODZI prawny PO temu powód"
@@ -57,12 +57,14 @@ DZIAŁ III: Kuratela (178-184)
 
 ⭐ ART. 148 — NEGATYWNE przesłanki: NIE MOŻE być USTANOWIONA
   opiekunem OSOBA, KTÓRA nie MA pełnej ZDOLNOŚCI do czynności
-  prawnych ALBO została POZBAWIONA praw PUBLICZNYCH
+  prawnych ALBO została POZBAWIONA praw PUBLICZNYCH; dalsze wyłączenia — § 1a (m.in. skazani za
+  wskazane tam przestępstwa) i § 2
 
 ⭐⭐⭐ ART. 149 — HIERARCHIA wyboru OPIEKUNA (⭐ WAŻNA, PRAKTYCZNA
   kolejność):
   1) §1: PRZEDE WSZYSTKIM osoba WSKAZANA przez OJCA lub MATKĘ,
-     JEŻELI nie byli POZBAWIENI władzy rodzicielskiej
+     JEŻELI nie byli POZBAWIENI władzy rodzicielskiej, a dobro
+     dziecka nie stoi temu na przeszkodzie
   2) §2: W BRAKU takiej wskazanej OSOBY — opiekun POWINIEN być
      ustanowiony SPOŚRÓD krewnych LUB innych osób BLISKICH
      pozostającego POD opieką albo JEGO rodziców
@@ -70,7 +72,12 @@ DZIAŁ III: Kuratela (178-184)
      WSKAZANIE osoby DO właściwej jednostki POMOCY społecznej ALBO
      organizacji SPOŁECZNEJ zajmującej SIĘ pieczą nad MAŁOLETNIMI —
      A JEŚLI małoletni PRZEBYWA w placówce OPIEKUŃCZO-wychowawczej/
-     zakładzie POPRAWCZYM — analogicznie DO tej placówki
+     zakładzie POPRAWCZYM — może się zwrócić TAKŻE do tej placówki
+  4) §4: małoletni w PIECZY ZASTĘPCZEJ — opiekę powierza się PRZEDE
+     WSZYSTKIM rodzicom zastępczym/prowadzącym rodzinny dom dziecka lub
+     placówkę typu rodzinnego (w innych placówkach — osobom bliskim),
+     w 7 dni od uprawomocnienia się pozbawienia władzy; po zgodzie
+     blankietowej (art. 119¹ § 1) nie stosuje się §1, 2 i 4 pkt 4 (§5)
 
 ⭐ ART. 151: sąd MOŻE ustanowić JEDNEGO opiekuna DLA kilku OSÓB,
   JEŚLI nie ma SPRZECZNOŚCI między ICH interesami — RODZEŃSTWO W
@@ -98,7 +105,8 @@ DZIAŁ III: Kuratela (178-184)
   opiekuńczego
 
 ⭐⭐⭐ ART. 156: WYMÓG zezwolenia SĄDU: opiekun POWINIEN uzyskiwać
-  ZEZWOLENIE sądu OPIEKUŃCZEGO WE wszelkich WAŻNIEJSZYCH sprawach,
+  ZEZWOLENIE sądu OPIEKUŃCZEGO (albo sądu SPADKU — w wypadkach z
+  art. 640¹ KPC) WE wszelkich WAŻNIEJSZYCH sprawach,
   KTÓRE dotyczą OSOBY lub MAJĄTKU małoletniego (⭐ ANALOGICZNE
   ograniczenie AUTONOMII decyzyjnej JAK przy władzy RODZICIELSKIEJ,
   ALE Z DODATKOWYM, SĄDOWYM nadzorem — opiekun MA WĘŻSZĄ swobodę
@@ -111,15 +119,25 @@ DZIAŁ III: Kuratela (178-184)
 
 ⭐ ART. 158: OBOWIĄZEK informacyjny OPIEKUNA wobec RODZICÓW: O
   decyzjach W ważniejszych SPRAWACH dotyczących OSOBY/majątku
-  małoletniego — opiekun POWINIEN informować RODZICÓW (JEŚLI
-  władza rodzicielska NIE została im W CAŁOŚCI odebrana)
+  małoletniego — opiekun POWINIEN informować tych RODZICÓW, którzy uczestniczą w sprawowaniu
+  bieżącej pieczy nad osobą dziecka i w jego wychowaniu
 
 ⭐ ART. 159 — WYŁĄCZENIE reprezentacji: opiekun NIE MOŻE
   reprezentować OSÓB pozostających POD jego OPIEKĄ PRZY czynnościach
-  PRAWNYCH między PODOPIECZNYM a OPIEKUNEM (LUB jego MAŁŻONKIEM/
-  krewnymi) — ⭐ MECHANIZM anty-konfliktowy, ANALOGICZNY do
+  PRAWNYCH między PODOPIECZNYMI oraz między PODOPIECZNYM a OPIEKUNEM
+  (LUB jego MAŁŻONKIEM, zstępnymi, wstępnymi, rodzeństwem), chyba że
+  czynność to BEZPŁATNE przysporzenie na rzecz podopiecznego; odpowiednio
+  przed SĄDEM i innym organem (§ 2) — ⭐ MECHANIZM anty-konfliktowy, ANALOGICZNY do
   WYŁĄCZENIA reprezentacji dziecka PRZEZ rodzica PRZY sprzeczności
   interesów
+
+⭐⭐ ART. 160-161: NIEZWŁOCZNIE po objęciu opieki — INWENTARZ majątku dla
+  sądu (zwolnienie przy majątku nieznacznym); zbędna GOTÓWKA do banku,
+  podjęcie TYLKO za zezwoleniem sądu
+
+⭐⭐ ART. 163-164 — PRZEDAWNIENIE: roszczenia opiekuna o zwrot nakładów
+  i roszczenie podopiecznego o szkodę — 3 LATA od USTANIA opieki lub
+  ZWOLNIENIA opiekuna
 ```
 
 ### Rozdziały III-IV — nadzór, zwolnienie i ustanie opieki
@@ -222,7 +240,11 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   przy MAŁOLETNIM nacisk na WYCHOWANIE; przy UBEZWŁASNOWOLNIONYM
   nacisk na WŁAŚCIWE LECZENIE i zabezpieczenie interesów (w tym,
   na podstawie ustawy o ochronie zdrowia psychicznego, możliwość
-  umieszczenia w zakładzie leczniczym za pisemną zgodą opiekuna)
+  przyjęcia do szpitala psychiatrycznego za pisemną zgodą opiekuna — ⛔ ale
+  opiekun wyraża ją za ZGODĄ SĄDU OPIEKUŃCZEGO (w nagłym wypadku sąd może być
+  po przyjęciu), a podopieczny zdolny do wyrażenia zgody też musi się zgodzić;
+  przy sprzecznych oświadczeniach decyduje sąd — art. 22 ust. 3-5 ustawy
+  o ochronie zdrowia psychicznego; DPS: zezwolenie sądu, art. 38 ust. 3-4)
 
 ⭐⭐⭐ ART. 176 — HIERARCHIA WYBORU OPIEKUNA dla ubezwłasnowolnionego
   całkowicie (⚠️ NIE MYLIĆ z pełnym, osobnym opracowaniem TEJ SAMEJ
@@ -240,8 +262,8 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   przyczyny:
   1) UCHYLENIE ubezwłasnowolnienia (osoba odzyskuje pełną zdolność)
   2) ZMIANA ubezwłasnowolnienia CAŁKOWITEGO na CZĘŚCIOWE (⭐ wtedy
-     opieka PRZEKSZTAŁCA się w KURATELĘ dla osoby częściowo
-     ubezwłasnowolnionej — patrz Dział III, art. 181 wyżej)
+     opieka USTAJE, a dla osoby częściowo ubezwłasnowolnionej sąd
+     USTANAWIA KURATELĘ — art. 16 § 2 KC, patrz Dział III, art. 181 niżej)
 ```
 
 ---
@@ -257,14 +279,15 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   modyfikacjami
 
 ⭐ ART. 178 §1: kuratora USTANAWIA się W wypadkach PRZEWIDZIANYCH
-  W ustawie (⭐ KATALOG otwarty — RÓŻNE przepisy KRO/KC/KPC
-  PRZEWIDUJĄ różne SYTUACJE wymagające kuratora, WYLICZONE
-  szczegółowo W kolejnych ARTYKUŁACH poniżej)
+  W ustawie (⭐ TYLKO gdy przewiduje to przepis; podstawy są
+  ROZPROSZONE w KRO/KC/KPC i innych ustawach — artykuły poniżej
+  to jedynie część z nich)
 
 ⭐ ART. 179: WYNAGRODZENIE za sprawowanie KURATELI — organ
   PAŃSTWOWY, KTÓRY ustanowił KURATORA, PRZYZNA mu NA żądanie
-  stosowne WYNAGRODZENIE (⭐ RÓŻNICA względem "zwykłej" opieki, GDZIE
-  wynagrodzenie NIE jest TAK jednoznacznie zagwarantowane)
+  stosowne WYNAGRODZENIE (z możliwością odmowy na zasadach § 2) — z dochodów lub majątku
+  osoby pod kuratelą, a gdy ich brak, płaci ten, KTO ŻĄDAŁ ustanowienia kuratora. Opiekun też może żądać
+  wynagrodzenia — art. 162 KRO, więc nie jest to różnica między opieką a kuratelą
 
 ⭐⭐ ART. 180 — USTANIE kurateli:
   §1: organ, KTÓRY ustanowił KURATORA, UCHYLI kuratelę, GDY
@@ -288,22 +311,25 @@ lexlege.pl, infor.pl, prawo-porady.pl), Rząd 2B:
   NASCITURUSA)
 
 ⭐⭐ ART. 183 — kurator DLA OSOBY niepełnosprawnej:
-  §1: USTANAWIA się, JEŻELI osoba TA potrzebuje POMOCY do
-    PROWADZENIA wszelkich spraw ALBO spraw OKREŚLONEGO rodzaju,
-    lub DO załatwienia POSZCZEGÓLNEJ sprawy
+  §1: USTANAWIA się, JEŻELI pełnoletnia osoba TA potrzebuje WSPARCIA
+    w PROWADZENIU wszelkich spraw, spraw OKREŚLONEGO rodzaju ALBO
+    w załatwieniu OKREŚLONEJ sprawy
   → reprezentacja: TYLKO gdy sąd TAK postanowi (JAK przy art. 181)
     — sąd MOŻE OKREŚLIĆ konkretną sprawę/ZAKRES spraw W postanowieniu
   → §12: kuratorem MOŻE zostać OSOBA pełnoletnia, KTÓRA WYRAZIŁA
     zgodę I której KWALIFIKACJE osobiste UZASADNIAJĄ przekonanie, że
     BĘDZIE należycie WYWIĄZYWAĆ się z obowiązków — ⭐⭐ osoba
-    niepełnosprawna SAMA MOŻE wskazać KANDYDATA na kuratora — §13
+    niepełnosprawna SAMA MOŻE wskazać KANDYDATA na kuratora — § 1²; kuratelę uchyla się na jej
+    żądanie (§ 2)
     (⭐ PODMIOTOWOŚĆ osoby niepełnosprawnej W wyborze WŁASNEGO
     kuratora)
 
 ⭐⭐⭐ ART. 184 — KURATOR OSOBY NIEOBECNEJ: sąd OPIEKUŃCZY powołuje
-  kuratora DLA tzw. OSOBY nieobecnej, JEŻELI (a) MIEJSCE pobytu
-  OSOBY jest NIEZNANE, LUB (b) osoba PRZEBYWA długotrwale ZA
-  granicą I nie MOŻE osobiście PROWADZIĆ swoich SPRAW — WARUNEK:
+  kuratora DLA tzw. OSOBY nieobecnej, KTÓRA z powodu NIEOBECNOŚCI nie
+  może PROWADZIĆ swoich spraw (np. nieznane miejsce pobytu) — NIE
+  ustanawia się go, gdy istnieją przesłanki UZNANIA ZA ZMARŁEGO (§ 3);
+  kurator ma PRZEDE WSZYSTKIM ustalić miejsce pobytu i zawiadomić
+  nieobecnego (§ 2) — WARUNEK:
   BRAK pełnomocnika ALBO dotychczasowy PEŁNOMOCNIK nie MOŻE
   NALEŻYCIE wykonywać SWOICH obowiązków — CEL: OCHRONA praw i
   MAJĄTKU osoby, KTÓRA z POWODU nieobecności NIE jest W stanie

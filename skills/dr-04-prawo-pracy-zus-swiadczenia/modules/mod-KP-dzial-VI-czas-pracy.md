@@ -1,6 +1,8 @@
 # mod-KP-dzial-VI-czas-pracy
 
-**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³d, 94³, 94³ᵃ: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
+**Hasła spraw:** nadgodziny, praca w godzinach nadliczbowych, niewypłacone nadgodziny, czas wolny za nadgodziny, ewidencja czasu pracy, dyżur, praca w nocy, praca w niedzielę i święta, rozkład czasu pracy
+
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -41,13 +43,14 @@ pracowników mogą mieć różne "doby pracownicze").
 - **8 godzin na dobę**
 - **przeciętnie 40 godzin w przeciętnie pięciodniowym tygodniu pracy**
 - w przyjętym OKRESIE ROZLICZENIOWYM, który **nie może przekraczać
-  4 miesięcy** (wyjątki dla rolnictwa/hodowli/ochrony osób i mienia/
-  strażaków — dłuższe okresy dopuszczalne w szczególnych przypadkach,
-  sprawdź przepisy szczególne przy konkretnej branży).
+  4 miesięcy; w każdym systemie można go przedłużyć do 12 MIESIĘCY z przyczyn
+  obiektywnych, technicznych lub organizacji pracy (art. 129 §2) — w układzie
+  zbiorowym lub porozumieniu (art. 150).
 
 **System równoważnego czasu pracy:** dobowy wymiar może być WYDŁUŻONY
 (nawet do 12, a w niektórych systemach do 24 godzin) w zamian za
-dodatkowe dni wolne lub krótsze inne dni robocze — łączny czas pracy
+dodatkowe dni wolne lub krótsze inne dni robocze, w okresie rozliczeniowym co do zasady
+do 1 miesiąca (art. 135–137; dłuższy: art. 135 § 2–3 i art. 129 § 2) — łączny czas pracy
 w okresie rozliczeniowym musi pozostać zgodny z normami art. 129.
 
 ---
@@ -61,10 +64,10 @@ Odpoczynek TYGODNIOWY: co najmniej 35 GODZIN nieprzerwanego odpoczynku,
   obejmujący co najmniej 11 godzin odpoczynku dobowego
 ```
 
-**Wyjątkowe skrócenie do minimum 24h** — dopuszczalne m.in. przy akcjach
-ratowniczych oraz dla osób zarządzających w imieniu pracodawcy, BEZ
-obowiązku wyrównania — z zachowaniem zasady, że odpoczynek musi przypadać
-w KAŻDYM tygodniu.
+**Skrócenie tygodniowego do minimum 24h (art. 133 §2):** zarządzający w imieniu
+pracodawcy, akcja ratownicza/awaria oraz przejście na inną zmianę. Skrócenie
+odpoczynku DOBOWEGO w wypadkach z art. 132 §2 wymaga RÓWNOWAŻNEGO odpoczynku w
+okresie rozliczeniowym (§3).
 
 ---
 
@@ -87,6 +90,8 @@ nadliczbowych.
    ZAKOŃCZENIU okresu rozliczeniowego (praca >40h w danym tygodniu
    NIE zawsze jest nadgodziną — zależy od bilansu całego okresu)
 ```
+Niepełny etat: godziny ponad wymiar z umowy dają dodatek dopiero po przekroczeniu liczby godzin
+ustalonej w umowie o pracę (art. 151 § 5).
 
 ⚠️ **Zasada zapobiegania podwójnemu naliczeniu:** przekroczenie obu norm
 w tym samym okresie NIE skutkuje naliczeniem dwóch dodatków za te same
@@ -118,16 +123,21 @@ WYJĄTEK bez limitu: nadgodziny z akcji ratowniczej/usunięcia awarii
   (pkt 1) NIE są objęte limitem 150h
 ```
 
-**Granica bezwzględna (art. 131):** niezależnie od przyjętego limitu
-rocznego, TYGODNIOWY czas pracy ŁĄCZNIE z nadgodzinami NIE MOŻE
-przekraczać PRZECIĘTNIE 48 GODZIN w przyjętym okresie rozliczeniowym —
+**Granica (art. 131):** niezależnie od przyjętego limitu rocznego TYGODNIOWY czas
+pracy ŁĄCZNIE z nadgodzinami NIE MOŻE przekraczać PRZECIĘTNIE 48 GODZIN w okresie
+rozliczeniowym (nie dotyczy zarządzających zakładem w imieniu pracodawcy, §2) —
 to wyznacza praktyczny limit maksymalny (przy standardowym rozkładzie:
 ok. 8h nadgodzin/tydzień × liczba tygodni w okresie, z korektą o urlopy).
 
 **Ograniczenia podmiotowe:**
 ```
-□ Pracownicy wychowujący dziecko do lat 4 — nadgodziny WYŁĄCZNIE
-  za ich własną ZGODĄ
+□ Pracownicy w CIĄŻY — nadgodziny i praca nocna BEZWZGLĘDNIE zakazane (art. 178 §1);
+  także w systemach przedłużonych (np. równoważnym 12 h) najwyżej 8 h na dobę, z zachowaniem
+  wynagrodzenia (art. 148 pkt 2); tak samo stanowiska z przekroczeniem NDS/NDN (pkt 1)
+□ MŁODOCIANI — nadgodziny i praca nocna zakazane (art. 203 §1)
+□ Pracownik wychowujący dziecko do ukończenia 8 LAT — nadgodziny, praca nocna
+  WYŁĄCZNIE za ZGODĄ (art. 178 §2); próg 4 lat dotyczy tylko dobowej normy 8 h
+  w systemach przedłużonych (art. 148 pkt 3)
 □ Pracownicy z niepełnosprawnością — nadgodziny tylko w określonych
   przypadkach (sprawdź ustawę o rehabilitacji zawodowej — mod-ustawa-
   rehabilitacja-PFRON.md)
@@ -136,10 +146,10 @@ ok. 8h nadgodzin/tydzień × liczba tygodni w okresie, z korektą o urlopy).
 ### Dodatek za nadgodziny (art. 151¹)
 
 ```
-100% — nadgodziny w NOCY, w NIEDZIELE i ŚWIĘTA (niebędące dla
-        pracownika dniami pracy wg rozkładu), w dniu wolnym udzielonym
-        w zamian za pracę w niedzielę/święto
-50%  — nadgodziny w pozostałych przypadkach (zwykły dzień pracy)
+100% — nadgodziny w NOCY, w NIEDZIELE i ŚWIĘTA niebędące dniami pracy wg
+       rozkładu, w dniu wolnym za pracę w niedzielę/święto (§1 pkt 1) oraz za
+       przekroczenie normy ŚREDNIOTYGODNIOWEJ (§2)
+50%  — nadgodziny w każdym innym dniu (§1 pkt 2)
 ```
 
 ### Czas wolny ZAMIAST dodatku (art. 151² i n.)
@@ -152,14 +162,22 @@ BEZ WNIOSKU pracownika (z inicjatywy pracodawcy) — czas wolny w wymiarze
   wolnego), udzielany W TYM SAMYM okresie rozliczeniowym
 ```
 
-**Pracownicy pracujący STALE poza zakładem pracy** (np. przedstawiciele
-handlowi) — art. 151⁵ — odrębne zasady rozliczania nadgodzin, sprawdź
-dokładną treść przy konkretnej sprawie.
+⚠️ **Bez wynagrodzenia i dodatku (art. 151⁴):** pracownicy zarządzający zakładem w imieniu
+pracodawcy i kierownicy wyodrębnionych komórek za pracę w razie konieczności poza normalnymi
+godzinami; kierownikom komórek należą się za niedzielę i święto, jeżeli nie dostali dnia wolnego.
+
+**Praca w dniu wolnym z pięciodniowego tygodnia (np. w sobotę):** inny DZIEŃ WOLNY do końca okresu
+rozliczeniowego, w terminie uzgodnionym z pracownikiem (art. 151³).
+
+Pracownikom pracującym STALE poza zakładem pracy wynagrodzenie z dodatkiem za
+nadgodziny można zastąpić RYCZAŁTEM (art. 151¹ §4). Art. 151⁵ dotyczy DYŻURU:
+nie wlicza się do czasu pracy, jeżeli pracownik nie pracował; poza dyżurem domowym
+przysługuje czas wolny albo wynagrodzenie.
 
 ### ⚡ NOWELIZACJA 2026 (Dz.U. 2026 poz. 25, w życie 27.01.2026)
 
-Ustawa z 4.12.2025 o zmianie Kodeksu pracy — dopuszcza FORMĘ
-ELEKTRONICZNĄ (obok pisemnej) dla:
+Ustawa z 4.12.2025 o zmianie Kodeksu pracy — zamiast wniosku pisemnego
+wniosek w POSTACI PAPIEROWEJ LUB ELEKTRONICZNEJ dla:
 - wniosku o udzielenie czasu wolnego za nadgodziny (art. 151² §1),
 - wniosku o wyjście prywatne w czasie pracy (art. 151 §2¹),
 - wniosków o indywidualny rozkład czasu pracy (art. 142), system
@@ -171,12 +189,14 @@ pracownicze.md`).
 
 ---
 
-## 5. PRACA W PORZE NOCNEJ I W NIEDZIELE/ŚWIĘTA (Rozdziały VI-VII, ⚠️ częściowo zweryfikowane)
+## 5. PRACA W PORZE NOCNEJ I W NIEDZIELE/ŚWIĘTA (Rozdziały VI-VII)
 
-⚠️ Dokładna treść art. 151⁷-151¹² NIE została w pełni zbadana w tej
-sesji — obejmuje definicję pory nocnej, dodatek za pracę w nocy, oraz
-zasady dopuszczalności/rekompensaty pracy w niedziele i święta.
-Zweryfikuj na ISAP przy konkretnej sprawie.
+- Pora nocna: 8 godzin między 21:00 a 7:00 (art. 151⁷ §1); pracujący w nocy — co najmniej
+  3 h na dobę lub 1/4 czasu pracy w okresie rozliczeniowym (§2).
+- Dodatek nocny: 20% stawki godzinowej z minimalnego wynagrodzenia (art. 151⁸ §1).
+- Niedziela: dzień wolny w 6 dni przed lub po, inaczej do końca okresu rozliczeniowego, a w
+  braku — dodatek 100% za godzinę; święto: dzień wolny w okresie rozliczeniowym, w braku — też
+  dodatek 100% (art. 151¹¹ § 1–3).
 
 ---
 
@@ -197,7 +217,7 @@ Zweryfikuj na ISAP przy konkretnej sprawie.
 □ Ustal, czy pracownik dostał dodatek (50%/100%) czy czas wolny —
   i czy proporcja czasu wolnego (1:1 na wniosek, 1:1,5 z inicjatywy
   pracodawcy) była prawidłowa
-□ Sprawdź ograniczenia podmiotowe (rodzic dziecka do 4 lat, niepełnosprawność)
+□ Sprawdź ograniczenia podmiotowe (ciąża, młodociany, dziecko do 8 lat, niepełnosprawność)
 □ Sprawdź PRZEDAWNIENIE roszczenia o dodatek za nadgodziny — 3 lata,
   patrz `mod-KP-dzial-V-XIV-odpowiedzialnosc-materialna-przedawnienie.md`
 ```
@@ -213,8 +233,8 @@ Zweryfikuj na ISAP przy konkretnej sprawie.
 - **`mod-ustawa-rehabilitacja-PFRON.md`** — ograniczenia nadgodzin dla
   pracowników z niepełnosprawnością.
 - **`mod-ustawa-PIP-inspekcja-pracy.md`** — kontrola PIP w zakresie
-  czasu pracy; podwyższone kary (do 90 000 zł) po reformie 2026 za
-  naruszenia przepisów o czasie pracy.
+  czasu pracy; grzywna za naruszenie przepisów o czasie pracy: od 2000 zł do
+  60 000 zł (art. 281 § 1 pkt 5 KP; 90 000 zł dotyczy tylko wypadku z § 2).
 
 ---
 

@@ -1,10 +1,10 @@
 # mod-lowieckie-straz-lowiecka-PSL-uprawnienia
 
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
-**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK (Kodeks karny) — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j.: 2026/1466 od 2026-11-21 — art. 42, 84).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres:** Prawo łowieckie (ustawa z 13.10.1995 r., t.j. Dz.U. 2025 poz. 539),
 Rozdział 7 — Straż łowiecka, art. 36, 37, 38, **38a**, 39, 40, 41.
@@ -179,8 +179,7 @@ ustawy w treści przepisu jest historyczna — aktualną ustalać z
   z ustawy o ŚPB i BP.
 
 ⛔ **HARDGATE:** powyższe to **odesłania do jednostek redakcyjnych innej
-ustawy**. Ich treści merytorycznej NIE ustalono w tej sesji.
-⚠️ [NIEWERYFIKOWANE] brzmienie art. 11, 12, 45 i 47 ustawy o ŚPB i BP —
+ustawy**. Treść art. 11, 12, 45 i 47 — zob. pkt 1 listy na końcu modułu;
 **przed sporządzeniem jakiegokolwiek pisma odczytać je ze źródła**
 (ustawa o środkach przymusu bezpośredniego i broni palnej, **Dz.U. 2026
 poz. 244** t.j.; ⏳ Po t.j.: Dz.U. 2026 poz. 737, 815 (od 4.07.2026) — zm.
@@ -207,12 +206,13 @@ sprawdzić przed powołaniem pkt 1; styk z
 Na **sposób przeprowadzenia czynności** z ust. 2 przysługuje **zażalenie do
 PROKURATORA**.
 
-To jedyna ścieżka kwestionowania czynności PSŁ przewidziana w tym rozdziale —
-**nie jest to zażalenie do sądu ani skarga administracyjna**. Wpisać do
+To jedyna ścieżka przewidziana W TYM ROZDZIALE i dotyczy SPOSOBU czynności.
+⛔ Nie zastępuje środków sądowych: na przeszukanie, zatrzymanie rzeczy i inne
+czynności — zażalenie do SĄDU REJONOWEGO (art. 236 § 1 KPK), na zatrzymanie
+osoby — do SĄDU (art. 246 KPK), mandat — uchylenie przez sąd (art. 101 KPW). Wpisać do
 kalendarza terminów natychmiast po przyjęciu sprawy.
-⚠️ [NIEWERYFIKOWANE] termin do wniesienia zażalenia (przepis go nie
-określa — prawdopodobne odesłanie do KPK przez ust. 1, ale **nie
-potwierdzone w tej sesji**); ustalić przed wniesieniem.
+Termin: przepis go nie określa; przez ust. 1 przyjmować 7 dni (art. 460 KPK,
+art. 108 § 1 KPW) — zob. pkt 2 listy na końcu modułu.
 ⚠️ Odnotować dla `prawo-polskie-v2/krajowe/shared/ZAZALENIE-ADRESAT-GATE.md` (F-13): to kolejny
 przypadek zażalenia o **nietypowym adresacie** — organ prokuratorski, nie sąd.
 
@@ -300,8 +300,9 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
 - [ ] Czy strażnik był **umundurowany** (art. 38a) / nosił **odznakę**
       i okazał **legitymację** na żądanie (art. 40 ust. 2)?
 - [ ] ⏱️ Czy wniesiono **zażalenie do PROKURATORA** na sposób
-      przeprowadzenia czynności (art. 39 ust. 10)? — nie do sądu, nie skargę
-      administracyjną. Termin ⚠️ do ustalenia przed wniesieniem.
+      przeprowadzenia czynności (art. 39 ust. 10)? Przy przeszukaniu,
+      zatrzymaniu rzeczy lub osoby — RÓWNOLEGLE zażalenie do SĄDU (art. 236,
+      246 KPK). Termin: 7 dni (§ 4 i pkt 2 listy na końcu).
 - [ ] Jeśli użyto **środków przymusu lub broni palnej** — odczytać ze źródła
       art. 11/12/45/47 ustawy o ŚPB i BP i sprawdzić **dokumentację** użycia
       (art. 39 ust. 5).
@@ -354,9 +355,10 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
    bezpośredniego i broni palnej (Dz.U. aktualny t.j. 2026 poz. 244; ⏳ Po t.j.:
    Dz.U. 2026 poz. 737, 815 (od 4.07.2026)):
    - **Art. 11** (przesłanki użycia środków przymusu bezpośredniego) —
-     katalog otwiera m.in. "konieczność odparcia bezpośredniego,
-     bezprawnego zamachu na życie, zdrowie lub wolność uprawnionego lub
-     innej osoby" (pkt 1) — PSŁ ma odesłanie do pkt 1–3, 8 i 10–14
+     pkt 1: wyegzekwowanie wymaganego prawem zachowania zgodnie z wydanym
+     poleceniem; pkt 2: odparcie bezpośredniego, bezprawnego zamachu na
+     życie, zdrowie lub wolność; pkt 3: przeciwdziałanie czynnościom
+     zmierzającym bezpośrednio do takiego zamachu — PSŁ ma odesłanie do pkt 1–3, 8 i 10–14
      (ustalone w sesji wcześniejszej), więc dysponuje szerokim, ale nie
      pełnym katalogiem. ⚠️ KOREKTA: art. 11 liczył 15 punktów (nie 21);
      od 4.07.2026 liczy **17** — „w art. 11 w pkt 15 kropkę zastępuje się
@@ -372,12 +374,13 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      zdrowie lub wolność uprawnionego lub innej osoby, albo konieczność
      przeciwdziałania czynnościom zmierzającym bezpośrednio do takiego
      zamachu" — PSŁ odesłanie do pkt 1 lit. a i pkt 2 (ustalone wcześniej)
-     = **wyłącznie obrona życia/zdrowia**, NIE obejmuje ochrony mienia czy
-     obiektów (te są w dalszych punktach art. 45, do których PSŁ nie ma
-     dostępu).
-   - **Art. 47** (przesłanki WYKORZYSTANIA broni palnej — czyli strzał NIE
-     w kierunku osoby/zwierzęcia w celu obezwładnienia, tylko np.
-     ostrzegawczy) — katalog 7-punktowy, od 4.07.2026 **8-punktowy**
+     = obrona życia, zdrowia lub wolności oraz (pkt 2) przeciwstawienie się
+     osobie, która nie porzuca broni lub niebezpiecznego przedmiotu na wezwanie
+     albo usiłuje bezprawnie odebrać broń; NIE obejmuje ochrony mienia czy
+     obiektów (pkt 1 lit. b i c, do których PSŁ nie ma dostępu).
+   - **Art. 47** (przesłanki WYKORZYSTANIA broni palnej — czyli strzał
+     w kierunku zwierzęcia, przedmiotu albo innym kierunku niestwarzającym
+     zagrożenia dla OSOBY; strzał do osoby to UŻYCIE — art. 45) — katalog 7-punktowy, od 4.07.2026 **8-punktowy**
      (dodany pkt 8: „zniszczenia albo unieruchomienia bezzałogowego obiektu
      lądowego w przypadkach, o których mowa w art. 11 pkt 17." — zm. Dz.U.
      2026 poz. 815, od 4.07.2026; poza odesłaniem PSŁ): zatrzymanie pojazdu zagrażającego
@@ -387,9 +390,8 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      — praktycznie istotne dla PSŁ, strzał ostrzegawczy (pkt 6). PSŁ
      odesłanie do pkt 1, 3, 5 i 6 (ustalone wcześniej) — **potwierdza się,
      że PSŁ MOŻE strzelać do zagrażającego zwierzęcia (pkt 5) oraz oddać
-     strzał ostrzegawczy (pkt 6), ale NIE do zatrzymywania pojazdów (pkt 1
-     jest formalnie w odesłaniu, ale w kontekście łowieckim rzadko
-     aktualny) ani przy pokonywaniu przeszkód budowlanych (pkt 2 poza
+     strzał ostrzegawczy (pkt 6), a także
+     zatrzymać pojazd zagrażający życiu lub zdrowiu (pkt 1), ale NIE przy pokonywaniu przeszkód budowlanych (pkt 2 poza
      odesłaniem PSŁ)**.
    - **Art. 12** (katalog środków przymusu bezpośredniego, pełny) —
      **✅ ZWERYFIKOWANE (2026-08-18), Dz.U. 2026 poz. 244 t.j.** — ⚠️ katalog
@@ -429,9 +431,10 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      (przykłady zastosowania u innych służb — Policja, Straż Leśna, KAS —
      dające czytelny wzorzec redakcyjny odesłań analogicznych do PSŁ).
    **Wniosek praktyczny:** PSŁ ma wyraźnie WĄSKIE uprawnienia w zakresie
-   broni palnej — użycie tylko w obronie życia/zdrowia (nie mienia),
-   wykorzystanie głównie do neutralizacji zagrażającego zwierzęcia i
-   strzału ostrzegawczego. To istotnie zawęża pole manewru prawnego przy
+   broni palnej — użycie w obronie życia, zdrowia lub wolności i w przypadkach
+   z art. 45 pkt 2 (nie w obronie mienia), wykorzystanie z art. 47 pkt 1, 3, 5
+   i 6: zatrzymanie pojazdu, zaalarmowanie, unieszkodliwienie zwierzęcia, strzał
+   ostrzegawczy. To istotnie zawęża pole manewru prawnego przy
    ocenie ewentualnego przekroczenia uprawnień przez strażnika.
 2. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 3):** termin do wniesienia
    zażalenia z art. 39 ust. 10 — sam przepis Prawa łowieckiego nie określa
@@ -441,9 +444,9 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
    lub sprzeciw wnosi się w terminie 7 dni od daty ogłoszenia postanowienia,
    a jeżeli ustawa nakazuje doręczenie postanowienia – od daty doręczenia"
    (potwierdzone: lexlege.pl, arslege.pl, sip.lex.pl, aktualny t.j.
-   Dz.U. 2026 poz. 490) — analogicznie **art. 103 KPW** dla spraw o wykroczenia
-   łowieckie (odpowiednik 7-dniowy, NIE odczytany źródłowo w tej sesji —
-   ⚠️ [NIEWERYFIKOWANE] tylko dla gałęzi KPW, gałąź KPK zamknięta).
+   Dz.U. 2026 poz. 490) — analogicznie **art. 108 § 1 KPW** dla spraw
+   o wykroczenia łowieckie: 7 dni, a przy zaskarżeniu czynności — od daty jej
+   dokonania (t.j. Dz.U. 2026 poz. 1336).
 3. ✅ **CZĘŚCIOWO ZWERYFIKOWANE (2026-08-18, F-91 pkt 1):** metryki
    rozporządzeń z delegacji art. 41 ust. 1-3 — **znaleziono, NIE
    ostatecznie potwierdzono jako aktualnie obowiązujące** (brak dostępu
@@ -456,12 +459,10 @@ sesji 16b). Nie powoływać żadnego z nich bez odczytu ze źródła.
      odnalezione źródło — rozp. z 1997 r. (Dz.U. 1997 nr 73 poz. 460);
      ⚠️ nieustalone, czy istnieje nowszy następca — do sprawdzenia.
    - art. 41 ust. 2 pkt 2 i ust. 3 (broń palna bojowa, myśliwska
-     śrutowa, amunicja, miotacze gazu w siedzibach PSŁ): **DWIE
-     kolejne wersje odnalezione** — Dz.U. 2002 nr 179 poz. 1497 (broń
-     krótka) i Dz.U. 2005 nr 116 poz. 984 (bojowa/śrutowa/miotacze) —
-     ⚠️ relacja między nimi (czy 2005 w całości zastąpiło 2002, czy
-     regulują różny zakres broni) NIE rozstrzygnięta źródłowo w tej
-     sesji.
+     śrutowa, amunicja, miotacze gazu w siedzibach PSŁ): obie
+     odnalezione wersje wg ELI utraciły moc: Dz.U. 2002 nr 179 poz. 1497 —
+     30.06.2005, Dz.U. 2005 nr 116 poz. 984 — 6.06.2014. Następcy nie znaleziono
+     w ELI; nie powoływać żadnej z nich jako obowiązującej.
    Zapoznaj się z art. 49 ust. 1 (szacowanie szkód) osobno w module
    szkód łowieckich — rozp. MŚ z 16.04.2019 r., Dz.U. 2019 poz. 776.
    **Pozostaje otwarte:** ostateczne potwierdzenie aktualności (czy

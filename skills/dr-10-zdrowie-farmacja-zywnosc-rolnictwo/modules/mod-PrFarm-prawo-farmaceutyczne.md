@@ -1,16 +1,20 @@
 # Moduł [AA] — Prawo Farmaceutyczne
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103).
-**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38d, 38e).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
+**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
 **Akt:** UIA (ustawa o izbach aptekarskich) — t.j. Dz.U. 2025 poz. 1693.
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a).
-**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 7, 10, 14, 26, 30a, 30b, 35; 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
-**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132c, 132d; 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a, 189a, 189b; 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a).
+**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
+**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
+**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 19a, 20, 23c–23e, 23g–23i (dodane), 42d, 42f, 42i, 42j, 47c, 59b, 87a, 106, 154a (dodany), 188, 188e; 2025/1537 od 2026-07-01 — art. 20 ust. 10d, 23, 23f (dodany); 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 [OD 2026-12-31: 2026/1713] — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); przejściowe art. 7–10 ustawy 2026/1713).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
-**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399.
-**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UBZZ (ustawa o bezpieczeństwie żywności i żywienia) — t.j. Dz.U. 2026 poz. 1399 (przyszłe ujęte w t.j.: 2026/1123 [OD 2027-09-01: 2026/1123] — art. 103 ust. 1 pkt 10, art. 103 ust. 1 pkt 11 (dodany), art. 103 ust. 2 pkt 2).
+**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+
+**Reforma farmaceutyczna UE [OD 2028-12-24]:** rozporządzenie (UE) 2026/2648 zastępuje rozp. 726/2004, 141/2000 i 1901/2006 (stosowanie od 24.12.2028; wcześniej — art. 187: m.in. art. 41–45, 116–119
+i 133–140 od wejścia w życie 23.12.2026, art. 120–132 od 24.06.2027). Dyrektywa (UE) 2026/2649 zastępuje dyrektywy 2001/83/WE i 2009/35/WE od 24.12.2028 (art. 220; transpozycja do tego dnia — art. 222;
+postępowania w toku — art. 221). ⛔ Do 23.12.2028 stosuj akty dotychczasowe; ustawę transponującą sprawdź w ELI.
 
 **Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 **Zakres:** Dopuszczanie produktów leczniczych do obrotu (pozwolenie, import
@@ -49,7 +53,7 @@ Rozdz. 1  Przepisy ogólne (art. 1–2a)        → definicje, zakres
 Rozdz. 2  Dopuszczanie do obrotu (art. 3–36aa) → pozwolenie, UPL, import docelowy
 Rozdz. 2¹ Nadzór nad bezpieczeństwem (art. 36b–37) → farmakovigilancja
 Rozdz. 2b Przepisy ogólne o zezwoleniach (art. 37am–37au)
-Rozdz. 2c Monitorowanie przewozu (art. 37av–37z) → braki dostępności
+Rozdz. 2c Monitorowanie przewozu (art. 37av–37azg) → braki dostępności
 Rozdz. 3  Wytwarzanie i import (art. 38–51a) → GMP, zezwolenia wytwórcze
 Rozdz. 3a Substancje czynne (art. 51b–51m)   → API, GMP substancji
 Rozdz. 4  Reklama (art. 52–64)               → zakazy i wymogi
@@ -104,23 +108,22 @@ roszczenia procesowe → `prawo-polskie-v2/krajowe/shared/TERM-CALC.md`, `shared
 
 ## ⚠️ WAŻNE ZMIANY 2025–2026 — WERYFIKUJ PRZED SPRAWĄ
 
-### Nowelizacje PF po t.j. Dz.U. 2026 poz. 612 (weryfikuj w ISAP)
+### Nowelizacje z 2025 r. (sprzed t.j. Dz.U. 2026 poz. 612; nowelizacje PO t.j. — nagłówek modułu)
 | Nowelizacja | Zakres |
 |---|---|
 | Dz.U. 2025 poz. 924 | Zm. art. 36z ust. 2 pkt 4 — brak wymogu wskazania miejsca dostawy |
 | Dz.U. 2025 poz. 1416 | Zmiany PF — weryfikuj pełny zakres w ELI (RZĄD 1) |
-| Dz.U. 2025 poz. 1537 | Zmiany podstawowych warunków prowadzenia apteki (rozp. MZ) |
+| Dz.U. 2025 poz. 1537 | Ustawa z 26.09.2025 zmieniająca ustawę o świadczeniach i inne; to nie rozporządzenie o aptekach |
 
-### Reklama aptek (art. 94a PF) — PRZEŁOMOWA ZMIANA
-- **Wyrok TSUE z 19.06.2025, C-200/2024:** całkowity zakaz reklamy aptek narusza dyrektywę 2000/31/WE oraz swobodę przedsiębiorczości.
-- **Projekt nowelizacji art. 94a PF** (stan: projekt rządowy, planowane przyjęcie przez RM — III kw. 2026) — zakaz ma być zastąpiony ograniczonym systemem reklamy neutralnej/obiektywnej.
-- ⚠️ Do czasu wejścia w życie nowelizacji — **art. 94a PF (zakaz) nadal obowiązuje.** Weryfikuj status projektu: legislacja.rcl.gov.pl / gov.pl
+### Reklama aptek (art. 94a PF) — w brzmieniu od 2026-12-03 (2026/1518)
+- Całkowity zakaz reklamy aptek i punktów aptecznych obowiązywał do 2026-12-02. Od 2026-12-03 art. 94a ust. 1 definiuje reklamę apteki, ust. 1b–1d wyznaczają jej zakazane formy, ust. 1a utrzymuje zakaz reklamy placówek obrotu pozaaptecznego tylko co do produktów leczniczych; kara z art. 129b — do 1 000 000 zł. Szczegóły i przepisy przejściowe (art. 2 ustawy 2026/1518): sekcja „REKLAMA APTEK” niżej.
+- Kontekst: wyrok TSUE C-200/24 z 19.06.2025, Komisja/Polska (ECLI:EU:C:2025:459) — uchybienie zobowiązaniom, zakaz reklamy aptek; potwierdzony w EUR-Lex 2026-12-23.
 
 ### Planowana deregulacja PF (projekt UDER114)
 - Zmiany dotyczące aptek, kar GIF, badań jakościowych, przedłużania pozwoleń na dopuszczenie, wymagań wobec Osób Wykwalifikowanych.
 - Planowane przyjęcie przez RM: III kwartał 2026 r. — weryfikuj aktualny status w legislacja.rcl.gov.pl
 
-*Weryfikacja: 22.05.2026 | Źródła: ELI (RZĄD 1), alertmedyczny.pl, gov.pl (projekt UDER114), TSUE C-200/2024*
+*Weryfikacja: 22.05.2026 | Źródła: ELI (RZĄD 1), alertmedyczny.pl, gov.pl (projekt UDER114), TSUE C-200/24*
 
 ---
 
@@ -245,13 +248,20 @@ Przed końcową odpowiedzią sprawdź:
 
 ## TERMINY — SPRAWDŹ JAKO PIERWSZE
 ```
-Odwołanie od decyzji GIF / WIF:                    14 dni (art. 129 §2 KPA)
-Skarga do WSA:                                     30 dni od decyzji II inst.
+Odwołanie od decyzji WIF do GIF:                   14 dni (art. 112 ust. 3 PF, art. 129 § 2 KPA)
+Decyzja GIF lub MZ wydana w I instancji:           wniosek o ponowne rozpatrzenie, 14 dni (art. 127 § 3 KPA)
+                                                   ALBO od razu skarga do WSA (art. 52 § 3 PPSA)
+Sprzeciw GIF wobec zamiaru wywozu lub zbycia:      wniosek o ponowne rozpatrzenie, 7 dni od publikacji sprzeciwu
+                                                   (art. 37av ust. 7 PF)
+Skarga do WSA:                                     30 dni od doręczenia rozstrzygnięcia (art. 53 § 1 PPSA)
 Cofnięcie zezwolenia na prowadzenie apteki:        postępowanie KPA — 14 dni na odwołanie
-Sprzeciw WIF wobec uruchomienia apteki:            30 dni od zgłoszenia
+Sprzeciw WIF wobec zmiany kierownika apteki:       30 dni od złożenia wniosku (art. 88 ust. 2d PF);
+                                                   uruchomienie apteki wymaga zezwolenia (art. 99 ust. 1 PF)
 Pozwolenie na dopuszczenie do obrotu (rejestracja): URPL — weryfikuj aktualny termin
 Termin na uzupełnienie braków formalnych:          wyznaczony przez organ
-Odpowiedzialność zawodowa farmaceuty:              brak terminu zawitego na skargę
+Odpowiedzialność zawodowa farmaceuty:              wszczęcie w 3 lata od czynu; karalność ustaje po 5 latach;
+                                                   przestępstwo: nie wcześniej niż przedawnienie karne
+                                                   (art. 56 ustawy o izbach aptekarskich)
 ```
 
 ## FAZA 0 — INTAKE
@@ -268,15 +278,15 @@ Odpowiedzialność zawodowa farmaceuty:              brak terminu zawitego na sk
   → kwestia refundacji / cenowa
   → sprawa dyscyplinarna farmaceuty
 □ Jaka data decyzji / zdarzenia? (termin odwołania)
-□ Czy sprawa dotyczy obrotu produktami z art. 37j–37n PF (hurtownie)?
+□ Czy sprawa dotyczy obrotu hurtowego (art. 72–85a PF)?
 ```
 
 ## MAPA ORGANÓW I KOMPETENCJI
 ```
 GIF (Główny Inspektor Farmaceutyczny):
   → Organ II inst. od decyzji WIF
-  → Nadzór nad hurtowniami ogólnopolskimi i wytwórcami
-  → Rejestr aptek szpitalnych / zakładowych
+  → Nadzór nad hurtowniami farmaceutycznymi i wytwórcami
+  → (rejestr aptek, w tym szpitalnych i zakładowych, prowadzi WIF — art. 107 ust. 1)
   → Postępowanie w sprawie wycofania produktu z obrotu
 
 WIF (Wojewódzki Inspektor Farmaceutyczny):
@@ -302,14 +312,15 @@ NIA (Naczelna Izba Aptekarska):
 
 ### Warunki uzyskania (art. 99 PF)
 ```
-□ Podmiot: wyłącznie farmaceuta (osoba fizyczna) lub spółka jawna/partnerska
+□ Podmiot (ust. 4): farmaceuta (osoba fizyczna), spółka jawna/partnerska farmaceutów lub uczelnia
   → Zakaz: sieci apteczne (>1% aptek w woj.), hurtownie, producenci, sklepy ogólne
   → "Apteka dla aptekarza": zasada z nowelizacji 2017 r. — weryfikuj aktualne wyjątki
 □ Lokal: spełnia wymagania architektoniczne i sanitarne (rozporządzenie MZ)
 □ Kierownik apteki (art. 88 ust. 2 PF): 5 lat stażu w aptece ogólnodostępnej albo specjalizacja + 2 lata stażu
-□ Godziny otwarcia: min. 8h/dobę, w woj. i powiatach wg rozporządzenia
+□ Godziny otwarcia: dostosowane do potrzeb ludności powiatu, w tym dyżury nocne i świąteczne (art. 94 PF); brak ustawowego minimum 8 h
 □ Przynależność do izby aptekarskiej
-□ Brak przesłanek odmowy z art. 99 ust. 3 i 3a PF (niżej)
+□ Brak przesłanek odmowy z art. 99 ust. 3 i 3a PF (niżej) oraz z art. 101 PF, m.in. cofnięcie zezwolenia lub kara
+  z art. 127, 127b, 127c w ostatnich 3 latach, skazanie z art. 126b lub 126c, brak rękojmi
 
 PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
   → ust. 3 pkt 1: hurtownia / pośrednictwo w obrocie lekami — odmowa
@@ -324,10 +335,11 @@ PRZESŁANKI ODMOWY I KRYTERIA (art. 99 PF — t.j. Dz.U. 2026 poz. 612):
 
 ### Cofnięcie zezwolenia (art. 103 PF)
 ```
-OBLIGATORYJNE COFNIĘCIE gdy:
-  → Apteka rażąco narusza przepisy PF (po wcześniejszym wezwaniu do usunięcia)
-  → Przestała spełniać warunki wymagane przy udzieleniu zezwolenia
-  → Farmaceuta-właściciel utracił prawo wykonywania zawodu
+OBLIGATORYJNE (ust. 1, 1a): obrót produktami niedopuszczonymi; naruszenie art. 86a; utrata prawa
+  wykonywania zawodu uniemożliwiająca prowadzenie apteki; okoliczność z art. 101 pkt 3; przejęcie kontroli
+  wbrew art. 99 ust. 3aa (ust. 2a)
+FAKULTATYWNE (ust. 2): nieusunięte uchybienia z decyzji WIF, utrudnianie kontroli, uporczywe
+  niezaspokajanie potrzeb, nieuruchomienie w 4 mies. lub przerwa co najmniej 6 mies. i dalsze punkty
 
 TRYB:
   Kontrola WIF → protokół → decyzja WIF
@@ -336,26 +348,53 @@ TRYB:
   ↓ [30 dni] skarga do WSA → NSA
 ```
 
-## REKLAMA APTEK — STAN NA DZIEŃ WERYFIKACJI (22.05.2026)
+## REKLAMA APTEK — art. 94a i 129b PF w brzmieniu od 2026-12-03 (2026/1518)
 ```
-OBECNY STAN: art. 94a PF (zakaz) NADAL OBOWIĄZUJE
+STAN OD 2026-12-03 (ustawa 2026/1518, art. 1 pkt 1 i 3; wejście w życie — art. 3):
+  → Całkowity zakaz reklamy aptek i punktów aptecznych (art. 94a ust. 1 w brzmieniu
+    do 2026-12-02) NIE OBOWIĄZUJE; reklama apteki/punktu dozwolona w granicach ust. 1b.
+  → art. 94a ust. 1 — definicja reklamy apteki lub punktu aptecznego (zachęcanie do
+    skorzystania z oferty w celu zwiększenia sprzedaży asortymentu, usług, świadczeń
+    lub programów wynikających z przepisów prawa)
+  → art. 94a ust. 1a — zakaz reklamy placówek obrotu pozaaptecznego i ich działalności
+    odnoszącej się do produktów leczniczych (wyroby medyczne skreślone od 2026-12-03)
+  → art. 94a ust. 1b pkt 1–8 — reklama apteki/punktu NIE MOŻE: oferować korzyści za nabycie
+    asortymentu lub skorzystanie z usług; być reklamą porównawczą (art. 16 ust. 3 UZNK);
+    kierować się do osób poniżej 18 lat ani używać ich wizerunku lub głosu; wykorzystywać
+    wizerunku/głosu osób znanych publicznie lub z wykształceniem medycznym (ani ich zaleceń);
+    wykorzystywać wizerunku/głosu farmaceutów z naruszeniem zasad wykonywania zawodu;
+    sugerować pogorszenia zdrowia przy nieskorzystaniu z oferty; być reklamą z art. 16
+    ust. 1 pkt 1–3 UZNK; być łączona z informacjami niezwiązanymi z działalnością apteki
+  → art. 94a ust. 1c — zakazy z ust. 1b niezależnie od tego, czy reklamę prowadzi,
+    finansuje lub organizuje podmiot prowadzący aptekę czy podmiot trzeci;
+    ust. 1d — wizerunek lub głos faktycznej osoby albo wygenerowany cyfrowo
+  → art. 94a ust. 2 — nadzór WIF; ust. 3 — decyzja WIF nakazująca zaprzestanie prowadzenia,
+    finansowania lub organizowania reklamy naruszającej ust. 1a lub 1b; może nakazać
+    publikację decyzji, sprostowanie reklamy lub usunięcie naruszeń; ust. 4 — rygor
+    natychmiastowej wykonalności
+  → art. 108 ust. 4 pkt 7 lit. c — decyzje Inspekcji Farmaceutycznej także w zakresie
+    reklamy placówek obrotu pozaaptecznego i ich działalności
 
-WYROK TSUE C-200/2024 (19.06.2025):
-  → TSUE uznał, że całkowity zakaz reklamy aptek narusza:
-    - Dyrektywę 2000/31/WE (handel elektroniczny)
-    - Swobodę przedsiębiorczości (art. 49 TFUE)
-  → Polska ma obowiązek dostosowania prawa
+SANKCJE (art. 129b w brzmieniu od 2026-12-03):
+  → ust. 1 — kara pieniężna do 1 000 000 zł za prowadzenie, finansowanie lub organizowanie
+    reklamy z naruszeniem art. 94a ust. 1a lub 1b (do 2026-12-02: do 50 000 zł)
+  → ust. 1a — do 1 000 000 zł za niewykonanie nakazu z art. 94a ust. 3 albo ponowną
+    reklamę objętą decyzją
+  → ust. 1b — naruszenie ust. 1b dotyczące kilku aptek/punktów: kara odrębnie za każdą
+  → ust. 2 — nakłada WIF decyzją; kryteria: okres, stopień, okoliczności naruszenia,
+    uprzednie naruszenia, możliwości finansowe podmiotu
 
-PROJEKT NOWELIZACJI:
-  → Planowane uchylenie art. 94a i zastąpienie ograniczonym systemem reklamy
-    neutralnej / obiektywnej
-  → Status: projekt rządowy; planowane przyjęcie przez RM III kw. 2026
-  → ⚠️ Do czasu wejścia w życie — zakaz reklamy OBOWIĄZUJE
-  → Weryfikuj: legislacja.rcl.gov.pl / gov.pl (projekt UDER114)
+PRZEPISY PRZEJŚCIOWE (art. 2 ustawy 2026/1518):
+  → ust. 1 — postępowania z art. 94a ust. 3 i art. 129b (brzmienie dotychczasowe) wszczęte
+    i niezakończone decyzją ostateczną przed 2026-12-03, dotyczące reklamy aptek i punktów
+    aptecznych oraz placówek obrotu pozaaptecznego w zakresie wyrobów medycznych —
+    UMORZENIE (decyzja o umorzeniu bez uzasadnienia)
+  → ust. 2 — takie postępowania dotyczące reklamy placówek obrotu pozaaptecznego
+    w zakresie produktów leczniczych — przepisy dotychczasowe
 
-RYZYKO: postępowania GIF/WIF za naruszenie art. 94a PF mimo wyroku TSUE —
-  rozważ powołanie się na wyrok TSUE i bezpośrednią skuteczność dyrektywy
-  (weryfikuj aktualną linię NSA przed powołaniem: orzeczenia-sadowe-v2)
+KONTEKST: wyrok TSUE C-200/24 Komisja/Polska (ECLI:EU:C:2025:459)
+  z 19.06.2025 (zakaz reklamy aptek a dyrektywa 2000/31/WE i art. 49, 56 TFUE; uchybienie zobowiązaniom) — potwierdzony
+  w EUR-Lex 2026-12-23; sentencję odczytaj przed cytowaniem.
 ```
 
 ## REFUNDACJA I CENY
@@ -368,12 +407,13 @@ OBWIESZCZENIE MZ: aktualizacja co 3 miesiące (1 styczeń, kwiecień, lipiec, pa
 DECYZJA REFUNDACYJNA:
   → Podmiot odpowiedzialny składa wniosek refundacyjny do MZ
   → Negocjacje z Komisją Ekonomiczną MZ
-  → Decyzja MZ → odwołanie do MZ (III KPA) → skarga do WSA
+  → Decyzja MZ → wniosek o ponowne rozpatrzenie (14 dni, art. 127 § 3 KPA) albo od razu skarga do WSA (30 dni)
 
 CENY LEKÓW REFUNDOWANYCH:
   → Urzędowe ceny zbytu dla refundowanych — ustalane decyzją MZ
   → Marże hurtowe i apteczne: ustawowe, stałe
-  → Apteka nie może udzielać rabatów na leki refundowane (naruszenie → kara WIF)
+  → Apteka nie może udzielać rabatów na leki refundowane (naruszenie → kara WIF do 5% obrotu
+    lekami refundowanymi, art. 50 ust. 1 pkt 4 i ust. 4, art. 53 ust. 2 ustawy refundacyjnej)
 ```
 
 ## PRODUKTY LECZNICZE — DOPUSZCZENIE DO OBROTU (URPL)
@@ -384,8 +424,11 @@ TRYBY:
   C. Procedura wzajemnego uznania (MRP) — rozszerzenie istniejącego pozwolenia
   D. Procedura centralna (EMA) — pozwolenie EU-wide (lek innowacyjny, biologiczny)
 
-POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat → odnowienie (art. 28 PF)
-(Zezwolenie na aptekę: bezterminowe — do cofnięcia przez organ; patrz art. 103 PF)
+POZWOLENIE NA PRODUKTY LECZNICZE: 5 lat → przedłużenie na czas nieokreślony na wniosek co najmniej 9 miesięcy przed upływem
+  (art. 29 ust. 2 PF); weterynaryjne: pozwolenie ważne bezterminowo, bez przedłużania (art. 5 ust. 2 rozp. (UE) 2019/6)
+(Zezwolenie na aptekę: bezterminowe — do cofnięcia (art. 103 PF) albo wygaśnięcia (art. 104 PF): rezygnacja, likwidacja,
+  przekształcenie albo śmierć, chyba że następca spełnia warunki z ust. 1a; taki spadkobierca lub małżonek składa do WIF wniosek o zmianę zezwolenia
+  w 12 miesięcy od śmierci, inaczej wygasa — ust. 1a–1b; bez uprawnień farmaceuty najwyżej 24 miesiące od śmierci)
 ZMIANA WARUNKÓW: CharPL, SPC — decyzja URPL; duże/małe zmiany (wg rozporządzeń)
 COFNIĘCIE POZWOLENIA: gdy lek nieskuteczny, szkodliwy lub fałszywych danych
 
@@ -414,8 +457,10 @@ TRYB: skarga do OIA → postępowanie wyjaśniające → rozprawa → orzeczenie
 Szanse: [0–100%]
 IN PLUS: uchybienie proceduralne WIF, brak spełnienia przesłanek cofnięcia (art. 103),
          upływ terminu na wydanie decyzji (bezczynność), kryterium demograficzne
-         niezastosowane prawidłowo, wyrok TSUE jako argument przy reklamie
-IN MINUS: udokumentowane naruszenie art. 94a / warunków PF, utrata prawa wyk. zawodu,
+         niezastosowane prawidłowo; przy reklamie aptek — zakres art. 94a ust. 1b
+         od 2026-12-03 i umorzenie spraw wszczętych przed tą datą (art. 2 ust. 1
+         ustawy 2026/1518)
+IN MINUS: udokumentowane naruszenie art. 94a ust. 1a/1b / warunków PF, utrata prawa wyk. zawodu,
           wielokrotne wezwania do usunięcia naruszeń zignorowane
 
 BENCHMARKING:
@@ -440,9 +485,9 @@ REKOMENDACJA: □ Odwołanie do GIF  □ Skarga do WSA  □ Wniosek o wstrzymani
 | Analiza szans odwołania | `analiza-sadowa-v6` |
 | Orzecznictwo NSA / WSA / TSUE | `orzeczenia-sadowe-v2` |
 
-*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje Dz.U. 2025 poz. 924, 1416, 1537*
+*PF: Dz.U. 2026 poz. 612 t.j. (obwieszczenie 17.04.2026) + nowelizacje po t.j.: Dz.U. 2026 poz. 791, 1004, 1079, 1518*
 *URPL: urpl.gov.pl | GIF: gif.gov.pl | NIA: nia.org.pl*
-*Projekt UDER114: legislacja.rcl.gov.pl | TSUE C-200/2024: curia.europa.eu*
+*Projekt UDER114: legislacja.rcl.gov.pl | TSUE C-200/24: curia.europa.eu*
 *Weryfikacja: 22.05.2026 — zakaz cytowania przepisów z pamięci*
 # Framework: Prawo Farmaceutyczne
 
@@ -467,8 +512,8 @@ Produkt leczniczy = substancja lub mieszanina substancji, o właściwościach:
 Kategorie:
   • Produkt leczniczy wydawany na receptę (Rx)
   • Produkt leczniczy wydawany bez recepty (OTC)
-  • Produkt leczniczy weterynaryjny
-  • Badany produkt leczniczy (w badaniu klinicznym)
+  • Produkt leczniczy weterynaryjny — dopuszczenie do obrotu: rozp. (UE) 2019/6 (art. 5), stosowane bezpośrednio
+  • Badany produkt leczniczy (w badaniu klinicznym) — ustawa o badaniach klinicznych (Dz.U. 2026 poz. 2 t.j.) + rozp. (UE) 536/2014, nie PF → `mod-ustawa-badania-kliniczne.md`
   • Immunologiczny produkt leczniczy (szczepionki)
   • Radiofarmaceutyk
   • Lek recepturowy i apteczny
@@ -486,7 +531,6 @@ REGUŁA: Do obrotu dopuszczone są produkty lecznicze, które uzyskały:
 
 PREZES URZĘDU = Prezes Urzędu Rejestracji Produktów Leczniczych, Wyrobów
                 Medycznych i Produktów Biobójczych (URPL) ✅ VER online 2026-06-14
-                (gov.pl/web/urpl) — "UPLWMiPB" to błędny wariant nazwy, NIE używać
 
 WYJĄTKI — bez pozwolenia dopuszczone są (art. 3 ust. 4 i art. 4 PF):
   → leki recepturowe i apteczne (sporządzane w aptece)
@@ -505,16 +549,17 @@ Wydawanie pozwolenia: procedura:
 ```
 Dopuszczenie do obrotu bez pozwolenia dla:
   → produktu leczniczego sprowadzanego z zagranicy
-  → na zapotrzebowanie lekarza dla konkretnego pacjenta
-  → gdy brak dostępności w Polsce (lub gdy wymaga tego interes pacjenta)
-
-Procedura:
-  → Lekarz wystawia zapotrzebowanie → do hurtowni farmaceutycznej
-  → Hurtownia składa wniosek przez SOID (System Obsługi Importu Docelowego)
-  → Prezes Urzędu wydaje zgodę (lub odmawia)
-  → Produkt może być wydany wyłącznie na receptę lekarza wnioskującego
-
-Podstawa prawna: art. 4 PF — weryfikuj aktualne brzmienie i procedurę w ELI (RZĄD 1)
+  → niezbędnego dla ratowania życia lub zdrowia pacjenta i dopuszczonego w kraju pochodzenia (ust. 1)
+  → podstawa: recepta oraz zapotrzebowanie lekarza potwierdzone przez konsultanta
+    z danej dziedziny medycyny (ust. 2)
+  → wyłączenia (ust. 3): odmowa lub cofnięcie pozwolenia; dostępny odpowiednik (ta sama
+    substancja, dawka i postać)
+Klęska żywiołowa / inne zagrożenie: czasowe dopuszczenie przez ministra zdrowia (ust. 8)
+Samo sprowadzenie: recepta i potwierdzone zapotrzebowanie — art. 4 ust. 1–2 nie przewiduje decyzji ministra ani
+  Prezesa URPL; obsługa elektroniczna (SOID) — sprawdź komunikat MZ
+REFUNDACJA takiego leku (osobno): wniosek pacjenta do ministra zdrowia, zgoda w 30 dni, zawieszenie na czas
+  rekomendacji Prezesa AOTMiT; po zgodzie opłata ryczałtowa za opakowanie (art. 39 ust. 1–3a ustawy refundacyjnej,
+  Dz.U. 2026 poz. 253)
 ```
 
 ---
@@ -524,9 +569,10 @@ Podstawa prawna: art. 4 PF — weryfikuj aktualne brzmienie i procedurę w ELI (
 ### Zezwolenie na wytwarzanie (art. 38 PF)
 
 ```
-Wytwarzanie i import produktów leczniczych wymaga zezwolenia Prezesa Urzędu.
+Wytwarzanie i import produktów leczniczych wymaga zezwolenia GŁÓWNEGO INSPEKTORA
+FARMACEUTYCZNEGO (art. 38 ust. 1–2 PF).
 
-WYJĄTKI (art. 38 ust. 1 pkt 1 PF — weryfikuj):
+WYJĄTKI (nie w art. 38 ust. 1, który nie ma punktów; terapia zaawansowana — wyjątek szpitalny: zgoda GIF, art. 38a):
   → apteki sporządzające leki recepturowe i apteczne
   → podmioty lecznicze wytwarzające produkty radiofarmaceutyczne na własne potrzeby
 
@@ -536,20 +582,21 @@ Wymogi dla wytwórcy:
   → system zarządzania jakością (QMS)
   → dokumentacja techniczna i rejestracyjna
 
-GMP = Dobra Praktyka Wytwarzania (art. 2 pkt 13 PF)
+GMP = Dobra Praktyka Wytwarzania (art. 2 pkt 7 PF)
   → gwarantuje że produkt wytwarzany i kontrolowany zgodnie z wymaganiami
   → weryfikacja przez GIF w toku inspekcji
 
-Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 47a PF)
+Zwolnienie serii = poświadczenie przez Osobę Wykwalifikowaną (art. 2 pkt 44 PF)
 ```
 
 ### Substancje czynne (API) — rozdział 3a PF
 
 ```
 Wytwarzanie, import i dystrybucja substancji czynnych (API):
-  → wymagają rejestracji u Prezesa Urzędu (nie pełnego zezwolenia wytwórczego)
-  → obowiązuje GMP substancji pomocniczych
-  → wytwórcy z państw trzecich: certyfikat GMP uznawany przez Prezesa Urzędu
+  → wymagają wpisu do Krajowego Rejestru Wytwórców, Importerów oraz Dystrybutorów Substancji
+    Czynnych — organ: GIF (art. 51b ust. 1–2 PF)
+  → obowiązuje GMP substancji czynnych
+  → wytwórcy z państw trzecich: nadzór i certyfikaty GMP — GIF
   → dostawcy API muszą figurować w dokumentacji rejestracyjnej leku
 ```
 
@@ -565,11 +612,12 @@ DEFINICJA REKLAMY (art. 52 ust. 1 PF — weryfikuj):
   produktu leczniczego, mające na celu zwiększenie liczby przepisywanych recept,
   dostarczania, sprzedaży lub konsumpcji produktów leczniczych.
 
-NIE JEST REKLAMĄ (art. 52 ust. 2 PF):
+NIE JEST REKLAMĄ (art. 52 ust. 3 PF):
   → oznakowanie opakowania i ulotka dla pacjenta
   → korespondencja z odpowiedzią na pytanie o konkretny produkt
-  → informacje o cenach i wykazach zamieszczone w hurtowniach/aptekach
-  → ostrzeżenia zdrowotne i kampanie zdrowotne
+  → katalogi handlowe i listy cenowe zawierające WYŁĄCZNIE nazwę, dawkę, postać i cenę, bez treści o właściwościach
+    i wskazaniach (pkt 4)
+  → informacje o zdrowiu i chorobach, jeżeli nie odnoszą się nawet pośrednio do produktów leczniczych (pkt 5)
 ```
 
 ### Reklama kierowana do publiczności (OTC)
@@ -577,30 +625,38 @@ NIE JEST REKLAMĄ (art. 52 ust. 2 PF):
 ```
 DOPUSZCZALNA TYLKO DLA: produktów leczniczych wydawanych bez recepty (OTC)
 
-OBLIGATORYJNE ELEMENTY reklamy (art. 53 PF — weryfikuj aktualne brzmienie):
-  → nazwa produktu leczniczego
-  → wskazania terapeutyczne (ogólne)
-  → wymagane ostrzeżenie: "Przed użyciem zapoznaj się z ulotką..." (dokładne brzmienie weryfikuj)
+OBLIGATORYJNE ELEMENTY reklamy (§ 6–9 rozp. o reklamie produktów leczniczych, Dz.U. 2023 poz. 1648 ze zm. 2026/910):
+  → nazwa produktu i nazwa powszechnie stosowana substancji czynnej, dawka lub stężenie, postać farmaceutyczna,
+    wskazania, podmiot odpowiedzialny — w brzmieniu zgodnym z ChPL (§ 6)
+  → ostrzeżenie "To jest lek. Dla bezpieczeństwa stosuj go zgodnie z ulotką dołączoną do opakowania. …" w jednym
+    z trzech wariantów, zmienianym przy każdej nowej reklamie (§ 7–9); formuła "Przed użyciem
+    zapoznaj się z treścią ulotki…" dotyczy już tylko produktów weterynaryjnych (§ 2, § 10)
 
 BEZWZGLĘDNE ZAKAZY (art. 55 PF — weryfikuj):
   → sugerowanie że produkt jest suplementem diety lub kosmetykiem
   → zapewnienie o braku działań niepożądanych
-  → reklama skierowana wyłącznie lub głównie do dzieci
-  → reklama przez lekarzy, farmaceutów lub inne osoby polecające w ramach zawodu
-  → sponsorowanie przekazów skierowanych do ogółu, jeśli dotyczą leków Rx
+  → kierowanie reklamy do dzieci lub jakikolwiek element do nich kierowany (art. 53 ust. 3)
+  → prezentowanie przez osoby znane publicznie, naukowców, osoby z wykształceniem medycznym
+    lub farmaceutycznym (także sugerujące je) albo odwołanie do ich zaleceń (art. 55 ust. 1)
+  → reklama do publicznej wiadomości leków Rx, odurzających i psychotropowych oraz refundowanych,
+    także o identycznej nazwie (art. 57 ust. 1–1a);
+    wyjątek: szczepienia ochronne z komunikatu GIS (ust. 2)
 ```
 
 ### Reklama kierowana do profesjonalistów (HCP)
 
 ```
-DOPUSZCZALNA DLA: leków Rx i OTC, kierowana do lekarzy, farmaceutów, ratowników
+DOPUSZCZALNA DLA: leków Rx i OTC, kierowana do osób uprawnionych do wystawiania recept i prowadzących obrót lekami
 
-WYMOGI (art. 56–58 PF — weryfikuj):
+WYMOGI (art. 54 i 56–58 PF — weryfikuj):
   → informacja zgodna z ChPL (Charakterystyką Produktu Leczniczego)
   → nazwa produktu, ChPL, data zatwierdzenia, data reklamy
-  → zakaz oferowania prezentów powyżej wartości "de minimis" (weryfikuj aktualne limity)
+  → zakaz korzyści, prezentów i wycieczek; wyjątek: przedmioty do 100 zł związane z praktyką,
+    ze znakiem firmy lub produktu (art. 58 ust. 1 i 3)
   → zakaz uzależniania korzyści od ilości przepisywanych recept
-  → próbki: wyłącznie na pisemny wniosek, max 4 szt. rocznie, z ChPL, bez próbek narkotyków
+  → próbki (art. 54 ust. 3 i 5): na wniosek w formie pisemnej lub dokumentowej, do 5 opakowań
+    rocznie tego samego leku na osobę, najmniejsze opakowanie, z ChPL; bez środków odurzających
+    i psychotropowych
 
 ZAKAZ: reklamy produktów w trakcie badań klinicznych (bez zatwierdzonego pozwolenia)
 ```
@@ -608,10 +664,14 @@ ZAKAZ: reklamy produktów w trakcie badań klinicznych (bez zatwierdzonego pozwo
 ### Nadzór nad reklamą
 
 ```
-Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF) — art. 62 PF
-Procedura: GIF nakazuje zaprzestanie i usunięcie reklamy, może nałożyć karę pieniężną
-Podstawa skargi: podmiot, któremu wyrządzono szkodę reklamą, lub organ może wszcząć
-Kara pieniężna: weryfikuj art. 62 i 127 PF — aktualne widełki po nowelizacji 2025
+Organ nadzoru: Główny Inspektor Farmaceutyczny (GIF), dla produktów weterynaryjnych Główny Lekarz
+  Weterynarii — art. 62 ust. 1 PF
+Decyzje (art. 62 ust. 2): zaprzestanie reklamy, publikacja decyzji i sprostowania, usunięcie
+  naruszeń; pkt 1 i 3 z rygorem natychmiastowej wykonalności (ust. 3)
+Sankcje: GRZYWNA KARNA — art. 128 (korzyści wbrew art. 58), art. 129 (reklama nieuprawniona,
+  leku niedopuszczonego, niewykonanie decyzji) i art. 129a (do publiczności: Rx, odurzające, refundowane; próbki). Kara pieniężna do 1 000 000 zł
+  (od 2026-12-03, 2026/1518; wcześniej do 50 000 zł) dotyczy
+  reklamy APTEKI (art. 94a, 129b — nakłada WIF); art. 127 nie dotyczy reklamy.
 ```
 
 ---
@@ -628,18 +688,25 @@ PODMIOT UPRAWNIONY DO UZYSKANIA ZEZWOLENIA (art. 99 ust. 4 PF):
           - przedmiotem działalności jest WYŁĄCZNIE prowadzenie aptek
           - wspólnikami/partnerami są WYŁĄCZNIE farmaceuci z prawem wyk. zawodu
 
-ZAKAZ SUKCESJI (art. 99 ust. 4 PF in fine):
+  pkt 3: uczelnia prowadząca kształcenie na kierunku farmacja
+
+ZAKAZ SUKCESJI (art. 99 ust. 2a PF; wyjątek przy art. 553 § 2 — spółka spełnia ust. 4 pkt 2):
   → do zezwoleń nie stosuje się art. 494 §2, 531 §2, 553 §2 KSH
   → zezwolenie NIE przechodzi automatycznie na nabywcę w ramach połączenia/podziału spółki
 
 OGRANICZENIA ANTYKONCENTRACYJNE (art. 99 ust. 3 PF — weryfikuj aktualne brzmienie):
   → jeden podmiot (lub podmioty powiązane) nie może prowadzić więcej niż 1% aptek
     ogólnodostępnych w danym województwie
-  → limit 4 aptek per farmaceuta/spółka (po nowelizacji — weryfikuj aktualny stan)
+  → odmowa, gdy wnioskodawca, wspólnik, podmioty kontrolowane lub grupa prowadzą co najmniej
+    4 apteki (ust. 3a); zakaz przejęcia kontroli nad apteką z naruszeniem tych warunków (ust. 3aa)
 
-KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3a–3b PF):
-  → odmowa gdy: liczba mieszkańców gminy / liczba aptek < 3000 per apteka
-    I odległość od planowanej apteki do najbliższej istniejącej < 500 m
+KRYTERIA GEOGRAFICZNO-DEMOGRAFICZNE (art. 99 ust. 3b i 3d PF):
+  → zezwolenie wydaje się, gdy ŁĄCZNIE: co najmniej 3000 mieszkańców gminy na aptekę I co najmniej
+    500 m do najbliższej apteki (niespełnienie JEDNEGO warunku = odmowa,
+    chyba że minister zdrowia zgodzi się na pominięcie ograniczeń — ust. 3e–3g; wymaga pozytywnej opinii WIF i wójta)
+  → nie stosuje się przy odległości co najmniej 1000 m, przy nabyciu całej apteki od SPADKOBIERCY podmiotu z zezwoleniem
+    i dla apteki uczelni (ust. 3d); nabywca od żyjącego właściciela nie korzysta z tego wyjątku,
+    ale może wnosić o PRZENIESIENIE zezwolenia (art. 104a), które tych kryteriów nie bada
 
 PRZENIESIENIE ZEZWOLENIA (art. 104a PF):
   → możliwe przy sprzedaży całej apteki (zorganizowana część przedsiębiorstwa)
@@ -654,18 +721,16 @@ TRYB ODWOŁAWCZY: odwołanie do GIF → skarga do WSA → NSA
 ### Cofnięcie zezwolenia (art. 103 PF — weryfikuj aktualne brzmienie)
 
 ```
-WIF COFA ZEZWOLENIE gdy apteka:
-  → prowadzi obrót produktami leczniczymi niedopuszczonymi do obrotu
-  → prowadzi obrót hurtowy produktami leczniczymi (zakaz dla aptek)
-  → w ciągu 3 miesięcy nie podjęła działalności / przerwała ją bez uzasadnienia
-  → narusza przepisy dot. informowania o cenach leków
-  → przekazuje dane pacjentów innym podmiotom (z wyjątkami po nowelizacji 2025)
-  → narusza art. 86a PF (zbywanie i przekazywanie produktów leczniczych)
-  → nastąpiła utrata prawa wykonywania zawodu przez farmaceutę-właściciela
-    i brak możliwości dalszego prowadzenia apteki
-
-DEREGULACJA 2025: projekt łagodzenia art. 103 ust. 2 pkt 4a — weryfikuj
-stan po wejściu w życie nowelizacji z 24.06.2025 (Dz.U. 2025 poz. 924)
+WIF COFA (obligatoryjnie, ust. 1): obrót produktami niedopuszczonymi; naruszenie art. 86a
+  (znikoma waga — można odstąpić, ust. 1b); utrata prawa wykonywania zawodu przez farmaceutę
+  uniemożliwiająca prowadzenie apteki. Także ust. 1a (art. 101 pkt 3) i ust. 2a (przejęcie kontroli wbrew
+  art. 99 ust. 3aa).
+WIF MOŻE COFNĄĆ (ust. 2), m.in.:
+  → nieusunięcie uchybień wskazanych w decyzji; utrudnianie kontroli; uporczywe niezaspokajanie potrzeb
+  → nieuruchomienie w 4 miesiące od zezwolenia albo przerwa co najmniej 6 miesięcy (pkt 4)
+  → przekazywanie danych pacjenta, lekarza, świadczeniodawcy (pkt 4a; wyjątki: Inspekcja, NFZ, SIM)
+  → sprzedaż wysyłkowa bez zgłoszenia lub leków Rx (pkt 7–8)
+  → ograniczanie samodzielności aptekarza (pkt 10)
 ```
 
 ### Kierownik apteki (art. 88 PF)
@@ -673,15 +738,16 @@ stan po wejściu w życie nowelizacji z 24.06.2025 (Dz.U. 2025 poz. 924)
 ```
 Obowiązkowe zatrudnienie osoby odpowiedzialnej za prowadzenie apteki.
 Wymagania: farmaceuta z co najmniej 5-letnim stażem w aptece
-           LUB 3-letnim stażem + specjalizacja farmaceutyczna
+           LUB specjalizacja (farmacja apteczna, kliniczna, farmakologia) + 2 lata stażu (ust. 2 pkt 1)
 Odpowiedzialność: za przestrzeganie prawa farmaceutycznego w aptece
 ```
 
 ### Punkty apteczne i obrót pozaapteczny (art. 70–71 PF)
 
 ```
-Punkt apteczny: zezwolenie WIF; ograniczony asortyment (leki OTC + sprzęt rehab.)
-Obrót pozaapteczny: sklepy zielarsko-medyczne, sklepy ogólnodostępne, apteki szpitalne
+Punkt apteczny: zezwolenie WIF; tylko wieś bez apteki ogólnodostępnej (art. 70 ust. 3)
+Obrót pozaapteczny: sklepy zielarsko-medyczne, specjalistyczne zaopatrzenia
+  medycznego, ogólnodostępne — tylko leki bez przepisu lekarza (art. 71 ust. 1)
   → wykaz produktów dopuszczonych do sprzedaży pozaaptecznej — rozporządzenie MZ
   → weryfikuj aktualne rozporządzenie wykonawcze online
 ```
@@ -693,8 +759,8 @@ Obrót pozaapteczny: sklepy zielarsko-medyczne, sklepy ogólnodostępne, apteki 
 ### Zezwolenie i wymogi GDP (art. 74–85a PF)
 
 ```
-Obrót hurtowy: WYŁĄCZNIE przez hurtownie farmaceutyczne (art. 65 ust. 1 PF)
-Organ: Główny Inspektor Farmaceutyczny (GIF)
+Obrót hurtowy: WYŁĄCZNIE przez hurtownie farmaceutyczne (art. 72 ust. 1 PF)
+Organ: Główny Inspektor Farmaceutyczny (GIF); produkty weterynaryjne: Główny Lekarz Weterynarii (art. 74 ust. 3)
 
 Wymogi dla hurtowni:
   → pomieszczenia i wyposażenie zgodne z GDP (Dobra Praktyka Dystrybucji)
@@ -702,7 +768,7 @@ Wymogi dla hurtowni:
   → rejestracja dostaw i sprzedaży — pełna identyfikowalność serii
   → zakaz dystrybucji produktów leczniczych nieznanego pochodzenia
 
-GDP = Dobra Praktyka Dystrybucji — Rozporządzenie Komisji UE 2013/C 68/01
+GDP = Dobra Praktyka Dystrybucji — Wytyczne Komisji 2013/C 343/01 (nie rozporządzenie); definicja: art. 2 pkt 4 PF
   → transport w odpowiednich warunkach temperaturowych
   → weryfikacja autentyczności produktów (FMD — Falsified Medicines Directive)
 
@@ -717,25 +783,27 @@ Inwentaryzacja i zwrot do wytwórcy: obowiązki przy wycofaniu z rynku (recall)
 
 ```
 LISTA LEKÓW REFUNDOWANYCH:
-  → ogłaszana obwieszczeniem Ministra Zdrowia co 2 miesiące
+  → ogłaszana obwieszczeniem Ministra Zdrowia co 3 miesiące (art. 37 ustawy refundacyjnej)
   → weryfikuj aktualną listę na stronie MZ: mz.gov.pl → refundacja
-  → trzy grupy limitowe: lek podstawowy, lek uzupełniający, lek o wskazaniu do stosowania
+  → grupy limitowe: ta sama nazwa międzynarodowa albo podobne działanie terapeutyczne i zbliżony mechanizm (art. 15 ust. 2)
 
 POZIOMY ODPŁATNOŚCI PACJENTA:
-  → bezpłatny (0 zł) — seniorzy 75+, ciężarne, dzieci do 18. roku życia (weryfikuj warunki)
-  → ryczałtowy (3,20 zł / weryfikuj aktualną kwotę)
+  → bezpłatny (0 zł) — do ukończenia 18. roku życia i po ukończeniu 65. roku życia (art. 43a USOZ), w ciąży
+    i połogu (art. 43b USOZ); tylko pozycje z wykazu refundacyjnego i recepta osoby uprawnionej;
+    ciąża i połóg — recepta ginekologa albo położnej, innego lekarza tylko na podstawie ich zaświadczenia, realizacja
+    w miesiąc (art. 43b)
+  → ryczałtowy (3,20 zł za opakowanie do 30 DDD, większe proporcjonalnie / weryfikuj aktualną kwotę)
   → 50% limitu finansowania
   → 30% limitu finansowania
   → pełna odpłatność poza limitem
 
 RECEPTA NA LEK REFUNDOWANY:
-  → wystawiana przez lekarza posiadającego umowę z NFZ
-  → oznaczenie: "Rp" + poziom refundacji + PESEL pacjenta
+  → wystawiana przez osobę uprawnioną (art. 48 ust. 1, art. 2 pkt 14); umowa z NFZ nie jest warunkiem
+  → oznaczenie: "Rp" + poziom refundacji (można go nie wpisać w przypadkach z art. 96a ust. 8 pkt 7 PF) + PESEL pacjenta
   → recepta wystawiona niezgodnie z przepisami → apteka odmawia realizacji po refundowanej cenie
 
 ZMIANY USTAWĄ Z 25.07.2025 (Dz.U. 2025 poz. 1192):
-  → weryfikuj zakres zmian przed podaniem szczegółów — nowelizacja weszła w życie
-    w II połowie 2025 r. / 2026 r. (sprawdź datę wejścia w życie online)
+  → w życie 12.09.2025; zmiany ujęte w t.j. Dz.U. 2026 poz. 253 — czytaj t.j.
 ```
 
 ### Decyzja refundacyjna — tryb administracyjny
@@ -781,7 +849,7 @@ WIF (Wojewódzki Inspektor Farmaceutyczny):
 Uprawnienia kontrolne (art. 119 PF — weryfikuj):
   → prawo wstępu do pomieszczeń
   → żądanie dokumentów i próbek
-  → nakazy natychmiastowego zaprzestania działalności (rygor natychmiastowej wykonalności)
+  → przy zagrożeniu życia lub zdrowia: unieruchomienie miejsca działalności (art. 120 ust. 2 i n. PF)
   → zawiadomienie organów ścigania o przestępstwach farmaceutycznych
 ```
 
@@ -795,11 +863,14 @@ GIF (II instancja) → skarga do WSA w Warszawie
   → termin: 30 dni od doręczenia decyzji GIF
 
 WSA → skarga kasacyjna do NSA
-  → termin: 30 dni od doręczenia wyroku WSA
+  → termin: 30 dni od doręczenia odpisu wyroku Z UZASADNIENIEM (art. 177 § 1 PPSA); gdy skargę oddalono,
+    najpierw wniosek o uzasadnienie w 7 dni (art. 141 § 2 PPSA)
 
 Wniosek o zawieszenie wykonania decyzji (art. 135 KPA):
-  → ważne przy cofnięciu zezwolenia — apteka może działać do rozstrzygnięcia
-  → organ rozpatruje niezwłocznie; w razie odmowy — wniosek do WSA
+  → potrzebny tylko przy decyzji natychmiast wykonalnej (rygor art. 108 KPA albo art. 108 ust. 4 PF); w innym
+    wypadku samo odwołanie w terminie wstrzymuje wykonanie (art. 130 § 2 KPA)
+  → po skardze: wniosek do WSA z art. 61 § 3 PPSA; ⛔ WYŁĄCZONY m.in. przy karach z art. 127b ust. 1 (art. 127b ust. 4 PF) i przy cofnięciu
+    zezwolenia z art. 103 ust. 1 pkt 2 i ust. 2 pkt 3 oraz art. 81 ust. 1 pkt 2 i ust. 2 pkt 4a (art. 108 ust. 4a PF)
 ```
 
 ---
@@ -813,21 +884,22 @@ Art. 124 PF — WPROWADZANIE DO OBROTU BEZ POZWOLENIA:
   Kto wprowadza do obrotu lub przechowuje w celu wprowadzenia do obrotu
   produkt leczniczy, nie posiadając pozwolenia na dopuszczenie do obrotu
   → grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2
-  → w razie skazania: przepadek przedmiotu przestępstwa obowiązkowy
 
 Art. 126 PF — PRZETERMINOWANY PRODUKT LECZNICZY:
   Wprowadzanie do obrotu produktu po upływie terminu ważności
   → grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2
 
-Art. 126b PF — NARUSZENIE ZAKAZU ZBYCIA:
-  Sprzedaż lub zbycie wbrew zakazowi zbycia wydanemu przez GIF
-  → grzywna lub ograniczenie wolności
+Art. 126b PF — zbycie z naruszeniem art. 86a lub art. 87 ust. 5a, nabycie wbrew art. 78b / 87 ust. 5:
+  → pozbawienie wolności od 3 miesięcy do lat 5
 
-Art. 126c PF — WYWÓZ / ZBYWANIE BEZ ZGŁOSZENIA:
-  → kara pieniężna: 10 000 zł (weryfikuj aktualne stawki po nowelizacji 2025)
+Art. 126c PF — wywóz lub zbycie za granicę bez zgłoszenia, wbrew sprzeciwowi GIF (art. 37av):
+  → produkt leczniczy: pozbawienie wolności od 3 miesięcy do lat 5 (ust. 1); środek spożywczy lub
+    wyrób medyczny z wykazu: do lat 2 (ust. 2); 10 000 zł to kara administracyjna za brak
+    informacji o dokonanym wywozie (art. 127b ust. 1 pkt 2, ust. 3)
 
-Art. 129 PF — PROWADZENIE APTEKI BEZ ZEZWOLENIA:
-  → grzywna, ograniczenie wolności albo pozbawienie wolności do lat 2
+Art. 125 PF — wytwarzanie, import lub obrót (apteka, hurtownia) bez wymaganego zezwolenia:
+  → grzywna, ograniczenie wolności albo pozbawienie wolności od 3 miesięcy do lat 5
+  (NIE art. 129 — ten dotyczy nieuprawnionej reklamy, grzywna)
 
 KUMULACJA: odpowiedzialność karna + administracyjne cofnięcie zezwolenia są niezależne
 ```
@@ -836,17 +908,18 @@ KUMULACJA: odpowiedzialność karna + administracyjne cofnięcie zezwolenia są 
 
 ```
 UWAGA: art. 127 PF był wielokrotnie nowelizowany — SPRAWDŹ ONLINE przed podaniem kwot.
-Nowelizacja z 24.06.2025 zmieniła górne limity kar (max 100 000 zł dla badań jakościowych).
+Podstawy (t.j. 2026/612):
+  → hurtownia, apteka, punkt apteczny wbrew warunkom zezwolenia → do 500 000 zł (art. 127)
+  → brak informacji o dokonanym wywozie → 10 000 zł (art. 127b ust. 3)
+  → odmowa zbycia produktu na terytorium RP → 50 000–100 000 zł (art. 127b ust. 2 pkt 2)
+  → nieprzekazanie dokumentacji na wezwanie → 10 000–50 000 zł (art. 127b ust. 1b)
+  → hurtownia, podmiot odpowiedzialny, apteka, punkt apteczny, szpital z apteką lub działem farmacji: brak danych
+    do ZSMOPL → do 50 000 zł (art. 127c ust. 1–3)
+  → reklama apteki z naruszeniem art. 94a ust. 1a lub 1b → do 1 000 000 zł (art. 129b, od 2026-12-03)
 
-Przykładowe podstawy kar (weryfikuj aktualne stawki):
-  → prowadzenie apteki wbrew warunkom zezwolenia → kara pieniężna
-  → prowadzenie hurtowni wbrew warunkom zezwolenia → kara pieniężna
-  → wywóz produktu bez zgłoszenia → 10 000 zł
-  → odmowa wykonania obowiązku zbycia produktu → 50 000–100 000 zł
-  → nieprzekazanie dokumentów na żądanie GIF → 10 000–50 000 zł
-
-Organ nakładający: GIF lub WIF (zależnie od rodzaju naruszenia)
-Odwołanie: do GIF / wniosek o uchylenie → skarga do WSA
+Organ nakładający: GIF — art. 127, 127b–127ca, 127cb ust. 1–3, 127cc, także wobec apteki (art. 127d ust. 1);
+  WIF — art. 127cb ust. 4, 127cd (art. 127d ust. 2) i 129b
+Kara WIF: odwołanie do GIF; kara GIF w I instancji: wniosek o ponowne rozpatrzenie albo od razu skarga do WSA
 ```
 
 ---

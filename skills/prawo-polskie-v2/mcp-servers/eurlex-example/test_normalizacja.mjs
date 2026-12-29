@@ -1,5 +1,5 @@
 // ⛔ 2026-09-27j: fixture'y to PRAWDZIWE odpowiedzi Cellar SPARQL z 2026-09-27 (fixtures.json).
-import { normalizujOdpowiedzEURLEX, budujZapytanieSparql, artykulUe, artykulyUe, punktyOrzeczeniaUe, wybierzPunkty, ORZECZENIE_UE_RE } from "./eurlex-mcp-server.js";
+import { normalizujOdpowiedzEURLEX, budujZapytanieSparql, zwinUchylenia, uchylenieMimoStatusu, artykulUe, artykulyUe, punktyOrzeczeniaUe, wybierzPunkty, ORZECZENIE_UE_RE } from "./eurlex-mcp-server.js";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
 const FX = JSON.parse(readFileSync(new URL("./fixtures.json", import.meta.url))); // 2026-12-08: dawne fixtures/cellar_*.json w jednym pliku (limit plików skilla)
@@ -17,6 +17,17 @@ const fx = (c) => FX[c];
   assert.strictEqual(w.result.koniec_obowiazywania, "2018-05-24");
   assert.match(w.uwaga, /Nie powołuj jako prawa obowiązującego/);
   console.log("OK: dyrektywa 95/46 — uchylona, data końca, ostrzeżenie"); }
+
+{ // Zgł. 2026-12-25: 32026R2648 — in-force 0, bez daty końca, daty wejścia/stosowania 2026-12-23…2029-06-24.
+  const akt = (wejscia, end = "9999-12-31") => normalizujOdpowiedzEURLEX([{ title: { value: "Rozporządzenie X" }, inforce: { value: "0" },
+    end: { value: end }, wejscia: { value: wejscia } }], "32026R2648");
+  const nowy = akt("2028-12-24,2026-12-23,2029-06-24");
+  assert.strictEqual(nowy.result.status_obowiazywania, "wszedl_w_zycie_sprawdz_stosowanie");
+  assert.deepStrictEqual(nowy.result.daty_wejscia_w_zycie_i_stosowania, ["2026-12-23", "2028-12-24", "2029-06-24"]);
+  assert.doesNotMatch(nowy.uwaga, /Nie powołuj/); assert.match(nowy.uwaga, /2028-12-24/);
+  assert.strictEqual(akt("2999-01-01").result.status_obowiazywania, "jeszcze_nie_wszedl_w_zycie");
+  assert.strictEqual(akt("1995-12-13", "2018-05-24").result.status_obowiazywania, "uchylony");
+  console.log("OK: akt świeżo ogłoszony nie jest „uchylony”; z datą końca — jest"); }
 
 { const w = normalizujOdpowiedzEURLEX(fx("39999R9999"), "39999R9999");
   assert.strictEqual(w.status, "NOT_FOUND");
@@ -108,3 +119,48 @@ import { normalizujTsue, sygnaturaNaCelex, celexNaSygnature, zapytanieTsue } fro
   assert.strictEqual(punktyOrzeczeniaUe("<p>Bez numeracji</p>").punkty.length, 0);
   assert.ok(ORZECZENIE_UE_RE.test("62012CJ0131") && !ORZECZENIE_UE_RE.test("32016R0679"));
   console.log("OK: TSUE punkty — numeracja urzędowa, luki, nagłówki sekcji, sentencja osobno, bez przypisów"); }
+
+import { celexTraktatu, celexPoprawny, wybierzKonsolidacje, sumaWierszy, zmianyDoDnia } from "./eurlex-mcp-server.js";
+{ assert.deepStrictEqual(celexTraktatu("TFUE"), { celex: "12016E/TXT", nazwa: "Traktat o funkcjonowaniu Unii Europejskiej" });
+  assert.strictEqual(celexTraktatu("Traktat o Unii Europejskiej").celex, "12016M/TXT");
+  assert.strictEqual(celexTraktatu("Karty praw podstawowych UE").celex, "12016P/TXT");
+  assert.strictEqual(celexTraktatu("KPP").celex, "12016P/TXT");
+  assert.strictEqual(celexTraktatu("32016R0679"), null);
+  assert.strictEqual(celexTraktatu("traktat akcesyjny"), null);
+  assert.ok(celexPoprawny("12016E/TXT") && celexPoprawny("02016E/TXT-20200301") && celexPoprawny("32016R0679"));
+  assert.ok(!celexPoprawny("12016E/TXT/../x"));
+  console.log("OK: traktaty i Karta po nazwie → CELEX z /TXT"); }
+
+{ const l = ["02008L0048-20110611", "02008L0048-20141128", "02008L0048-20080522", "02008L0048-20270101"];
+  assert.strictEqual(wybierzKonsolidacje(l, "20120101"), "02008L0048-20110611");
+  assert.strictEqual(wybierzKonsolidacje(l, "20261221"), "02008L0048-20141128");
+  assert.strictEqual(wybierzKonsolidacje(l, "20080101"), null);
+  assert.strictEqual(wybierzKonsolidacje(["02016E/TXT-20200301", "02016E/TXT-20160501"], "20200101"), "02016E/TXT-20160501");
+  // Konsolidacja innego aktu (uchylonej dyrektywy 95/46) nie jest konsolidacją RODO.
+  assert.strictEqual(wybierzKonsolidacje(["01995L0046-20180525"], "20261221", "32016R0679"), null);
+  assert.strictEqual(wybierzKonsolidacje(["01995L0046-20180525", "02016R0679-20160504"], "20261221", "32016R0679"), "02016R0679-20160504");
+  assert.strictEqual(wybierzKonsolidacje(["02016E/TXT-20190501"], "20200101", "12016E/TXT"), "02016E/TXT-20190501");
+  const z = [{ celex: "A", data: "2025-01-10", wejscie_w_zycie: "2025-03-01" }, { celex: "B", data: "2025-02-01", wejscie_w_zycie: "2026-01-01" }, { celex: "C", data: "2025-04-01", wejscie_w_zycie: null }];
+  assert.deepStrictEqual(zmianyDoDnia(z, "2025-06-01").map((x) => x.celex), ["A", "C"]);
+  assert.strictEqual(zmianyDoDnia(z, null).length, 3);
+  console.log("OK: akt UE na dzień — konsolidacja ze stanem na ten dzień, zmiany w życie do tego dnia"); }
+
+{ const w = (cx) => ({ cx: { type: "literal", value: cx } });
+  const suma = sumaWierszy([[w("02014R0536-20220131")], [], [w("02014R0536-20221205"), w("02014R0536-20220131")]]);
+  assert.strictEqual(suma.length, 2);
+  assert.strictEqual(wybierzKonsolidacje(suma.map((r) => r.cx.value), "20261225", "32014R0536"), "02014R0536-20221205");
+  console.log("OK: kopie Cellar o różnej świeżości — suma odpowiedzi, najnowsza konsolidacja"); }
+
+// Zmierzone 2026-12-25: 32008L0048 ma w Cellar in-force = 1, a 32023L2225 uchyla ją od 2026-11-20 (dwie adnotacje).
+{ const w = (cx, od, typ = "wprost") => ({ cx: { value: cx }, typ: { value: typ }, ...(od ? { od: { value: od } } : {}) });
+  const u = zwinUchylenia([w("32023L2225", null), w("32023L2225", "2026-11-20"), w("32023L2225", null)]);
+  assert.deepStrictEqual(u, [{ celex: "32023L2225", sposob: "wprost", od: "2026-11-20" }]);
+  const dzis = uchylenieMimoStatusu(u, "2026-12-25", "2023-12-30");
+  assert.strictEqual(dzis.stan, "uchylony_sprawdz_zakres"); assert.match(dzis.uwaga, /32023L2225 od 2026-11-20/); assert.match(dzis.uwaga, /przepisy przejściowe/);
+  const przed = uchylenieMimoStatusu(u, "2026-11-19", "2023-12-30");
+  assert.strictEqual(przed.stan, null); assert.match(przed.uwaga, /^Uchylenie w przyszłości/);
+  // 2658/87: konsolidacje po dacie „uchylenia” z 1994 r. — akt obowiązuje, uchylenie było częściowe.
+  assert.strictEqual(uchylenieMimoStatusu(zwinUchylenia([w("31992R2913", "1994-01-01")]), "2026-12-25", "2026-01-01"), null);
+  assert.strictEqual(uchylenieMimoStatusu(zwinUchylenia([w("32099R0001", null, "dorozumiane")]), "2026-12-25"), null);
+  assert.strictEqual(uchylenieMimoStatusu([], "2026-12-25"), null);
+  console.log("OK: uchylenie wprost mimo statusu „obowiązuje” w Cellar — ostrzeżenie, daty przyszłe, uchylenie częściowe"); }

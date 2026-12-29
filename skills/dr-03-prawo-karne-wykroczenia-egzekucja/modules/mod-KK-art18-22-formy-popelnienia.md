@@ -1,8 +1,8 @@
 # Formy popełnienia przestępstwa: sprawstwo, współsprawstwo, podżeganie, pomocnictwo (art. 18-22 KK) v1.0.0 (dodany 2026-07-16)
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ Do 2026-07-16 brak dedykowanego modułu o formach zjawiskowych —
 > pojęcia "współsprawstwo"/"pomocnictwo" pojawiały się incydentalnie
@@ -63,6 +63,11 @@ niespodziewanie używa przemocy) — pozostali odpowiadają TYLKO za
 uzgodniony zakres, chyba że eksces był OBJĘTY ICH ŚWIADOMOŚCIĄ jako
 możliwy wariant przebiegu zdarzenia (dolus eventualis co do ekscesu).
 
+⚠️ **Okoliczność osobista będąca znamieniem (art. 21 § 2 KK)** — np. szczególna
+właściwość sprawcy przy przestępstwie indywidualnym: współdziałający odpowiada
+za ten czyn, jeżeli o okoliczności WIEDZIAŁ, choć go nie dotyczy; sąd może
+zastosować nadzwyczajne złagodzenie kary (§ 3).
+
 ---
 
 ## DRZEWO F.2 — PODŻEGANIE (art. 18 §2 KK)
@@ -89,9 +94,9 @@ START: Czy sprawca NAKŁANIAŁ inną osobę do popełnienia czynu zabronionego?
 │  │  od odpowiedzialności pozostałych)
 │  │
 │  └─ NIE (nakłaniany odmówił / czyn nie doszedł do skutku) →
-│     art. 22 §2 KK: sąd MOŻE zastosować nadzwyczajne złagodzenie kary
-│     wobec podżegacza (bezskuteczne podżeganie — karalne, ale
-│     fakultatywnie łagodniej)
+│     art. 22 §2 KK: sąd MOŻE nadzwyczajnie złagodzić karę, a nawet ODSTĄPIĆ
+│     od jej wymierzenia (bezskuteczne podżeganie jest karalne); gdy czynu
+│     usiłowano — podżegacz i pomocnik odpowiadają jak za usiłowanie (§1)
 ```
 
 ---
@@ -110,14 +115,13 @@ START: Czy sprawca UŁATWIŁ innej osobie popełnienie czynu zabronionego?
 │     obowiązek niedopuszczenia do czynu (rzadkie, wymaga odrębnej
 │     podstawy obowiązku gwaranta)
 │
-├─ Wymagany zamiar — pomocnictwo MOŻLIWE również z zamiarem EWENTUALNYM
-│  (art. 18 §3 — "chcąc albo godząc się") — szerszy zakres niż
-│  podżeganie
+├─ Wymagany zamiar — „w zamiarze, aby inna osoba dokonała czynu
+│  zabronionego" (art. 18 §3): bezpośredni lub EWENTUALNY — szerzej niż
+│  podżeganie („chcąc")
 │
-└─ Czyn główny musi zostać CHOCIAŻ USIŁOWANY (pomocnictwo do czynu,
-   który w ogóle nie doszedł do usiłowania, nie jest karalne — inaczej
-   niż bezskuteczne podżeganie, które jest karalne z nadzwyczajnym
-   złagodzeniem, patrz DRZEWO F.2)
+└─ Czyn główny usiłowany → pomocnik odpowiada jak za usiłowanie (art. 22 §1);
+   nieusiłowany → pomocnictwo NADAL KARALNE, z możliwym nadzwyczajnym
+   złagodzeniem lub odstąpieniem od kary (art. 22 §2 — tak samo jak podżeganie)
 ```
 
 ⚠️ **Pomocnictwo a poplecznictwo (art. 239)** — kluczowa granica
@@ -132,9 +136,13 @@ w ukryciu sprawcy) to poplecznictwo — odrębne przestępstwo, patrz
 
 Sąd wymierza karę w granicach zagrożenia przewidzianego za sprawstwo
 (art. 19 §1). Fakultatywnie, wobec pomocnika, sąd MOŻE zastosować
-nadzwyczajne złagodzenie kary (art. 19 §2) — instytucja niedostępna
-wprost wobec podżegacza (poza przypadkiem bezskutecznego podżegania
-z art. 22 §2).
+nadzwyczajne złagodzenie kary (art. 19 §2) — nie dotyczy podżegacza. Gdy
+czynu głównego nawet nie usiłowano, obie formy korzystają z art. 22 §2
+(złagodzenie albo odstąpienie od wymierzenia kary).
+
+**Czynny żal współdziałającego (art. 23 KK):** kto dobrowolnie ZAPOBIEGŁ dokonaniu
+czynu — nie podlega karze (§1); kto tylko dobrowolnie STARAŁ SIĘ zapobiec — sąd MOŻE
+zastosować nadzwyczajne złagodzenie (§2). Nie dotyczy prowokatora (art. 24 KK).
 
 ---
 
@@ -147,7 +155,7 @@ z art. 22 §2).
 | Sprawstwo kierownicze | art. 18 §1 (człon 3) | wg typu czynu | — |
 | Sprawstwo polecające | art. 18 §1 (człon 4) | wg typu czynu + zależność ofiary polecenia | — |
 | Podżeganie | art. 18 §2 | bezpośredni (dominujący pogląd) | bezskuteczne → fakultatywne złagodzenie (art. 22 §2) |
-| Pomocnictwo | art. 18 §3 | bezpośredni lub ewentualny | wymaga co najmniej usiłowania czynu głównego |
+| Pomocnictwo | art. 18 §3 | bezpośredni lub ewentualny | bezskuteczne → art. 22 §2 (jak podżeganie) |
 
 ---
 

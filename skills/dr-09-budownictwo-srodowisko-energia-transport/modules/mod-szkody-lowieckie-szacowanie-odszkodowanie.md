@@ -1,12 +1,12 @@
 # mod-szkody-lowieckie-szacowanie-odszkodowanie
 
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
-**Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795.
+**Akt:** KC (Kodeks cywilny) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-08-16
 **Akt:** Prawo łowieckie z 13.10.1995, **Rozdział 9 — Szkody łowieckie
@@ -50,6 +50,8 @@ WYJĄTEK — SKARB PAŃSTWA (art. 50):
   KTO WYPŁACA ze środków budżetu państwa (ust. 2-3):
     □ obwody łowieckie LEŚNE           → Państwowe Gospodarstwo Leśne LP
     □ obwody łowieckie POLNE oraz obszary poza obwodami → ZARZĄD WOJEWÓDZTWA
+    □ zwierzęta łowne w PARKU NARODOWYM i strefie ochronnej → park narodowy;
+      w REZERWACIE → RDOŚ (art. 126 ust. 7–9 ustawy o ochronie przyrody)
   ust. 4 — oględzin i szacowania dokonują przedstawiciele podmiotu
             właściwego do wypłaty (NIE zespół z art. 46 ust. 2)
 ```
@@ -62,6 +64,16 @@ stronie i przegrana bez badania meritum.
 ochroną gatunkową (żubr, wilk, ryś, niedźwiedź, bóbr) idą **ustawą o ochronie
 przyrody (art. 126)**, nie Prawem łowieckim → `mod-formy-ochrony-przyrody-
 obszary-chronione.md`. To najczęstsza pomyłka reżimowa w tej materii.
+
+**[OD 2028-01-01: 2026/1686] art. 126 ustawy o ochronie przyrody** — katalog
+rozszerzony o ust. 1 pkt 6–25: kormorany, czaple siwe i białe (stawy hodowlane,
+obwody rybackie), żurawie, gęsi (gęgawy, zbożowe, krótkodziobe, białoczelne,
+tundrowe, małe), łabędzie (nieme, czarnodziobe, krzykliwe), kruki, gawrony,
+wrony siwe, kawki, sroki, sójki, orzechówki (uprawy na gruntach ornych i płody
+rolne); szkody z pkt 6–25 szacuje i wypłaca dyrektor oddziału terenowego KOWR
+(ust. 3a), z pkt 1–5 — RDOŚ / dyrektor parku narodowego (ust. 3). Postępowania
+z art. 126 wszczęte przed 2028-01-01 — przepisy dotychczasowe (art. 5 ustawy
+2026/1686). Do 2027-12-31 — art. 126 ust. 1 pkt 1–5 w brzmieniu t.j. 2026/1315.
 
 ---
 
@@ -89,8 +101,10 @@ WNIOSEK (art. 46 ust. 3-5):
     NIE gmina, NIE PZŁ)
   □ Treść (ust. 4): dane i telefon właściciela/posiadacza; wskazanie MIEJSCA
     wystąpienia szkody; wskazanie RODZAJU uszkodzonej uprawy lub płodu
-  □ Termin (ust. 5): „umożliwiający dokonanie szacowania" — ⚠️ termin
-    NIEOZNACZONY liczbowo; faktyczną granicą jest sprzęt uprawy
+  □ Termin (ust. 5): „umożliwiający dokonanie szacowania" — dookreśla go
+    § 2 ust. 1 rozp. MŚ z 16.04.2019 (Dz.U. 2019 poz. 776): co do zasady 3 DNI
+    od stwierdzenia szkody; dziki na łąkach i pastwiskach poza okresem wegetacyjnym —
+    w terminie umożliwiającym szacowanie przed przywróceniem terenu do stanu pierwotnego
 
 DWA ETAPY (ust. 6): OGLĘDZINY → SZACOWANIE OSTATECZNE
 WYJĄTEK — TYLKO SZACOWANIE OSTATECZNE (ust. 7), gdy:
@@ -148,7 +162,8 @@ PROTOKÓŁ (ust. 5-7): jak przy oględzinach — szkic sytuacyjny, zastrzeżenia
 LEGITYMOWANI (ust. 1): OBIE strony — właściciel/posiadacz gruntów ORAZ
    dzierżawca/zarządca obwodu
 ADRESAT: NADLEŚNICZY PGL Lasy Państwowe właściwy ze względu na MIEJSCE
-   WYSTĄPIENIA SZKODY
+   WYSTĄPIENIA SZKODY; gdy obwód wyłączono z wydzierżawiania i przekazano w zarząd
+   nadleśnictwa — DYREKTOR REGIONALNEJ DYREKCJI PGL LP (art. 46f)
 TRYB (ust. 2-3): nadleśniczy (lub jego przedstawiciel) dokonuje PONOWNIE
    odpowiednio oględzin albo szacowania ostatecznego — niezwłocznie, nie
    później niż 7 DNI od otrzymania odwołania
@@ -210,6 +225,18 @@ będącego dzierżawcą obwodu, którego dotyczy postępowanie; stosuje się
 odpowiednio art. 24 §3 i §4 KPA. **To najmocniejszy zarzut proceduralny
 w tym trybie — sprawdzaj przynależność orzekającego w KAŻDEJ sprawie.**
 
+### ⭐ GDY KOŁO NIE PŁACI — odpowiedzialność PZŁ (art. 33 ust. 2a–2d)
+
+```
+□ Koło w LIKWIDACJI, majątek nie wystarcza na odszkodowania z art. 46 ust. 1 → odpowiada PZŁ (ust. 2a);
+  regres PZŁ do członków zarządu koła, chyba że wykażą brak winy (ust. 2c)
+□ Koło UCHYBIŁO TERMINOWI wypłaty z art. 46c ust. 8 albo art. 46e ust. 3 → PZŁ odpowiada SOLIDARNIE
+  z kołem (ust. 2b); regres PZŁ do koła (ust. 2d)
+□ Skutek dla pozwu: po upływie 30 dni pozywaj koło ORAZ PZŁ (art. 366 KC)
+□ Zakres: tylko zobowiązania KÓŁ łowieckich — nie innych dzierżawców ani zarządców obwodu
+```
+Status koła i nadzór → `mod-lowieckie-PZL-kola-nadzor-ministra.md`.
+
 ---
 
 ## 6. WYŁĄCZENIA ODPOWIEDZIALNOŚCI (art. 48) — bramka obrony dzierżawcy
@@ -241,7 +268,7 @@ Odszkodowanie NIE PRZYSŁUGUJE:
 z prawa zakazania polowania na swojej nieruchomości, TRACI roszczenie
 odszkodowawcze za szkody łowieckie. Klient rozważający oświadczenie z art. 27b
 MUSI być o tym pouczony — inaczej ryzyko zarzutu wobec pełnomocnika.
-⚠️ Art. 27b (Rozdz. 5) NIE JEST jeszcze opracowany w systemie — flaga F-91.
+Art. 27b — opracowany w `mod-lowieckie-obwody-dzierzawa-odszkodowania.md`, sekcja 5.
 
 **Art. 47 ust. 1** — właściciele i posiadacze gruntów rolnych i leśnych
 POWINNI współdziałać z dzierżawcami/zarządcami w zabezpieczaniu gruntów.
@@ -256,7 +283,7 @@ dla art. 48 pkt 3 i przy zarzucie przyczynienia (art. 362 KC).
 ROLNIK                                    DZIERŻAWCA/ZARZĄDCA/ORGAN
 ─────────────────────────────────────────────────────────────────────────
 wniosek o szacowanie (art. 46 ust. 3)
-  „w terminie umożliwiającym"        →    zawiadomienie o oględzinach: 3 dni
+  3 dni od stwierdzenia (Dz.U. 2019/776) →   zawiadomienie o oględzinach: 3 dni
                                      →    oględziny: 7 dni od wniosku
 powiadomienie o sprzęcie: 7 dni PRZED
   (art. 46c ust. 3, pisemnie)        →    zawiadomienie o szacowaniu: 3 dni
@@ -300,7 +327,8 @@ powództwo do sądu: 3 MIESIĄCE             wypłata: 30 dni od doręczenia dec
 □ Czy nie upłynęły 3 MIESIĄCE na powództwo (art. 46e ust. 4) — sąd CYWILNY,
   nie administracyjny
 □ Czy wypłacono odszkodowanie w terminie 30 dni — jeśli nie, odsetki
-  ustawowe za opóźnienie (art. 481 KC) → `dr-02`
+  ustawowe za opóźnienie (art. 481 KC) → `dr-02`; przy kole łowieckim także
+  odpowiedzialność solidarna PZŁ (art. 33 ust. 2b)
 ```
 
 ---
@@ -340,12 +368,12 @@ powództwo do sądu: 3 MIESIĄCE             wypłata: 30 dni od doręczenia dec
 ```
 □ Rozporządzenie z delegacji art. 49 ust. 1 (sposób i terminy zgłaszania,
   szczegółowy sposób oględzin i szacowania, sposób ustalania i wypłaty
-  odszkodowania, WZORY PROTOKOŁÓW) — metryka nieustalona, a bez wzorów
-  protokołów nie da się ocenić zarzutów formalnych do dokumentacji
+  odszkodowania, WZORY PROTOKOŁÓW) — Dz.U. 2019 poz. 776 (MŚ z 16.04.2019,
+  obowiązuje); wzory protokołów odczytać przed zarzutem formalnym
 □ Uchwały sejmików województw określające okresy zbioru (art. 48 pkt 2) —
   akty prawa miejscowego, ustalać per województwo
 □ Art. 27b (oświadczenie o zakazie wykonywania polowania) — przywołany
-  w art. 48 pkt 7, Rozdz. 5 ustawy NIEOPRACOWANY (flaga F-91)
+  w art. 48 pkt 7; opracowany w `mod-lowieckie-obwody-dzierzawa-odszkodowania.md`, sekcja 5
 □ Orzecznictwo — ŻADNEJ sygnatury nie wpisano (HARDGATE). Przed powołaniem
   linii uruchom `orzeczenia-sadowe-v2`: sprawy z art. 46e ust. 4 trafiają do
   sądów POWSZECHNYCH (Portal Orzeczeń), nie do CBOSA — mimo administracyjnego

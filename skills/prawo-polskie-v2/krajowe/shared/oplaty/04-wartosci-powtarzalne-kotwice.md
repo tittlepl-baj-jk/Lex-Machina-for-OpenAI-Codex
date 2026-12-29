@@ -50,7 +50,8 @@ Polskim albo nic.
 
 ⚠️ **Art. 481 § 2 zdanie drugie:** gdy wierzytelność jest oprocentowana według
 stopy **wyższej**, wierzyciel może żądać odsetek za opóźnienie według tej wyższej
-stopy. Odsetki ustawowe za opóźnienie są **podłogą**, nie sufitem.
+stopy. Odsetki ustawowe za opóźnienie należą się, gdy stopa **nie była oznaczona**; umowa może
+oznaczyć stopę niższą albo wyższą (do maksimum z § 2¹).
 
 ⛔ **Art. 359 § 2² i art. 481 § 2²:** zastrzeżenie ponad maksimum nie jest
 nieważne — **należą się odsetki maksymalne**. ⛔ **§ 2³ obu artykułów:**
@@ -93,7 +94,8 @@ Kwotę ogłasza **minister właściwy do spraw gospodarki** w Monitorze Polskim
 | równa lub wyższa od 50 000 zł | **100 EUR** | art. 10 ust. 1 pkt 3 |
 
 ⚠️ Przysługuje **bez wezwania**, od dnia nabycia uprawnienia do odsetek, i **od
-każdej transakcji** (ust. 3). Przeliczenie po **średnim kursie euro NBP
+każdej transakcji** (ust. 3; przy świadczeniu spełnianym częściami — od każdej niezapłaconej części, art. 11 ust. 2 pkt 2).
+Przeliczenie po **średnim kursie euro NBP
 z ostatniego dnia roboczego miesiąca poprzedzającego** miesiąc wymagalności
 (ust. 1a) — nie po kursie z dnia zapłaty. Obok rekompensaty przysługuje zwrot
 kosztów **przewyższających** tę kwotę w uzasadnionej wysokości (ust. 2).
@@ -116,7 +118,7 @@ z doktryną tej sekcji.
 |---|---|---|
 | **podstawowa** | **200 % podstawowej stopy lombardowej NBP + 2 %**, ⛔ **nie mniej niż 8 %** | art. 56 § 1 OP |
 | **obniżona** | **50 %** stawki podstawowej | art. 56a § 1 OP |
-| **podwyższona** | **150 %** stawki podstawowej | art. 56b OP |
+| **podwyższona** (tylko VAT i akcyza; gdy zaniżenie przekracza 25 % kwoty należnej i pięciokrotność minimalnego wynagrodzenia albo nie złożono deklaracji i nie zapłacono) | **150 %** stawki podstawowej | art. 56b OP |
 
 ⛔ **Inna kotwica niż w KC.** OP używa **stopy lombardowej**, KC — **referencyjnej**.
 Podstawienie jednej za drugą daje wynik błędny o kilka punktów.
@@ -127,12 +129,15 @@ podatkowa „zatrzymuje się", a cywilna spada dalej.
 złożona **nie później niż w 6 miesięcy** od upływu terminu do jej złożenia **oraz**
 zapłata zaległości **w ciągu 7 dni** od złożenia korekty. ⛔ **Nie stosuje się**
 (§ 3) do korekty złożonej po doręczeniu zawiadomienia o zamiarze wszczęcia
-kontroli podatkowej, po doręczeniu upoważnienia do kontroli celno-skarbowej ani
+kontroli podatkowej (gdy zawiadomienia się nie stosuje — po zakończeniu kontroli),
+po doręczeniu upoważnienia do kontroli celno-skarbowej ani
 do korekty w wyniku czynności sprawdzających.
 
 **Podwyższona 150 %** — wyłącznie zaległości w **VAT i akcyzie**, przy zaniżeniu
-zobowiązania lub zawyżeniu nadpłaty/zwrotu ujawnionych w kontroli albo przy
-korekcie złożonej po zawiadomieniu o kontroli (art. 56b).
+zobowiązania lub zawyżeniu nadpłaty/zwrotu ujawnionych w kontroli lub postępowaniu
+podatkowym, przy korekcie złożonej po zawiadomieniu o kontroli podatkowej (bez zawiadomienia —
+po jej zakończeniu), po upoważnieniu do kontroli celno-skarbowej albo w wyniku czynności
+sprawdzających, a także przy ujawnionym niezłożeniu deklaracji i braku zapłaty (art. 56b).
 
 ### ⛔⛔ ZUS — ta sama stawka, ale JEDEN przepis wyłączony
 
@@ -193,8 +198,7 @@ powoływać **art. 27 ust. 1** i kwotę zmniejszającą.
 
 ⚠️ Po tekście jednolitym `Dz.U. 2026 poz. 592` ogłoszono nowelizację
 `Dz.U. 2026 poz. 779` (ustawa z 15.05.2026 o zmianie ustawy o PIT, CIT
-i o zryczałtowanym podatku dochodowym) — ⛔ **przy sprawie sprawdzić, czy dotknęła
-art. 27**; ta sesja odczytała skalę z tekstu jednolitego.
+i o zryczałtowanym podatku dochodowym) — **art. 27 nie zmieniła**; późniejsze nowelizacje sprawdzić przy sprawie.
 
 ⛔ Progi VAT (zwolnienie podmiotowe, mały podatnik), limity ryczałtu, stawki CIT
 i danina solidarnościowa **nie są tu przepisywane** — dziedzina
@@ -206,8 +210,8 @@ i danina solidarnościowa **nie są tu przepisywane** — dziedzina
 
 | Wartość | Akt ustanawiający | Stan |
 |---|---|---|
-| minimalne wynagrodzenie | rozporządzenie RM, wydawane co roku we wrześniu | 2026: **4806 zł** — `Dz.U. 2025 poz. 1242` §1 ✅ [VER] RZĄD 1 (odczyt treści) |
-| minimalna stawka godzinowa | jw. | 2026: **31,40 zł** — `Dz.U. 2025 poz. 1242` §2 |
+| minimalne wynagrodzenie | rozporządzenie RM, wydawane co roku we wrześniu | 2026: **4806 zł** — `Dz.U. 2025 poz. 1242` §1 ✅ [VER] RZĄD 1 (odczyt treści); od 1.01.2027: **4950 zł** — `Dz.U. 2026 poz. 1213` §1 |
+| minimalna stawka godzinowa | jw. | 2026: **31,40 zł** — `Dz.U. 2025 poz. 1242` §2; od 1.01.2027: **32,30 zł** — `Dz.U. 2026 poz. 1213` §2 |
 | ustawa o minimalnym wynagrodzeniu (akt bazowy) | `Dz.U. 2024 poz. 1773` | potwierdzony **w podstawie prawnej rozporządzenia** |
 
 ⛔ **Cezura roczna.** Minimalne wynagrodzenie zmienia się 1 stycznia (czasem
@@ -216,7 +220,8 @@ rozporządzenie z **tamtego** okresu, nie po bieżące.
 
 ⚠️ Ta wartość jest **kotwicą dla innych progów** — m.in. dla progu bagatelności
 odsetek ZUS (1 % minimalnego wynagrodzenia, art. 23 ust. 1a SUS) oraz dla
-opłaty podstawowej i kwot wolnych w egzekucji. Zmiana minimalnego wynagrodzenia
+kwot wolnych w egzekucji (nie dla opłaty podstawowej KSCU: stałe 30 zł, art. 14
+ust. 3 KSCU). Zmiana minimalnego wynagrodzenia
 przesuwa je wszystkie naraz.
 
 ### 4g. Przeciętne wynagrodzenie w sektorze przedsiębiorstw — trzecia kotwica

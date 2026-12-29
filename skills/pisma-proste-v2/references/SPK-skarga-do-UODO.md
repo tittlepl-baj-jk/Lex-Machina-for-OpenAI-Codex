@@ -6,40 +6,11 @@ PO WYCZERPANIU ścieżki bezpośredniej z administratorem.*
 
 ---
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spk-podstawy` (sekcja „SPK — Skarga do Prezesa UODO — podstawa prawna (prawo polskie)”)
 
-- **art. 77 RODO (Rozporządzenie (UE) 2016/679)** — prawo do wniesienia
-  skargi do organu nadzorczego
-- **art. 60 i n. ustawy z 10.05.2018 r. o ochronie danych osobowych** —
-  krajowe uregulowanie postępowania skargowego (⚠️ zweryfikuj aktualny
-  t.j. na ISAP)
-- **art. 7 ust. 1–4 u.o.d.o.** — w sprawach nieuregulowanych stosuje się KPA; postępowanie
-  **jednoinstancyjne**; na postanowienia — skarga do sądu administracyjnego
-- **art. 35 § 3 KPA** — termin załatwienia sprawy: **miesiąc**, sprawa szczególnie
-  skomplikowana — **dwa miesiące** od wszczęcia; bezczynność — art. 36–37 KPA
-  ✅ [VER] RZĄD 1 2026-09-16l — u.o.d.o. t.j. `Dz.U. 2019 poz. 1781` (zmiany po t.j.
-  nie dotyczą trybu), KPA `Dz.U. 2025 poz. 1691`
-- ⛔ **KOREKTA 2026-09-16l — poprzednia podstawa była z niewłaściwego reżimu.** Art. 237 KPA
-  (§ 1 i § 2) reguluje **skargi i wnioski z działu VIII KPA**, a nie postępowanie
-  jurysdykcyjne wszczęte skargą do Prezesa UODO (art. 77 RODO → decyzja).
-- ⛔ **„Art. 50 ust. 4 u.o.d.o." NIE ISTNIEJE** — art. 50 ma dwa ustępy (roczne
-  sprawozdanie Prezesa UODO). Nie powołuj.
-- **Art. 78 ust. 2 RODO** — prawo do skutecznego środka ochrony prawnej przed sądem, jeżeli
-  organ nadzorczy **nie rozpatrzył skargi** albo **nie poinformował** osoby, której dane
-  dotyczą, **w terminie trzech miesięcy** o postępach lub efektach rozpatrywania skargi
-  z art. 77. Postępowanie wszczyna się przed sądem państwa siedziby organu (ust. 3).
-  ✅ [VER] RZĄD 1 2026-09-17u — Cellar (Urząd Publikacji UE), polska wersja CELEX 32016R0679
-- **Art. 77 ust. 2 RODO** — organ, do którego wniesiono skargę, informuje skarżącego
-  o postępach i efektach jej rozpatrywania, w tym o możliwości skorzystania ze środka
-  sądowego z art. 78 (bez terminu w tym przepisie — termin trzech miesięcy wynika z art. 78 ust. 2).
-- 🟨 **NSA, wyrok z 29.11.2023, III OSK 1959/22** (skarga kasacyjna Prezesa UODO od wyroku
-  WSA w Warszawie II SAB/Wa 678/21, sprawa bezczynności — oddalona). Status V-SYG-0
-  (2026-09-17): **OUT_OF_SCOPE** — brak trafienia na hoście orzeczenia.nsa.gov.pl; istnienie
-  widoczne wyłącznie w serwisie wtórnym. **Snapshot bez awansu:** nie traktuj go jako
-  „autorytatywnego" źródła terminu i nie przypisuj mu treści (w szczególności relacji
-  3 miesięcy do art. 35 KPA) bez odczytu uzasadnienia z bazy NSA.
-  (⛔ poprzednia wersja nakazywała traktować ten wyrok jako „bardziej wiarygodny,
-  autorytatywny punkt odniesienia" — sprzeczne z regułą NSA/WSA: snapshot bez awansu.)
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
+
 
 ## ⭐ KOREKTA TERMINOLOGICZNA
 
@@ -54,8 +25,8 @@ na podstawie RODO (nie starej ustawy z 1997 r.).
 □ Czy klient NAJPIERW zwrócił się z żądaniem BEZPOŚREDNIO do
   administratora (dostęp/sprostowanie/usunięcie/ograniczenie
   przetwarzania/sprzeciw)?
-□ Czy UPŁYNĄŁ termin na odpowiedź administratora (zwykle 1 miesiąc,
-  możliwe przedłużenie o kolejne 2 miesiące z podaniem przyczyn)?
+□ Czy UPŁYNĄŁ termin na odpowiedź administratora (termin i przedłużenie:
+  `JUR:pisma-proste-spk-oplata-terminy`)?
 □ Czy administrator ODMÓWIŁ, NIE ODPOWIEDZIAŁ, lub odpowiedź jest
   NIEZADOWALAJĄCA?
 JEŚLI klient NIE PRZESZEDŁ jeszcze tej ścieżki — ZAREKOMENDUJ najpierw
@@ -92,10 +63,12 @@ zadania-osob.md`), skarga do UODO jest środkiem NASTĘPCZYM.
 
 ```
 □ PISEMNIE — listem na adres: Urząd Ochrony Danych Osobowych, ul.
-  Stawki 2, Warszawa (⚠️ zweryfikuj aktualny kod pocztowy/adres na
-  uodo.gov.pl)
-□ ELEKTRONICZNIE — przez Elektroniczną Skrzynkę Podawczą UODO (ESP),
-  wymaga podpisu kwalifikowanego lub profilu zaufanego/ePUAP
+  Stanisława Moniuszki 1A, 00-014 Warszawa (uodo.gov.pl/pl/p/kontakt,
+  odczyt 2026-12-24)
+□ ELEKTRONICZNIE — na adres do e-Doręczeń UODO (AE:PL-67085-31860-RWFHC-35;
+  art. 63 § 1 KPA) albo „pismem ogólnym” przez ePUAP lub biznes.gov.pl;
+  podpis kwalifikowany, zaufany lub osobisty. Zwykły E-MAIL pozostaje
+  BEZ ROZPOZNANIA
 □ USTNIE do PROTOKOŁU — w siedzibie UODO, WYMAGA wcześniejszego
   umówienia terminu telefonicznie
 ```
@@ -103,23 +76,15 @@ zadania-osob.md`), skarga do UODO jest środkiem NASTĘPCZYM.
 ## OPŁATA
 
 ```
-□ BEZPŁATNIE — dla samego zainteresowanego (BEZ opłaty od 2018 r.)
-□ ⭐ WYJĄTEK: jeśli skargę składa PEŁNOMOCNIK — WYMAGANA opłata
-  skarbowa za pełnomocnictwo (obecnie 17 zł, ⚠️ zweryfikuj aktualną
-  kwotę) + KOPIA pełnomocnictwa dołączona do skargi
+□ Opłata (skarżący / pełnomocnik) — → `view JUR:pisma-proste-spk-oplata-terminy` (sekcja „references/SPK-skarga-do-UODO.md — termin administratora, opłata, zaskarżenie”)
+□ Przy PEŁNOMOCNIKU — KOPIA pełnomocnictwa dołączona do skargi
 ```
 
 ## TERMIN ROZPATRZENIA
 
 ```
-□ MIESIĄC (sprawa wymagająca postępowania wyjaśniającego), DWA MIESIĄCE
-  (sprawa szczególnie skomplikowana) — art. 35 § 3 KPA w zw. z art. 7 ust. 1
-  u.o.d.o. (✅ RZĄD 1 2026-09-16l)
-□ 3 miesiące z art. 78 ust. 2 RODO — przesłanka środka prawnego wobec organu
-  (✅ RZĄD 1 2026-09-17u); nie jest to termin załatwienia sprawy z art. 35 § 3 KPA
-□ Od DECYZJI — skarga do sądu administracyjnego, 30 dni od doręczenia
-  (art. 53 § 1 PPSA); brak odwołania — postępowanie jednoinstancyjne
-  (art. 7 ust. 2 u.o.d.o.)
+□ Terminy załatwienia sprawy, środek z art. 78 RODO, zaskarżenie decyzji —
+  → `view JUR:pisma-proste-spk-oplata-terminy` (sekcja „references/SPK-skarga-do-UODO.md — termin administratora, opłata, zaskarżenie”)
 □ Pierwsza odpowiedź informuje o PODJĘTYCH krokach (np. wszczęcie
   postępowania) — NIE jest jeszcze rozstrzygnięciem
 ```
@@ -140,8 +105,8 @@ pierwszeństwa.
 □ Czy opis naruszenia jest KONKRETNY i powołuje WŁAŚCIWY przepis RODO
 □ Czy żądanie NIE obejmuje wprost nałożenia kary administracyjnej
 □ Czy dołączono dostępne DOWODY
-□ Czy (przy pełnomocniku) uiszczono opłatę 17 zł i dołączono kopię
-  pełnomocnictwa
+□ Czy (przy pełnomocniku) uiszczono opłatę skarbową (kwota:
+  `JUR:pisma-proste-spk-oplata-terminy`) i dołączono kopię pełnomocnictwa
 □ Czy klient rozumie, że postępowanie MOŻE trwać od kilku tygodni do
   kilku lat, zależnie od tempa odpowiedzi administratora
 

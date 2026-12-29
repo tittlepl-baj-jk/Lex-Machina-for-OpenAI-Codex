@@ -1,7 +1,7 @@
 # Różnice edycji Codex wobec oficjalnej wersji
 <!-- Autor: [CODEX] | Utworzony: 2026-10-26 -->
 
-Źródło: `211b61797f96137701dc0941ca403771dcf4e4c6`, katalog
+Źródło: `34d87650cbe58f319492b6c99146f149b7c06f08`, katalog
 `Wersja rozwojowa rozpakowana`. Integracja nie jest rozszerzeniem
 metodologii prawnej autora. Generator `scripts/build_port.py` zapisuje każdą
 adaptację w `manifest.json` -> `changes`.
@@ -12,8 +12,10 @@ adaptację w `manifest.json` -> `changes`.
 | openai.yaml | Wartość products: api ignorowana przez aktualny Codex | Usunąć nieobsługiwaną wartość, zachować pozostałe metadane |
 | T38 | Stable nie zawiera plugin.json; test go wymaga | Wygenerować metadane porównawcze z oryginalnego YAML; nie podmieniać skryptu T38 |
 | Ścieżki | Wspólny adapter, historyczne przykłady bash/Claude | Mały adapter lokalizacji Codex/Windows; zachować źródłowe adresy logiczne |
+| Jurysdykcje | Klucze `JUR:` oraz wydzielony pakiet modułów PL i pakiet Rwandy | Zachować pakiety, rozwiązywać klucze według aktywnej jurysdykcji |
 | Testy Windows | Podprocesy bez jawnego UTF-8 | Dodać UTF-8 i wyłączyć tworzenie cache Pythona |
 | Testy ścieżek Windows | T22/T43/T44 porównują backslash z rejestrem zawierającym slash | Normalizować separator przed porównaniem; nie dodawać wyjątków ani nie wyłączać testów |
+| Kontrola treści Windows | Klucze rejestru używają slash, a `Path` na Windows może zwrócić backslash | Normalizować ścieżki zapisu i odczytu rejestru, aby kontrola otwartych znalezisk ich nie pomijała |
 | Kreator HTML | Bieżący autoFill działa lokalnie | Zachowano lokalny mechanizm i sprawdzono brak bezpośredniego wywołania API Anthropic |
 | Testowe odpisy KRS | Ekstrakty rejestru zawierają jawne identyfikatory w wolnym tekście | Zastąpić syntetycznymi wartościami o błędnej sumie kontrolnej, zachowując test maskowania |
 | Aktualizacja | Oficjalne źródło i dwa kanały | Porównywać katalog źródłowy autora; osobno sprawdzać wydanie integracji |

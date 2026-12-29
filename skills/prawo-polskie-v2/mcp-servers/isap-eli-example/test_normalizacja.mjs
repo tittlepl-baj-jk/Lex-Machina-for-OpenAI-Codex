@@ -23,7 +23,7 @@ const kc = fx("eli_DU_1964_93"), tj = fx("eli_DU_2026_795"), tjStary = fx("eli_D
 { const m = { "obowiązujący": "obowiazuje", "akt objęty tekstem jednolitym": "tekst_jednolity_nieaktualny",
     "akt posiada tekst jednolity": "tekst_jednolity_nieaktualny", "wygaśnięcie aktu": "uchylony",
     "uznany za uchylony": "uchylony", "uchylony": "uchylony", "nieobowiązujący - uchylona podstawa prawna": "uchylony",
-    "akt jednorazowy": "nieznany", "bez statusu": "nieznany" };
+    "akt jednorazowy": "obowiazuje", "bez statusu": "nieznany" };
   for (const [k, v] of Object.entries(m)) assert.strictEqual(mapujStatusEli(k), v, k);
   console.log("OK: wszystkie 9 statusów ELI (zmierzone) → schemat 4 wartości"); }
 
@@ -182,17 +182,27 @@ import { dataIso } from "./isap-eli-mcp-server.js";
   _resetEliZapasowy(); wolane.length = 0;
   const rzuca = async (u) => { wolane.push(u); if (u.startsWith("https://api.sejm")) throw new Error("LAW_SOURCE_VERIFICATION_REQUIRED:api.sejm.gov.pl"); return odp(200, "application/pdf", "%PDF-1.7"); };
   assert.strictEqual(await (await eliFetch(`${G}/text.pdf`, 1000, { fetchFn: rzuca, teraz })).text(), "%PDF-1.7");
-  // 404 głównego = brak aktu, nie odmowa: bez pytania zapasowego.
+  // 404 jest brakiem aktu dopiero, gdy potwierdzi go drugi host; nie przełącza hosta na 10 min.
   _resetEliZapasowy(); wolane.length = 0;
   const brak = async (u) => { wolane.push(u); return odp(404, "application/json", "{}"); };
   assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: brak, teraz })).status, 404);
-  assert.strictEqual(wolane.length, 1);
+  assert.strictEqual(wolane.length, 2);
+  wolane.length = 0;
+  const jeden = async (u) => { wolane.push(u); return u.startsWith("https://api.sejm") ? odp(404, "text/plain", "Act not found") : odp(200, "application/json", '{"ELI":"DU/1997/517"}'); };
+  assert.deepStrictEqual(await (await eliFetch(G, 1000, { json: true, fetchFn: jeden, teraz })).json(), { ELI: "DU/1997/517" });
+  await eliFetch(G, 1000, { json: true, fetchFn: jeden, teraz });
+  assert.strictEqual(wolane[2], G, "po 404 następne zapytanie znowu najpierw do głównego hosta");
   // Oba hosty odmawiają: zwraca ostatnią odpowiedź (warstwa wyżej zgłasza błąd), nie zgaduje treści.
   _resetEliZapasowy();
   const oba = async () => odp(503, "text/html", "<html>przerwa</html>");
   assert.strictEqual((await eliFetch(G, 1000, { json: true, fetchFn: oba, teraz })).status, 503);
   _resetEliZapasowy();
-  console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 bez przejścia"); }
+  console.log("OK: ELI przy odmowie api.sejm.gov.pl przechodzi na eli.gov.pl/api (lepko 10 min), 404 dopiero po potwierdzeniu"); }
+
+// Strona wspólna dwóch aktów: nagłówek z dwiema pozycjami nie jest treścią przepisu (DU/2005/825).
+{ const { stripPdfPageHeaders } = await import("../wspolne/akt-pdf.mjs");
+  assert.strictEqual(stripPdfPageHeaders("§ 1. Przepis\nDziennik Ustaw Nr 98 — 6362 — Poz. 824 i 825\nciąg dalszy (Dz. U. poz. 824 i 825)"), "§ 1. Przepis\nciąg dalszy (Dz. U. poz. 824 i 825)");
+  console.log("OK: nagłówek strony dwóch aktów poza treścią przepisu"); }
 
 // Zgł. #180: jawne pole zrodlo_zastepcze; bez okna weryfikacji komunikat go nie obiecuje.
 { const { oznaczZastepcze } = await import("./isap-eli-mcp-server.js");
@@ -365,3 +375,87 @@ Prezydent Rzeczypospolitej Polskiej: K. Nawrocki`;
   assert.match(wniosekDiagnozyEli(f5, f5), /Oba hosty odmawiają/u);
   assert.match(wniosekDiagnozyEli({ dns: { ok: false } }, { dns: { ok: false } }), /DNS/u);
   console.log("OK: isap_diagnoza — rozpoznanie odmowy F5 i wniosek z obu hostów (zgł. #180 pkt 3)"); }
+
+// Rozporządzenie: paragraf jako jednostka główna (legal-cite-pl 2026-10-28; 2026-12-21).
+{ const { parsujPowolanie, jednostkaZArtykulu } = await import("./isap-eli-mcp-server.js");
+  assert.deepStrictEqual(parsujPowolanie("§ 5 ust. 2 pkt 1"), { artykul: "§5", sciezka: [["ust", "2"], ["pkt", "1"]] });
+  assert.deepStrictEqual(parsujPowolanie("§ 2 [1]"), { artykul: "§2[1]", sciezka: [] });
+  const ROZ = "ROZPORZĄDZENIE MINISTRA\nNa podstawie art. 1 ustawy zarządza się, co następuje:\n§ 1. Rozporządzenie określa zakres danych.\n§ 2. 1. Dane sporządza się według wzoru.\n2. Dane obejmują:\n1) informacje ogólne;\n2) wykaz umów.\n§ 2 [1] . Dane przekazuje się elektronicznie.\n§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.\nZałącznik nr 1\nWZÓR\n§ 1. Powtórzony numer w załączniku.";
+  assert.strictEqual(wytnijArtykul(ROZ, "§ 1"), "§ 1. Rozporządzenie określa zakres danych.");
+  assert.strictEqual(wytnijArtykul(ROZ, "3"), "§ 3. Rozporządzenie wchodzi w życie po upływie 14 dni od dnia ogłoszenia.", "„3” w rozporządzeniu to § 3, bez załącznika");
+  assert.strictEqual(wytnijArtykul(ROZ, "§2[1]"), "§ 2[1]. Dane przekazuje się elektronicznie.");
+  assert.match(wytnijArtykul(ROZ, "załącznik nr 1"), /^Załącznik nr 1\nWZÓR/u);
+  const ust2 = jednostkaZArtykulu(wytnijArtykul(ROZ, "§ 2"), [["ust", "2"], ["pkt", "2"]]);
+  assert.strictEqual(ust2.tresc, "2) wykaz umów.");
+  console.log("OK: rozporządzenie — § jako jednostka główna, § n¹, „5” = § 5, załącznik osobno, ustęp paragrafu"); }
+
+import { jestAktemJednorazowym, odmowaUmowyMiedzynarodowej, ustalenieNaDzien } from "./isap-eli-mcp-server.js";
+{ assert.strictEqual(mapujStatusEli("akt jednorazowy"), "obowiazuje");
+  assert.ok(jestAktemJednorazowym("akt jednorazowy") && !jestAktemJednorazowym("obowiązujący"));
+  const w = normalizujOdpowiedzELI([{ publisher: "DU", year: 2023, pos: 709, status: "akt jednorazowy", title: "Ustawa z dnia 10 marca 2023 r. o utworzeniu Akademii Piotrkowskiej", announcementDate: "2023-04-14" }], "DU 2023 poz. 709");
+  const p = w.result ?? w.kandydaci?.[0];
+  assert.strictEqual(p.status_obowiazywania, "obowiazuje");
+  assert.strictEqual(p.akt_jednorazowy, true);
+  console.log("OK: akt jednorazowy → obowiazuje + akt_jednorazowy (nie „nieznany”)"); }
+
+{ const url = "https://api.sejm.gov.pl/eli/acts/DU/1993/284/text.pdf";
+  assert.match(odmowaUmowyMiedzynarodowej({ type: "Konwencja", title: "Konwencja o ochronie praw człowieka" }, url), /dwujęzycznie w dwóch kolumnach.*DU\/1993\/284/s);
+  assert.ok(odmowaUmowyMiedzynarodowej({ type: "Umowa międzynarodowa", title: "x" }, url));
+  assert.strictEqual(odmowaUmowyMiedzynarodowej({ type: "Ustawa", title: "x" }, url), null);
+  assert.strictEqual(odmowaUmowyMiedzynarodowej({ type: "Rozporządzenie", title: "x" }, url), null);
+  console.log("OK: umowa międzynarodowa → odmowa odczytu z odesłaniem do PDF; ustawa i rozporządzenie bez odmowy"); }
+
+{ const u = ustalenieNaDzien([], "2025-06-01", "DU 2025 poz. 100", "2025-01-20");
+  assert.strictEqual(u.kod, "potwierdzone_brak_nowelizacji");
+  assert.match(u.opis, /^Bez zmian — od t\.j\. DU 2025 poz\. 100 .* do 2025-06-01/);
+  const pozniej = ustalenieNaDzien([{ eli: "DU/2025/300", ogloszono: "2025-03-01", wejscie_w_zycie: "2025-09-01" }], "2025-06-01", "DU 2025 poz. 100", "2025-01-20");
+  assert.strictEqual(pozniej.kod, "ustalone_brak_nowelizacji_w_zyciu");
+  assert.strictEqual(pozniej.pewne, false);
+  assert.match(pozniej.opis, /wchodzi w życie później/);
+  assert.strictEqual(ustalenieNaDzien([{ eli: "DU/2025/200", ogloszono: "2025-02-01", wejscie_w_zycie: "2025-03-01" }], "2025-06-01", "DU 2025 poz. 100", "2025-01-20"), null);
+  assert.strictEqual(ustalenieNaDzien(null, "2025-06-01", "x", null), null);
+  console.log("OK: na dzień — „bez zmian” tylko bez nowelizacji w życie od t.j. do tego dnia"); }
+
+import { kolizjeArtykulu, idArtykuluIndeksu, kluczTytulu } from "./isap-eli-mcp-server.js";
+{ assert.strictEqual(idArtykuluIndeksu("556[1]"), "556¹");
+  assert.strictEqual(kluczTytulu("Obwieszczenie Marszałka Sejmu ... w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks cywilny"), "kodeks cywilny");
+  const tytul = "Obwieszczenie Marszałka Sejmu ... w sprawie ogłoszenia jednolitego tekstu ustawy - Kodeks cywilny";
+  // KC z innego t.j. niż w indeksie: trafienie po tytule
+  const k556 = kolizjeArtykulu({ eliZrodla: "DU/2027/1", eliBazowy: "DU/1964/93", tytul, artykul: "556" });
+  assert.ok(k556.z_innych_aktow.some((c) => c.rodzaj === "wyłączenie" && c.artykul === "43a" && /o prawach konsumenta/.test(c.akt)), "art. 556 k.c. ← art. 43a u.p.k.");
+  const k535 = kolizjeArtykulu({ eliZrodla: "DU/2026/795", eliBazowy: "DU/2026/795", tytul, artykul: "535" });
+  assert.ok(!(k535?.z_innych_aktow ?? []).some((c) => c.artykul === "43a"), "art. 535 k.c. (dział I) bez art. 43a u.p.k.");
+  const k720 = kolizjeArtykulu({ eliZrodla: "DU/2026/795", eliBazowy: null, tytul, artykul: "720[3]" });
+  assert.ok(k720.z_innych_aktow.some((c) => /kredycie konsumenckim/.test(c.akt) && c.siega === "jednostka"), "art. 720³ k.c. ← u.k.k.");
+  console.log("OK: lex specialis — art. 556 k.c. ← art. 43a u.p.k., art. 720³ ← u.k.k., art. 535 bez wpisu"); }
+
+// Indeks górny w druku noweli i zmiana całej jednostki systematyzacyjnej (Dz.U. 2022 poz. 2337 art. 2 pkt 6–10; 2026-12-25).
+{ const { zapiszIndeksy, grupaObejmuje, numerJednostki, zmianyJednostek, miejscaArtykulu, jednostkaObejmuje, zmianaArtykuluZNoweli } = await import("./isap-eli-mcp-server.js");
+  assert.strictEqual(zapiszIndeksy("w art. 561 1 uchyla się § 3, w art. 131 1a § 2, art. 385^1 – 385^3 i 131 1 a w § 1"), "w art. 561[1] uchyla się § 3, w art. 131[1a] § 2, art. 385[1] – 385[3] i 131[1a] w § 1");
+  for (const bez of ["w art. 5 1) uchyla się", "art. 10, 11 i 12 otrzymują", "w art. 5 ust. 1 pkt 2", "poz. 1360 i 2337", "art. 5 2. Ustawa", "art. 561[1]"]) assert.strictEqual(zapiszIndeksy(bez), bez);
+  assert.ok(grupaObejmuje("art. 14, 15 i 17–19", "18") && grupaObejmuje("art. 385[1]–385[3]", "385^2") && !grupaObejmuje("art. 561[1]", "561") && !grupaObejmuje("art. 561", "561[1]"));
+  assert.deepStrictEqual(["II 1", "II[1]", "drugi", "jedenasty", "IIb", "3a", "XIV"].map(numerJednostki), ["2^1", "2^1", "2", "11", "2b", "3a", "14"]);
+  assert.deepStrictEqual(zmianyJednostek("uchyla się rozdziały 4–6 i 7a;")[0].numery, ["4", "5", "6", "7a"]);
+  for (const nie of ["tytuł rozdziału 3 otrzymuje brzmienie: „Zadania”;", "w załączniku nr 3 uchyla się rozdział 7.", "w rozdziale 3 w art. 5 uchyla się § 2;", "po rozdziale 7 dodaje się rozdział 7a w brzmieniu: „…”;"]) assert.deepStrictEqual(zmianyJednostek(nie), [], nie);
+  const KC = "„Art. 9. Do umów …”\nKSIĘGA TRZECIA\nZOBOWIĄZANIA\nTYTUŁ VI\nCzyny niedozwolone\nArt. 445. § 1. Sąd może.\nTYTUŁ XI\nSprzedaż\nDZIAŁ II\nRękojmia za wady\nArt. 561. § 1. Wada.\nArt. 561[1]. § 1. Jeżeli rzecz.\nArt. 576. Do wykonywania.\nDZIAŁ II 1\nRoszczenia sprzedawcy\nArt. 576 1 . § 1. Jeżeli rzecz.\nArt. 576[4]. Roszczenia.\nDZIAŁ III\nGwarancja\nArt. 577. § 1. Udzielenie.\nArt. 577[1]. § 1. Oświadczenie.";
+  assert.strictEqual(jednostkaObejmuje(zmianyJednostek("w dziale II uchyla się rozdział 3;")[0], miejscaArtykulu("DZIAŁ I\nRozdział 3 - Zadania\nArt. 5. Jeden.\nDZIAŁ II\nRozdział 3\nArt. 9. Dwa.", "5")), false);
+  const N = "USTAWA\nArt. 1. W ustawie z dnia 30 maja 2014 r. o prawach konsumenta wprowadza się zmiany:\n1) uchyla się rozdział 2.\nArt. 2. W ustawie z dnia 23 kwietnia 1964 r. – Kodeks cywilny (Dz. U. z 2022 r. poz. 1360) wprowadza się następujące zmiany:\n6) w art. 561 1 uchyla się § 3;\n9) w księdze trzeciej w tytule XI uchyla się dział II 1 ;\n10) w art. 577 1 § 2 otrzymuje brzmienie:\n„§ 2. Oświadczenie.”.\nArt. 3. Ustawa wchodzi w życie z dniem 1 stycznia 2023 r.\n";
+  const z = (a) => zmianaArtykuluZNoweli(N, a, "2022-11-17", "Kodeks cywilny", KC);
+  const u = z("576^1").zmiany;
+  assert.deepStrictEqual(u.map((x) => [x.pkt, x.cala_jednostka, x.wejscie_w_zycie, x.mozliwa]), [["9", "uchylenie", "2023-01-01", undefined]]);
+  assert.strictEqual(z("576[4]").zmiany[0].pkt, "9");
+  assert.deepStrictEqual(z("561^1").zmiany.map((x) => x.pkt), ["6"]);
+  assert.deepStrictEqual(z("577¹").zmiany.map((x) => x.pkt), ["10"]);
+  for (const a of ["445", "561", "576", "577"]) assert.strictEqual(z(a), null, `art. ${a} bez zmian`);
+  assert.strictEqual(zmianaArtykuluZNoweli(N, "576^1", "2022-11-17", "Kodeks cywilny").zmiany[0].mozliwa, true, "położenie nieznane: nie „nie zmienia”");
+  const NN = N.replace("uchyla się dział II 1 ;", "uchyla się dział II 1 ;\n9a) dodaje się dział II 1 w brzmieniu:\n„DZIAŁ II 1\nRoszczenia\nArt. 576 1 . Nowe.”;");
+  assert.strictEqual(zmianaArtykuluZNoweli(NN, "576^1", "2022-11-17", "Kodeks cywilny", KC).zmiany.at(-1).cala_jednostka, "nowe_brzmienie", "uchylony i nadany na nowo: nie „uchylony”");
+  assert.strictEqual(zmianaArtykuluZNoweli(NN, "576^4", "2022-11-17", "Kodeks cywilny", KC).zmiany.at(-1).cala_jednostka, "uchylenie");
+  console.log("OK: indeks górny z druku PDF, listy i zakresy artykułów, uchylenie całego działu (art. 576¹ k.c.)"); }
+
+// Własny artykuł ustawy ogłoszonej po t.j. o tym samym numerze co pytany, odsyłający do pytanego aktu (DU/2026/1003 a art. 109 k.p.c.).
+{ const { zmianaArtykuluZNoweli } = await import("./isap-eli-mcp-server.js");
+  const N = "Art. 1. Ustawa określa zasady.\nArt. 2. 1. Do odwołania stosuje się przepisy ustawy z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego.\nArt. 3. W ustawie z dnia 17 listopada 1964 r. – Kodeks postępowania cywilnego w art. 5 uchyla się § 2.\nArt. 4. Ustawa wchodzi w życie po upływie 14 dni od dnia ogłoszenia.\n";
+  assert.strictEqual(zmianaArtykuluZNoweli(N, "2", "2026-07-27", "Kodeks postępowania cywilnego"), null, "własny art. 2 to nie zmiana art. 2 k.p.c.");
+  assert.strictEqual(zmianaArtykuluZNoweli(N, "5", "2026-07-27", "Kodeks postępowania cywilnego").artykul_noweli, "3");
+  console.log("OK: własny artykuł noweli o numerze pytanego przepisu nie jest jego zmianą"); }

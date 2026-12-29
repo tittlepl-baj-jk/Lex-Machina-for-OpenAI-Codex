@@ -7,7 +7,7 @@
 **Źródło:** Prawo upadłościowe — t.j. [Dz.U. 2026 poz. 913](https://api.sejm.gov.pl/eli/acts/DU/2026/913/text.pdf) (ELI DU/2026/913; akt bazowy DU/2003/535), s. 74–85
 **Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prup/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2003/535 → DU/2026/913, 2026-10-08]; rozporządzenie (UE) 2015/848 w sprawie postępowania upadłościowego — „obowiązuje” ✅ [VER: eurlex_lookup CELEX 32015R0848, 2026-10-08]
 **Zmiany po t.j. w tym zakresie:** brak.
-**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prup.py article 425e --verify-online`. Część druga PrUp ustępuje umowie międzynarodowej i prawu organizacji międzynarodowej (art. 378 ust. 1) — przy elemencie unijnym najpierw ustal zakres rozporządzenia 2015/848; jego treść odczytaj z EUR-Lex, nie z pamięci. Upadłość dewelopera: dołącz aktualną ustawę o ochronie nabywcy (Dz.U. 2024 poz. 695 ze zm., wskazaną w art. 425a). Likwidacja masy (art. 306–334) → `mod-PrUpad-syndyk-likwidacja`.
+**ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prup.py article 425e --verify-online`. Część druga PrUp ustępuje umowie międzynarodowej i prawu organizacji międzynarodowej (art. 378 ust. 1) — przy elemencie unijnym najpierw ustal zakres rozporządzenia 2015/848; jego treść odczytaj z EUR-Lex, nie z pamięci. Upadłość dewelopera: dołącz aktualną ustawę o ochronie nabywcy (t.j. Dz.U. 2026 poz. 880 ze zm.: 2026/1077 od 2026-11-11 — art. 19b; art. 425a przywołuje jeszcze t.j. Dz.U. 2024 poz. 695; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 52, 56a ust. 2, 56b–56f, 60a–60c, 61, 63). Likwidacja masy (art. 306–334) → `mod-PrUpad-syndyk-likwidacja`.
 
 ---
 
@@ -133,7 +133,7 @@
 
 **Kontynuacja przez innego przedsiębiorcę (425l–425m)**
 - **Art. 425l:** na wniosek syndyka sędzia-komisarz może zgodzić się na **sprzedaż nieruchomości przedsiębiorcy zobowiązanemu do kontynuacji** (ust. 1). Nabywca odpowiada **solidarnie** z upadłym za zobowiązania z umów deweloperskich, z ich przekształcenia lub odstąpienia — te zobowiązania **nie są zaspokajane w upadłości** (ust. 2); nabywa prawa upadłego z tych umów (ust. 3); sprzedaż **bez skutków egzekucyjnych**, bez art. 313 (ust. 4); sędzia-komisarz uwzględnia interes nabywców i prawdopodobieństwo dokończenia (ust. 5); bez art. 98 i 91 (ust. 6); bez art. 336, 345, 346 (ust. 7).
-- **Art. 425m:** nabywca nieruchomości zawiera umowę **mieszkaniowego rachunku powierniczego w 30 dni** od zgody i informuje syndyka (ust. 1); syndyk dysponuje przekazaniem środków na nowy rachunek (ust. 2); umowa rachunku upadłego **wygasa** po przekazaniu (ust. 3).
+- **Art. 425m:** jeżeli dla przedsięwzięcia jest prowadzony mieszkaniowy rachunek powierniczy upadłego, nabywca nieruchomości zawiera umowę **mieszkaniowego rachunku powierniczego w 30 dni** od zgody i informuje syndyka (ust. 1); syndyk dysponuje przekazaniem środków na nowy rachunek (ust. 2); umowa rachunku upadłego **wygasa** po przekazaniu (ust. 3).
 
 **Kontynuacja w układzie (425n–425s)**
 - **Art. 425n:** nabywcy stanowiący **≥ 20% liczby nabywców** przedsięwzięcia mogą zgłosić propozycje układowe w **30 dni od ogłoszenia** upadłości.
@@ -180,7 +180,7 @@
 - Likwidacja masy (art. 306–334), art. 313 → `mod-PrUpad-syndyk-likwidacja`
 - Bezskuteczność (art. 127–130a), umowy wzajemne (art. 98), art. 91 → `mod-PrUpad-skutki-masa-bezskutecznosc`
 - Kategorie zaspokojenia (art. 342), art. 336, 345, 346 → `mod-PrUpad-podzial-335-360`
-- Jurysdykcja i właściwość w części pierwszej (tytuł II), kurator (art. 187) → `mod-PrUpad-organy-procedura`
+- Właściwość sądu w części pierwszej (tytuł II, art. 18–19) → `mod-PrUpad-wniosek-ogloszenie`; kurator (art. 187) → `mod-PrUpad-organy-procedura`
 - Układ w upadłości → `mod-PrUpad-uklad-likwidacja-zakonczenie`
 - Banki, SKOK, obligacje (art. 426 i n., 488–490) → `mod-PrUpad-postepowania-odrebne-426-491-38`
 - Sanacja dewelopera (PrRestr art. 358–359), art. 162 PrRestr → `mod-PrRestr-sanacja`, `mod-PrRestr-dzial-VI-uklad`

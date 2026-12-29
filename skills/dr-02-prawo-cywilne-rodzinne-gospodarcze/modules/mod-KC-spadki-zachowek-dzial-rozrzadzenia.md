@@ -1,14 +1,14 @@
 # mod-KC-spadki-zachowek-dzial-rozrzadzenia
 
 **Akt:** KC — t.j. Dz.U. 2026 poz. 795 (zm. 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3–4, umowa spółki cywilnej przez CEIDG; nie dotyczy przepisów modułu).
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j., wszystkie w mocy: 2026/473, 2026/830 od 2026-07-08; 2026/1003 od 2026-10-28; 2026/1046 od 2026-11-05; 2026/1296 od 2026-11-06 — zakres: nagłówek mod-KPC-art162-zastrzezenie-protokol; z przepisów powołanych w module zmieniony tylko art. 17 — dodany pkt 4⁶).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (terminy i progi: W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (zm. po t.j.: 2026/473 od 2026-07-08 — art. 63¹, 63², 398², 460, 461, 465, 476, 477¹ᶜ–477¹ᵈ (dodane), 477⁷ᵇ–477⁷ʲ (dodane), 755⁶ (dodany); 2026/830 od 2026-07-08 — art. 4¹; 2026/1003 od 2026-10-28 — dział IVfa, art. 479⁸⁸ᵃ–479⁸⁸ʲ (dodane); 2026/1046 od 2026-11-05 — art. 47, 461, 477⁶ᵃ (dodany); 2026/1296 od 2026-11-06 — art. 17; 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.), nie dotyczy przepisów powołanych w module; z przepisów powołanych w module zmieniony tylko art. 17, dodany pkt 4⁶; przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; terminy i progi: W-1).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Status:** moduł klasy kancelaryjnej — DR-02. **CZĘŚĆ 2** modułu `mod-KC-spadki.md`.
 
 **Zakres:** zachowek (art. 991-1011 KC), dział spadku (art. 1035-1046 KC + art. 680-689 KPC),
-zapis zwykły i windykacyjny (art. 968-981¹⁶), polecenie testamentowe (art. 982-985),
+zapis zwykły i windykacyjny (art. 968-981⁶), polecenie testamentowe (art. 982-985),
 wykonawca testamentu (art. 986-990), wydziedziczenie (art. 1008-1010),
 niegodność dziedziczenia (art. 928-930).
 
@@ -25,11 +25,11 @@ strukturalna, żaden fragment nie był redagowany, przenumerowany ani skracany.
 ## ZACHOWEK (art. 991–1011 KC)
 
 ```
-Uprawnieni: dzieci, małżonek, rodzice (gdy byliby powołani do dziedziczenia)
+Uprawnieni: ZSTĘPNI, małżonek, rodzice (gdy byliby powołani do dziedziczenia z ustawy)
 
 Wysokość:
   ½ wartości udziału spadkowego (co do zasady)
-  ⅔ wartości udziału — gdy uprawniony jest trwale niezdolny do pracy lub małoletni
+  ⅔ wartości udziału — gdy uprawniony jest trwale niezdolny do pracy albo ZSTĘPNY jest małoletni
 
 Termin przedawnienia — 5 lat, ale punkt startowy zależy od zobowiązanego (art. 1007 KC):
   § 1 — wobec spadkobierców (oraz zmniejszenie zapisów zwykłych i poleceń): od OGŁOSZENIA TESTAMENTU
@@ -39,9 +39,16 @@ Termin przedawnienia — 5 lat, ale punkt startowy zależy od zobowiązanego (ar
   ⛔ Przy dziedziczeniu ustawowym brak testamentu do ogłoszenia — § 1 nie wyznacza wtedy
   daty; ustal ją przy sprawie (odczyt treści + orzecznictwo). ✅ [VER] RZĄD 1 2026-09-16f (KC `Dz.U. 2026 poz. 795`)
 
-Zobowiązani: spadkobiercy (i obdarowani przy darowiznach zaliczanych do substratu)
+Zobowiązani: spadkobiercy, dalej zapisobiercy windykacyjni, obdarowani, fundacja rodzinna i
+  osoby, które otrzymały jej mienie przy rozwiązaniu
+
+Podstawa obliczenia: do spadku dolicza się darowizny i zapisy windykacyjne (art. 993), ale nie drobne
+  zwyczajowe ani darowizny sprzed ponad 10 lat od otwarcia spadku dla osób niebędących spadkobiercami
+  albo uprawnionymi do zachowku (art. 994 § 1; § 2–3 — wyjątki dla zstępnego i małżonka)
 
 Zaliczenie darowizn: darowizny na rzecz uprawnionego zmniejszają zachowek
+
+Obrona zobowiązanego: odroczenie, raty (co do zasady do 5 lat), wyjątkowo obniżenie zachowku (art. 997¹)
 ```
 
 ---
@@ -50,14 +57,17 @@ Zaliczenie darowizn: darowizny na rzecz uprawnionego zmniejszają zachowek
 
 ```
 Umowny: między wszystkimi spadkobiercami — forma dowolna
-  (nieruchomość → akt notarialny)
+  (nieruchomość → akt notarialny; przedsiębiorstwo → forma pisemna z podpisami
+  notarialnie poświadczonymi, a gdy obejmuje nieruchomość albo jest objęte
+  zarządem sukcesyjnym → akt notarialny)
 
 Sądowy: na wniosek spadkobiercy gdy brak zgody
   → sąd rejonowy → postępowanie nieprocesowe
 
 Wniosek o stwierdzenie nabycia spadku (lub akt poświadczenia dziedziczenia u notariusza)
-  → konieczne przed działem
-  → wniosek do sądu ostatniego miejsca zamieszkania spadkodawcy
+  → przed działem albo w toku postępowania działowego (art. 681 KPC)
+  → wniosek do sądu ostatniego miejsca zwykłego pobytu spadkodawcy (art. 628 KPC; gdy nie da się
+    ustalić — sąd miejsca majątku, w braku — SR dla m.st. Warszawy)
 ```
 
 ✅ **ZWERYFIKOWANE, 6+ zgodnych źródeł** (e-prawnik.pl, lexlege.pl,
@@ -65,15 +75,13 @@ money.pl, przepisy.gofin.pl, profinfo.pl — spis treści komentarza,
 standardyprawa.pl — z indeksem orzecznictwa per artykuł):
 
 ```
-Art. 680 [Wniosek o dział spadku] — ⚠️ pełna treść nie odczytana w tej
-  sesji (tylko tytuł); punkt startowy.
+Art. 680 [Wniosek o dział spadku] — wniosek wskazuje postanowienie o stwierdzeniu nabycia
+  spadku albo zarejestrowany akt poświadczenia dziedziczenia oraz spis inwentarza; bez spisu
+  podaje się majątek ulegający działowi. Brzmienie odczytaj w ELI (KPC, t.j. Dz.U. 2026 poz. 468).
 
-Art. 681 [Dodatkowe postanowienie] — ⭐ MOŻLIWOŚĆ POŁĄCZENIA etapów:
-  jeśli w toku postępowania działowego okaże się, że nie zostało
-  jeszcze wydane postanowienie o stwierdzeniu nabycia spadku, sąd
-  SPADKU wydaje je RÓWNOCZEŚNIE z postanowieniem działowym — nie trzeba
-  osobnego, wcześniejszego postępowania. ⚠️ Dokładne brzmienie NIE
-  odczytane w pełni — tylko funkcja przepisu potwierdzona pośrednio.
+Art. 681 [Dodatkowe postanowienie] — jeżeli stwierdzenie nabycia spadku jeszcze nie nastąpiło i
+  nie ma aktu poświadczenia dziedziczenia, postanowienie o stwierdzeniu nabycia
+  spadku wydaje SĄD W TOKU postępowania działowego — nie trzeba osobnego postępowania.
 
 Art. 682 [Dane współspadkobierców] — współspadkobiercy MAJĄ OBOWIĄZEK
   podać sądowi swój WIEK, ZAWÓD, STAN RODZINNY oraz DANE co do swoich
@@ -129,11 +137,13 @@ Art. 688 [Odpowiednie stosowanie przepisów o zniesieniu współwłasności]
   stosuje się ODPOWIEDNIO przepisy o ZNIESIENIU WSPÓŁWŁASNOŚCI (art.
   617-625 KPC + art. 210-221 KC materialnie) — to główny "silnik"
   mechanizmu podziału, gdy strony się nie zgadzają.
+  ⛔ PREKLUZJA (art. 618 § 2–3 w zw. z art. 688): roszczenia z art. 686
+  zgłoś w toku działu — po prawomocnym postanowieniu uczestnik nie może
+  ich dochodzić, choćby ich nie zgłosił.
 
-Art. 689 [Połączenie postępowań] — sąd MOŻE zarządzić ŁĄCZNE
-  rozpoznanie spraw o dział SPADKU dotyczących TEGO SAMEGO spadku,
-  toczących się ODDZIELNIE (np. z różnych wniosków różnych
-  spadkobierców) — ekonomika procesowa.
+Art. 689 [Połączenie działu ze zniesieniem współwłasności] — jeżeli majątek spadkowy lub rzeczy
+  z niego stanowią współwłasność TAKŻE Z INNEGO TYTUŁU niż dziedziczenie, dział spadku i
+  zniesienie współwłasności MOGĄ być połączone w jednym postępowaniu.
 ```
 
 ⭐⭐ **Wniosek praktyczny — struktura postępowania działowego:**
@@ -153,13 +163,11 @@ Art. 689 [Połączenie postępowań] — sąd MOŻE zarządzić ŁĄCZNE
    (art. 687-688)
 ```
 
-⚠️ **Pozostaje do dociągnięcia:** pełna treść art. 680 i 681 (tylko
-tytuły/funkcja potwierdzone, nie dosłowne brzmienie) — do odczytania
-przy sprawie wymagającej precyzyjnego cytatu.
+⚠️ Przed dosłownym cytatem art. 680–689 KPC odczytaj brzmienie w ELI.
 
 ---
 
-## ⭐ ZAPIS ZWYKŁY I ZAPIS WINDYKACYJNY (art. 968-981¹⁶ KC, dodane 2026-07-19)
+## ⭐ ZAPIS ZWYKŁY I ZAPIS WINDYKACYJNY (art. 968-981⁶ KC, dodane 2026-07-19)
 
 ```
 ZAPIS ZWYKŁY (art. 968-981):
@@ -173,6 +181,7 @@ ZAPIS ZWYKŁY (art. 968-981):
     przedmiotu zapisu
   □ Można żądać wykonania NIEZWŁOCZNIE po ogłoszeniu testamentu (jeśli
     spadkodawca nie postanowił inaczej)
+  □ PRZEDAWNIENIE: 5 lat od dnia wymagalności zapisu (art. 981)
   □ DALSZY ZAPIS: spadkodawca może obciążyć zapisem zwykłym także
     samego zapisobiercę (art. 968 §2)
 
@@ -182,8 +191,8 @@ ZAPIS WINDYKACYJNY (art. 981¹-981⁶, wprowadzony 2011 r.):
   □ PRZEDMIOT ograniczony do: rzeczy OZNACZONEJ CO DO TOŻSAMOŚCI,
     zbywalnego prawa majątkowego, przedsiębiorstwa lub gospodarstwa
     rolnego, ustanowienia użytkowania lub służebności na rzecz
-    zapisobiercy — KATALOG ZAMKNIĘTY (nie każde świadczenie, jak przy
-    zapisie zwykłym)
+    zapisobiercy, ogółu praw i obowiązków wspólnika spółki osobowej
+    (art. 981¹ § 2 pkt 1–5) — KATALOG ZAMKNIĘTY
   □ SKUTEK: RZECZOWY — własność przedmiotu przechodzi na zapisobiercę
     AUTOMATYCZNIE z chwilą otwarcia spadku (śmierci spadkodawcy),
     BEZ potrzeby "wykonywania" przez spadkobierców — to WYJĄTEK od
@@ -195,7 +204,9 @@ ZAPIS WINDYKACYJNY (art. 981¹-981⁶, wprowadzony 2011 r.):
   □ WARUNEK/TERMIN zastrzeżony przy zapisie windykacyjnym → UWAŻA SIĘ
     ZA NIEISTNIEJĄCY, CHYBA że z treści testamentu wynika, że bez tego
     zastrzeżenia zapis w ogóle nie zostałby uczyniony — wtedy CAŁY
-    zapis jest NIEWAŻNY (art. 981³ KC)
+    zapis jest NIEWAŻNY jako windykacyjny, ale wywołuje skutki ZAPISU ZWYKŁEGO pod
+    warunkiem lub z terminem, chyba że co innego wynika z testamentu lub okoliczności
+    (art. 981³ KC; nie dotyczy warunku/terminu ziszczonego przed otwarciem spadku)
   □ Stosuje się ODPOWIEDNIO przepisy o powołaniu spadkobiercy, przyjęciu/
     odrzuceniu, zdolności do dziedziczenia i NIEGODNOŚCI
 
@@ -219,9 +230,10 @@ zapisobierca MA roszczenie; przy poleceniu NIKT nie ma bezpośredniego
 roszczenia o jego wykonanie (chyba że przepis szczególny stanowi
 inaczej — WYKONANIA polecenia może żądać KAŻDY ze spadkobierców, chyba
 że polecenie ma WYŁĄCZNIE na celu korzyść obciążonego)
-⚠️ Dokładna treść art. 983-985 (m.in. odpowiednie stosowanie przepisów
-o zapisie, wygaśnięcie polecenia) NIE zweryfikowana w pełni w tej
-sesji — zweryfikuj na ISAP przy konkretnej sprawie.
+Art. 983 — obciążony poleceniem zapisobierca może wstrzymać się z nim do wykonania zapisu; art. 984 —
+gdy zapisobierca nie chce lub nie może nim być, polecenie wykonuje spadkobierca; art. 985 —
+wykonania może żądać każdy spadkobierca i wykonawca testamentu, a przy interesie społecznym także
+właściwy organ państwowy. Brzmienie odczytaj w ELI.
 
 PRZYKŁAD PRAKTYCZNY: polecenie opieki nad zwierzęciem spadkodawcy,
 polecenie utrzymania grobu, polecenie przeznaczenia części majątku na
@@ -235,15 +247,15 @@ cel społeczny — bez czynienia nikogo "wierzycielem" w prawnym sensie.
 ```
 □ Spadkodawca MOŻE w testamencie POWOŁAĆ wykonawcę/wykonawców testamentu
 □ ROLA: zarządza majątkiem spadkowym, spłaca długi spadkowe, wykonuje
-  zapisy i polecenia, dzieli spadek między spadkobierców zgodnie z wolą
-  spadkodawcy lub przepisami ustawy — pełni funkcję NIEZALEŻNĄ od
+  zapisy i polecenia, wydaje spadkobiercom majątek spadkowy zgodnie z wolą
+  spadkodawcy i ustawą, najpóźniej niezwłocznie po dziale spadku (działu sam nie dokonuje) — pełni funkcję NIEZALEŻNĄ od
   spadkobierców, chroniącą realizację WOLI ZMARŁEGO
 □ Szczególnie PRZYDATNE przy: skonfliktowanych spadkobiercach, złożonym
   majątku (firma, gospodarstwo rolne), potrzebie CZASOWEGO zarządzania
   majątkiem (np. do osiągnięcia pełnoletności przez spadkobiercę)
-⚠️ Dokładna treść art. 987-990 (uprawnienia szczegółowe, wynagrodzenie,
-odpowiedzialność, zwolnienie wykonawcy) NIE zweryfikowana w pełni w
-tej sesji — zweryfikuj na ISAP przy konkretnej sprawie.
+□ Wykonawcą nie może być osoba bez pełnej zdolności do czynności prawnych (art. 986 § 2); odmowa —
+  oświadczenie przed sądem albo notariuszem (art. 987); zarząd majątkiem i procesy — art. 988;
+  zwolnienie przez sąd z ważnych powodów — art. 990
 
 REKOMENDACJA PRAKTYCZNA: przy sporządzaniu testamentu obejmującego
 znaczny/złożony majątek LUB przewidywany konflikt między spadkobiercami
@@ -286,7 +298,8 @@ prawa do zachowku, jeżeli uprawniony:
 
 **⚠️ WAŻNE OGRANICZENIE:** w obowiązującym stanie prawnym NIE JEST
 możliwe wydziedziczenie CZĘŚCIOWE — albo wydziedziczenie następuje w
-całości, albo wcale.
+całości, albo wcale. Zstępni wydziedziczonego zstępnego zachowują własne
+prawo do zachowku, choćby przeżył on spadkodawcę (art. 1011 KC).
 
 **PRZEBACZENIE (art. 1010 KC) — analogiczne do niegodności:** spadkobierca
 NIE MOŻE zostać wydziedziczony, jeśli spadkodawca MU PRZEBACZYŁ.
@@ -305,7 +318,7 @@ rozrządzenie na PODWAŻENIE przez sąd.
 ## ⭐⭐⭐ NIEGODNOŚĆ DZIEDZICZENIA (art. 928-930 KC) — dodano
 2026-08-12, na żądanie użytkownika — dotąd TYLKO wzmiankowana PRZY
 okazji nowelizacji 2023 (patrz sekcja "ZMIANY OD 15.11.2023"
-niżej), BEZ wyjaśnienia SAMEJ instytucji
+w `mod-KC-spadki.md`), BEZ wyjaśnienia SAMEJ instytucji
 
 ```
 ⭐⭐⭐ CEL i CHARAKTER: instytucja POZBAWIENIA spadkobiercy zdolności
@@ -323,15 +336,17 @@ niżej), BEZ wyjaśnienia SAMEJ instytucji
      spadkodawcy
   2) NAKŁONIENIE go PODSTĘPEM lub GROŹBĄ do sporządzenia/odwołania
      testamentu
-  3) PODSTĘPNE przeszkodzenie W sporządzeniu/odwołaniu TESTAMENTU
+  3) przeszkodzenie PODSTĘPEM lub GROŹBĄ W sporządzeniu/odwołaniu
+     TESTAMENTU
   4) umyślne UKRYCIE/zniszczenie/podrobienie/przerobienie TESTAMENTU
      spadkodawcy ALBO świadome KORZYSTANIE z testamentu
      PODROBIONEGO/przerobionego przez INNĄ osobę
   5) ⭐⭐ DWIE NOWE przesłanki OD 15.11.2023: uporczywe UCHYLANIE
      się od PŁACENIA alimentów NA rzecz spadkodawcy; uporczywe
      UCHYLANIE się OD wykonywania obowiązku PIECZY nad SPADKODAWCĄ
-     — ⭐ OBEJMUJE RÓŻNE rodzaje alimentów (NA rzecz pełnoletniego
-     DZIECKA, dziecka NA rzecz rodzica, Z umowy/UGODY/orzeczenia) —
+     — alimenty muszą być OKREŚLONE CO DO WYSOKOŚCI orzeczeniem,
+     ugodą albo umową (pkt 4); obie przesłanki tylko do zdarzeń PO
+     15.11.2023 (art. 11 ust. 1 ustawy Dz.U. 2023 poz. 1615) —
      "UPORCZYWOŚĆ" oceniana PRZEZ pryzmat złej WOLI, świadomości,
      powtarzalności
 
@@ -344,24 +359,26 @@ niżej), BEZ wyjaśnienia SAMEJ instytucji
     dowiedział SIĘ o przyczynie NIEGODNOŚCI, NIE później niż
     **3 LATA** od OTWARCIA spadku — PO upływie — POWÓDZTWO
     niedopuszczalne
-  → Pozew DO sądu WŁAŚCIWEGO dla OSTATNIEGO miejsca zamieszkania
-    spadkodawcy
+  → Pozew DO sądu WŁAŚCIWEGO dla OSTATNIEGO miejsca ZWYKŁEGO POBYTU
+    spadkodawcy (art. 39 KPC, właściwość wyłączna)
   → DOWODY: prawomocne wyroki KARNE, dokumenty, korespondencja,
     zeznania ŚWIADKÓW, dokumentacja MEDYCZNA — sąd OCENIA zarówno
     fakt POPEŁNIENIA czynu, JAK i JEGO ciężar GATUNKOWY
 
 ⭐⭐⭐ SKUTKI (art. 928 §2): osoba UZNANA za niegodną TRAKTOWANA jest
   TAK, jakby NIE dożyła chwili OTWARCIA spadku:
-  → dziedziczenie USTAWOWE: udział NIEGODNEGO przechodzi NA osoby
-    powołane W dalszej kolejności
+  → dziedziczenie USTAWOWE: udział niegodnego dziecka przypada jego
+    ZSTĘPNYM (art. 931 § 2), a dopiero w ich braku pozostałym
+    spadkobiercom ustawowym
   → dziedziczenie TESTAMENTOWE: wyłączony — MIEJSCE mogą ZAJĄĆ
     spadkobiercy PODSTAWIENI (art. 963 KC) LUB udział ULEGA
     przyrostowi (art. 965 KC)
   → ⭐⭐ JEŻELI niegodność ZOSTANIE stwierdzona PO prawomocnym
     stwierdzeniu NABYCIA spadku LUB po DZIALE spadku — wyrok
-    STANOWI podstawę DO uchylenia LUB zmiany wcześniejszych
-    ROZSTRZYGNIĘĆ (⭐ RETROAKTYWNY wpływ NA już ZAKOŃCZONE
-    postępowania spadkowe)
+    nie zmienia ich sam: trzeba wniosku o zmianę stwierdzenia
+    nabycia spadku (art. 679 KPC); uczestnik poprzedniego
+    postępowania — tylko na podstawie, której nie mógł powołać, i w
+    ciągu ROKU od uzyskania tej możności
 
 ⭐ PRZEBACZENIE (art. 930): spadkodawca MOŻE przebaczyć NIEGODNEMU
   — SKUTECZNE przebaczenie WYŁĄCZA możliwość UZNANIA za

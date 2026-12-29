@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Ustawa o samorządzie powiatowym — current-state COV
 
-**Akt:** USP — t.j. Dz.U. 2025 poz. 1684 (zm. 2026/252 od 2026-04-03 — art. 6a, 6b; 2026/912 od 2026-07-31 — art. 6b ust. 1 (związek metropolitalny pomorski)).
+**Akt:** USP (ustawa o samorządzie powiatowym) — t.j. Dz.U. 2025 poz. 1684 (zm. 2026/252 od 2026-04-03 — art. 6a, 6b; 2026/912 od 2026-07-31 — art. 6b ust. 1 (związek metropolitalny pomorski)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -76,7 +76,7 @@ Rozdział 8 reguluje nadzór nad działalnością powiatu. Przy kontroli legalno
 
 ## 9. Miasto na prawach powiatu
 
-Miasto na prawach powiatu jest jedną JST wykonującą zadania gminy i powiatu. Nie traktuj go jako dwóch odrębnych osób prawnych.
+Miasto na prawach powiatu jest jedną JST (gminą) wykonującą zadania gminy i powiatu. Funkcje organów powiatu sprawują rada miasta i prezydent miasta (art. 92 ust. 1), a ustrój, działanie organów i nadzór określa USG, nie USP (art. 92 ust. 3). Nie traktuj go jako dwóch odrębnych osób prawnych.
 
 ## 10. Quality gate
 

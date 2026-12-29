@@ -1,9 +1,9 @@
 # Nielegalny pobór mediów — prąd, woda, WiFi, wspólne instalacje w
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 budynkach wielorodzinnych
 v1.0.0 (dodany 2026-08-05, na żądanie użytkownika)
 
@@ -28,12 +28,14 @@ FORMY DZIAŁANIA (katalog z orzecznictwa SN):
     zużycia w ogóle)
   → USZKODZENIE licznika po legalnym przyłączeniu
   → "COFANIE LICZNIKA" — manipulacja zapisem, by NIE odzwierciedlał
-    faktycznego zużycia (potwierdzone SN IV KK 302/03)
+    faktycznego zużycia (por. wyrok SN z 26.02.2004, IV KK 302/03,
+    przywołany w IV KK 167/12 i V KK 200/14: korzystanie z energii
+    „z pominięciem przyjmowanego w stosunkach danego rodzaju sposobu”)
 
 ⚠️ WARUNEK KONIECZNY — SKUTEK: dla bytu przestępstwa wymagane jest
-  FAKTYCZNE zużytkowanie energii — osoba, która TYLKO podłączyła się
+  przejęcie w posiadanie lub FAKTYCZNE zużytkowanie energii (SN V KK 200/14) — osoba, która TYLKO podłączyła się
   fizycznie, ale NIE URUCHOMIŁA urządzeń (nie doszło do zużycia), NIE
-  ODPOWIADA z art. 278 § 5 KK
+  ODPOWIADA za DOKONANIE z art. 278 § 5 KK (możliwe usiłowanie, art. 13 § 1 KK)
 
 PRZEDMIOT OCHRONY: energia ELEKTRYCZNA, CIEPLNA i JĄDROWA — rodzaj
   energii NIE MA znaczenia dla karalności — ⚠️ WYJĄTEK: zabór GAZU
@@ -47,12 +49,14 @@ PRÓG WYKROCZENIE/PRZESTĘPSTWO: aktualny art. 119 § 1 KW posługuje się
   próg ten nie powinien być przenoszony automatycznie na kradzież energii.
   Teza modułu oparta na uchwale SN I KZP 43/00 jest taka, że art. 119 § 1 KW
   nie ma zastosowania do energii, a czyn kwalifikuje się z art. 278 § 5 KK
-  niezależnie od wartości. ⚠️ Przed powołaniem tej tezy w piśmie wykonaj
-  osobny fresh gate do orzeczenia SN i aktualnego art. 278 § 5 KK.
+  niezależnie od wartości. Uchwała z 13.12.2000: zweryfikowano w pełnym tekście (API SN) 2026-12-23. ⚠️ Przed powołaniem w piśmie sprawdź aktualny art. 278 § 5 KK.
+
+TRYB: na szkodę OSOBY NAJBLIŻSZEJ — ściganie na WNIOSEK (art. 278 § 4 w zw.
+  z § 5 KK); wypadek mniejszej wagi — § 3 w zw. z § 5
 
 ⭐⭐ ROZSTRZYGNIĘTA KWESTIA KONSTYTUCYJNA — PODWÓJNA SANKCJA (karna +
   cywilna) NIE NARUSZA ne bis in idem: Trybunał Konstytucyjny
-  (komunikat oficjalny, trybunal.gov.pl) POTWIERDZIŁ: kumulacja
+  (wyrok z 21.10.2014, P 50/13, Dz.U. 2014 poz. 1459) POTWIERDZIŁ: kumulacja
   odpowiedzialności KARNEJ (art. 278 § 5 KK) z OPŁATĄ za nielegalny
   pobór (art. 57 ust. 1 pkt 1 Prawa energetycznego) NIE NARUSZA
   zakazu podwójnego karania — OPŁATA ma CHARAKTER CYWILNOPRAWNY
@@ -65,12 +69,15 @@ PRÓG WYKROCZENIE/PRZESTĘPSTWO: aktualny art. 119 § 1 KW posługuje się
 MECHANIZM DOCHODZENIA ROSZCZEŃ przez przedsiębiorstwo energetyczne
   (DWIE ŚCIEŻKI, przedsiębiorstwo zwykle WYBIERA prostszą):
   → OPŁATA za nielegalny pobór (art. 57 ust. 1 Prawa energetycznego,
-    stawki wg rozp. Ministra Gospodarki z 18.08.2011) — DOCHODZONA
+    w wysokości z TARYFY przedsiębiorstwa, dla prądu wg rozp. Ministra
+    Energii z 3.09.2026, Dz.U. 2026 poz. 1182; NIE należy się, gdy pobór
+    wynikał z wyłącznej winy osoby trzeciej, za którą odbiorca nie
+    odpowiada) — DOCHODZONA
     w ELEKTRONICZNYM POSTĘPOWANIU UPOMINAWCZYM (prostsze, szybsze,
     jak zwykła faktura) — TO PREFEROWANA przez przedsiębiorstwa
     droga w PRAKTYCE
-  → Odszkodowanie NA ZASADACH OGÓLNYCH prawa cywilnego (art. 57
-    ust. 1 Prawa energetycznego odsyła) — bardziej SKOMPLIKOWANE,
+  → ALBO (nie obok opłaty) odszkodowanie NA ZASADACH OGÓLNYCH prawa
+    cywilnego (art. 57 ust. 1 pkt 2 Prawa energetycznego) — bardziej SKOMPLIKOWANE,
     wymaga wykazania faktycznej szkody
 
 Potwierdzone w 6+ zgodnych źródłach (cire.pl [analiza branżowa
@@ -83,8 +90,8 @@ mylić z energią!)
 
 ```
 ⭐⭐ KLUCZOWA, WAŻNA RÓŻNICA WZGLĘDEM PRĄDU: WODA NIE JEST TRAKTOWANA
-JAK ENERGIA w rozumieniu art. 278 § 5 KK — POTWIERDZONE WPROST przez
-SN (postanowienie I KZP 15/06, 9.06.2006): "zabór wody z urządzeń
+JAK ENERGIA w rozumieniu art. 278 § 5 KK — tak
+SN (postanowienie I KZP 15/06; tekstu brak w bazie SN i SAOS, potwierdzone wtórnie: Z. Kukuła, Prokuratura i Prawo, gov.pl, 2026-12-23; ⚠️ data rozbieżna: 9.06.2006 w publikacjach OSNwSK 2006/1/1217, 6.06.2006 u Kukuły — ustal przed powołaniem): "zabór wody z urządzeń
 wodociągowych NIE MOŻE być traktowany jako zabór energii (wodnej)"
 w rozumieniu przepisu o kradzieży energii
 
@@ -94,22 +101,27 @@ PODSTAWA WŁAŚCIWA: art. 28 ustawy z 7.06.2001 o zbiorowym zaopatrzeniu
 
 DWIE ODRĘBNE KATEGORIE, RÓŻNA SUROWOŚĆ (⚠️ istotne rozróżnienie
   wewnątrz samej ustawy):
-  → NIELEGALNY POBÓR WODY (samo pobieranie) = **WYKROCZENIE**, kara
-    grzywny do **5 000 ZŁ**
+  → NIELEGALNY POBÓR WODY (bez zawartej umowy, ust. 1) = **WYKROCZENIE**,
+    kara grzywny do **5 000 ZŁ**; ta sama kara (ust. 2) za uszkodzenie
+    wodomierza głównego, zerwanie lub uszkodzenie plomb, wpływanie na
+    wodomierz (np. magnes) i za niedopuszczenie przedstawiciela
+    przedsiębiorstwa do czynności z art. 7 — także wobec odbiorcy Z UMOWĄ
   → NIELEGALNE ODPROWADZANIE ŚCIEKÓW do sieci kanalizacyjnej =
     **PRZESTĘPSTWO**, kara ograniczenia wolności ALBO grzywny do
     **10 000 ZŁ** — SUROWSZE traktowanie niż sam pobór wody,
     prawdopodobnie ze względu na potencjalne zagrożenie dla systemu
     kanalizacyjnego/środowiska
 
-⭐ DODATKOWA, RÓWNOLEGŁA SANKCJA CYWILNA — NAWIĄZKA: sąd MOŻE orzec
+⭐ DODATKOWA SANKCJA — NAWIĄZKA (tylko w razie SKAZANIA za czyn z ust. 1
+  lub 4, nie z ust. 2): sąd MOŻE orzec
   nawiązkę na rzecz przedsiębiorstwa wodociągowego w wysokości
   **1 000 ZŁ ZA KAŻDY MIESIĄC** nielegalnego poboru/wprowadzania
   ścieków — NIEZALEŻNIE od kary grzywny/ograniczenia wolności
 
-DODATKOWA, ODRĘBNA OPŁATA RYCZAŁTOWA (na podstawie REGULAMINU
-  przedsiębiorstwa wodociągowego, uchwalanego przez radę gminy, art.
-  19 ustawy): przedsiębiorstwo MOŻE naliczyć opłatę tak, JAKBY woda
+⚠️ OPŁATA RYCZAŁTOWA Z REGULAMINU (uchwalanego przez radę gminy, art. 19
+  ustawy) — ustawa NIE przewiduje takiej opłaty (inaczej niż art. 57
+  Prawa energetycznego), a katalog art. 19 ust. 5 mówi o rozliczeniach
+  według taryf; sprawdź podstawę i ją kwestionuj. Spotykane naliczenia: tak, JAKBY woda
   płynęła PEŁNYM PRZEKROJEM RURY przez 24 GODZINY NA DOBĘ przez CAŁY
   okres nielegalnego przyłącza — W PRAKTYCE generuje to ILOŚCI
   IDĄCE W TYSIĄCE metrów sześciennych nawet dla niewielkiej rury —
@@ -121,11 +133,9 @@ FORMY DZIAŁANIA UZNAWANE ZA KRADZIEŻ WODY (analogia orzecznicza do
   źródła BEZ umowy, bezumowny pobór z przyłącza wykonanego wcześniej
   przez INNĄ osobę, "OBEJŚCIE LICZNIKA" (fizyczne, magnesy
   neodymowe — mimo nowoczesnych zabezpieczeń WCIĄŻ się zdarza) —
-  ⚠️ OBEJŚCIE licznika przez STRONĘ UMOWY (osobę mającą już umowę)
-  KWALIFIKOWANE jest jako KRADZIEŻ, NIE OSZUSTWO — bo licznik
-  FAKTYCZNIE pokazuje prawidłowe zużycie (tylko przepływ obok niego
-  jest ukryty), więc NIE dochodzi do wprowadzenia kogoś w błąd co
-  do TREŚCI odczytu
+  ⚠️ STRONA UMOWY nie odpowiada z art. 28 ust. 1 (wymaga braku umowy);
+  ingerencja w wodomierz lub plomby to ust. 2 pkt 1. Kwalifikacja samego
+  obejścia bez ingerencji (KK/KW) jest sporna — ustal orzecznictwo
 
 METODY WYKRYWANIA (branżowe): bilansowanie strefowe (DMA — podział
   sieci na strefy z przepływomierzami na wejściu, wykrywanie
@@ -153,18 +163,19 @@ orzecznictwo SN].
 ## 3. WPIĘCIE SIĘ DO WIFI SĄSIADA BEZ ZGODY
 
 ```
-PODSTAWA: art. 267 § 1-2 KK — kara pozbawienia wolności do **2 LAT**
+PODSTAWA: art. 267 § 1-2 KK — grzywna, ograniczenie albo pozbawienie
+  wolności do **2 LAT**; ściganie WYŁĄCZNIE NA WNIOSEK pokrzywdzonego (§ 5)
 
 ⭐⭐ KLUCZOWE ROZSTRZYGNIĘCIE — BRAK HASŁA NIE OZNACZA ZGODY: § 1
-  wymaga "przełamania zabezpieczenia" (co MOGŁOBY sugerować, że sieć
+  wymaga m.in. przełamania ALBO OMINIĘCIA zabezpieczenia (co MOGŁOBY sugerować, że sieć
   BEZ hasła nie jest chroniona) — ALE § 2 NIE WYMAGA żadnego
   przełamywania zabezpieczeń — WYSTARCZY sam FAKT uzyskania dostępu
   do systemu informatycznego BEZ UPRAWNIENIA — router sąsiada JEST
   takim systemem, NIEZALEŻNIE od tego, czy jest zabezpieczony hasłem
 
-POTWIERDZONE ORZECZNICTWEM SN: wyrok V KK 321/14 (17.03.2015) —
-  nieautoryzowany dostęp do sieci WiFi, NAWET niezabezpieczonej,
-  MOŻE być uznany za naruszenie systemu informatycznego
+⚠️ BRAK potwierdzonego orzeczenia SN w tej kwestii. NIE powołuj V KK
+  321/14 — wyrok z 25.11.2014 dotyczy groźby (art. 190 § 1 KK), nie WiFi.
+  ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23
 
 ⭐ ANALIZA AKADEMICKA (Palestra, 2/2020): fakt, że sygnał WiFi
   "obejmuje pół bloku" wynika WYŁĄCZNIE z FIZYKI propagacji sygnału
@@ -259,7 +270,8 @@ ANALOGIA DO POWYŻSZYCH ZASAD
   ANALOGICZNA: korzystanie z usług HOTELOWYCH (media, wyżywienie,
   nocleg) BEZ ZAMIARU ZAPŁATY od początku, LUB celowe UNIKANIE
   zapłaty po skorzystaniu z usługi, TYPOWO kwalifikuje się jako
-  OSZUSTWO (art. 286 § 1 KK, 6 miesięcy — 8 lat) — MECHANIZM
+  OSZUSTWO (art. 286 § 1 KK, 6 miesięcy — 8 lat), a wyłudzenie pożywienia, napoju lub
+  podobnego świadczenia wiadomo płatnego — wykroczenie z art. 121 § 2 KW — MECHANIZM
   ANALOGICZNY do oszustwa opisanego w module dr-03/mod-podmiana-
   czesci-naprawa-oszustwo.md (wprowadzenie w błąd co do zamiaru
   zapłaty/wykonania świadczenia) — RÓŻNI SIĘ od kradzieży energii/

@@ -1,5 +1,7 @@
 # Migracja prawa polskiego — inwentarz, plan per skill i mapa kategorii (2026-11-06)
 
+*Archiwum audytu — stan na 2026-11-06; nie jest źródłem prawa ani stanem bieżącym (bieżący: `prawo-polskie-v2/krajowe/shared/KATALOG-TJ.md` / mapy DR).*
+
 Wygenerowane skryptem `scripts/mapa_jurysdykcji.py` (`--inwentarz`, `--plan --app=<src aplikacji>`, bez flag — mapa). Zakres: 12 skilli wykonawczych, audyt-systemu-v4 i shared; skille dziedzinowe `dr-*` (w tym `dr-16`) poza zakresem — to warstwa prawa polskiego. Akapit z powołaniem aktu lub przepisu PL liczony w całości (zawyża udział, gdy przepis jest przykładem w metodzie).
 
 ## 1. Inwentarz (E0)
@@ -536,7 +538,7 @@ Pliki: 338 — MODUŁ PL 86, MIESZANY 172, METODA 80
 | MIESZANY | `shared/POLISH-LAW-FINAL-COMPLETENESS-GATE.md` | 52% | źródła i bazy 7, sądy i procedura 2 | `JUR:kompletnosc-prawa-krajowego` |
 | MIESZANY | `analiza-sadowa-v6/references/PRZEBIEG-3-predykcja.md` | 52% | źródła i bazy 7, akty i przepisy 6, sądy i procedura 2 |  |
 | MIESZANY | `shared/DEDUPLICATION-POLICY.md` | 52% | źródła i bazy 3, sądy i procedura 2, organy 2, akty i przepisy 1 |  |
-| MIESZANY | `shared/agents/recenzent-niezalezny.md` | 52% | źródła i bazy 6, wymogi pism 2, zawody 1 |  |
+| MIESZANY | `shared/agents/sedzia-referent.md`, `shared/agents/red-team-strony.md`, `shared/agents/przeciwnik-procesowy.md` (dawniej `recenzent-niezalezny.md`) | 52% | źródła i bazy 6, wymogi pism 2, zawody 1 |  |
 | MIESZANY | `pisma-procesowe-v3/references/W1-SZCZEGOLY.md` | 52% | akty i przepisy 6, waluta 4, opłaty 1, źródła i bazy 1 |  |
 | MIESZANY | `analizator-umow-v1/benchmark/posiane-wady/manifesty/instrukcja-sedziego.md` | 52% | waluta 5, akty i przepisy 2, zawody 1, typy umów 1 |  |
 | MIESZANY | `analizator-umow-v1/workflows/generator-dokumentow-korporacyjnych.md` | 52% | akty i przepisy 5, wymogi pism 1, zawody 1, identyfikatory 1 |  |

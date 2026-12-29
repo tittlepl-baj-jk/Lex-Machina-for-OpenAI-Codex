@@ -1,10 +1,10 @@
 # mod-KSH-spolki-handlowe
 
-**Akt:** KSH — t.j. Dz.U. 2024 poz. 18 (zm. 2024/96; 2026/176 [OD 2027-02-18: 2026/176]; 2026/187 art. 138 [OD 2028-05-19: 2026/187] — art. 88; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷, 421¹; **2026/1440 [OD 2026-12-03: 2026/1440]** — art. 238 § 1, 243 § 2, 300⁹⁵ § 2: zgoda i pełnomocnictwo w formie dokumentowej, przepis przejściowy art. 3).
-**Inne akty:** KC (spółka cywilna, prokura) — t.j. Dz.U. 2026 poz. 795 | PrUp — t.j. Dz.U. 2026 poz. 913 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — tylko art. 452, 456; art. 11 i 21 bez zmian).
+**Akt:** KSH — t.j. Dz.U. 2024 poz. 18 (zm. 2024/96; 2026/176 [OD 2027-02-18: 2026/176] — art. 130, 300³², 300³³, 300³⁴, 300³⁵, 300³⁷, 304, 328², 328³, 328⁴, 328⁵, 328⁸, 328⁹, 328¹¹, 328¹³, 334 (uchylony), 337, 351, 352, 356, 361, 402², 406¹, 432, 434, 453, 476, 592, 593, 594; 2026/187 art. 138 [OD 2028-05-19: 2026/187] — art. 88; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷ (dodany), 421¹ (dodany); **2026/1440 od 2026-12-03** — art. 238 § 1, 243 § 2, 300⁹⁵ § 2: zgoda i pełnomocnictwo w formie dokumentowej, przepis przejściowy art. 3).
+**Inne akty:** KC (spółka cywilna, prokura) — t.j. Dz.U. 2026 poz. 795 (przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 860 § 3 (dodany), art. 860 § 4 (dodany)) | PrUp — t.j. Dz.U. 2026 poz. 913 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — tylko art. 452, 456; art. 11 i 21 bez zmian).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf`; zmiany po t.j. — ELI, „Akty zmieniające”.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
-**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-13).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Powiązane moduły: organy sp. z o.o. `mod-KSH-organy-spolki-zoo`; spółki osobowe i RN `mod-KSH-spolki-osobowe-rada-nadzorcza`; obrona przed przejęciem `mod-KSH-wrogie-przejecie-obrona-bialy-rycerz`; uzupełnienia `mod-KSH-uzupelnienie-pokrycia-2026`.
 
@@ -32,10 +32,10 @@ Powiązane moduły: organy sp. z o.o. `mod-KSH-organy-spolki-zoo`; spółki osob
 | komandytowa | komandytariusz do sumy komandytowej (art. 111), wolny w granicach wniesionego wkładu (art. 112) | akt notarialny (art. 106); S24 (art. 106¹) |
 | S.K.A. | akcjonariusz nie odpowiada (art. 135) | statut — akt notarialny |
 | sp. z o.o. | wspólnicy nie odpowiadają (art. 151 § 4); zarząd — art. 299 | akt notarialny (art. 157 § 2); S24 (art. 157¹) |
-| PSA | akcjonariusze nie odpowiadają (art. 300¹ § 4) | akt notarialny (art. 300⁶) |
+| PSA | akcjonariusze nie odpowiadają (art. 300¹ § 4); zarząd solidarnie przy bezskutecznej egzekucji (art. 300¹³²) | akt notarialny (art. 300⁶) albo S24 (art. 300⁷) |
 | S.A. | akcjonariusze nie odpowiadają | statut — akt notarialny (art. 301 § 2) |
 
-**Kapitał minimalny:** sp. z o.o. 5000 zł, udział ≥ 50 zł (art. 154 § 1–2); S.A. 100 000 zł, akcja ≥ 1 gr (art. 308 § 1–2); PSA kapitał akcyjny ≥ 1 zł, akcje bez wartości nominalnej (art. 300³ § 1, 300² § 3), wkład może być pracą lub usługami (art. 300² § 2).
+**Kapitał minimalny:** sp. z o.o. 5000 zł, udział ≥ 50 zł (art. 154 § 1–2); S.A. 100 000 zł, akcja ≥ 1 gr (art. 308 § 1–2); S.K.A. 50 000 zł (art. 126 § 2); PSA kapitał akcyjny ≥ 1 zł, akcje bez wartości nominalnej (art. 300³ § 1, 300² § 3), wkład może być pracą lub usługami (art. 300² § 2).
 
 **Rada nadzorcza:** S.A. — obowiązkowa (art. 381); sp. z o.o. — obowiązkowa RN lub komisja rewizyjna, gdy kapitał > 500 000 zł i > 25 wspólników (art. 213 § 2); S.K.A. — obowiązkowa przy > 25 akcjonariuszach (art. 142 § 1). Grupa spółek (wiążące polecenia): art. 21¹–21¹⁶ (Tytuł I, Dział IV), w tym art. 21³–21⁴ (uchwała o wykonaniu / odmowie) — nie mylić z art. 213–214 (RN sp. z o.o.).
 
@@ -48,10 +48,10 @@ Powiązane moduły: organy sp. z o.o. `mod-KSH-organy-spolki-zoo`; spółki osob
 | Przepis | Kwalifikator |
 |---|---|
 | art. 299 § 1 | bezskuteczna egzekucja przeciwko spółce → solidarna odpowiedzialność członków zarządu |
-| art. 299 § 2 | przesłanki uwolnienia (ciężar na członku zarządu): wniosek o upadłość we właściwym czasie / otwarcie restrukturyzacji lub zatwierdzenie układu / brak winy / brak szkody wierzyciela |
-| art. 299 § 1–2 + TK | wyrok TK (skutek od 19.04.2023, przypis w t.j.): były członek zarządu może bronić się zarzutem nieistnienia wierzytelności stwierdzonej orzeczeniem wobec spółki — pobierz przypis z t.j. |
+| art. 299 § 2 | przesłanki uwolnienia (ciężar na członku zarządu): wniosek o upadłość we właściwym czasie / wydane w tym samym czasie postanowienie o otwarciu restrukturyzacji lub zatwierdzeniu układu / brak winy / brak szkody wierzyciela |
+| art. 299 § 1–2 + TK | wyrok TK (skutek od 19.04.2023, przypis w t.j.): były członek zarządu może bronić się zarzutem nieistnienia wierzytelności stwierdzonej orzeczeniem wobec spółki, gdy orzeczenie zapadło w postępowaniu wszczętym po utracie przez niego statusu członka zarządu (wyrok P 5/19, Dz.U. 2023 poz. 739; także art. 365 § 1 KPC w tym zakresie) (KOREKTA 2026-12-16: dodano warunek z sentencji) — pobierz przypis z t.j. |
 | PrUp art. 11, 21 | niewypłacalność i termin na wniosek o upadłość — brzmienie z ELI (t.j. 2026/913) |
-| przedawnienie | brak przepisu szczególnego w art. 299 — ustal z KC i orzecznictwem SN (`orzeczenia-sadowe-v2`) |
+| przedawnienie | brak przepisu szczególnego w art. 299 — stosuje się przedawnienie roszczeń deliktowych (KC art. 442¹): uchwała 7 sędziów SN z 7.11.2008, III CZP 72/08 |
 
 ---
 
@@ -61,8 +61,8 @@ Powiązane moduły: organy sp. z o.o. `mod-KSH-organy-spolki-zoo`; spółki osob
 |---|---|
 | art. 205 § 1 (sp. z o.o.), art. 373 § 1 (S.A.) | zarząd wieloosobowy, umowa/statut milczy → **dwóch członków zarządu łącznie albo członek z prokurentem** (nie każdy członek samodzielnie) |
 | art. 205 § 2, 373 § 2 | oświadczenia i doręczenia **do** spółki — wobec jednego członka zarządu lub prokurenta |
-| art. 17 § 1–3 | czynność bez **wymaganej ustawą uchwały** organu — nieważna (zgoda do 2 mies. po czynności, § 2); wymóg tylko z umowy/statutu — czynność ważna, odpowiedzialność zarządu (§ 3) |
-| KC art. 109¹ | prokura — pełnomocnictwo przedsiębiorcy wpisanego do CEIDG/KRS; forma pisemna pod rygorem nieważności (art. 109²) |
+| art. 17 § 1–3 | czynność bez **wymaganej ustawą uchwały** organu — nieważna (zgoda do 2 mies. po czynności, § 2); wymóg tylko z umowy/statutu — czynność ważna, odpowiedzialność zarządu (§ 3); **wyjątek sp. z o.o.:** rozporządzenie lub zobowiązanie do świadczenia o wartości dwukrotnie przewyższającej kapitał zakładowy wymaga uchwały wspólników, chyba że umowa spółki stanowi inaczej; brak uchwały nie powoduje nieważności — art. 17 § 1 się nie stosuje (art. 230) |
+| KC art. 109¹ | prokura — pełnomocnictwo przedsiębiorcy podlegającego obowiązkowi wpisu do CEIDG/KRS; forma pisemna pod rygorem nieważności (art. 109²) |
 | KC art. 109³ | wymagane pełnomocnictwo do poszczególnej czynności: zbycie przedsiębiorstwa, oddanie go do czasowego korzystania, zbywanie i obciążanie nieruchomości |
 | KC art. 109⁴–109⁶ | prokura łączna (także z członkiem zarządu — § 1¹), oddziałowa; prokury nie można przenieść |
 | KC art. 109⁷–109⁸ | odwołanie, wygaśnięcie, zgłoszenie do rejestru |
@@ -84,7 +84,7 @@ Weryfikacja aktualnej reprezentacji: odpis KRS (`krs_reprezentacja` / ekrs.ms.go
 
 - Upływ terminów nie wyłącza **zarzutu** nieważności (art. 252 § 4, 425 § 4); art. 189 KPC wyłączony (art. 252 § 1, 425 § 1).
 - Legitymacja: art. 250 (sp. z o.o.), art. 422 § 2 (S.A.).
-- Forma: zmiana umowy sp. z o.o. — uchwała + wpis (art. 255 § 1), protokół notarialny (art. 255 § 3); zmiana statutu S.A. — uchwała WZ + wpis (art. 430 § 1), protokół notarialny (art. 421 § 1). Skutek braku formy szczególnej — KC art. 73 § 2 (nie art. 17 KSH).
+- Forma: zmiana umowy sp. z o.o. — uchwała + wpis (art. 255 § 1), protokół notarialny (art. 255 § 3), a przy umowie z wzorca S24 postanowienia zmienne także uchwałą na wzorcu w systemie, bez notariusza (art. 255 § 4); zmiana statutu S.A. — uchwała WZ + wpis (art. 430 § 1), protokół notarialny (art. 421 § 1). Skutek braku formy szczególnej — KC art. 73 § 2 (nie art. 17 KSH).
 
 ---
 
@@ -104,9 +104,9 @@ Weryfikacja aktualnej reprezentacji: odpis KRS (`krs_reprezentacja` / ekrs.ms.go
 | art. 529 § 1 pkt 1–5 | przejęcie, zawiązanie nowych, przejęcie + zawiązanie, wydzielenie (pkt 4), wyodrębnienie (pkt 5 — udziały obejmuje spółka dzielona) |
 | art. 551 § 1, § 1¹ | przekształcenie każdej spółki handlowej w inną; transgraniczne |
 | art. 551 § 2–4 | spółka cywilna → spółka handlowa inna niż jawna (§ 2–3); zakaz: likwidacja po podziale majątku, upadłość (§ 4) |
-| art. 551 § 5, 584¹ i n. | przekształcenie przedsiębiorcy (osoby fizycznej) w jednoosobową spółkę kapitałową; dzień przekształcenia = wpis (art. 584¹) |
+| art. 551 § 5, 584¹ i n. | przekształcenie przedsiębiorcy (osoby fizycznej) w jednoosobową spółkę kapitałową; dzień przekształcenia = wpis (art. 584¹); przedsiębiorca odpowiada solidarnie ze spółką za wcześniejsze długi firmowe przez 3 lata (art. 584¹³) |
 
-M&A: sukcesja uniwersalna oznacza due diligence wszystkich zobowiązań spółki przejmowanej; selektywne nabycie — podział przez wydzielenie/wyodrębnienie lub nabycie przedsiębiorstwa (KC art. 55¹–55⁴).
+M&A: sukcesja uniwersalna oznacza due diligence wszystkich zobowiązań spółki przejmowanej; selektywne nabycie — podział przez wydzielenie/wyodrębnienie lub nabycie przedsiębiorstwa (KC art. 55¹–55⁴) — nie odcina długów: przy podziale spółki odpowiadają solidarnie 3 lata od ogłoszenia, do wartości przyznanych aktywów netto (KSH art. 546 § 1), a nabywca przedsiębiorstwa solidarnie ze zbywcą do wartości nabytego przedsiębiorstwa, chyba że mimo należytej staranności o długach nie wiedział (KC art. 55⁴).
 
 ---
 
@@ -135,7 +135,7 @@ Pułapka: founders' agreement przed rejestracją spółki z wkładami na wspóln
 
 ## STRATEGIA
 
-**Wierzyciel sp. z o.o.:** odpis KRS (skład zarządu w dacie powstania zobowiązania) → tytuł i bezskuteczna egzekucja przeciw spółce → pozew z art. 299 § 1; przesłanki z § 2 po stronie pozwanego; skarga pauliańska przy przesunięciach majątku (`kc-zobowiazania/czesc-02-skarga-paulianska`).
+**Wierzyciel sp. z o.o.:** pełny odpis KRS (członkowie zarządu i likwidatorzy w **czasie istnienia** zobowiązania, nie tylko w dacie jego powstania — uchwała SN z 28.02.2008, III CZP 143/07) → tytuł i bezskuteczna egzekucja przeciw spółce → pozew z art. 299 § 1; przesłanki z § 2 po stronie pozwanego; skarga pauliańska przy przesunięciach majątku (`kc-zobowiazania/czesc-02-skarga-paulianska`).
 
 **Zarząd spółki w trudnościach:** test niewypłacalności i termin z PrUp art. 11, 21 (ELI) → wniosek o upadłość lub otwarcie restrukturyzacji we właściwym czasie (art. 299 § 2) → dokumentacja przesłanek uwolnienia.
 

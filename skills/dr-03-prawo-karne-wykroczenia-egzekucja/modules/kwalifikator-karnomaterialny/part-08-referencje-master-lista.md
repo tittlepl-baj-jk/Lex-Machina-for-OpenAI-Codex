@@ -1,7 +1,7 @@
 # Kwalifikator karnomaterialny — część 8: niuanse, test końcowy, master lista, integracja
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
 
 > Część modułu `mod-KK-kwalifikator-karnomaterialny.md` (podział 2026-08-20,
 > naprawa F-78 — plik źródłowy przekroczył 2000 linii). Pełny indeks i
@@ -29,6 +29,8 @@
 **Błędna kwalifikacja:** art. 278 §1 KK
 **Prawidłowa kwalifikacja:** art. 119 §1 KW
 **Klucz:** Próg 800 zł od 01.10.2023 r. — weryfikuj zawsze w ELI (RZĄD 1).
+⛔ Bez względu na wartość przestępstwo: kradzież szczególnie zuchwała lub z włamaniem (art. 130 §2 KW),
+a także kradzież broni, amunicji, materiałów lub przyrządów wybuchowych (art. 130 §1 KW).
 **Pułapka:** Kartka z obliczeniami wartości = potencjalny dowód czynu ciągłego.
 
 ---
@@ -48,7 +50,7 @@
 **Symptom:** Sprawca kilkukrotnie napisał e-maile z pogróżkami.
 **Błędna kwalifikacja:** art. 190 §1 KK (groźba karalna)
 **Prawidłowa kwalifikacja:** art. 190a §1 KK (stalking — powtarzalne nękanie)
-**Klucz:** Powtarzalność + skutek = stalking, nie groźba.
+**Klucz:** UPORCZYWOŚĆ (nie sama powtarzalność) + skutek = stalking; bez uporczywości — art. 190 §1 KK.
 **Skutek błędu:** Groźba — wnioskowy (§2), stalking §1,§2 — również wnioskowy (§4), ale zagrożenie karą wyższe (do 8 lat vs do 3 lat). Typ kwalifikowany §3 (targnięcie się na życie) → z urzędu.
 ⚠️ Źródło: Dz.U. 2026 poz. 1342 t.j.
 
@@ -59,7 +61,7 @@
 **Symptom:** Pracodawca odczytał prywatne e-maile pracownika na służbowej skrzynce.
 **Błędna kwalifikacja:** art. 267 §1 KK (hacking — nieuprawniony dostęp)
 **Prawidłowa kwalifikacja:** art. 267 §3 KK lub brak przestępstwa (dostęp uprawniony)
-**Klucz:** Pracodawca ma legalny dostęp do systemu — brak „przełamania zabezpieczeń". Kwestia dotyczy prawa pracy i RODO.
+**Klucz:** Dostęp do systemu nie daje prawa do prywatnej korespondencji: monitoring poczty służbowej nie może naruszać tajemnicy korespondencji (art. 22³ § 2 KP). Art. 267 §1 KK obejmuje przełamanie ALBO ominięcie zabezpieczeń, §3 — użycie urządzenia lub oprogramowania. Poza tym prawo pracy i RODO.
 
 ---
 
@@ -80,6 +82,9 @@ P2: Czy sprawdzona jest wartość mienia i aktualna granica przepołowienia?
 
 P3: Czy zbadano możliwość czynu ciągłego (art. 12 §1 KK)?
     → Wielość epizodów + krótkie odstępy + z góry powzięty zamiar
+    → Odrębnie art. 12 §2 KK: co najmniej 2 umyślne wykroczenia przeciwko mieniu, łączna wartość
+      ponad próg, ta sama/taka sama sposobność lub podobny sposób — przestępstwo BEZ z góry
+      powziętego zamiaru (nie obejmuje czynu ukaranego prawomocnym mandatem — SN I KZP 7/25)
 
 P4: Czy wykluczone są błędy z SEKCJI NIUANSÓW (1–5)?
     → Przejrzyj listę błędów przed finalizacją
@@ -118,7 +123,7 @@ Jeśli którykolwiek punkt = NIE → wróć do odpowiedniego drzewa.
   saos.org.pl      — wyszukiwarka otwartych orzeczeń
 
 AKTY PRAWNE (weryfikuj aktualność przed użyciem):
-  KK: Dz.U. 2025 poz. 383 t.j. (obecny t.j. Dz.U. 2026 poz. 1342) (wersja od 29.01.2026)
+  KK: Dz.U. 2026 poz. 1342 t.j. (zm. Dz.U. 2026 poz. 1466 od 21.11.2026)
   KW: Dz.U. 2026 poz. 1372 t.j.
   Ustawa PN: Dz.U. 2023 poz. 1939
 ```
@@ -132,15 +137,15 @@ AKTY PRAWNE (weryfikuj aktualność przed użyciem):
 
 | Czyn | Przepis | Tryb | Min. | Max. |
 |---|---|---|---|---|
-| Kradzież — wykroczenie (≤800 zł) | art. 119 §1 KW | z urzędu | — | areszt 30 dni |
-| Kradzież (>800 zł) | art. 278 §1 KK | z urzędu | 3 m-ce | 5 lat |
-| Kradzież z włamaniem | art. 279 §1 KK | z urzędu | 1 rok | 10 lat |
+| Kradzież — wykroczenie (≤800 zł) | art. 119 §1 KW | z urzędu; na szkodę osoby najbliższej — na żądanie (§ 3) | — | areszt 30 dni |
+| Kradzież (>800 zł) | art. 278 §1 KK | z urzędu; na szkodę osoby najbliższej — na wniosek (§ 4) | 3 m-ce | 5 lat |
+| Kradzież z włamaniem | art. 279 §1 KK | z urzędu; na szkodę osoby najbliższej — na wniosek (§ 2) | 1 rok | 10 lat |
 | Rozbój | art. 280 §1 KK | z urzędu | 2 lata | 15 lat |
 | Rozbój kwalifikowany | art. 280 §2 KK | z urzędu | 3 lata | 20 lat |
 | Kradzież rozbójnicza | art. 281 KK | z urzędu | 1 rok | 10 lat |
 | Wymuszenie rozbójnicze | art. 282 KK | z urzędu | 1 rok | 10 lat |
-| Wypadek mniejszej wagi (typy z art. 279 § 1, art. 280 § 1 lub art. 281) | art. 283 KK | z urzędu | 3 m-ce | 5 lat |
-| Oszustwo | art. 286 §1 KK | z urzędu | 6 m-cy | 8 lat |
+| Wypadek mniejszej wagi (typy z art. 279 § 1, art. 280 § 1, art. 281 lub art. 282) | art. 283 KK | z urzędu | 3 m-ce | 5 lat |
+| Oszustwo | art. 286 §1 KK | z urzędu; na szkodę osoby najbliższej — na wniosek (§ 4) | 6 m-cy | 8 lat |
 | Oszustwo kredytowe | art. 297 §1 KK | z urzędu | 3 m-ce | 5 lat |
 | Oszustwo informatyczne | art. 287 § 1 KK | z urzędu; na szkodę osoby najbliższej — na wniosek (§ 3) | 3 m-ce | 5 lat |
 | Naruszenie nietykalności | art. 217 §1 KK | prywatnoskargowy | — | 1 rok |
@@ -157,15 +162,18 @@ AKTY PRAWNE (weryfikuj aktualność przed użyciem):
 | Ujawnienie informacji z hackingu/podsłuchu | art. 267 §4 KK | **na wniosek** (§5) | — | 2 lata |
 | Jazda po alkoholu — wykroczenie | art. 87 §1 KW | z urzędu | **areszt 5–30 dni (art. 19 KW)** albo **grzywna nie niższa niż 2 500 zł** | grzywna do 30 000 zł (art. 24 §1a KW) ✅ [VER ELI 2026-08-25] |
 | Jazda w stanie nietrzeźwości | art. 178a §1 KK | z urzędu | — | **3 lata PW** (od 01.10.2023; sankcja JEDNORODNA — bez grzywny i ogr. wolności) ✅ [VER 2026-08-25] |
-| Wypadek drogowy (średni/ciężki) | art. 177 §1 KK | z urzędu | — | 3 lata |
-| Wypadek drogowy ze śmiercią | art. 177 §2 KK | z urzędu | 6 m-cy | 8 lat |
-| Posiadanie narkotyków | art. 62 §1 ustawy PN | z urzędu | — | 3 lata |
-| Posiadanie — znaczna ilość | art. 62 §2 ustawy PN | z urzędu | 1 rok | 10 lat |
+| Wypadek drogowy (obrażenia z art. 157 § 1) | art. 177 §1 KK | z urzędu; pokrzywdzony wyłącznie osoba najbliższa — na wniosek (§ 3) | — | 3 lata |
+| Wypadek drogowy ze śmiercią albo ciężkim uszczerbkiem na zdrowiu | art. 177 §2 KK | z urzędu | 6 m-cy | 8 lat |
+| — w nielegalnym wyścigu / w warunkach art. 178d / w czasie zakazu (od 2026-01-29, 2025/1872) | art. 177 §2a KK | z urzędu | 1 rok | 10 lat |
+| Nielegalny wyścig — organizacja/prowadzenie/udział jako kierujący (od 2026-01-29, 2025/1872; definicja art. 115 §26) | art. 178c §1 KK | z urzędu | 3 m-ce | 5 lat |
+| Rażące przekroczenie prędkości + rażące naruszenie innych zasad, narażenie (od 2026-01-29, 2025/1872) | art. 178d KK | z urzędu | 3 m-ce | 5 lat |
+| Posiadanie narkotyków | art. 62 ust. 1 ustawy PN | z urzędu | — | 3 lata |
+| Posiadanie — znaczna ilość | art. 62 ust. 2 ustawy PN | z urzędu | 1 rok | 10 lat |
 | Udział w zorganizowanej grupie/związku | art. 258 §1 KK | z urzędu | 6 m-cy | 8 lat |
 | — grupa/związek zbrojny lub terrorystyczny | art. 258 §2 KK | z urzędu | 1 rok | 10 lat |
 | Założenie/kierowanie grupą/związkiem | art. 258 §3 KK | z urzędu | 2 lata | 15 lat |
 | Założenie/kierowanie grupą terrorystyczną | art. 258 §4 KK | z urzędu | 3 lata | 20 lat |
-| Fałszywa faktura (wystawienie/użycie) | art. 271a §1 KK | z urzędu | 6 m-cy | 8 lat |
+| Fałszywa faktura o wartości znacznej, > 200 000 zł (wystawienie/użycie) | art. 271a §1, art. 115 §5 i 7 KK | z urzędu | 6 m-cy | 8 lat |
 | — wartość >5× mienia wielkiej wartości albo stałe źródło dochodu | art. 271a §2 KK | z urzędu | 3 lata | 20 lat |
 | — wartość >10× mienia wielkiej wartości | art. 277a §1 KK | z urzędu | **5 lat** | **25 lat** |
 | Fałsz materialny dokumentu (podrobienie/przerobienie/użycie) | art. 270 §1 KK | z urzędu | 3 m-ce | 5 lat |
@@ -225,18 +233,19 @@ AKTY PRAWNE (weryfikuj aktualność przed użyciem):
 | — z następstwem śmierci | art. 158 §3 KK | z urzędu | 2 lata | 15 lat |
 | Bójka/pobicie z niebezpiecznym przedmiotem | art. 159 KK | z urzędu | 6 m-cy | 8 lat |
 | Zgwałcenie — typ podstawowy | art. 197 §1 KK | z urzędu | 2 lata | 15 lat |
+| Zgwałcenie — wykorzystanie braku możliwości rozpoznania znaczenia czynu/pokierowania postępowaniem (od 2025-02-13, 2024/1228) | art. 197 §1a KK | z urzędu | 2 lata | 15 lat |
 | Zgwałcenie — inna czynność seksualna | art. 197 §2 KK | z urzędu | 6 m-cy | 8 lat |
-| Zgwałcenie kwalifikowane (małoletni <15, kazirodcze, z bronią i in.) | art. 197 §3 KK | z urzędu | jak §1/2, zaostrzone | — |
-| Zgwałcenie ze szczególnym okrucieństwem/ciężki uszczerbek | art. 197 §4 KK | z urzędu | 5 lat | dożywocie |
+| Zgwałcenie kwalifikowane (wspólnie, kazirodcze, z bronią, wobec ciężarnej, z utrwalaniem) | art. 197 §3 KK | z urzędu | 3 lata | 20 lat |
+| Zgwałcenie małoletniego <15 / ze szczególnym okrucieństwem / ciężki uszczerbek | art. 197 §4 KK | z urzędu | 5 lat | dożywocie |
 | Zgwałcenie ze skutkiem śmiertelnym | art. 197 §5 KK | z urzędu | 8 lat | dożywocie |
-| Wykorzystanie niepoczytalności/bezradności | art. 198 KK | z urzędu | — | zależnie od stanu |
-| Nadużycie stosunku zależności/krytycznego położenia | art. 199 §1 KK | **na wniosek** (⚠️weryfikuj) | — | 3 lata |
-| Seksualne wykorzystanie małoletniego | art. 200 §1 KK | z urzędu | — | zależnie od typu |
-| Pornografia dziecięca — posiadanie | art. 202 §4a KK | z urzędu | — | zależnie od typu |
-| Uszkodzenie mienia — wykroczenie (≤800 zł) | art. 124 §1 KW | na wniosek | — | areszt/ogr. wolności/grzywna |
+| Wykorzystanie bezradności / znacznego ograniczenia zdolności rozpoznania | art. 198 KK | z urzędu | 6 m-cy | 8 lat |
+| Nadużycie stosunku zależności/krytycznego położenia | art. 199 §1 KK | z urzędu | — | 3 lata |
+| Seksualne wykorzystanie małoletniego <15 | art. 200 §1 KK | z urzędu | 2 lata | 15 lat |
+| Pornografia z udziałem małoletniego — przechowywanie/posiadanie/dostęp | art. 202 §4a KK | z urzędu | 3 m-ce | 5 lat (KOREKTA 2026-12-16: wiersze 197 §1a–§4, 198, 199 §1, 200 §1, 202 §4a — było m.in. „§3 małoletni <15 … jak §1/2, zaostrzone”, „199 §1 na wniosek”, „zależnie od stanu/typu”; t.j. 2026/1342 — art. 205 uchylony, w rozdz. XXV brak ścigania na wniosek) |
+| Uszkodzenie mienia — wykroczenie (≤800 zł) | art. 124 §1 KW | na żądanie pokrzywdzonego (art. 124 §3 KW; KOREKTA 2026-12-16: było „na wniosek”; t.j. 2026/1372) | — | areszt/ogr. wolności/grzywna |
 | Zniszczenie/uszkodzenie mienia — typ podstawowy (>800 zł) | art. 288 §1 KK | na wniosek | 3 m-ce | 5 lat |
 | — wypadek mniejszej wagi | art. 288 §2 KK | na wniosek | — | 1 rok |
-| — uszkodzenie kabla podmorskiego | art. 288 §3 KK | z urzędu | — | — |
+| — uszkodzenie kabla podmorskiego | art. 288 §3 KK | z urzędu | 3 m-ce | 5 lat (KOREKTA 2026-12-16: było „— / —”; §3 „karze określonej w § 1”, t.j. 2026/1342) |
 
 *⚠️ = weryfikuj aktualny tryb po nowelizacjach 2023–2024*
 

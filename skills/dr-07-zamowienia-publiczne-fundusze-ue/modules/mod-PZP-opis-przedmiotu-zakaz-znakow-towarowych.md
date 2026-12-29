@@ -1,8 +1,8 @@
 # mod-PZP-opis-przedmiotu-zakaz-znakow-towarowych
 
-**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 [OD 2026-12-01: 2026/1347] — art. 214, 364).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-18
 **Rola w systemie:** bezpośrednia odpowiedź na pytanie użytkownika o
@@ -38,10 +38,8 @@ Ust. 5 — WYJĄTEK: dopuszczalne wskazanie znaków towarowych/patentów/
          pochodzenia GDY zamawiający NIE MOŻE opisać przedmiotu w
          wystarczająco PRECYZYJNY i ZROZUMIAŁY sposób W INNY sposób,
          a wskazaniu TOWARZYSZĄ WYRAZY "LUB RÓWNOWAŻNY"
-Ust. 6 — obowiązki zamawiającego przy zastosowaniu wyjątku z ust. 5
-         (⚠️ dokładna treść niepotwierdzona w pełni w tej sesji —
-         dotyczy prawdopodobnie procedury oceny równoważności,
-         zweryfikuj na ISAP)
+Ust. 6 — zamawiający WSKAZUJE w opisie przedmiotu zamówienia KRYTERIA stosowane
+         w celu oceny równoważności (ich brak to wada opisu)
 ```
 
 **Umiejscowienie systemowe:** art. 99 ust. 4 jest KONKRETYZACJĄ ogólnej
@@ -73,7 +71,9 @@ zgodnie zastosowanie wymaga ŁĄCZNIE:
 utrwalonej praktyki):**
 ```
 □ Określenie STANDARDU (nie konkretnego produktu) — np. "zgodny z
-  normą X" zamiast "produkt marki Y"
+  normą X LUB RÓWNOWAŻNY" zamiast "produkt marki Y" (⚠️ przy normach,
+  ocenach i specyfikacjach technicznych dopuszczenie rozwiązań
+  równoważnych i wyrazy "lub równoważne" są OBOWIĄZKOWE — art. 101 ust. 4)
 □ Zapewnienie KOMPATYBILNOŚCI z już posiadanym przez zamawiającego
   rozwiązaniem/systemem (np. dokupienie części zamiennych/rozszerzeń do
   istniejącej infrastruktury)
@@ -91,9 +91,10 @@ dokładną specyfikację, którą spełnia produkt tylko jednej firmy".**
 Do naruszenia uczciwej konkurencji może dojść NAWET W SPOSÓB POŚREDNI —
 poprzez zastosowanie SPECYFIKACJI PARAMETRÓW, które byłyby spełniane
 WYŁĄCZNIE przez konkretnego producenta — mimo że w treści SWZ nie pada
-ŻADNA nazwa własna/znak towarowy. Sam SKUTEK (eliminacja/faworyzowanie)
-wystarcza, forma opisu (wprost przez nazwę czy pośrednio przez parametry)
-NIE MA znaczenia dla oceny naruszenia.
+ŻADNA nazwa własna/znak towarowy. Wystarcza, że opis MÓGŁBY utrudniać
+uczciwą konkurencję i NIE ma obiektywnego uzasadnienia w potrzebach
+zamawiającego; forma opisu (wprost przez nazwę czy pośrednio przez
+parametry) NIE MA znaczenia dla oceny naruszenia.
 ```
 
 **Wskazówka TSUE — zasada proporcjonalności szczegółowości opisu:**
@@ -111,10 +112,10 @@ WYSTARCZA do stwierdzenia naruszenia:** potwierdzone w praktyce (analiza
 kancelarii specjalizującej się w PZP) — **"możliwość zaoferowania w
 przetargu produktu tylko jednego producenta może być ZGODNA z PZP"**,
 JEŻELI parametry były opisane w sposób OBIEKTYWNIE UZASADNIONY
-rzeczywistymi, legitymnymi potrzebami zamawiającego, a nie CELOWO
-SKONSTRUOWANE, by wyeliminować konkurencję. **Test kluczowy: INTENCJA
-i OBIEKTYWNE UZASADNIENIE, nie sam fakt, że tylko jeden produkt
-odpowiada opisowi.**
+rzeczywistymi, legitymnymi potrzebami zamawiającego. **Test kluczowy:
+OBIEKTYWNE UZASADNIENIE, nie sam fakt, że tylko jeden produkt odpowiada
+opisowi. INTENCJI zamawiającego nie trzeba wykazywać: art. 99 ust. 4
+wymaga tylko opisu, który MÓGŁBY utrudniać konkurencję.**
 
 ### Checklist analityczny — czy specyfikacja jest ukrytym obejściem art. 99 ust. 4
 

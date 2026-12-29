@@ -1,5 +1,6 @@
 # Moduł — Zatrudnianie pracowników tymczasowych
 
+**Akt:** UZPT (ustawa o zatrudnianiu pracowników tymczasowych) — t.j. Dz.U. 2025 poz. 236 (po t.j. bez zmian, ELI 2026-12-22).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -21,25 +22,34 @@ pracodawca użytkownik (PU).
 ```
 Limit 18/36:   Pracownik tymczasowy może być kierowany do tego samego PU max:
                - 18 miesięcy w ciągu 36 kolejnych miesięcy (art. 20)
-               - W razie przekroczenia: nawiązanie umowy o pracę na czas nieokreślony z APT
-Praca szczególnie niebezpieczna: APT nie może kierować (art. 8)
-Strajk/akcja protests.:          APT nie może kierować na czas trwania (art. 8)
+               - Limit wiąże też PU (ust. 3) i liczy się łącznie z umowami cywilnoprawnymi (ust. 2, 4)
+                 - Wyjątek: zastępstwo nieobecnego pracownika — do 36 miesięcy ciągle (ust. 5); ponownie
+                   u tego samego PU nie wcześniej niż po 36 miesiącach (ust. 6)
+                 - Limitów z ust. 1, 3 i 5 nie stosuje się przy przedłużeniu umowy do dnia porodu (ust. 9)
+                 - Ustawa nie przewiduje automatycznego przekształcenia w umowę na czas nieokreślony
+Zakazy (art. 8): praca szczególnie niebezpieczna; stanowisko strajkującego pracownika PU; praca
+                 tego samego rodzaju co zwolnionego w ostatnich 3 miesiącach z przyczyn niedotyczących pracowników
+                 (jednostki PU w tej samej gminie, pkt 3); praca pracownika ochrony wymagająca broni palnej
+                 bojowej lub paralizatora na pozwolenie (pkt 4)
+Strajk/akcja protests.:          zakaz dotyczy stanowiska pracownika uczestniczącego w strajku (art. 8 pkt 2)
 ```
 
 ## Obowiązki pracodawcy użytkownika
 ```
 Informowanie:   PU informuje APT o istotnych warunkach zatrudnienia (BHP, wynagrodzenie)
 Wynagrodzenie: Nie może być niższe niż wynagrodzenie pracowników stałych na analogicznym stanowisku
-Urlop:         PU informuje o urlopie; urlop proporcjonalny
+Urlop:         APT i PU mogą uzgodnić wykorzystanie urlopu u PU; przy pracy u PU 6 miesięcy lub dłużej
+               PU MUSI umożliwić jego wykorzystanie (art. 10)
 BHP:           PU odpowiada za BHP w miejscu pracy
 ```
 
 ## Prawa pracownika tymczasowego
 ```
-Zasada równego traktowania:  Identyczne jak pracownicy stali (w zakresie warunków zatrudnienia)
-ZFŚS:          Pracownik tymczasowy ma prawo do ŚS z ZFŚS PU (art. 16a)
-Urlop:         Proporcjonalny (2 dni za każdy miesiąc pracy)
-Dostęp do urządzeń socjalnych: Na warunkach ustalonych z PU
+Zasada równego traktowania:  nie mniej korzystnie niż pracownicy PU na takim samym lub podobnym stanowisku
+                 (art. 15); odszkodowania dochodzi się od APT (art. 16)
+ZFŚS:          brak prawa do świadczeń z ZFŚS PU na podstawie tej ustawy; urządzenia socjalne PU — art. 22
+Urlop:         2 dni za każdy miesiąc w dyspozycji PU (art. 17 ust. 1)
+Dostęp do urządzeń socjalnych: na zasadach jak pracownicy PU (art. 22)
 ```
 
 ## Weryfikacja online

@@ -83,8 +83,8 @@ def main() -> int:
         failures.append("manifest license must be GPL-3.0-only")
     if not re.fullmatch(r"[0-9a-f]{40}", str(manifest.get("source_commit", ""))):
         failures.append("manifest source_commit must be a 40-character Git hash")
-    if manifest.get("active_skill_count") != 32:
-        failures.append("manifest active_skill_count must equal 32")
+    if manifest.get("active_skill_count") != 33:
+        failures.append("manifest active_skill_count must equal 33")
     if manifest.get("frontmatter_preserved"):
         for document in ["README.md", "UPSTREAM.md"]:
             path = ROOT / document
@@ -134,8 +134,11 @@ def main() -> int:
             continue
         names.append(match.group(1).strip())
 
-    if len(skill_dirs) != 32:
-        failures.append(f"expected 32 active skills, found {len(skill_dirs)}")
+    if len(skill_dirs) != 33:
+        failures.append(f"expected 33 active skills, found {len(skill_dirs)}")
+    for required in ["prawo-polskie-moduly-v1/SKILL.md", "prawo-polskie-v2/JURYSDYKCJA.md", "jurysdykcje/rwanda/prawo-rwandyjskie/JURYSDYKCJA.md"]:
+        if not (SKILLS / required).is_file():
+            failures.append(f"missing jurisdiction resource: {required}")
     if len(set(names)) != len(names):
         failures.append("skill names are not unique")
 

@@ -9,6 +9,13 @@ z upstream są odróżniane od zmian przygotowanych specjalnie dla Codex.
 
 Brak zmian.
 
+## [0.11.0] - 2026-12-29
+
+- Zsynchronizowano kanał rozwojowy autora `34d87650cbe58f319492b6c99146f149b7c06f08`, w tym router 3.91 i nowy pakiet `prawo-polskie-moduly-v1`.
+- Zachowano krajowe pakiety i dodano do adaptera Codex instrukcję rozwiązywania kluczy `JUR:` według aktywnej jurysdykcji.
+- Dostosowano generator i kontrole do 33 skilli, zachowując istniejące adaptacje Codex i Windows.
+- Poprawiono zgodność ścieżek Windows w kontroli treści, aby otwarte wyniki w rejestrze nie były pomijane.
+
 ## [0.10.0] - 2026-12-12
 
 - Zsynchronizowano rozwijane źródło autora `211b61797f96137701dc0941ca403771dcf4e4c6`; zachowano router 3.81 i 32 skille.

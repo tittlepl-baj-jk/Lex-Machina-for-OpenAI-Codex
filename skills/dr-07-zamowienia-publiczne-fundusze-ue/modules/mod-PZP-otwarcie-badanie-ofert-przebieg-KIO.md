@@ -1,8 +1,8 @@
 # mod-PZP-otwarcie-badanie-ofert-przebieg-KIO
 
-**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 [OD 2026-12-01: 2026/1347] — art. 214, 364).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PZP (Prawo zamówień publicznych) — t.j. Dz.U. 2026 poz. 793 (zm. po t.j.: 2026/1347 od 2026-12-01 — art. 214, 364; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 11).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0.0 | **Dodano:** 2026-08-20 (NAPRAWA — F-71: `mod-PZP-
 zamowienia-publiczne-KIO.md` opisywał środki ochrony prawnej na poziomie
@@ -14,7 +14,7 @@ sali/w systemie podczas rozpoznawania odwołania.)
 
 > ⛔ HARDGATE — zweryfikuj aktualny t.j. na ISAP przed użyciem w piśmie.
 > **RZĄD 1 / VER 2026-08-28:** Prawo zamówień publicznych, t.j. Dz.U. 2026 poz. 793 (obwieszczenie Marszałka Sejmu z 27.05.2026, stan t.j. 25.05.2026). Zakres art. 218-226 i 531-568a odczytano z urzędowego tekstu ELI. 
-> NOWELIZACJA: art. 28 ustawy deregulacyjnej z 21.05.2025 r. zmienił m.in. art. 534, 535 i 541 PZP; zgodnie z przypisami urzędowego t.j. zmiany te obowiązują od **13.03.2026 r.**. Dla postępowań wszczętych wcześniej stosuj przepisy przejściowe nowelizacji.
+> NOWELIZACJA: art. 28 ustawy deregulacyjnej z 21.05.2025 r. zmienił m.in. art. 534, 535 i 541 PZP; zgodnie z przypisami urzędowego t.j. zmiany te obowiązują od **13.03.2026 r.**. O reżimie decyduje data wszczęcia postępowania o udzielenie zamówienia, nie data odwołania: do wszczętych przed 13.03.2026 r. stosuj przepisy przejściowe (art. 44 ustawy Dz.U. 2025 poz. 769).
 
 **Rola w systemie:** uzupełnia `mod-PZP-zamowienia-publiczne-KIO.md`
 sekcję 8 (Środki ochrony prawnej, poziom ogólny: zakres, treść
@@ -70,7 +70,7 @@ Rozdział 5 — Ocena ofert (223-226)
   przedmiotowych środków dowodowych, LUB innych składanych dokumentów/
   oświadczeń. ⭐⭐⭐ ZAKAZ BEZWZGLĘDNY: NIEDOPUSZCZALNE jest prowadzenie
   między zamawiającym a wykonawcą NEGOCJACJI dotyczących złożonej
-  oferty ORAZ (z uwzględnieniem wyjątku poprawiania omyłek) dokonywanie
+  oferty ORAZ (z wyjątkiem poprawiania omyłek z ust. 2 i art. 187) dokonywanie
   JAKIEJKOLWIEK zmiany w jej treści (⭐⭐⭐ fundamentalna gwarancja
   równego traktowania — "wyjaśnienia" to NIE negocjacje; orzecznictwo
   cytowane: SO Warszawa XXIII Zs 6/23 — wyjaśnienia to "ustalenie
@@ -95,18 +95,25 @@ istniejącej treści w `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 7
   pkt 1 — oferta złożona PO TERMINIE składania ofert
   pkt 2 lit. a-c — oferta złożona przez wykonawcę PODLEGAJĄCEGO
     wykluczeniu, NIESPEŁNIAJĄCEGO warunków udziału, LUB który NIE
-    ZŁOŻYŁ w terminie oświadczenia z art. 125 ust. 1 lub wymaganego
-    podmiotowego środka dowodowego
+    ZŁOŻYŁ w terminie oświadczenia z art. 125 ust. 1, podmiotowego lub
+    przedmiotowego środka dowodowego albo innych dokumentów
+  pkt 5a — wykonawca z państwa trzeciego niebędącego stroną umowy
+    międzynarodowej (także wspólnie z nim), chyba że zamawiający dopuścił go
+    na podstawie art. 16b ust. 1 pkt 1 lub 2
   pkt 10 — oferta zawiera BŁĘDY w obliczeniu ceny lub kosztu
   pkt 11 — wykonawca w wyznaczonym terminie ZAKWESTIONOWAŁ poprawienie
     omyłki z art. 223 ust. 2 pkt 3 (⭐⭐ mechanizm: sprzeciw wykonawcy
     wobec poprawki JEGO WŁASNEJ oferty prowadzi do jej odrzucenia —
-    "kara" za brak akceptacji poprawki)
+    "kara" za brak akceptacji poprawki; brak odpowiedzi w terminie = zgoda,
+    art. 223 ust. 3)
   pkt 15 — oferta wariantowa NIE ZŁOŻONA lub NIE SPEŁNIA minimalnych
     wymagań, gdy zamawiający jej wymagał
   pkt 16 — przyjęcie oferty NARUSZAŁOBY bezpieczeństwo publiczne lub
     istotny interes bezpieczeństwa państwa, którego nie można inaczej
     zagwarantować
+  pkt 17, 19 — produkt, usługa lub proces ICT z rekomendacji (art. 33 ust. 4
+    KSC) albo z decyzji o dostawcy wysokiego ryzyka (art. 67b ust. 15 KSC)
+  pkt 18 — brak wymaganej wizji lokalnej lub sprawdzenia dokumentów na miejscu
 
 ⭐ ODESŁANIE (art. 163 dla trybów z negocjacjami):
   ust. 1 — oferty wstępne bez negocjacji (wybór na ich podstawie): art. 218,
@@ -125,11 +132,11 @@ istniejącej treści w `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 7
 ### 5. STRUKTURA (oddziały istotne dla mechaniki rozprawy)
 
 ```
-Oddział 6 — Dowody (534-541 orientacyjnie, w tym prekluzja dowodowa)
-Oddział 7 — [pominięty w tej sesji — wyłączenie członków składu,
-  numeracja niepotwierdzona wprost]
-Oddział 8 — Rozprawa i posiedzenie (do art. 551)
-Oddział 9 — Orzeczenia Izby (552-568)
+Oddział 6 — Dowody (531-543, w tym prekluzja dowodowa)
+Oddział 7 — Rozpoznanie odwołania (544-547; termin 15 dni od doręczenia
+  odwołania Prezesowi Izby — art. 544 ust. 1)
+Oddział 8 — Rozprawa i posiedzenie (548-551)
+Oddział 9 — Orzeczenia Izby (552-568a)
 Oddział 10 — Protokół (569-572)
 Oddział 11 — Koszty postępowania odwoławczego (573-576)
 Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
@@ -155,9 +162,12 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
   aktywna rola Izby w gromadzeniu materiału, nie tylko bierne
   rozpoznawanie tego, co strony same przedstawią)
 
+⭐⭐⭐ ART. 537 — CIĘŻAR DOWODU, że oferta nie zawiera rażąco niskiej ceny:
+  wykonawca, który ją złożył, jeżeli jest stroną albo uczestnikiem
+  postępowania odwoławczego; w innym razie zamawiający
+
 ⭐⭐ ART. 539 — DOWÓD Z OPINII BIEGŁEGO: może być przeprowadzony na
-  wniosek [strony/uczestnika — katalog uprawnionych NIE w pełni
-  zbadany]. WYŁĄCZENIE BIEGŁEGO (ust. 7) — z tych samych przyczyn co
+  wniosek strony lub uczestnika albo z urzędu (art. 534 ust. 2). WYŁĄCZENIE BIEGŁEGO (ust. 7) — z tych samych przyczyn co
   wyłączenie członka składu orzekającego (odesłanie do przesłanek
   analogicznych do art. 491 — okoliczności faktyczne/prawne budzące
   uzasadnione wątpliwości co do bezstronności) — o wyłączeniu
@@ -195,10 +205,11 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
   NIEOBECNE na rozprawie zawiadamia się o nowym terminie odrębnie)
 
 ⭐⭐⭐ ART. 551 — jeżeli PO ZAMKNIĘCIU rozprawy wyszły na jaw
-  okoliczności ISTOTNE dla rozstrzygnięcia o odwołaniu, Izba POWINNA
-  otworzyć rozprawę NA NOWO (⭐⭐⭐ mechanizm korygujący — z komentarza:
-  uznanie sprawy za "dostatecznie wyjaśnioną" jest KOMPETENCJĄ Izby,
-  przewodniczący NIE MOŻE samowładnie zamknąć rozprawy; "dostateczne
+  okoliczności ISTOTNE dla rozstrzygnięcia o odwołaniu, Izba OTWIERA
+  rozprawę NA NOWO (ust. 2 — obowiązek) (⭐⭐⭐ mechanizm korygujący — z komentarza:
+  uznanie sprawy za "dostatecznie wyjaśnioną" jest KOMPETENCJĄ Izby; poza tym
+  rozprawę zamyka przewodniczący po przeprowadzeniu dowodów i udzieleniu głosu
+  stronom, ust. 1; "dostateczne
   wyjaśnienie" = ustalenie prawdy o zarzucanych czynnościach/
   zaniechaniach zamawiającego; test "istotności" nowych okoliczności
   wymaga swoistego "przedsądu" — czy doprowadziłyby do zmiany
@@ -230,8 +241,8 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
 
 ⭐⭐ ART. 554 — KATALOG dopuszczalnych orzeczeń KIO wg stanu
   faktycznego (⭐ podstawa uwzględnienia: stwierdzenie NARUSZENIA
-  przepisów ustawy, KTÓRE MIAŁO LUB MOŻE MIEĆ wpływ na wynik
-  postępowania/konkursu/systemu kwalifikacji, LUB stwierdzenie
+  przepisów ustawy, które MIAŁO wpływ lub MOŻE MIEĆ ISTOTNY wpływ na wynik
+  postępowania/konkursu/systemu kwalifikowania wykonawców, LUB stwierdzenie
   niezgodności projektowanego postanowienia umowy z wymaganiami)
   ⭐⭐ ZASADA EKONOMII ORZEKANIA: jeśli Izba uwzględniła zarzut
   NAJDALEJ IDĄCY (prowadzący do UNIEWAŻNIENIA postępowania) —
@@ -249,13 +260,14 @@ Oddział 12 — Zakaz zawarcia umowy (577 i dalej)
   NIEDOPUSZCZALNE — ⭐⭐⭐ kluczowe dla redakcji odwołania: WSZYSTKIE
   zarzuty muszą być wyartykułowane i uzasadnione OD RAZU w odwołaniu)
 
-⚠️ ART. 553, 556, 557 — dokładna treść nie zbadana szczegółowo w tej
-  sesji poza ogólnym rozróżnieniem wyrok/postanowienie z pkt wyżej —
-  punkt startowy.
+⭐ ART. 553 — oddalenie lub uwzględnienie odwołania: wyrok; w pozostałych
+  przypadkach: postanowienie. ART. 556 — przy łącznym rozpoznaniu (art. 544
+  ust. 2) możliwe łączne orzeczenie. ART. 557 — o kosztach Izba rozstrzyga
+  w wyroku i w postanowieniu kończącym postępowanie.
 ```
 
 ### 9. POWAGA RZECZY OSĄDZONEJ — UCZESTNICTWO W POSTĘPOWANIU (uwaga
-praktyczna z orzecznictwa, nie z jednego konkretnego przepisu)
+praktyczna z orzecznictwa; podstawa ustawowa: art. 527 i art. 528 pkt 5 PZP)
 
 ```
 ⭐⭐ jeżeli wykonawca (przystępujący) NIE ZGADZAŁ SIĘ z zarzutami innego
@@ -276,7 +288,7 @@ praktyczna z orzecznictwa, nie z jednego konkretnego przepisu)
 
 | Temat | Gdzie |
 |---|---|
-| Zakres, treść odwołania, terminy, platforma e-Zamówienia, skarga do Sądu Zamówień Publicznych (art. 513-580, poziom ogólny) | `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 8 — NIE duplikować, TEN moduł uzupełnia mechanikę WEWNĘTRZNĄ rozprawy |
+| Zakres, treść i forma wniesienia odwołania (art. 508), terminy, skarga do Sądu Zamówień Publicznych (art. 513-580, poziom ogólny) | `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 8 — NIE duplikować, TEN moduł uzupełnia mechanikę WEWNĘTRZNĄ rozprawy |
 | Kwalifikacja podmiotowa wykonawców, kryteria, unieważnienie postępowania | `mod-PZP-dzial-II-kwalifikacja-kryteria-uniewaznienie.md` |
 | Zmiana umowy o zamówienie (art. 454-455) | `mod-PZP-zamowienia-publiczne-KIO.md` sekcja 9 |
 

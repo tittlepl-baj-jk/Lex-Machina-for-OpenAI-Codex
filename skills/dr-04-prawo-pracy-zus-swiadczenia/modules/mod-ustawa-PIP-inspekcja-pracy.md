@@ -1,7 +1,7 @@
 # mod-ustawa-PIP-inspekcja-pracy
 
-**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³d, 94³, 94³ᵃ: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** UPIP (ustawa o Państwowej Inspekcji Pracy) — t.j. Dz.U. 2024 poz. 1712 (zm. po t.j., w mocy: 2025/321 od 2025-03-15 — art. 10, 14; 2025/368 od 2025-04-09 — art. 2, 6, 7, 14, 29; 2025/620 od 2025-06-01 — art. 10, 13, 14, 18, 19, 37, 63; 2025/769 od 2026-01-01 — art. 37a–37b; 2026/160 od 2026-02-27 — art. 14; 2026/473 od 2026-07-08 — art. 10, 11, 13, 14–14b, 18, 19, 23–23a, 26, 31, 33–37aa (m.in. decyzje okręgowego inspektora o ustaleniu stosunku pracy)).
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
+**Akt:** UPIP (ustawa o Państwowej Inspekcji Pracy) — t.j. Dz.U. 2024 poz. 1712 (zm. po t.j., w mocy: 2025/321 od 2025-03-15 — art. 10, 14; 2025/368 od 2025-04-09 — art. 14; 2025/620 od 2025-06-01 — art. 10, 13, 14, 18, 19, 37, 63; 2025/769 od 2026-01-01 — art. 37b (dodany); 2026/160 od 2026-02-27 — art. 14; 2026/473 od 2026-07-08 — art. 10, 11, 13, 14–14b, 18, 19, 23–23a, 26, 31, 33–37aa (m.in. decyzje okręgowego inspektora o ustaleniu stosunku pracy)).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -36,7 +36,7 @@ PIP = organ nadzoru i kontroli przestrzegania prawa pracy (BHP, czas pracy, wyna
 ```
 □ Kto składa skargę/wniosek: pracownik / pracodawca / osoba trzecia?
 □ Czego dotyczy: wynagrodzenie / BHP / czas pracy / umowa / nielegalny stosunek pracy?
-□ Czy skarga jest poufna? (art. 44 ustawy o PIP — pracodawca NIE może się dowiedzieć kto złożył)
+□ Czy skarga jest poufna? (art. 44 ust. 3 ustawy o PIP — inspektor nie ujawnia, że kontrola wynika ze skargi, chyba że skarżący wyrazi na to PISEMNĄ zgodę)
 □ Jakie działania PIP już podjęła: nakaz / mandat / wniosek o ukaranie?
 □ Czy PIP zakwestionowała umowę B2B jako stosunek pracy?
 ```
@@ -50,27 +50,29 @@ PIP = organ nadzoru i kontroli przestrzegania prawa pracy (BHP, czas pracy, wyna
 ```
 □ Kontrola pracodawców (BHP, czas pracy, wynagrodzenia, umowy, ZZ)
 □ Nakaz: wstrzymanie pracy (zagrożenie życia/zdrowia), usunięcie uchybień
-□ Mandat karny do 2 000 zł / wniosek o ukaranie do sądu grodzkiego
-   (art. 108–112 ustawy o PIP — weryfikuj aktualne kwoty w ELI (RZĄD 1))
+□ Mandat karny do 5 000 zł, przy recydywie do 10 000 zł (art. 96 § 1a–1b KPSW; przed 08.07.2026 —
+  do 2 000 zł, przy recydywie do 5 000 zł) / wniosek o ukaranie do sądu REJONOWEGO
 □ Skarga pracownika: przyjmowana w trybie art. 44 — POUFNOŚĆ DANYCH SKARŻĄCEGO
-□ Pseudosamozatrudnienie: PIP może kwalifikować umowę B2B jako stosunek pracy
-   i nakazać zawarcie umowy o pracę
+□ Pseudosamozatrudnienie: inspektor wydaje POLECENIE (art. 11 ust. 2), a po jego
+   niewykonaniu okręgowy inspektor może STWIERDZIĆ istnienie stosunku pracy decyzją albo wnieść
+   powództwo (art. 33a ust. 3; sekcja 6.2) — nie ma „nakazu zawarcia umowy o pracę"
 ```
 
 ### Kontrola PIP — prawa i obowiązki
 
 ```
 Pracodawca:
-  □ OBOWIĄZEK udostępnienia dokumentacji na żądanie inspektora (art. 23 ustawy)
+  □ OBOWIĄZEK niezwłocznego przedstawienia dokumentów i warunków do kontroli (art. 27 ustawy)
   □ Umożliwienie przeprowadzenia kontroli
 
-Godziny kontroli:
-  → BHP: o każdej porze dnia i nocy
-  → Inne kontrole: w godzinach 6:00–22:00 (weryfikuj aktualny art. w ELI (RZĄD 1))
+Godziny kontroli: bez uprzedzenia i o KAŻDEJ porze dnia i nocy — prawo pracy, BHP, legalność
+  zatrudnienia, minimalna stawka godzinowa (art. 24 ust. 1 ustawy)
 
 Prawa pracodawcy:
-  → Sprzeciw od nakazów inspektora do okręgowego inspektora pracy
-  → Odwołanie od decyzji inspektora do sądu (gdy kwestionuje stosunek pracy)
+  → Odwołanie od nakazu inspektora do okręgowego inspektora pracy — 7 dni od doręczenia (art. 34 ust. 5);
+    ⚠️ nakazy z art. 11 ust. 1 pkt 2–4 (zagrożenie życia/zdrowia) i pkt 7 (wypłata wynagrodzenia)
+    podlegają NATYCHMIASTOWEMU wykonaniu mimo odwołania; wstrzymać można tylko pkt 2–4 (art. 34 ust. 6)
+  → Decyzja stwierdzająca stosunek pracy: odwołanie do sądu pracy (sekcja 6.2)
 ```
 
 ---
@@ -94,7 +96,8 @@ poszczególnych przepisów — sprawdź art. przejściowe w ELI (RZĄD 1) przy k
 > ✅ AKTUALIZACJA 2026-07-17: ustawa JUŻ WESZŁA W ŻYCIE (08.07.2026 — od
 > tej daty minęło już ok. 10 dni). Poniższe przepisy sekcji 6.1–6.5
 > OBOWIĄZUJĄ, nie są już stanem przyszłym. Dla zdarzeń/postępowań przed
-> 08.07.2026 nadal stosuje się stan z sekcji 1–4 (mandat do 2000 zł itd.).
+> 08.07.2026 nadal stosuje się stan z sekcji 1–4 (mandat do 2000 zł itd.), ale umowy
+> cywilnoprawne trwające 08.07.2026 podlegają nowej ustawie (art. 14, niżej).
 > Zweryfikuj online, czy nie pojawiły się dalsze nowelizacje po tej dacie.
 
 ### 6.1 Nowy art. 14b ustawy o PIP — interpretacje indywidualne GIP
@@ -112,8 +115,10 @@ poszczególnych przepisów — sprawdź art. przejściowe w ELI (RZĄD 1) przy k
   (art. 14k i nast. Ordynacji podatkowej, mechanizm porównawczy, nie tożsamy).
 □ Jeśli późniejsza kontrola wykaże, że umowa jest faktycznie wykonywana na innych warunkach
   niż opisano we wniosku — interpretacja NIE chroni przed reklasyfikacją.
-□ Odwołanie od decyzji interpretacyjnej: na zasadach KPC (nowe art. 631–632 KPC, zmiana
-  art. 398² §2 KPC — dodanie pkt 4 dot. odwołań od decyzji art. 14b).
+□ Odwołanie od decyzji interpretacyjnej: za pośrednictwem organu, miesiąc od doręczenia, do SĄDU
+  OKRĘGOWEGO właściwego dla odwołującego się (art. 477⁷ʲ w zw. z art. 477⁷ᵇ, art. 461 § 1² i § 2⁴ KPC);
+  opłata stała 200 zł (art. 36a KSCU); skarga kasacyjna NIEDOPUSZCZALNA (art. 398² § 2 pkt 4 KPC).
+  Art. 63¹–63² KPC to co innego: powództwa okręgowego inspektora o ustalenie stosunku pracy.
 ```
 
 ### 6.2 Nowy art. 11 ust. 1 pkt 7a ustawy o PIP — decyzja
@@ -145,7 +150,8 @@ jak wskazywała poprzednia wersja)
   egzekwowania istniejącej normy.
 □ TERMIN NA ODWOŁANIE: **1 MIESIĄC** od dnia doręczenia decyzji (⚠️ DŁUŻSZY
   niż standardowy 7-dniowy termin dla ZWYKŁYCH nakazów PIP z art. 34 —
-  TO ODRĘBNY, NOWY tryb, NIE MYLIĆ terminów).
+  TO ODRĘBNY, NOWY tryb, NIE MYLIĆ terminów). ⛔ PREKLUZJA: wszystkie twierdzenia i dowody
+  trzeba powołać już w odwołaniu (art. 477⁷ᵇ § 3 KPC; późniejsze — tylko w granicach § 4).
 
 ✅ ROZSTRZYGNIĘTE 2026-08-08 (FLAGA F-19 ZAMKNIĘTA) — SKUTEK
   ODWOŁANIA NA WYKONALNOŚĆ DECYZJI: znaleziono precyzyjne, bardzo
@@ -163,43 +169,28 @@ jak wskazywała poprzednia wersja)
     przedemerytalna) — TYLKO wtedy stosunek pracy jest wykonalnie
     ustalony NATYCHMIAST, mimo wniesionego odwołania
   ⭐ PRAKTYCZNA MOŻLIWOŚĆ DLA PRACODAWCY przy decyzjach Z rygorem: MOŻE
-    złożyć WNIOSEK o wstrzymanie, KTÓRY sąd rozpoznaje w **3 DNI**
+    zawrzeć w ODWOŁANIU wniosek o uchylenie rygoru albo wnieść ZAŻALENIE na
+    postanowienie o rygorze w terminie **TYGODNIA** (art. 477⁷ᶠ § 1 i 3 KPC);
+    sąd rozpoznaje je w **3 DNI**
     (termin sądu na wyznaczenie posiedzenia: **1 miesiąc**)
   ⭐ ROZRÓŻNIENIE od kwestii ZUS: NAWET przy WSTRZYMANIU wykonania
     decyzji PIP (co do stosunku pracy), ZUS ZACHOWUJE WŁASNE, NIEZALEŻNE
     uprawnienie do prowadzenia postępowań w granicach 5-letniego
-    przedawnienia składek — TO SĄ dwie ODRĘBNE ścieżki (sama decyzja
-    PIP jest DOWODEM, NIE tytułem egzekucyjnym w tym zakresie)
+    przedawnienia składek — TO SĄ dwie ODRĘBNE ścieżki. ⚠️ Decyzja
+    PIP nie jest jednak samym dowodem: od dnia WYDANIA wywołuje skutki także
+    w ubezpieczeniach społecznych, zdrowotnym i podatkach (art. 34 ust. 2j),
+    a płatnik ma 7 dni od jej ostateczności (przy odwołaniu — od
+    prawomocności orzeczenia) na zgłoszenie do ubezpieczeń
+    (art. 36 ust. 4e SUS)
   ⭐ DODATKOWA MOŻLIWOŚĆ w trakcie sporu: zabezpieczenie z art. 755⁶ KPC
     — pozwala UREGULOWAĆ obowiązki stron NA CZAS postępowania, DO
     czasu rozstrzygnięcia
 
-⚠️ POPRZEDNIA WERSJA TEJ SEKCJI (poniżej, ZACHOWANA dla PRZEJRZYSTOŚCI
-  KOREKTY, ale JUŻ NIEAKTUALNA — NIE STOSUJ):
-□ Skutki temporalne — POPRZEDNIA, BŁĘDNA wersja (potwierdzone
-  2026-07-17, druga weryfikacja — OKAZAŁO SIĘ NIEAKTUALNE/BŁĘDNE,
-  patrz rozstrzygnięcie wyżej):
-  - Decyzja wywołuje skutki PRAWNE (pracownicze) OD DNIA JEJ WYDANIA/DORĘCZENIA —
-    NIE działa wstecz w warstwie stosunku pracy jako takiego.
-  - Skutki "NA PRZYSZŁOŚĆ" (pracownicze, podatkowe, ZUS) są NATYCHMIAST WYKONALNE —
-    NAWET jeśli podmiot się odwoła (odwołanie NIE wstrzymuje bieżącego rozliczania
-    składek/podatków od dnia decyzji).
-  - Wykonanie w części dot. ZALEGŁYCH zobowiązań (za okres SPRZED decyzji) jest
-    WSTRZYMANE z mocy prawa do czasu, aż decyzja stanie się ostateczna lub zostanie
-    utrzymana prawomocnym wyrokiem sądu — to jest mechanizm OCHRONNY, osobny od
-    kwestii "na przyszłość" powyżej.
-  - ⚠️ RÓWNOLEGŁA ŚCIEŻKA ZUS — NIEZALEŻNA od "braku działania wstecz" decyzji PIP:
-    ZUS może DOCHODZIĆ ZALEGŁYCH SKŁADEK do 5 LAT WSTECZ niezależnie od powyższego
-    mechanizmu ochronnego przy decyzji PIP — to jest ODRĘBNE postępowanie
-    (ZUS, nie PIP), z własnym reżimem przedawnienia składek, NIE objęte
-    "wstrzymaniem wykonania" opisanym wyżej. NIE zakładaj, że brak retroakcji
-    decyzji PIP oznacza brak ryzyka wstecznego w ogóle — ryzyko składkowe
-    pozostaje przez odrębną ścieżkę.
-□ ⭐ ZAKAZ RETORSJI (potwierdzone 2026-07-17, druga weryfikacja): ustawa wprowadza
-  ZAKAZ zwalniania lub niekorzystnego traktowania osoby, której dotyczy decyzja PIP
-  — analogicznie do ochrony sygnalisty. ⚠️ Dokładny numer przepisu i katalog
-  "niekorzystnego traktowania" NIE zostały w pełni potwierdzone w tej sesji —
-  zweryfikuj na ISAP przed sporządzeniem pisma opartego na tym zakazie.
+□ RÓWNOLEGŁA ŚCIEŻKA ZUS — niezależna od decyzji PIP: ZUS może dochodzić zaległych składek
+  w granicach przedawnienia w odrębnym postępowaniu.
+□  ZAKAZ RETORSJI: decyzja z art. 11 ust. 1 pkt 7a nie może być podstawą jakiegokolwiek
+  niekorzystnego traktowania pracownika, zwłaszcza wypowiedzenia lub rozwiązania bez
+  wypowiedzenia (art. 34 ust. 2l ustawy o PIP, dodany Dz.U. 2026 poz. 473).
 ```
 
 ### 6.3 Podwyższone kary — zmiana KP art. 281–283 (wykroczenia przeciwko prawom pracownika)
@@ -207,11 +198,13 @@ jak wskazywała poprzednia wersja)
 ```
 □ Grzywny za wykroczenia z art. 281 §1 KP: dolna granica 1000 zł → 2000 zł,
   górna granica 30 000 zł → 60 000 zł.
-□ W niektórych przypadkach (art. 281–283 KP łącznie) górna granica grzywny → do 90 000 zł.
-□ Postępowanie mandatowe PIP: inspektor może nałożyć mandat do 5000 zł,
-  w razie recydywy — do 10 000 zł (weryfikuj aktualne rozporządzenie taryfikatora w ELI (RZĄD 1)).
-□ Nowy obowiązek: pracodawca musi odnotować w świadectwie pracy informację o zajęciu
-  wynagrodzenia (egzekucja, w tym alimentacyjna) — sankcja do 90 000 zł za brak/obejście.
+□ Od 3 000 do 90 000 zł: czyn wobec pracownika — dłużnika alimentacyjnego z KRZ (art. 281 § 2, art. 282 § 3 KP);
+  art. 282 § 1 i 283 § 1 — od 2 000 do 60 000 zł.
+□ Postępowanie mandatowe PIP: mandat do 5000 zł (art. 96 § 1a pkt 1 KPSW),
+  w razie recydywy — do 10 000 zł.
+□ Wzmianka o zajęciu wynagrodzenia w świadectwie pracy to obowiązek z art. 97 § 2 KP — ustawa 2026/473
+  go nie zmieniła. Grzywna 3 000–90 000 zł z art. 282 § 3 KP dotyczy czego innego: wypłaty wynagrodzenia
+  wyższego niż w umowie bez potrąceń alimentacyjnych pracownikowi — dłużnikowi z KRZ.
 ```
 
 ### 6.4 Pozostałe zmiany systemowe
@@ -235,11 +228,13 @@ jak wskazywała poprzednia wersja)
 ### 6.6 ✅ ZWERYFIKOWANE (2026-08-19, F-79) — Zmiany w KSCU i KPW wprowadzone przez tę samą ustawę (art. 6-7)
 
 ⭐⭐⭐ **Poprawka wcześniejszej niejasności:** flaga zakładała zmiany "w KSCU
-oraz Ordynacji podatkowej" — **PO ODCZYCIE PEŁNEGO TEKSTU (isap.sejm.gov.pl,
-orka.sejm.gov.pl, potwierdzone 3 niezależnymi źródłami legislacyjnymi):
-ORDYNACJA PODATKOWA W OGÓLE NIE JEST DOTKNIĘTA** tą ustawą — to była
-błędna przesłanka pierwotnej flagi. Ustawa zmienia zamiast tego: ustawę
-o PIP, KP, **KSCU (art. 7)**, i **KPW (art. 6)**.
+oraz Ordynacji podatkowej" — **KOREKTA 2026-12-23 — ustawa ZMIENIA Ordynację podatkową (art. 4)**: przekazanie
+do sądu odwołania od decyzji stwierdzającej stosunek pracy albo wniesienie
+powództwa przez okręgowego inspektora ZAWIESZA bieg przedawnienia zobowiązania
+podatkowego (art. 70 § 6 pkt 3a–3b, art. 70ca OP), a rozstrzygnięcie o stosunku
+pracy jest zagadnieniem wstępnym (art. 201 § 1aa OP). Ustawa zmienia też KPC
+(art. 2), KP (art. 3), SUS (art. 5), **KPW (art. 6)**, **KSCU (art. 7)** i ustawę
+o powierzaniu pracy cudzoziemcom (art. 8).
 
 ```
 □ ART. 7 — zmiany w ustawie o kosztach sądowych w sprawach cywilnych
@@ -250,23 +245,28 @@ o PIP, KP, **KSCU (art. 7)**, i **KPW (art. 6)**.
      PIP — sekcja 6.2 wyżej) — pracodawca płaci tak samo jak w zwykłej
      sprawie pracowniczej.
   2) ⭐⭐ NOWY ART. 36a KSCU — OPŁATA STAŁA 200 ZŁ pobierana od:
-     (a) ODWOŁANIA od decyzji okręgowego inspektora pracy (art. 14b
-         ust. 8 ustawy o PIP — nowa decyzja administracyjna ustalająca
-         stosunek pracy, sekcja 6.2), (b) APELACJI w takiej sprawie,
+     (a) ODWOŁANIA od INTERPRETACJI INDYWIDUALNEJ Głównego Inspektora
+         Pracy (art. 14b ust. 8 ustawy o PIP, sekcja 6.1), (b) APELACJI w takiej sprawie,
          (c) SKARGI o stwierdzenie niezgodności z prawem prawomocnego
          orzeczenia w takiej sprawie. ⭐ Niska, stała opłata (200 zł)
-     niezależnie od wartości przedmiotu sporu — ułatwia dostęp do sądu
-     przy odwołaniu od nowej decyzji PIP.
-  3) Dodanie GIP/okręgowego inspektora pracy/związków zawodowych do
-     katalogu podmiotów zwolnionych z kosztów sądowych w sprawach z
-     zakresu prawa pracy (nowy pkt 8 odpowiedniego przepisu — dokładny
-     numer artykułu macierzystego NIE ustalony w tej sesji).
+     niezależnie od wartości przedmiotu sporu — dotyczy TYLKO
+     spraw o interpretację; odwołanie od decyzji z art. 11 ust. 1 pkt 7a
+     jest sprawą z zakresu prawa pracy (art. 476 § 1 pkt 12 KPC) — opłata
+     od pracodawcy dopiero od apelacji itd. (art. 35 ust. 1 KSCU).
+  3) Art. 96 ust. 1 pkt 8 KSCU — zwolnieni z kosztów sądowych w sprawach
+     z zakresu prawa pracy: Główny Inspektor Pracy, okręgowy inspektor
+     pracy (dotąd „inspektor pracy”) oraz — jak dotąd — związki zawodowe.
 □ ART. 6 — zmiana w Kodeksie postępowania w sprawach o wykroczenia
-  (art. 96 KPW) — ⚠️ dokładna treść zmiany NIE odczytana w pełni w tej
-  sesji, tylko sam fakt nowelizacji potwierdzony (orka.sejm.gov.pl).
+  (art. 96 KPW): § 1a pkt 1 — mandat PIP do 5 000 zł (było 2 000 zł);
+  § 1b–1bc — przy recydywie do 10 000 zł (było 5 000 zł).
 ```
 
-⭐ **Przepis przejściowy (art. 15-16 ustawy nowelizującej):**
+⭐ **Przepisy przejściowe (art. 13–16 ustawy nowelizującej):**
+- Art. 13: do postępowań kontrolnych wszczętych i niezakończonych przed
+  08.07.2026 stosuje się przepisy dotychczasowe — w takiej kontroli nie ma
+  decyzji o stwierdzeniu istnienia stosunku pracy (6.2).
+- Art. 14: do umów cywilnoprawnych zawartych przed 08.07.2026 i trwających w tym dniu
+  stosuje się ustawę o PIP w NOWYM brzmieniu — decyzja o ustaleniu stosunku pracy (6.2) może ich dotyczyć.
 - Art. 15: do postępowań sądowych WSZCZĘTYCH i NIEZAKOŃCZONYCH przed
   wejściem w życie (08.07.2026), w których PIP wniosła powództwo o
   ustalenie stosunku pracy — stosuje się przepisy KPC w BRZMIENIU
@@ -276,8 +276,8 @@ o PIP, KP, **KSCU (art. 7)**, i **KPW (art. 6)**.
   w życie zawarł umowę cywilnoprawną spełniającą cechy stosunku pracy
   (art. 22 §1 KP) i który w terminie 12 MIESIĘCY od wejścia w życie
   DOBROWOLNIE doprowadzi do stanu zgodnego z prawem (zawrze umowę o
-  pracę) — NIE PODLEGA odpowiedzialności [za wykroczenie z tego tytułu
-  — dokładny zakres wyłączonej odpowiedzialności do potwierdzenia].
+  pracę) — NIE PODLEGA odpowiedzialności z art. 281 § 1 pkt 1 KP — TYLKO tej
+  (nie chroni przed składkami, podatkiem ani roszczeniami pracownika).
   Termin abolicji upływa więc **08.07.2027**.
 
 Źródła zbieżne: isap.sejm.gov.pl (WDU20260000473, tekst pełny),
@@ -291,12 +291,13 @@ skierowanie do TK).
 ```
 □ Spór o kwalifikację B2B/zlecenie ↔ umowa o pracę: rozważ wniosek o interpretację
   indywidualną GIP (art. 14b, 40 zł) jako szybszą i tańszą alternatywę/uzupełnienie
-  postępowania przed sądem pracy — ALE: nie składaj wniosku, jeśli sprawa jest już objęta
-  kontrolą PIP/ZUS (interpretacja nie zostanie wydana).
+  postępowania przed sądem pracy — ALE: nie składaj wniosku, jeśli sprawa jest już
+  przedmiotem postępowania administracyjnego PIP lub ZUS (interpretacja nie zostanie wydana).
 □ Pracownik/zleceniobiorca: decyzja reklasyfikacyjna PIP (6.2) to nowa, niezależna od sądu
   pracy droga ustalenia stosunku pracy — ale dopiero po niewykonaniu polecenia inspektora
-  przez zatrudniającego (proces dwuetapowy).
-□ Pracodawca: ryzyko finansowe wykroczeń z art. 281–283 KP wzrasta nawet 2–3×
+  przez zatrudniającego (proces dwuetapowy). Decyzja ustala umowę o pracę co do zasady od dnia
+  jej wydania (art. 34 ust. 2f, wyjątek ust. 2g ustawy o PIP) — za okres wcześniejszy potrzebne powództwo.
+□ Pracodawca: ryzyko finansowe wykroczeń z art. 281–283 KP wzrasta 2×
   (60 000–90 000 zł) od 08.07.2026 — w analizie ryzyka uwzględnij datę zdarzenia.
 ```
 
@@ -315,6 +316,6 @@ po 08.07.2026 / decyzja reklasyfikacyjna po 08.07.2026) → dowody → strategia
 
 **POWIĄZANIA:** `mod-KP-prawo-pracy` | `mod-ustawa-zwolnienia-grupowe` | `pisma-procesowe-v3` |
 `prawo-polskie-v2/krajowe/shared/INTERPRETACJE-URZEDOWE.md` (DR-04 → zus.pl, pip.gov.pl)
-**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20241712 (t.j. 2024) |
+**Źródła:** https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20240001712 (t.j. 2024) |
 https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20260000473 (nowelizacja, sekcja 5) |
 https://pip.gov.pl | https://www.gov.pl/web/rodzina

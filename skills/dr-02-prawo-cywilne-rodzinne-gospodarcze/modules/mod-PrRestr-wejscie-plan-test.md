@@ -2,9 +2,9 @@
 
 **Status:** moduł klasy kancelaryjnej — poziom A / COV-ART (każdy obowiązujący artykuł z zakresu omówiony; uchylone oznaczone)
 **Źródło:** Prawo restrukturyzacyjne — t.j. [Dz.U. 2026 poz. 533](https://api.sejm.gov.pl/eli/acts/DU/2026/533/text.pdf) (ELI DU/2026/533; akt bazowy DU/2015/978), s. 3–9
-**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i wartości zgodne z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 214 (dokumenty i informacje z art. 37 ustawy o pomocy publicznej; przejściowy art. 23), poza zakresem modułu).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i wartości zgodne z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prrestr/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2015/978 → DU/2026/533, 2026-10-08]
 **Zmiany po t.j. w tym zakresie:** [DU/2026/1206](https://api.sejm.gov.pl/eli/acts/DU/2026/1206/text.pdf) art. 24 — **art. 4 ust. 2 pkt 4** (oddziały banków zagranicznych) w nowym brzmieniu **od 11.01.2027** (art. 57 nowelizacji); do tej daty stosuj brzmienie t.j. → `references/insolvency/wersje-i-przepisy-przejsciowe.md`. Rozdział 3 (art. 10 ust. 1 pkt 4, 8a, ust. 2a, art. 10a) w brzmieniu nowelizacji DU/2025/1085 (od 23.08.2025) — ujęte w t.j.
 **ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 10a --verify-online`. Niewypłacalność (art. 6 ust. 2) definiuje **Prawo upadłościowe** (art. 11 PrUp → `mod-PrUpad-wniosek-ogloszenie`). Ustawa wdraża dyrektywę (UE) 2019/1023 (odnośnik do tytułu ustawy) — wykładnia prounijna przy wątpliwościach.
@@ -53,7 +53,7 @@
 ## B. Podstawy otwarcia (art. 6–8)
 
 - **Art. 6:** postępowanie wobec dłużnika **niewypłacalnego** lub **zagrożonego niewypłacalnością** (ust. 1); niewypłacalność — **jak w PrUp** (ust. 2); zagrożenie — sytuacja ekonomiczna wskazuje, że **w niedługim czasie może stać się niewypłacalny** (ust. 3).
-- **Art. 7:** wszczęcie na **wniosek restrukturyzacyjny dłużnika**, o ile ustawa nie stanowi inaczej (np. art. 283 — sanacja na wniosek kuratora lub wierzyciela osoby prawnej) (ust. 1); wniosek restrukturyzacyjny = wniosek o **otwarcie** postępowania albo o **zatwierdzenie układu** w PZU (ust. 2); **obwieszczenia**: zarządzenie o wpisaniu wniosku dłużnika do repertorium, prawomocny zwrot, odrzucenie, oddalenie, umorzenie (ust. 3) — wpis do repertorium uruchamia m.in. ochronę z art. 256 ust. 1.
+- **Art. 7:** wszczęcie na **wniosek restrukturyzacyjny dłużnika**, o ile ustawa nie stanowi inaczej (np. art. 283 — sanacja na wniosek kuratora osoby prawnej wpisanej do KRS albo wierzyciela osobistego NIEWYPŁACALNEJ osoby prawnej) (ust. 1); wniosek restrukturyzacyjny = wniosek o **otwarcie** postępowania albo o **zatwierdzenie układu** w PZU (ust. 2); **obwieszczenia**: zarządzenie o wpisaniu wniosku dłużnika do repertorium, prawomocny zwrot, odrzucenie, oddalenie, umorzenie (ust. 3) — od OBWIESZCZENIA zarządzenia o wpisaniu wniosku o otwarcie PPU działa ochrona umów z art. 256 ust. 1 (w PZU ochronę daje dopiero obwieszczenie z art. 226a).
 - **Art. 8:** sąd **odmawia otwarcia**, gdy skutkiem byłoby **pokrzywdzenie wierzycieli** (ust. 1); w **PU i sanacji** także, gdy nie uprawdopodobniono **zdolności do bieżącego zaspokajania kosztów postępowania i zobowiązań po otwarciu** (ust. 2).
 
 ## C. Plan i test zaspokojenia (art. 9–10a)

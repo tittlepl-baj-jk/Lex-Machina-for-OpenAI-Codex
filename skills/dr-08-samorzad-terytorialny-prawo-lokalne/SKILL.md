@@ -1,6 +1,6 @@
 ---
 name: dr-08-samorzad-terytorialny-prawo-lokalne
-version: "3.36"
+version: "3.57"
 description: "Samorząd terytorialny i prawo lokalne: gmina, powiat, województwo, uchwały, akty prawa miejscowego, nadzór, kompetencje JST i lokalne planowanie."
 dependencies:
   requires:
@@ -73,8 +73,8 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 
 - `prawo-polskie-v2/krajowe/shared/definicje/DEF-BUDOWLANE-DROGOWE.md` — opłata SPP (charakter prawny,
   zaskarżenie wyłącznie w egzekucji), obiekt liniowy, samowola budowlana
-- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md` — termin zawity (art. 33 UPEA — 7 dni,
-  bezwzględny dla SPP)
+- `prawo-polskie-v2/krajowe/shared/definicje/DEF-PROCEDURA.md` — termin zawity; zarzut w egzekucji opłaty SPP
+  (art. 33 § 5, art. 35 § 1 UPEA)
 
 ## ORKA-BAS — Definicje wspomagające (shared/ORKA-BAS-LEKSYKON.md)
 
@@ -128,11 +128,11 @@ MODUŁY DZIEDZINOWE (prawo materialne):
   [✓] OK    mod-ustawa-komunalne-wod-kan-transport-czystosc
               (scalony: wod-kan + transport zbiorowy + czystość i porządek)
   [✓] OK    mod-ustawa-zabytki-rewitalizacja
+              (scalony: zabytki + rewitalizacja + cmentarze)
   [✓] OK    mod-UDP-strefy-platnego-parkowania
               (SPP/ŚSPP: opłaty art.13/13b/13f UDP Dz.U. 2025 poz. 889 ze zm. 2026 poz. 815 (od 4.07.2026), 982 (od 21.09.2026); opłata dodatkowa;
                brak zaskarżalności wezwania do WSA — tylko zarzuty UPEA art.33;
                stawki % płacy min.; karta parkingowa; parking prywatny; zaskarżenie uchwały)
-              (scalony: zabytki + rewitalizacja + cmentarze)
   [✓] NOWY  mod-przepisy-wprowadzajace-DR08
               (przepisy wprowadzające (DR-08): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
@@ -150,6 +150,7 @@ view dr-08-samorzad-terytorialny-prawo-lokalne/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-08-samorzad-terytorialny-prawo-lokalne/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-08-samorzad-terytorialny-prawo-lokalne/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

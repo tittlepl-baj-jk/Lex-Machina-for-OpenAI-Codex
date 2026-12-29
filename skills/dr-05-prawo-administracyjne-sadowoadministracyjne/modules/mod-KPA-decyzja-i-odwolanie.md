@@ -1,9 +1,9 @@
 # Moduł — KPA: decyzja administracyjna i odwołanie (elementy, procedura, postanowienia, zażalenia)
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy i progi porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚠️ TEN moduł jest CZĘŚCIĄ RODZINY plików KPA, PODZIELONEJ
 > 2026-08-12 (NOTA-4, audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł
@@ -68,8 +68,9 @@ CAŁKOWICIE nieobecne
 ⭐⭐ §4-5 — WYJĄTKI od obowiązku UZASADNIENIA: MOŻNA odstąpić, GDY
   decyzja W CAŁOŚCI uwzględnia ŻĄDANIE strony — ⚠️ NIE dotyczy
   decyzji ROZSTRZYGAJĄCYCH sporne interesy STRON ani decyzji
-  WYDANYCH na skutek ODWOŁANIA — RÓWNIEŻ MOŻNA odstąpić ZE względu
-  na bezpieczeństwo PAŃSTWA/porządek publiczny
+  WYDANYCH na skutek ODWOŁANIA — § 5: ze względu na bezpieczeństwo
+  PAŃSTWA/porządek publiczny TYLKO wtedy, gdy możliwość zaniechania lub
+  ograniczenia uzasadnienia wynikała z przepisów USTAWOWYCH
 
 ⭐⭐⭐ KLUCZOWE, PRAKTYCZNE rozróżnienie Z DOKTRYNY — elementy
   PIERWSZORZĘDNE vs DRUGORZĘDNE:
@@ -78,9 +79,17 @@ CAŁKOWICIE nieobecne
     sekcja 4 NIŻEJ) — PRZYKŁAD: PODPIS — MUSI być JEDNOZNACZNY
     (imię+NAZWISKO) — ⭐⭐⭐ DLA organów KOLEGIALNYCH: WSZYSCY
     członkowie MUSZĄ podpisać decyzję — POTWIERDZONE wyrokiem NSA Z
-    **31.01.1991 R.** (sygn. SA/Kr 1304/40) — decyzja PODPISANA
-    tylko PRZEZ NIEKTÓRYCH członków JEST nieważna Z powodu
-    RAŻĄCEGO naruszenia prawa (art. 156 §1 pkt 2)
+    **31.01.1991 R.** (sygn. SA/Kr 1304/90, ONSA 1991 nr 1 poz. 18;
+    cytowany przez SN w III RN 135/03, SAOS 2026-12-23) — decyzja
+    kolegium odwoławczego PODPISANA tylko PRZEZ przewodniczącego, Z
+    pominięciem składu orzekającego, JEST nieważna Z powodu RAŻĄCEGO
+    naruszenia prawa (art. 156 §1 pkt 2). UWAGA: SN w wyroku Z
+    12.12.2003, III RN 135/03, nie stosuje tego wymogu DO wszystkich
+    organów KOLEGIALNYCH — wystarcza rozstrzygnięcie W protokole Z
+    podpisaną listą OBECNOŚCI, o ile przepis odrębny nie wymaga
+    podpisów wszystkich. Dla SKO wymaga: art. 17 ust. 5 ustawy O SKO
+    (Dz.U. 2018 poz. 570 t.j., ELI 2026-12-23): „Orzeczenia kolegium
+    podpisują wszyscy członkowie składu nie wyłączając przegłosowanego”
   → ELEMENTY DRUGORZĘDNE — BRAK/błąd NIE wpływa NA kwalifikację
     jako DECYZJI, tylko RODZI inne konsekwencje — PRZYKŁAD:
     POUCZENIE (pkt 7) — BŁĄD/brak NIE wywołuje SKUTKÓW w zakresie
@@ -104,7 +113,7 @@ CAŁKOWICIE nieobecne
 Potwierdzone w 8+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 107 (arslege.pl, lexlege.pl), studocu.com [Z pełnym
 omówieniem PIERWSZORZĘDNYCH/drugorzędnych elementów], lexplay.pl [Z
-cytowanym wyrokiem NSA SA/Kr 1304/40], inforlex.pl [×2, komentarz
+cytowanym wyrokiem NSA SA/Kr 1304/90], inforlex.pl [×2, komentarz
 KPA], salvoiure.pl [×2].
 ```
 
@@ -115,7 +124,7 @@ KPA], salvoiure.pl [×2].
 opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
 
 ```
-⭐ ART. 127 §1: odwołanie PRZYSŁUGUJE stronie NIEZADOWOLONEJ z
+⭐ ART. 127 §1 i 129 §1: odwołanie PRZYSŁUGUJE stronie NIEZADOWOLONEJ z
   decyzji — wnosi SIĘ do organu ODWOŁAWCZEGO ZA pośrednictwem
   organu, KTÓRY wydał decyzję (NIE bezpośrednio DO organu wyższego)
 
@@ -124,14 +133,17 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
   → JEŻELI WSZYSTKIE strony postępowania WNIOSŁY odwołanie, A
     organ, KTÓRY wydał decyzję, UZNA, że ZASŁUGUJE ono W CAŁOŚCI
     na UWZGLĘDNIENIE — MOŻE wydać NOWĄ decyzję, W której UCHYLI
-    lub ZMIENI zaskarżoną decyzję — BEZ przekazywania SPRAWY
-    organowi wyższej INSTANCJI
+    zaskarżoną decyzję w całości albo w części i w tym zakresie
+    ORZEKA co do istoty, ALBO uchyli ją i UMORZY postępowanie w
+    całości albo w części (art. 132 § 1 w brzmieniu od 13.07.2025 —
+    Dz.U. 2025 poz. 769; KOREKTA 2026-12-16: było „UCHYLI lub
+    ZMIENI”) — BEZ przekazywania SPRAWY organowi wyższej INSTANCJI
   → TA SAMA zasada, GDY odwołanie WNIOSŁA tylko JEDNA ze stron,
-    ale POZOSTAŁE strony WYRAZIŁY zgodę na UCHYLENIE/zmianę
+    ale POZOSTAŁE strony WYRAZIŁY zgodę na WYDANIE NOWEJ decyzji (§ 2)
   → ⭐⭐⭐ WAŻNE ograniczenie: uprawnienie TO NIE przysługuje
     organowi ODWOŁAWCZEMU — WYŁĄCZNIE organowi I instancji
     (potwierdzone WYROKIEM WSA Bydgoszcz Z 18.12.2007, sygn.
-    II SA/Bd 449/07)
+    II SA/Bd 449/07; pełny tekst: anylawyer.com, 2026-12-24)
   → ZWROT akt sprawy organowi I INSTANCJI w NASTĘPSTWIE uchylenia
     decyzji (PRZEZ organ odwoławczy LUB sąd administracyjny) — NIE
     powoduje REAKTYWOWANIA uprawnienia DO autokontroli
@@ -160,18 +172,38 @@ opisany (sekcja "TERMINY" wyżej), BEZ samej materialnej procedury
   ALBO zlecić TO organowi I instancji
 
 ⭐ ART. 137: strona MOŻE cofnąć ODWOŁANIE do CZASU wydania decyzji
-  przez organ ODWOŁAWCZY — cofnięcie POWODUJE, że decyzja I
-  instancji STAJE się ostateczna
+  przez organ ODWOŁAWCZY — cofnięcie co do zasady POWODUJE, że decyzja I
+  instancji STAJE się ostateczna; organ NIE UWZGLĘDNI jednak cofnięcia,
+  jeżeli prowadziłoby to do utrzymania w mocy decyzji naruszającej prawo
+  lub interes społeczny (zd. 2)
 
 ⭐⭐⭐ ART. 138 — RODZAJE decyzji organu ODWOŁAWCZEGO:
+  → UTRZYMANIE W MOCY zaskarżonej decyzji (§ 1 pkt 1)
   → decyzja REFORMATORYJNA — organ ORZEKA co do ISTOTY sprawy
-    (zmienia ZASKARŻONĄ decyzję)
+    (zmienia ZASKARŻONĄ decyzję) ALBO uchyla ją i UMARZA postępowanie
+    I instancji w całości albo w części (§ 1 pkt 2)
   → decyzja KASATORYJNA — uchylenie I przekazanie SPRAWY do
     ponownego rozpatrzenia (⭐ WYJĄTKOWO, NIE standardowe
-    rozwiązanie)
+    rozwiązanie). ⛔ Od niej NIE przysługuje skarga do WSA, lecz SPRZECIW
+    w **14 DNI** od doręczenia, za pośrednictwem organu odwoławczego
+    (art. 64a i 64c PPSA; `mod-PPSA-terminy-kasacja-prawo-pomocy.md` pkt 5)
   → UMORZENIE postępowania odwoławczego (§1 pkt 3) — GDY
     postępowanie STAŁO się bezprzedmiotowe, LUB gdy okaże SIĘ w
     toku, że WNOSZĄCY odwołanie NIE jest STRONĄ
+  → ⭐ ART. 139a (od 13.07.2025, Dz.U. 2025 poz. 769): po kasacji
+    (art. 138 § 2, 2a) organ I instancji jest ZWIĄZANY wskazanymi
+    okolicznościami i wytycznymi organu odwoławczego (chyba że
+    zmieniły się przepisy); przy ich naruszeniu organ odwoławczy
+    może zarządzić wyjaśnienie przyczyn (KOREKTA 2026-12-16: brak
+    wskazania art. 139a; t.j. 2025/1691)
+
+⭐ ART. 127 § 1a (od 12.05.2023, Dz.U. 2023 poz. 803): decyzja I
+  instancji, od której uzasadnienia organ odstąpił z powodu
+  uwzględnienia w całości żądania strony, jest OSTATECZNA; art. 127a
+  § 1 — zrzeczenie się odwołania przed upływem terminu; ⛔ § 2: z dniem
+  doręczenia organowi zrzeczenia przez OSTATNIĄ ze stron decyzja staje się
+  OSTATECZNA I PRAWOMOCNA, więc zamyka to także skargę do WSA (KOREKTA
+  2026-12-16: brak wskazania; t.j. 2025/1691)
 
 ⭐⭐⭐ ⚡ ART. 139 — ZAKAZ REFORMATIONIS IN PEIUS (⭐ jedna Z
   najważniejszych, praktycznych GWARANCJI procesowych): organ
@@ -250,7 +282,8 @@ tej instytucji
   wówczas POSTANOWIENIE
 
 ⭐ POTWIERDZENIE orzecznicze (wyrok WSA Warszawa Z 7.02.2008, sygn.
-  IV SA/Wa 1547/07): uprawnienie DO doręczenia postanowienia MA
+  IV SA/Wa 1547/07; potwierdzone wtórnie: rp.pl, 2026-12-23; CBOSA niedostępna):
+  uprawnienie DO doręczenia postanowienia MA
   TYLKO organ WYDAJĄCY to postanowienie — FAKT przesłania
   postanowienia PRZEZ inny organ NIE otwiera stronie BIEGU
   terminu do wniesienia ZAŻALENIA
@@ -269,7 +302,9 @@ tej instytucji
     postanowienia — JEDNAK organ, KTÓRY je WYDAŁ, MOŻE wstrzymać
     jego WYKONANIE, gdy uzna TO za uzasadnione — ⭐ RÓŻNICA
     względem ODWOŁANIA od decyzji, GDZIE zasadą jest WSTRZYMANIE
-    wykonania (art. 130, patrz mapa POSTĘPOWANIA wyżej)
+    wykonania (art. 130 § 1–2; NIE dotyczy decyzji Z rygorem
+    natychmiastowej wykonalności — art. 108 — ANI wykonalnej
+    natychmiast Z mocy ustawy, § 3)
   → art. 144: W sprawach NIEUREGULOWANYCH w TYM rozdziale — DO
     zażaleń MAJĄ odpowiednie ZASTOSOWANIE przepisy DOTYCZĄCE
     odwołań (powiązanie Z sekcją 3d WYŻEJ)
@@ -296,12 +331,13 @@ rp.pl [Z cytowanym wyrokiem WSA Warszawa], przepisy.gofin.pl
 
 - **Treść (art. 128):** nie wymaga szczegółowego uzasadnienia — wystarczy niezadowolenie; przepisy szczególne mogą wymagać więcej (sprawdź ustawę materialną: podatkowe, budowlane, środowiskowe). Praktyka (P9): przy sprawach złożonych formułuj zarzuty precyzyjnie, bo wyznaczają kierunek kontroli i przyszłą skargę do WSA.
 - **Droga i termin (art. 129):** do organu odwoławczego za pośrednictwem organu, który wydał decyzję; 14 dni od doręczenia (od ogłoszenia — decyzja ustna). Częsty błąd: złożenie wprost do organu wyższego stopnia (P10) — organ przekazuje pismo (art. 65 § 1 KPA), a podanie wniesione do organu niewłaściwego przed upływem terminu uważa się za wniesione w terminie (art. 65 § 2) — ale przekazanie wydłuża sprawę; wnoś za pośrednictwem organu I instancji i zachowaj dowód nadania (P9). Uchybienie terminu: prośba o przywrócenie w 7 dni od ustania przyczyny z dopełnieniem czynności (art. 58 § 1–2); o przywróceniu terminu do odwołania postanawia ostatecznie organ odwoławczy (art. 59 § 2).
+- **Uzupełnienie decyzji (art. 111):** w 14 dni od doręczenia lub ogłoszenia strona może żądać uzupełnienia rozstrzygnięcia albo pouczenia lub sprostowania pouczenia; organ rozstrzyga postanowieniem i dopiero od jego doręczenia lub ogłoszenia biegnie termin odwołania, powództwa lub skargi (§ 1b i 2).
 - **Autokontrola (art. 132):** organ I instancji może uwzględnić odwołanie w całości, gdy wniosły je wszystkie strony albo pozostałe się zgodziły; inaczej przekazuje akta w 7 dni (art. 133).
-- **Postępowanie wyjaśniające w II instancji (art. 136 § 2–3):** na zgodny wniosek stron zawarty w odwołaniu organ odwoławczy przeprowadza je sam zamiast kasacji — rozważ ten wniosek, gdy zależy na czasie.
+- **Postępowanie wyjaśniające w II instancji (art. 136 § 2–3):** na zgodny wniosek wszystkich stron zawarty w odwołaniu (albo wniosek jednej i zgoda pozostałych w 14 dni od zawiadomienia o odwołaniu) organ odwoławczy przeprowadza je sam zamiast kasacji, chyba że byłoby to nadmiernie utrudnione (§ 4) — rozważ ten wniosek, gdy zależy na czasie.
 - **Rozstrzygnięcia (art. 138):** utrzymanie, uchylenie i orzeczenie co do istoty, umorzenie; kasacja tylko przy naruszeniu procedury i istotnym zakresie do wyjaśnienia (§ 2), z wytycznymi wykładni (§ 2a).
 - **Zakaz reformationis in peius (art. 139):** wyjątek — rażące naruszenie prawa lub interesu społecznego; oceń ryzyko przed wniesieniem odwołania od decyzji częściowo korzystnej.
 - **Niedopuszczalność i uchybienie terminu** stwierdza organ odwoławczy postanowieniem ostatecznym (art. 134) — droga dalej: przywrócenie terminu (art. 58–59 KPA); zaskarżalność postanowienia do WSA sprawdź w PPSA przed wskazaniem tej drogi.
-- Silnik ogólny: `references/engines/admin-pleading-engine-v8.md`.
+- Silnik ogólny: `pisma-procesowe-v3/references/engines/admin-pleading-engine-v8.md`.
 
 #### Źródła praktyki (odczyt 2026-11-19)
 

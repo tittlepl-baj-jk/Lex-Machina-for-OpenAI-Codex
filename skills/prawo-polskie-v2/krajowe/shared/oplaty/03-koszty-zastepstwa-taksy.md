@@ -12,6 +12,9 @@
 | adwokaci | `Dz.U. 2026 poz. 215 t.j.` | ✅ [VER] RZĄD 1 2026-09-10t — obwieszczenie MS z 12.02.2026, najnowszy t.j., **zero nowelizacji po nim** |
 | radcowie prawni | `Dz.U. 2026 poz. 118 t.j.` | ✅ [VER] RZĄD 1 2026-09-10t — obwieszczenie MS z 23.01.2026, najnowszy t.j., **zero nowelizacji po nim** |
 
+⚠️ Pełnomocnik **z urzędu**: koszty od Skarbu Państwa albo JST według odrębnych rozporządzeń —
+`Dz.U. 2026 poz. 87 t.j.` (adwokat), `Dz.U. 2026 poz. 136 t.j.` (radca prawny).
+
 ### Stawki od wartości przedmiotu sprawy (§ 2 obu rozporządzeń)
 
 ✅ [VER] RZĄD 1 2026-09-10v — odczyt treści obu aktów. **Tabele są identyczne
@@ -32,9 +35,10 @@ w taksie adwokackiej i radcowskiej.**
 ⚠️ **§ 3: postępowanie upominawcze, elektroniczne upominawcze, nakazowe
 i europejskie nakazowe mają WŁASNĄ, niższą tabelę** (do 500 zł – 60 zł;
 500–1500 zł – 180 zł; 1500–5000 zł – 600 zł itd.). Nie stosować tabeli z § 2
-w tych trybach.
+w tych trybach, **chyba że skutecznie wniesiono sprzeciw lub zarzuty** — wtedy
+opłatę ustala się na zasadach ogólnych (§ 3 ust. 2).
 
-### ⛔ Sprawy rodzinne — stawka NIE zależy od WPS
+### ⛔ Sprawy rodzinne — stawka co do zasady NIE zależy od WPS (wyjątek: alimenty, § 4 ust. 4)
 
 ✅ [VER] RZĄD 1 2026-09-10v — odczyt treści, obie taksy identyczne:
 
@@ -48,16 +52,16 @@ w tych trybach.
 | rozstrzygnięcie w istotnych sprawach rodziny lub co do zarządu majątkiem wspólnym | 480 zł | § 4 ust. 1 pkt 6 |
 | ustanowienie rozdzielności majątkowej między małżonkami | 720 zł | § 4 ust. 1 pkt 7 |
 | podział majątku wspólnego | stawka z § 2 **od wartości udziału**; przy zgodnym wniosku małżonków — **50% tej stawki** | § 4 ust. 1 pkt 8 |
-| **alimenty**, nakazanie wypłacenia wynagrodzenia za pracę do rąk drugiego małżonka | **240 zł** | § 4 ust. 1 pkt 9 |
+| **alimenty**, nakazanie wypłacenia wynagrodzenia za pracę do rąk drugiego małżonka | **240 zł**; stawka **od wartości przedmiotu sprawy**, gdy obowiązek zwrotu kosztów obciąża zobowiązanego do alimentów (lub małżonka, którego wynagrodzenie ma być wypłacane) | § 4 ust. 1 pkt 9 i ust. 4 |
 
 ✅ [VER] RZĄD 1 2026-09-16e — odczyt § 4 w `Dz.U. 2026 poz. 215` i `Dz.U. 2026 poz. 118`;
 kolumna podstawy i trzy pominięte pozycje (pkt 2–4) dopisane po T32. Stawka z pkt 1
 obejmuje roszczenia majątkowe dochodzone łącznie, poza art. 58 § 2 i 3 KRO (§ 4 ust. 2).
 
 ⛔ **To jest przepis szczególny wobec § 2 i najczęstszy błąd w tej materii.**
-W sprawie o alimenty stawka minimalna wynosi **240 zł niezależnie od WPS** —
-policzenie jej z tabeli WPS (np. 900 zł przy rocznej sumie świadczeń 4 800 zł)
-zawyża koszty zastępstwa **blisko czterokrotnie**.
+W sprawie o alimenty stawka minimalna wynosi **240 zł** tylko wtedy, gdy koszty zwraca
+uprawniony. Gdy zwrot obciąża **zobowiązanego do alimentów**, stawkę ustala się
+od wartości przedmiotu sprawy (§ 4 ust. 4), np. 900 zł przy rocznej sumie świadczeń 4 800 zł.
 
 ⚠️ Stawka w sprawie o rozwód obejmuje również roszczenia majątkowe dochodzone
 łącznie — **z wyjątkiem** roszczeń z art. 58 § 2 i 3 KRO, od których pobiera się
@@ -96,6 +100,10 @@ jest w obu aktach identyczne** — sprawdzone porównaniem tekstów, nie założ
 nieaktualna** — § 9 ust. 1 pkt 1 przewiduje **360 zł**. Sprawy o zapłatę
 wynagrodzenia idą procentem od wartości (75 % stawki z § 2), więc przy roszczeniu
 30 000 zł stawka to 75 % z 3600 zł = 2700 zł, a nie kwota ryczałtowa.
+
+Stawki 360 zł z § 9 obowiązują od 31.12.2024 (`Dz.U. 2024 poz. 1947` i `1949`). Rozporządzenia te **nie mają
+przepisu przejściowego**; dla sprawy wszczętej wcześniej 360 zł zasądził SO Warszawa-Praga (10.03.2025, VII U 1409/23),
+ale praktyka nie jest przesądzona — druga strona może powołać § 21 (stawki dotychczasowe do końca instancji).
 
 ### Instancje — § 10 (procent, nie kwota)
 
@@ -136,7 +144,7 @@ decydują w sprawach drobnych.
 apelacyjnym** — nie „połowa stawki z I instancji". § 10 ust. 1 (procenty
 instancyjne) **nie ma zastosowania** do spraw z § 11; te mają własne kwoty.
 Krążąca w systemie liczba **420 zł nie ma podstawy w obowiązującym
-rozporządzeniu**.
+rozporządzeniu jako stawka za apelację karną**.
 
 ⚠️ **§ 17 — dwa mnożniki, o których się zapomina:** przy rozprawie trwającej
 dłużej niż jeden dzień stawka rośnie o **20 % za każdy następny dzień**

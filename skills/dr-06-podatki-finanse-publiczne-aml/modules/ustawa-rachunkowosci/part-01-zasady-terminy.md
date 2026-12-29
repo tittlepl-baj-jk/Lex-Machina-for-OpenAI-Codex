@@ -1,6 +1,6 @@
 # Ustawa o rachunkowości — część 1: zasady rachunkowości, terminy sprawozdawcze
 
-**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 2, 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
+**Akt:** URach (ustawa o rachunkowości) — t.j. Dz.U. 2026 poz. 522 (zm. po t.j.: 2026/640 od 2026-05-28 — art. 66; 2026/644 od 2026-05-29 — art. 3, 45; 2026/644 [OD 2028-01-10: 2026/644] — art. 63ze (dodany), 63zf (dodany); 2026/1206 [OD 2027-01-11: 2026/1206] — art. 3, 64, 69).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ustawa-rachunkowosci.md` (podział 2026-08-20,
@@ -34,9 +34,9 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
   zdarzenia gospodarczego, NIE na momencie faktycznej zapłaty
 
 ⭐⭐ ZASADA RZETELNEGO I JASNEGO OBRAZU (art. 4 ust. 1) — NAJBARDZIEJ
-  OGÓLNA, NADRZĘDNA zasada: "ZDARZENIA, W TYM operacje gospodarcze,
-  UJMUJE się W księgach rachunkowych, RZETELNIE i JASNO
-  przedstawiając SYTUACJĘ majątkową i finansową ORAZ wynik
+  OGÓLNA, NADRZĘDNA zasada: "Jednostki obowiązane są stosować
+  przyjęte zasady (politykę) rachunkowości, rzetelnie i jasno
+  przedstawiając sytuację majątkową i finansową oraz wynik
   finansowy" — WSZYSTKIE pozostałe, SZCZEGÓŁOWE zasady (poniżej)
   SĄ, W ISTOCIE, KONKRETYZACJĄ TEJ jednej, nadrzędnej dyrektywy —
   stan AKTYWÓW/pasywów MUSI ODZWIERCIEDLAĆ RZECZYWISTE operacje
@@ -48,16 +48,24 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
     aktywów/pasywów WYCENIA SIĘ, STOSUJĄC rzeczywiście PONIESIONE
     NA ich nabycie/wytworzenie CENY/koszty, Z ZACHOWANIEM zasady
     ostrożności
-  → KONKRETNE, WYMIENIONE elementy WYMAGANE do UWZGLĘDNIENIA W
-    wyniku finansowym, BEZ WZGLĘDU NA jego WYSOKOŚĆ: (1) zmniejszenia
-    WARTOŚCI użytkowej LUB handlowej składników aktywów, W TYM
-    dokonywane W postaci ODPISÓW amortyzacyjnych LUB umorzeniowych;
-    (2) TYLKO NIEWĄTPLIWE pozostałe PRZYCHODY operacyjne i ZYSKI
-    nadzwyczajne (UJMOWANE dopiero PO ich FAKTYCZNYM uzyskaniu); (3)
-    WSZYSTKIE poniesione, NAWET jeszcze NIEZAFAKTUROWANE straty,
-    KOSZTY i ZOBOWIĄZANIA, KTÓRYCH kwota LUB termin wymagalności
-    WYNIKA z warunków UMOWY, ORAZ zdarzenia, KTÓRE zaszły DO dnia
-    bilansowego
+  → W wyniku finansowym, bez względu na jego wysokość, uwzględnia się w
+    szczególności (art. 7 ust. 1): pkt 1 — zmniejszenia wartości użytkowej
+    lub handlowej składników aktywów, także odpisy amortyzacyjne i
+    umorzeniowe; pkt 3 — WYŁĄCZNIE NIEWĄTPLIWE pozostałe przychody
+    operacyjne i zyski nadzwyczajne (zyski i straty nadzwyczajne
+    wyodrębniają tylko banki, zakłady ubezpieczeń i reasekuracji oraz
+    SKOK — art. 3 ust. 1 pkt 33); pkt 4 — WSZYSTKIE poniesione pozostałe
+    koszty operacyjne i straty nadzwyczajne; pkt 5 — REZERWY na znane
+    ryzyko, grożące straty i skutki innych zdarzeń (pkt 2 uchylony)
+  → Zdarzenia ujawnione MIĘDZY dniem bilansowym a zamknięciem ksiąg też się
+    uwzględnia (ust. 2)
+  → WYJĄTEK (ust. 2b): jednostka MIKRO i MAŁA może zrezygnować z zasady
+    ostrożności co do odpisów aktualizujących i rezerw; NIE dotyczy jednostek
+    sektora finansów publicznych, spółek kapitałowych i S.K.A. ani spółek
+    jawnych i komandytowych, w których nieograniczoną odpowiedzialność ponoszą
+    wyłącznie takie spółki (ust. 2c)
+    (KOREKTA 2026-12-23: brak rezerw i ust. 2–2c, treść pkt 3–4 niezgodna
+    z ustawą; t.j. 2026/522, art. 7)
   → ⭐ ISTOTA praktyczna: zasada NAKAZUJE ASYMETRYCZNE traktowanie
     OCZEKIWANYCH strat vs OCZEKIWANYCH zysków — STRATY/koszty
     ujmuje SIĘ, GDY SĄ prawdopodobne, PRZYCHODY/zyski — DOPIERO gdy
@@ -77,9 +85,7 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
   jednej pozycji DRUGĄ, NAWET jeśli SALDO wynikowe BYŁOBY
   MATEMATYCZNIE identyczne
 
-⭐⭐ ZASADA PRZEWAGI TREŚCI NAD FORMĄ (bez WŁASNEGO, wyraźnie
-  NUMEROWANEGO artykułu — WYWODZI SIĘ Z ogólnego DUCHA ustawy i
-  ART. 4 — ⭐ POCHODZI historycznie Z prawa BILANSOWEGO Wielkiej
+⭐⭐ ZASADA PRZEWAGI TREŚCI NAD FORMĄ (wprost ART. 4 ust. 2 — ⭐ POCHODZI historycznie Z prawa BILANSOWEGO Wielkiej
   Brytanii, WPROWADZONA do prawa UE PRZEZ IV Dyrektywę EWG):
   jednostka POWINNA UJMOWAĆ zdarzenia gospodarcze ZGODNIE Z ICH
   TREŚCIĄ EKONOMICZNĄ, NAWET GDY odbiega TO od formalnej,
@@ -97,7 +103,9 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
   UZNAWANA za "TRUDNĄ do..." [pełnego wdrożenia w praktyce] wg
   cytowanego źródła akademickiego
 
-⭐⭐ ZASADA ISTOTNOŚCI: DOTYCZY GŁÓWNIE informacji ZAWARTYCH W
+⭐⭐ ZASADA ISTOTNOŚCI (art. 4 ust. 4a — istotna jest informacja, której
+  pominięcie lub zniekształcenie może wpłynąć na decyzje użytkowników
+  sprawozdania): DOTYCZY GŁÓWNIE informacji ZAWARTYCH W
   sprawozdaniu finansowym — INFORMACJE MAJĄ umożliwić WŁAŚCIWĄ
   OCENĘ przebiegu i REZULTATÓW działalności W roku MINIONYM ORAZ
   OBECNEJ sytuacji majątkowej/finansowej JEDNOSTKI ORAZ jej
@@ -108,15 +116,20 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
   PODSTAW dopuszczalności UPROSZCZEŃ dla jednostek MIKRO/MAŁYCH
   (sekcja 4c tego modułu, w pliku `part-04-mikro-biegly-przechowywanie.md`)
 
-⭐⭐⭐ ZASADA KONTYNUACJI DZIAŁANIA (going concern) — ⭐ ROSNĄCE
+⭐⭐⭐ ZASADA KONTYNUACJI DZIAŁANIA (going concern; art. 5 ust. 2, horyzont
+  oceny co najmniej ROK od dnia bilansowego) — ⭐ ROSNĄCE
   ZNACZENIE W kontekście DOŚWIADCZEŃ kryzysów FINANSOWYCH:
   ZAKŁADA SIĘ, że JEDNOSTKA BĘDZIE KONTYNUOWAĆ działalność W
   dającej SIĘ przewidzieć PRZYSZŁOŚCI, W NIEZMNIEJSZONYM ISTOTNIE
   zakresie, BEZ zamiaru LUB KONIECZNOŚCI likwidacji CZY zaniechania
   działalności — ⭐ JEŚLI ISTNIEJE zagrożenie DLA kontynuacji
   działania — WYCENA musi BYĆ dokonana W SPOSÓB ODMIENNY
-  (ostrożniejszy) niż PRZY normalnym założeniu KONTYNUACJI (np.
-  wg WARTOŚCI LIKWIDACYJNEJ, NIE bilansowej) — ⭐⭐ SPRAWDZENIE, CZY
+  (ostrożniejszy) niż PRZY normalnym założeniu KONTYNUACJI
+  (otwarcie restrukturyzacji lub zmiana formy prawnej same nie wyłączają
+  kontynuacji — art. 29 ust. 3;
+  po cenach sprzedaży netto możliwych do uzyskania, nie wyższych od cen
+  nabycia lub kosztów wytworzenia, pomniejszonych o umorzenia i odpisy, oraz
+  z rezerwą na dodatkowe koszty i straty — art. 29 ust. 1) — ⭐⭐ SPRAWDZENIE, CZY
   jednostka JEST W stanie KONTYNUOWAĆ działalność, STAJE SIĘ JEDNYM
   Z GŁÓWNYCH ZADAŃ biegłego REWIDENTA badającego SPRAWOZDANIE
   finansowe TEJ jednostki (patrz sekcja 4d w pliku
@@ -137,7 +150,10 @@ pierwotnie opisano TYLKO dwie z co najmniej OŚMIU nadrzędnych zasad)
   wyodrębniona jej część) — NIEZALEŻNIE od MIEJSCA ich powstania/
   przechowywania — WARUNKIEM jest POSIADANIE oprogramowania
   UMOŻLIWIAJĄCEGO uzyskanie CZYTELNYCH informacji (wydruk LUB
-  przeniesienie na nośnik)
+  przeniesienie na nośnik). ⛔ Podatnicy CIT MUSZĄ (nie „mogą”)
+  prowadzić księgi przy użyciu programów komputerowych i przesyłać je do
+  US (JPK_CIT) do końca 7. miesiąca po roku podatkowym — art. 9 ust. 1c
+  ustawy o CIT; zwolnienia w ust. 1d, etapy wejścia: `mod-JPK-ksiegi-elektroniczne-e-sprawozdania.md`
 
 Potwierdzone w 8+ zgodnych źródeł, w tym akademickich (bazekon.uek.
 krakow.pl [×2, publikacje naukowe], law.muni.cz [z historią zasady
@@ -157,8 +173,9 @@ kalendarzowego, 2026)
     finansowego (za rok obrotowy 2025, przy roku = kalendarzowemu)
   → DO 30 CZERWCA 2026 R.: ZATWIERDZENIE sprawozdania (przez organ
     zatwierdzający, np. zgromadzenie wspólników/walne zgromadzenie),
-    NASTĘPNIE złożenie dokumentów DO KRS lub przekazanie właściwemu
-    organowi
+    NASTĘPNIE złożenie dokumentów DO KRS w ciągu 15 DNI od zatwierdzenia;
+    gdy sprawozdania NIE zatwierdzono w terminie — w ciągu 15 dni PO TYM
+    TERMINIE, a potem ponownie 15 dni po zatwierdzeniu (art. 69 ust. 1–2)
 
 ⚠️ TERMINY POWTARZAJĄ SIĘ CYKLICZNIE co roku (analogicznie), NIE
   ZMIENIŁY się w wyniku nowego tekstu jednolitego z 2026 r. — SAM

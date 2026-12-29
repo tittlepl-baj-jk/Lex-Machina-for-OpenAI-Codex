@@ -2,10 +2,10 @@
 
 **Status:** moduł klasy kancelaryjnej — poziom A / COV-ART (każdy obowiązujący artykuł z zakresu omówiony; uchylone i pominięte oznaczone)
 **Źródło:** Prawo restrukturyzacyjne — t.j. [Dz.U. 2026 poz. 533](https://api.sejm.gov.pl/eli/acts/DU/2026/533/text.pdf) (ELI DU/2026/533; akt bazowy DU/2015/978), s. 81–86
-**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i wartości zgodne z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
-**Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prrestr/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2015/978 → DU/2026/533, 2026-10-08]; rozp. (UE) 2015/848 — „obowiązuje” ✅ [VER: eurlex_lookup CELEX 32015R0848, 2026-10-08]; KK art. 7 (t.j. DU/2025/383 (obecny t.j. Dz.U. 2026 poz. 1342; zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, nie dotyczy art. 7)) ✅ [VER: isap_tekst DU/1997/553 art. 7, 2026-10-08 — po t.j. ogłoszono zmiany KK (m.in. DU/2026/902, DU/2026/988): przed kwalifikacją potwierdź brzmienie art. 7 na datę czynu]
+**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 214 (dokumenty i informacje z art. 37 ustawy o pomocy publicznej; przejściowy art. 23), poza zakresem modułu).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i wartości zgodne z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Weryfikacja:** snapshot PDF 04.10.2026 (SHA-256 zgodny z `references/prrestr/metadata.json`); status t.j. „obowiązuje” potwierdzony w ELI 08.10.2026 ✅ [VER: isap_lookup DU/2015/978 → DU/2026/533, 2026-10-08]; rozp. (UE) 2015/848 — „obowiązuje” ✅ [VER: eurlex_lookup CELEX 32015R0848, 2026-10-08]; KK art. 7 (t.j. DU/2025/383 (obecny t.j. Dz.U. 2026 poz. 1342; zm. 2026/1466 od 2026-11-21 — art. 42, 84, nie dotyczy art. 7)) ✅ [VER: isap_tekst DU/1997/553 art. 7, 2026-10-08 — po t.j. ogłoszono zmiany KK (m.in. DU/2026/902, DU/2026/988): przed kwalifikacją potwierdź brzmienie art. 7 na datę czynu]
 **Zmiany po t.j. w tym zakresie:** brak.
 **ZASADA:** przed powołaniem odczytaj przepis: `python3 scripts/prrestr.py article 354 --verify-online`. Tytuł III ustępuje umowie międzynarodowej i prawu organizacji międzynarodowej (art. 338) — przy elemencie unijnym najpierw ustal zakres rozp. 2015/848 (treść z EUR-Lex). Dział III tytułu IV (art. 368–398) **uchylony**; art. 401–447 (przepisy zmieniające) **pominięte w t.j.** — tekst pierwotny w `references/insolvency/sources/`.
 
@@ -51,7 +51,7 @@
 - **Art. 342:** jurysdykcja **wyłączna**, gdy w PL jest **COMI** dłużnika (ust. 1); jurysdykcja także, gdy dłużnik prowadzi w PL działalność, ma miejsce zamieszkania, siedzibę lub majątek (ust. 2); wyłączna → postępowanie **główne**; pozostałe → **uboczne** (ust. 3). (W postanowieniu o otwarciu / zatwierdzeniu wskazuje się podstawę jurysdykcji i charakter wg rozp. 2015/848 — art. 233 ust. 2, 223 ust. 2.)
 - **Art. 343:** **umów o jurysdykcję nie stosuje się**.
 - **Art. 344:** ustanowienie zarządcy zagranicznego do czynności w PL **nie wyłącza** jurysdykcji polskiej.
-- **Art. 345:** sąd i sędzia-komisarz porozumiewają się **bezpośrednio** z sądem i zarządcą zagranicznym (telefon, faks, e-mail).
+- **Art. 345:** sąd i sędzia-komisarz mogą porozumiewać się **bezpośrednio** z sądem i zarządcą zagranicznym (telefon, faks, e-mail).
 - **Art. 346:** nadzorca sądowy / zarządca — bezpośrednio lub przez sędziego-komisarza.
 - **Art. 347:** **obowiązek współpracy** w sprawach tego samego dłużnika.
 - **Art. 348:** przekazywanie i żądanie informacji o majątku i postępowaniach (pkt 1), zabezpieczeniu i restrukturyzacji zobowiązań (pkt 2), zaspokojeniu wierzycieli (pkt 3).
@@ -120,7 +120,7 @@
 
 ## PUŁAPKI
 
-- Jurysdykcja wyłączna tylko przy COMI w PL (342 ust. 1); przy rozp. 2015/848 jego reguły mają pierwszeństwo (338).
+- Jurysdykcja wyłączna tylko przy COMI w PL (342 ust. 1); przy rozp. 2015/848 jego reguły mają pierwszeństwo (338): gdy COMI jest w innym państwie UE, sąd polski może wszcząć postępowanie tylko, jeżeli dłużnik ma w PL oddział (art. 3 ust. 2 rozp.) — sam majątek lub siedziba z art. 342 ust. 2 nie wystarcza.
 - Brak pełnomocnika do doręczeń = doręczenie przez pozostawienie w aktach (340 ust. 2) — dotyczy wierzycieli spoza UE.
 - Deweloper i emitent obligacji: PZU wyłączone, poza wąsko określonym układem częściowym (351, 362 ust. 3).
 - Głos nabywcy z zobowiązaniem do dopłaty = tytuł egzekucyjny (357) — ostrzeż klienta-nabywcę przed głosowaniem.

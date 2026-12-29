@@ -8,12 +8,12 @@ source_policy: "RZĄD 1 ELI / tekst ujednolicony"
 
 # Kodeks wykroczeń — art. 65–69 — instytucje państwowe, samorządowe i społeczne
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
-**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
-**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 122; 2026/846 od 2026-10-01 — art. 16b (uchylony), 80f, 133, 140; 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1 zd. 1 (art. 35 pkt 2 ustawy 2026/846); przyszłe: 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, uchylenie art. 80g; do czynów sprzed 2029-07-01 brzmienie dotychczasowe — art. 6 ustawy 2026/1509).
+**Akt:** KKW — t.j. Dz.U. 2026 poz. 1307 (zm. po t.j.: 2026/1592 [OD 2027-06-03: 2026/1592] — art. 43la § 1 pkt 1, § 6; wnioski złożone i nierozpoznane przed tą datą — przepisy dotychczasowe, art. 2 ustawy 2026/1592).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło i zakres
 
@@ -22,7 +22,7 @@ ELI publikuje tekst ujednolicony; przy każdej konkretnej kwalifikacji odczytaj
 aktualne brzmienie jednostki i datę czynu.
 
 - https://eli.gov.pl/eli/DU/2026/1372/ogl
-- tekst ujednolicony ELI: D20250734Lj.pdf
+- tekst jednolity ELI: DU/2026/1372
 
 Moduł domyka lukę pomiędzy `mod-KW-art49-64-porzadek-publiczny.md`
 a `mod-KW-art70-118-bezpieczenstwo-osoba-zdrowie.md`.
@@ -38,7 +38,7 @@ a `mod-KW-art70-118-bezpieczenstwo-osoba-zdrowie.md`.
 | art. 66b | niestosowanie się do ustawowych nakazów/zakazów Policji, ŻW lub postanowień sądu związanych z przemocą domową | areszt, ograniczenie wolności albo grzywna; odczytaj pełny katalog aktualny |
 | art. 66c | uporczywe niestosowanie się do obowiązków wskazanych w ustawie o przeciwdziałaniu przemocy domowej | ograniczenie wolności albo grzywna |
 | art. 67 §1–2 | umyślne usuwanie/uszkadzanie publicznych ogłoszeń, afiszy lub plakatów i uniemożliwianie zapoznania się z nimi | sankcja zależy od §; fresh gate |
-| art. 68 §1–3 | bezprawne wyrabianie, wydawanie, posiadanie, zamawianie lub nabywanie pieczęci, godła albo znaku wskazanej instytucji/organizacji | grzywna; przepadek przedmiotu |
+| art. 68 §1–3 | § 1: wyrabianie bez właściwego zamówienia pieczęci, godła lub znaku instytucji państwowej, samorządowej albo organizacji społecznej lub wydanie ich osobie nieupoważnionej; § 2: bezprawne posiadanie, zamawianie lub nabywanie — tylko PIECZĘCI | grzywna; przepadek przedmiotu |
 | art. 69 | umyślne niszczenie/uszkadzanie/usuwanie lub czynienie bezskutecznymi urzędowych znaków identyfikujących, zamykających lub oddających przedmiot pod rozporządzenie władzy | areszt, grzywna albo nagana |
 
 ## 3. Bramki kwalifikacyjne

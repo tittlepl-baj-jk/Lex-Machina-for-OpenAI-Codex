@@ -8,9 +8,9 @@ data: 2026-08-22
 
 # KPC art. 162 — ZASTRZEŻENIE DO PROTOKOŁU (PREKLUZJA ZARZUTÓW PROCESOWYCH)
 
-**Akt:** KPC — t.j. Dz.U. 2026 poz. 468.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawka: pouczenie strony niezastępowanej — art. 210 § 2¹, nie art. 172). **Zmiany KPC po t.j. 2026/468 (ELI 2026-11-13, wszystkie w mocy):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). Brzmienie po zmianie: tekst nowelizacji w ELI.
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KPC — t.j. Dz.U. 2026 poz. 468 (przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 477⁹ § 2¹ i 3¹, 477¹⁴ § 4 (orzeczenia ZUS; przejściowy art. 38 ust. 2 ustawy 2026/26)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1; poprawka: pouczenie strony niezastępowanej — art. 210 § 2¹, nie art. 172). **Zmiany KPC po t.j. 2026/468 (ELI 2026-12-16; w mocy, o ile nie oznaczono [OD …]):** 2026/473 — art. 63¹–63², 398² § 2 pkt 4, 460 § 1, 461 § 1¹–1², 2³–2⁴, 465 § 1², 476 § 1 pkt 12–13, 477¹ᶜ–477¹ᵈ, 477⁷ᵇ–477⁷ʲ, 755⁶ (w brzmieniu od 2026-07-08; przejściowy art. 15: sprawy z powództwa PIP wszczęte wcześniej — dotychczasowe); 2026/830 — art. 4¹ zd. 2 (w brzmieniu od 2026-07-08; art. 19: w sprawach w toku do czynności po tej dacie); 2026/1003 — dział IVfa, art. 479⁸⁸ᵃ i n. (od 2026-10-28); 2026/1046 — art. 47 § 2 pkt 1 lit. d, 461 § 1¹, 477⁶ᵃ (w brzmieniu od 2026-11-05; art. 5: sprawy w toku — dotychczasowe); 2026/1296 — art. 17 pkt 4⁶ (od 2026-11-06). **Przyszła:** 2026/1608 [OD 2027-01-03: 2026/1608] — art. 477¹⁴ § 2¹ (nowe brzmienie), § 2²–2³ (dod.) — przejściowy art. 2: sprawy, w których odwołanie wniesiono przed 2027-01-03 — § 2¹ w brzmieniu dotychczasowym, § 2²–2³ nie stosuje się. Brzmienie po zmianie: tekst nowelizacji w ELI.
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## ⛔ HARD GATE — ZAKAZ CYTOWANIA Z PAMIĘCI
 
@@ -109,7 +109,7 @@ to najsilniejszy element podobieństwa między obiema procedurami.
   jeśli dopuszczalne w danej kategorii spraw) — rygoru § 2 NIE
   stosuje się wprost do niej; ⭐ ale sąd ma **obowiązek pouczenia** tej
   strony o treści art. 162 § 1 na podstawie art. 210 § 2¹ KPC
-  (przepis wprowadzony tą samą nowelą — pouczenie obejmuje łącznie
+  (przepis zmieniony tą samą nowelą — pouczenie obejmuje łącznie
   art. 162 § 1, art. 205¹² § 2, art. 229 i art. 230 KPC).
 - ⭐⭐ **Pułapka zmiany pełnomocnika w toku sprawy:** jeśli strona była
   reprezentowana w chwili uchybienia, a następnie pełnomocnictwo
@@ -118,6 +118,10 @@ to najsilniejszy element podobieństwa między obiema procedurami.
   powołania się na uchybienie.
 
 ## 5. ⭐⭐⭐ ORZECZNICTWO SN — ZAKRES STOSOWANIA I WYMOGI TREŚCIOWE
+
+✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23: I CSK 551/17, III CSKP 23/21, III SK 25/16 (20.04.2017),
+IV CSK 287/16 (1.03.2017), III UK 7/19 (9.07.2020).
+⚠️ Niepotwierdzone u źródła: SA w Poznaniu I ACa 890/08 — sprawdź przed powołaniem.
 
 **Zakres przedmiotowy (uchwała SN III CZP 55/05 z 27.10.2005, podtrzymana
 III CZP 50/08 z 27.06.2008 i wyrokami II CSK 286/09 z 3.02.2010,
@@ -140,21 +144,26 @@ wymaga, by strona **wskazała konkretny przepis** postępowania, który
 jej zdaniem sąd naruszył (tak np. V CSK 544/12, III SK 25/16); inne
 orzeczenia przyjmują, że wystarczy zgłoszenie zastrzeżenia w
 kontekście pozwalającym sądowi ustalić, na czym uchybienie polega
-(IV CSK 287/16). **Praktyczna rekomendacja kancelaryjna wobec tej
+(IV CSK 287/16; tak też samo III CSKP 23/21: wskazania przepisów „nie
+można jednak uznać za warunek skuteczności składanego zastrzeżenia”). **Praktyczna rekomendacja kancelaryjna wobec tej
 rozbieżności: zawsze wskazywać konkretny przepis** — koszt wskazania
 jest zerowy, koszt jego pominięcia przy niekorzystnej linii
 orzeczniczej to utrata zarzutu.
 
 **Adresat przepisu — sąd pierwszej instancji** (wyrok SN III UK 7/19):
-przepis art. 162 odnosi się do uchybień sądu I instancji; zastrzeżenie
-zgłasza się na posiedzeniu, na którym doszło do uchybienia, a nie
-dopiero po jego zamknięciu.
+przepis art. 162 odnosi się do uchybień sądu I instancji. W tej sprawie
+(dawne brzmienie) SN przyjął, że strona NIEOBECNA na rozprawie, na której
+sąd oddalił jej wniosek dowodowy i zamknął rozprawę, NIE traci zarzutu —
+pod warunkiem wniosku z art. 380 KPC w apelacji. W obecnym brzmieniu
+zastrzeżenie zgłasza się najpóźniej na kolejnym posiedzeniu (§ 1), a brak
+winy wyłącza rygor (§ 3).
 
-**Cel instytucji** (wyrok SA w Poznaniu I ACa 890/08, wyrok SN
-IV CSK 340/06): mobilizacja stron do bieżącego sygnalizowania
-uchybień w celu ich niezwłocznego wyeliminowania i zapobieżenia
-celowemu tolerowaniu uchybień z zamiarem wykorzystania ich dopiero
-w środku odwoławczym (zapobieganie nielojalności procesowej).
+**Cel instytucji** (wyrok SN IV CSK 340/06): aktywne współdziałanie stron
+w eliminacji uchybień bez przenoszenia ich do instancji nadrzędnej,
+pobudzanie inicjatywy stron i przyspieszenie postępowania; wyrok SA
+w Poznaniu I ACa 890/08 dodaje zapobieganie celowemu tolerowaniu uchybień
+z zamiarem wykorzystania ich dopiero w środku odwoławczym (zapobieganie
+nielojalności procesowej).
 
 ## 6. ⭐⭐ ZASTOSOWANIE DO POSTANOWIEŃ DOWODOWYCH — NAJCZĘSTSZY PRZYPADEK
 
@@ -187,7 +196,8 @@ mechanizmu opisanego dla art. 380 KPC w module
 `mod-KPC-prawomocnosc-granice-apelacji.md` w kontekście przywrócenia
 terminu — ⭐ to ten sam wzorzec proceduralny co luka SPH-B naprawiona
 w F-13, sesja 2026-08-21). Zgłoszenie prawidłowego zastrzeżenia z
-art. 162 jest **warunkiem wstępnym** skuteczności takiego wniosku o
+art. 162 jest — dla strony zastępowanej przez zawodowego pełnomocnika
+(art. 162 § 2) — **warunkiem wstępnym** skuteczności takiego wniosku o
 kontrolę na podstawie art. 380 — brak zastrzeżenia zamyka tę drogę
 razem z bezpośrednim zarzutem apelacyjnym.
 

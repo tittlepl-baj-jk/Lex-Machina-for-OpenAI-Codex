@@ -1,9 +1,9 @@
 # Ochrona zabytków / obiekty użyteczności publicznej — część 5: plac zabaw/siłownia, mikrokawalerki
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
-**Akt:** UDP (ustawa o drogach publicznych) — t.j. Dz.U. 2025 poz. 889 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 20h, 20i; 2026/982 od 2026-09-21 — art. 13, 13k, 13naa, 40a).
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
+**Akt:** UDP (ustawa o drogach publicznych) — t.j. Dz.U. 2025 poz. 889 (zm. po t.j.: 2026/815 od 2026-07-04 — art. 20i (dodany); 2026/982 od 2026-09-21 — art. 13, 13k, 13naa, 40a).
 **Akt:** UDost (ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami) — t.j. Dz.U. 2024 poz. 1411.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md`
 > (podział 2026-08-20, naprawa F-78 — plik źródłowy przekroczył 1000
@@ -32,7 +32,9 @@ URZĄDZENIE NA CAŁYM PLACU ZABAW" ZOSTAŁA UREGULOWANA?
   **1 SIERPNIA 2024 R.** (rozp. Ministra Rozwoju i Technologii z
   27.10.2023, zmieniające rozp. ws. warunków technicznych budynków)
 
-MECHANIZM PRAWNY ZAMYKAJĄCY LUKĘ (§ 40 ust. 11 rozporządzenia,
+MECHANIZM PRAWNY ZAMYKAJĄCY LUKĘ (§ 40 ust. 11 WT 2002; w nowych WT,
+  Dz.U. 2026 poz. 1579 — § 33 ust. 11, dodatkowo min. 30% urządzeń
+  dostępnych dla dzieci niepełnosprawnych;
   DWA POŁĄCZONE wymogi działające RAZEM):
   1) WYMÓG RÓŻNORODNOŚCI: na placu zabaw MUSI być zapewnione
      "wyposażenie o RÓŻNEJ FUNKCJI ZABAWY" ORAZ "dostosowane do
@@ -73,19 +75,32 @@ MECHANIZM PRAWNY ZAMYKAJĄCY LUKĘ (§ 40 ust. 11 rozporządzenia,
   tanie urządzenie na cały plac"
 
 DODATKOWE WYMOGI wprowadzone TĄ SAMĄ nowelizacją (uzupełniająco):
-  → OBOWIĄZKOWE ogrodzenie (wcześniej nieobowiązkowe) — balustrada
-    min. **1,6 M** wysokości, uniemożliwiająca wspinanie
+  → OBOWIĄZKOWE ogrodzenie: od strony drogi/parkingu min. **1,0 M**
+    (WT 2002, § 40 ust. 6), w nowych WT min. **1,2 M** (§ 33 ust. 6);
+    balustrada 1,6 m (nowe WT: ogrodzenie 2,2 m) dotyczy TYLKO placu na
+    stropodachu
   → ZAKAZ lokalizacji na stropodachu powyżej **5 M** nad poziomem
     terenu
-  → Min. **2 GODZINY** nasłonecznienia (dni równonocy, 10:00-16:00)
-    dla min. 50% powierzchni placu
+  → Nowe WT (Dz.U. 2026 poz. 1579), wymogi nieobecne w § 40 WT 2002: sezonowe
+    (1 maja – 30 września) elementy ZACIENIAJĄCE min. **20%** powierzchni
+    placu, chyba że tyle daje zacienienie naturalne (§ 33 ust. 4)
+  → ZESPÓŁ budynków >20 mieszkań: oprócz placu zabaw także MIEJSCE
+    REKREACYJNE dostępne dla osób ze szczególnymi potrzebami, min. 30%
+    biologicznie czynne (§ 33 ust. 2; WT 2002, § 40 ust. 2)
+  → Odległość placu od linii rozgraniczających ulicę, drogę, ciąg
+    pieszo-jezdny i od okien pomieszczeń na stały pobyt ludzi: min.
+    **10 M** (§ 34 ust. 1; WT 2002, § 40 ust. 4)
+  → Min. **2 GODZINY** nasłonecznienia (dni równonocy, WT 2002:
+    10:00-16:00; nowe WT: 4 godziny przed i 4 po górowaniu Słońca) dla
+    min. 50% powierzchni placu; zabudowa śródmiejska — 1 godzina
   → Dostosowanie DLA OSÓB ZE SZCZEGÓLNYMI POTRZEBAMI (NIE tylko
     dzieci — rozporządzenie NIE PRECYZUJE czy dotyczy dzieci
     niepełnosprawnych czy también dorosłych opiekunów, pozostawiając
     pole interpretacji) — min. 30% powierzchni jako teren biologicznie
-    czynny
-  → Odległość od parkingu: **7 M** przy parkingach do 10 stanowisk
-    (podniesiona z wcześniejszego progu 4 stanowisk — ZAOSTRZENIE)
+    czynny (nowe WT, § 33 ust. 1: 20%)
+  → Odległość od parkingu (samochody osobowe): **7 M** przy parkingach
+    do 10 stanowisk, powyżej — **10 M** (nowe WT, § 16 ust. 1; WT 2002,
+    § 19: 20 m powyżej 60 stanowisk)
 
 ⚠️ POZOSTAŁA, NIEROZSTRZYGNIĘTA NIEJASNOŚĆ (odnotowana w źródle
   branżowym, muratorplus.pl): rozporządzenie NIE PRECYZUJE, OD
@@ -101,8 +116,8 @@ archgoods.eu, arslege.pl/lexlege.pl [dosłowny tekst § 40],
 muratorplus.pl [listopad 2025]).
 
 OBOWIĄZEK PODSTAWOWY (rozp. ws. warunków technicznych budynków,
-  nowelizacja weszła w życie 1.08.2024): inwestor budujący zespół
-  budynków wielorodzinnych >20 MIESZKAŃ musi wykonać plac zabaw dla
+  nowelizacja weszła w życie 1.08.2024): inwestor budujący JEDEN
+  budynek LUB zespół budynków wielorodzinnych >20 MIESZKAŃ musi wykonać plac zabaw dla
   dzieci o powierzchni zależnej od liczby mieszkań:
   → 21-50 mieszkań: 21-50 m² (min. 20 m² w zabudowie śródmiejskiej)
   → 51-100 mieszkań: 50 m²
@@ -112,15 +127,19 @@ OBOWIĄZEK PODSTAWOWY (rozp. ws. warunków technicznych budynków,
   min. 50 m²)
 
 ⭐ MECHANIZM "OBEJŚCIA" (świadome poluzowanie przepisów, NIE luka
-  niezamierzona): PROJEKT nowelizacji (Rządowe Centrum Legislacji,
-  18.07.2024, w reakcji na krytykę pierwotnego obowiązku) DOPUSZCZA:
-  1) WYKONANIE placu zabaw NA INNEJ DZIAŁCE niż teren inwestycji
-     (np. gruncie gminnym) — na podstawie UMOWY z samorządem
-  2) NIEWYKONYWANIE placu zabaw W OGÓLE, jeśli w odległości do
-     **300 M** (droga dojścia ogólnodostępną trasą pieszą) od granicy
-     działki inwestycji ISTNIEJE już publicznie dostępny plac zabaw
-  3) W ZABUDOWIE ŚRÓDMIEJSKIEJ: zamiast placu na zewnątrz — sala
+  niezamierzona) — stan OBOWIĄZUJĄCY (§ 33 ust. 14–15 nowych WT;
+  wcześniej § 40 ust. 14–15 WT 2002):
+  1) NIEWYKONYWANIE placu zabaw W OGÓLE, jeśli w odległości do
+     **750 M** (droga dojścia ogólnodostępną trasą pieszą) ISTNIEJE
+     ogólnodostępny publiczny plac zabaw o powierzchni co najmniej 200%
+     wymaganej, spełniający warunki § 33 — przy JEDNYM budynku wszędzie,
+     przy ZESPOLE budynków TYLKO w zabudowie śródmiejskiej (WT 2002:
+     750 m dla budynku, **300 M** dla zespołu, bez warunku 200%)
+  2) W ZABUDOWIE ŚRÓDMIEJSKIEJ: plac o powierzchni co najmniej 50%
+     wymaganej (min. 20 m²), a przy JEDNYM budynku zamiast placu — sala
      zabaw WEWNĄTRZ budynku (min. 50 m²)
+  (plac NA INNEJ działce na podstawie umowy z gminą to rozwiązanie z
+  projektu z 18.07.2024, którego w obowiązujących WT NIE ma)
 
 SKUTEK EKONOMICZNY DLA DEWELOPERA: zwolnienie z obowiązku
   wygospodarowania placu NA WŁASNYM terenie oznacza WIĘCEJ
@@ -140,7 +159,12 @@ SZERSZY MECHANIZM ANALOGICZNY — ZPI (Zintegrowany Plan Inwestycyjny,
   odgórnie wzorem
 
 ⚠️ ODRĘBNY, KONTROWERSYJNY MECHANIZM — "UMOWY DROGOWE" (art. 16
-  ustawy o drogach publicznych): gminy CZASEM wymuszają na
+  ustawy o drogach publicznych). ⛔ Sam obowiązek jest USTAWOWY: budowa
+  lub przebudowa drogi publicznej SPOWODOWANA inwestycją niedrogową
+  należy do inwestora (ust. 1), a szczegółowe warunki określa umowa
+  z zarządcą drogi (ust. 2). Kwestionować można brak tego związku albo
+  świadczenia wykraczające poza drogę (np. place zabaw), nie samą
+  zasadę. Praktyka sporna: gminy CZASEM wymuszają na
   deweloperach WIELOMILIONOWE opłaty/budowę infrastruktury (drogi,
   chodniki, ścieżki rowerowe, place zabaw) POD GROŹBĄ odmowy decyzji
   "zjazdowej" (zjazd z drogi publicznej) — co BLOKUJE całą inwestycję
@@ -163,13 +187,18 @@ użytkownika — analogiczne zbadanie mechanizmu obejścia)
 ⛔ KOREKTA 2026-10-04 (stan RZĄD 1): zapowiadane na wrzesień 2026 r.
 nowe WT ogłoszono dopiero 30.11.2026 (Dz.U. 2026 poz. 1579, w mocy
 od 1.12.2026; aktualizacja 2026-12-08), a dotychczasowe rozp. z 12.04.2002 utraciło moc
-z upływem 19.09.2026 (art. 66 ustawy o zapewnianiu dostępności, t.j.
+z dniem 21.09.2026 (przypis do WT z Dz.U. 2026 poz. 1579; art. 66 ustawy o zapewnianiu dostępności, t.j.
 Dz.U. 2024 poz. 1411 — 84 mies.; ELI DU/2002/690 NOT_IN_FORCE).
 Ustawa Dz.U. 2026 poz. 1161 dodała okres przejściowy: przez 18 mies.
 od 20.09.2026 inwestor może — po oświadczeniu — projektować wg dawnych
 WT (art. 102a–102c PrBud; `mod-PrBud-uzupelnienie-pokrycia-2026` § 9a).
-Opis niżej (stan z 30.07.2026) dotyczy PROJEKTU — nie przedstawiaj
-progu 25 m² dla lokali użytkowych jako obowiązującego.
+⛔ PRÓG 25 M² DLA LOKALI UŻYTKOWYCH OBOWIĄZUJE: od 1.08.2024 § 56a WT
+2002 (Dz.U. 2023 poz. 2442, zm. 2024 poz. 474), od 1.12.2026 § 52 WT z
+Dz.U. 2026 poz. 1579. WYJĄTKI: lokal na pierwszej LUB drugiej
+kondygnacji nadziemnej z bezpośrednim dostępem z zewnątrz; budynki
+jednorodzinne; budynki z pozwoleniem/zgłoszeniem sprzed 1.08.2024;
+budynki zamieszkania zbiorowego — tylko wg § 56a WT 2002, nowy § 52 WT
+tego wyjątku nie ma.
 
 (Pierwotny zapis 2026-07-30: „nowelizacja rozporządzenia ws. warunków
 technicznych budynków wchodzi w życie WE WRZEŚNIU 2026 R.” — nie
@@ -181,7 +210,7 @@ MECHANIZM OBEJŚCIA (funkcjonujący od 8 LAT, od 2018 r.):
     warunków technicznych) — TWARDY wymóg
   → OBEJŚCIE: klasyfikacja lokalu jako "UŻYTKOWY" (formalnie biuro,
     magazyn, gabinet) zamiast "MIESZKALNY" — do lokali użytkowych
-    próg 25 m² W OGÓLE NIE MIAŁ ZASTOSOWANIA (luka w zakresie
+    próg 25 m² do 31.07.2024 W OGÓLE NIE MIAŁ ZASTOSOWANIA (luka w zakresie
     przedmiotowym przepisu, nie w jego treści)
   → SKUTEK: powstały "mikroapartamenty" **14-24 M²**, sprzedawane
     jako "inwestycyjne", "akademik", "lokal na wynajem
@@ -196,12 +225,11 @@ MECHANIZM OBEJŚCIA (funkcjonujący od 8 LAT, od 2018 r.):
     — SPORNE, "na pograniczu legalności" wg cytowanych źródeł
     prawniczych, NIE rozstrzygnięte jednoznacznie w orzecznictwie
 
-⭐ ZAMYKANA LUKA — WG PROJEKTU nowego rozp. ws. warunków technicznych
-  (⛔ stan 2026-10-04: NIEOGŁOSZONE — patrz korekta wyżej; termin
-  „wrzesień 2026” nie ziścił się): KAŻDY nowo projektowany lokal
-  UŻYTKOWY w budynku WIELORODZINNYM miałby SPEŁNIAĆ TEN SAM
-  próg 25 m² co mieszkanie — koniec różnicy klasyfikacyjnej jako
-  sposobu na obejście
+⭐ LUKA ZAMKNIĘTA — § 56a WT 2002 (od 1.08.2024), obecnie § 52 WT z
+  Dz.U. 2026 poz. 1579: lokal UŻYTKOWY w budynku musi mieć co najmniej
+  25 m² powierzchni użytkowej, tak jak mieszkanie (§ 88) — z wyjątkiem
+  lokali na pierwszej LUB drugiej kondygnacji nadziemnej z
+  bezpośrednim dostępem z zewnątrz oraz budynków z § 52 ust. 3
 
 RÓWNOLEGŁA ŚCIEŻKA — nowelizacja ustawy o własności lokali (projekt
   ze STYCZNIA 2026, Minister Rozwoju i Technologii): GMINA MA
@@ -212,7 +240,7 @@ RÓWNOLEGŁA ŚCIEŻKA — nowelizacja ustawy o własności lokali (projekt
 
 OCHRONA PRAW NABYTYCH (istotna dla PRAKTYKI doradczej): nowe wymogi
   NIE OBOWIĄZUJĄ budynków, dla których formalności zw. z pozwoleniem
-  na budowę ZAKOŃCZONO PRZED wejściem w życie nowych regulacji —
+  na budowę ZAKOŃCZONO PRZED 1.08.2024 (§ 52 ust. 3 pkt 2 nowych WT) —
   ZASADA STOSOWANA konsekwentnie od rozporządzeń z 1994 i 2002 r. —
   WYJĄTEK: sytuacje PRZEBUDOWY (dzielenie większych mieszkań na
   mniejsze lokale) — te MOGĄ być objęte nowym reżimem częściej

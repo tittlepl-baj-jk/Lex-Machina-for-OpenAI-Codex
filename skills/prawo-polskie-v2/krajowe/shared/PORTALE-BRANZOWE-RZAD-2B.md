@@ -3,8 +3,8 @@
 > **Plik:** `prawo-polskie-v2/krajowe/shared/PORTALE-BRANZOWE-RZAD-2B.md`
 
 > ⚡ **ZMIANA STRUKTURALNA 2026-08-20 (F-78, priorytet 8):** ten plik był
-> 1088 linii. Treść 22 sekcji PODZIELONA na 5 plików w podkatalogu
-> `portale-branzowe-rzad-2b/` (mniej niż 8 — naturalny podział na grupy
+> 1088 linii. Treść 22 sekcji PODZIELONA na pliki w podkatalogu (dziś 4)
+> `shared/portale-branzowe-rzad-2b/` (mniej niż 8 — naturalny podział na grupy
 > DR-XX dał mniejszą, wystarczającą liczbę części). TEN plik pozostaje
 > pod NIEZMIENIONĄ nazwą jako LEKKI INDEKSATOR — odsyłacze w systemie
 > NIE WYMAGAŁY EDYCJI.
@@ -186,7 +186,7 @@ podziałem. NIE zbadano w tej sesji, czy to świadomy brak czy przeoczenie
 KROK 1 — Zidentyfikuj DR (dziedzinę), dla której szukasz portali.
 KROK 2 — Znajdź właściwy plik w tabeli nawigacyjnej wyżej.
 KROK 3 — Wczytaj WYŁĄCZNIE ten plik (view czesc-0X-*.md z podkatalogu
-  `portale-branzowe-rzad-2b/`) — NIE wczytuj wszystkich 5 naraz.
+  `shared/portale-branzowe-rzad-2b/`) — NIE wczytuj wszystkich 5 naraz.
 KROK 4 — Zastosuj ZASADĘ STAŁĄ z tego indeksu (wyżej) — tylko Rząd 1/2A/2B.
 ```
 

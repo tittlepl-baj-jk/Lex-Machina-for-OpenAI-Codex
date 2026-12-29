@@ -36,7 +36,7 @@ Serwery: `isap`, `saos`, `sn`, `kio` (orzeczenia KIO i sądów zamówień — wy
 HTTP (sesja, cookies, przekierowania) NIEZMIERZONA na żywo — z sandboxa Claude brama wyjściowa
 zwraca 503 (F-213). Pierwsze uruchomienie `test_na_zywo.mjs` u siebie rozstrzyga.
 
-⚠️ `sn` (konektor 1.7.0): `sn-example/sn-mcp-server.js` + `sn-example/sn-captcha-auto.mjs` +
+⚠️ `sn` (konektor 1.8.0) pyta najpierw API repozytorium SN (`repozytorium2.sn.pl`, bez captcha), a sn.pl tylko zapasowo: `sn-example/sn-mcp-server.js` + `sn-example/sn-captcha-auto.mjs` +
 `sn-example/przegladarka-systemowa.mjs`. Narzędzia: `sn_sprawdz_sygnature`, `sn_szukaj`, `sn_pobierz` oraz obsługa
 blokady sn.pl (Incapsula): `sn_sesja_status` (bez wartości ciasteczek; stan okna weryfikacji), `sn_sesja_ustaw`
 (wklejony nagłówek Cookie), `sn_captcha_auto` — **bez płatnych usług**: widoczne okno przeglądarki użytkownika
@@ -57,13 +57,18 @@ FOUND z SAOS. Endpoint snproxy: `/pl/index.php` (1.4.0; dawniej `/index.php`) �
 oba warianty dają 403 Incapsula, a Playwright z sandboxa nie przechodzi wyzwania w 40 s (adres serwerowy).
 Pole `endpoint` w wyniku `sn_captcha_auto` pokazuje, która ścieżka odpowiedziała JSON-em u Ciebie.
 
+Inne urzędowe źródła z weryfikacją człowieka (RPO, Rzecznik Finansowy, UOKiK): `zrodlo_okno_otworz` otwiera adres
+https w domenach `gov.pl` i `sn.pl` w widocznym oknie użytkownika, a po weryfikacji `zrodlo_okno_odczytaj` zwraca tekst
+i linki otwartej strony. Sesja zostaje w przeglądarce; `PENDING` = weryfikacja trwa, nie brak danych. Jedno okno naraz,
+zamykane po 10 min bez użycia (`sn-example/okno-zrodla.mjs`).
+
 ## Źródła blokujące zapytania automatyczne — mechanizmy i znane błędy (porównanie 2026-12-03)
 
-Okno weryfikacji i plik `LEX_BROWSER_SESSIONS_FILE` daje tylko aplikacja Lex Machina. W Claude desktop i Claude Code ich nie ma: komunikat blokady mówi to wprost, a ELI działa przez `eli.gov.pl` (#180).
+Automatyczne okno weryfikacji i plik `LEX_BROWSER_SESSIONS_FILE` daje tylko aplikacja Lex Machina. W Claude desktop i Claude Code stronę otwiera `zrodlo_okno_otworz` (konektor `sn`); komunikat blokady to wskazuje, a ELI działa przez `eli.gov.pl` (#180).
 
 | Źródło | Objaw | U nas | Inne konektory (GitHub) |
 |---|---|---|---|
-| sn.pl (Imperva/Incapsula) | 403 + strona weryfikacji, ciasteczka `incap_ses` już na stronie blokady | okno przeglądarki użytkownika (`sn_captcha_auto`), sesja z UA; sukces = JSON z snproxy, nie ciasteczka; w aplikacji raz pobrany tekst SN jest weryfikowany z kopii bez sn.pl | brak obsługi blokady (matematicsolutions: `forbidden`, przegląd człowieka) |
+| sn.pl (Imperva/Incapsula) | 403 + strona weryfikacji, ciasteczka `incap_ses` już na stronie blokady | najpierw API `repozytorium2.sn.pl` (bez blokady); zapasowo okno przeglądarki użytkownika (`sn_captcha_auto`), sesja z UA; sukces = JSON z snproxy, nie ciasteczka; w aplikacji raz pobrany tekst SN jest weryfikowany z kopii bez sn.pl | brak obsługi blokady (matematicsolutions: `forbidden`, przegląd człowieka) |
 | orzeczenia.nsa.gov.pl (CBOSA) | blokada IP / 503, zrywanie połączeń seriami, obca strona 200 bez licznika | odstęp 1,5 s, limit dzienny, ponowienie zerwanych, `cbosa_diagnoza`; strona bez licznika = ERROR, doc_id 404/410 = OUT_OF_SCOPE | mcp-nsa: te same kody; wydanie wstrzymane przy blokadzie IP |
 | orzeczenia.ms.gov.pl (SP) | 503, strona z kodem z obrazka zamiast pustej listy | strona z kodem ≠ pusty rok; sesja z okna aplikacji (`LEX_BROWSER_SESSIONS_FILE`) | Orzeczenia-MS: tylko przez SAOS (portal pomijany) |
 | api.sejm.gov.pl (ELI, F5) | „The requested URL was rejected” z HTTP 200 zamiast JSON/PDF | to samo zapytanie do `eli.gov.pl/api/acts` (ten sam JSON i pliki), w wyniku pole `zrodlo_zastepcze`; oba odmawiają = jawny błąd, nigdy treść aktu (#180); `isap_diagnoza` mówi, który host odmawia i czy to F5 (blokada IP/odcisku klienta), awaria źródła czy sieć użytkownika | numikel 2.1.0: zła nagłówka `Accept` wywoływała zaporę (u nas nie występuje) |
@@ -72,67 +77,3 @@ Okno weryfikacji i plik `LEX_BROWSER_SESSIONS_FILE` daje tylko aplikacja Lex Mac
 Znane błędy pomiaru w sandboksie Claude (nie u użytkownika): `fetch` w Node przez proxy sandboksa dostaje 503 po 15 s w ok. 40% zapytań do ELI (curl nie) — test `test_poprawnosci.mjs` ISAP przekracza wtedy budżet; SN/SP/CBOSA z sandboksa zawsze zablokowane.
 
 ⛔ Po każdej zmianie w `*-example/*.js`: `python zbuduj_pakiet.py`, inaczej CI zgłosi nieaktualny `dist/`.
-
-<!-- dawniej nbp-example/README.md -->
-> ⛔ **STAN 2026-09-27j (AUDYT-2026-09-27j, shared 3.90):** NBP 1.1.0 — w dni bez publikacji (weekend, święto, przed ok. 12:00) zwraca ostatnią tabelę przed datą z jawnym `przesuniecie_dni` i `uwaga`; wcześniej NOT_FOUND, także bez podanej daty.
-
-Testy: `test_normalizacja.mjs` (offline, na prawdziwych odpowiedziach z `fixtures/`), `../test_protokol.mjs` (tylko protokół MCP — nie sprawdza treści), `../test_na_zywo.mjs` (treść na żywym API; jedyny test, który wykrywa błędy treści).
-
----
-
-## nbp-example — referencyjny serwer MCP dla NBP Web API
-
-### Status uczciwie
-✅ Protokół MCP zweryfikowany realnym klientem.
-✅ Normalizacja: 2/2 przypadki (FOUND, NOT_FOUND — brak notowania w dniu wolnym, nie ERROR).
-✅ Kształt API jest najbardziej ugruntowany w tej sesji — oficjalna, publiczna, jednoznaczna dokumentacja (`api.nbp.pl/en.html`).
-
-⚠️ **Nie zweryfikowane:** samo żywe wywołanie (środowisko nie ma dostępu do `api.nbp.pl`).
-
-### Instalacja
-```bash
-cd shared/tools/mcp-servers/nbp-example
-npm install
-node test_normalizacja.mjs
-node ../test_protokol.mjs
-```
-
-### Podłączenie
-```json
-{"mcpServers": {"nbp": {"command": "node", "args": ["/pełna/ścieżka/nbp-mcp-server.js"]}}}
-```
-
-### Zastosowanie prawne
-Przeliczanie kwot w walutach obcych wg kursu z konkretnego dnia — sprawy cywilne/gospodarcze z elementem zagranicznym, odsetki, odszkodowania.
-
-<!-- dawniej sudop-example/README.md -->
-> ⛔ **STAN 2026-09-27j (AUDYT-2026-09-27j, shared 3.90):** SUDOP 1.1.0 — API asynchroniczne: `sudop_szukaj_pomocy` zleca i czeka ≤50 s, potem zwraca ERROR/`PENDING` z `kolejka_id`; `sudop_odbierz_wynik` odbiera. ⚠️ Wyniku końcowego nie zaobserwowano w pomiarze (kolejka >30 min bez odpowiedzi) — kształt JSON wyniku NIEZWERYFIKOWANY.
-
-Testy: `test_normalizacja.mjs` (offline, na prawdziwych odpowiedziach z `fixtures/`), `../test_protokol.mjs` (tylko protokół MCP — nie sprawdza treści), `../test_na_zywo.mjs` (treść na żywym API; jedyny test, który wykrywa błędy treści).
-
----
-
-## sudop-example — referencyjny serwer MCP dla API SUDOP (UOKiK)
-
-### Status uczciwie
-✅ Protokół MCP zweryfikowany realnym klientem.
-✅ Normalizacja: 3/3 przypadki (NOT_FOUND, FOUND, AMBIGUOUS — wiele przypadków pomocy dla tego samego NIP).
-✅ API publicznie potwierdzone, bez rejestracji, limit 8 zapytań/s (dokumentacja: `api-sudop.uokik.gov.pl:9443/devportal/apis`).
-
-⚠️ **Nie zweryfikowane:** żywe wywołanie (brak dostępu do `saos.org.pl`/`uokik.gov.pl` z tego środowiska); dokładne nazwy pól JSON oparte na dokumentacji tekstowej, nie na specyfikacji Swagger (nie udało się pobrać pliku `.json` z portalu deweloperskiego z tego środowiska).
-
-### Instalacja
-```bash
-cd shared/tools/mcp-servers/sudop-example
-npm install
-node test_normalizacja.mjs
-node ../test_protokol.mjs
-```
-
-### Podłączenie
-```json
-{"mcpServers": {"sudop": {"command": "node", "args": ["/pełna/ścieżka/sudop-mcp-server.js"]}}}
-```
-
-### Zastosowanie prawne
-Weryfikacja pomocy publicznej/de minimis otrzymanej przez podmiot — sprawy o zwrot pomocy, zamówienia publiczne, kontrole UOKiK.

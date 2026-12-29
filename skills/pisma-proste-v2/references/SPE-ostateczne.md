@@ -7,42 +7,34 @@ z zapowiedzią natychmiastowego skierowania do sądu i egzekucji komorniczej.*
 > **Różnice wobec SPE (zwykłe wezwanie):**
 > - Krótszy termin płatności: 3–5 dni roboczych
 > - Ostrzejszy ton — jawna zapowiedź egzekucji komorniczej i wpisu do rejestru BIG/KRD
-> - Ryczałt windykacyjny (B2B): 40/70/100 EUR na podstawie ustawy o transakcjach handlowych
+> - Ryczałt windykacyjny (B2B) — rekompensata z ustawy o transakcjach handlowych (`JUR:pisma-proste-spe-ostateczne-podstawy`)
 > - Wyraźne sformułowanie "ostateczne" / "bezpośrednio przed sądem"
 > - Opcjonalne: wzmianka o kosztach zastępstwa adwokackiego/radcowskiego
 
 ---
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spe-ostateczne-podstawy` (sekcja „SPE-OSTATECZNE — Ostateczne Wezwanie Przedsądowe do Zapłaty — podstawa prawna (prawo polskie)”)
 
-- **art. 455 KC** — wymagalność świadczenia po wezwaniu
-- **art. 481 §1 KC** — odsetki ustawowe za opóźnienie
-- **art. 10 ust. 1 ustawy z 8.03.2013 r. o przeciwdziałaniu nadmiernym opóźnieniom
-  w transakcjach handlowych** (Dz.U. 2023 poz. 1790 t.j.) — ryczałt windykacyjny:
-  - 40 EUR — gdy należność ≤ 5 000 zł
-  - 70 EUR — gdy należność > 5 000 zł i < 50 000 zł
-  - 100 EUR — gdy należność ≥ 50 000 zł
-  (art. 10 ust. 1 pkt 1–3, ELI t.j. Dz.U. 2023 poz. 1790, 2026-12-03; równowartość wg
-  średniego kursu NBP z ostatniego dnia roboczego miesiąca poprzedzającego wymagalność — ust. 1a)
-- **art. 14–15 ustawy o udostępnianiu informacji gospodarczych** (BIG/KRD) —
-  wpis do biura informacji gospodarczej
-- **art. 187 §1 pkt 3 KPC** — wymóg informacji o próbie polubownego zakończenia sporu
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
 
-> ⚠ Ryczałt windykacyjny dotyczy wyłącznie transakcji B2B (obaj przedsiębiorcy).
-> ⚠ Weryfikuj przepisy i kurs EUR na ELI (RZĄD 1) i nbp.pl.
 
 ---
 
 ## DANE WYMAGANE
 
 ```
-□ Dane wierzyciela (imię i nazwisko / firma, adres, PESEL/NIP)
-□ Dane dłużnika (imię i nazwisko / firma, adres, PESEL/NIP)
+□ Dane wierzyciela (imię i nazwisko / firma, adres, NIP firmy)
+□ Dane dłużnika (imię i nazwisko / firma, adres, NIP firmy)
 □ Podstawa zobowiązania (umowa, faktura, data)
 □ Kwota należności głównej + odsetki narosłe do dnia wezwania
-□ [B2B] Kwota ryczałtu windykacyjnego (40/70/100 EUR × kurs NBP z dnia wymagalności)
+□ [B2B] Kwota ryczałtu windykacyjnego, osobno dla każdej transakcji, z podaną podstawą takiego liczenia (progi i kurs przeliczenia: `JUR:pisma-proste-spe-ostateczne-rekompensata`)
 □ Termin do zapłaty (3–5 dni roboczych)
-□ Numer rachunku bankowego do zapłaty
+□ Numer rachunku bankowego do zapłaty (sprawdź cyfry kontrolne; przy błędzie pole do uzupełnienia,
+  a w piśmie przewodnim zdanie dla klienta: numer nie przechodzi kontroli cyfr kontrolnych, pewnie jest w nim pomyłka,
+  trzeba go porównać z umową rachunku lub bankiem przed wysłaniem wezwania)
+□ Co dłużnik odpowiedział dotychczas: uznanie długu i każdy powód zwłoki (np. „zapłacimy, gdy wpłyną
+  środki od odbiorcy”, reklamacja, potrącenie)
 □ Czy wierzyciel jest abonentem BIG/KRD? (wpis po bezskutecznym upływie terminu)
 □ Forma doręczenia (list polecony za potwierdzeniem odbioru — obowiązkowe)
 ```
@@ -56,12 +48,12 @@ z zapowiedzią natychmiastowego skierowania do sądu i egzekucji komorniczej.*
 
 [Imię i nazwisko / Nazwa firmy Wierzyciela]
 [Adres]
-[NIP: XXX-XXX-XX-XX / PESEL: XXXXXXXXXXX]
+[firma: NIP: XXX-XXX-XX-XX]
 [e-mail: XXXXXXXXX]
 
 [Imię i nazwisko / Nazwa firmy Dłużnika]
 [Adres]
-[NIP: XXX-XXX-XX-XX / PESEL: XXXXXXXXXXX]
+[firma: NIP: XXX-XXX-XX-XX]
 
         OSTATECZNE PRZEDSĄDOWE WEZWANIE DO ZAPŁATY
 
@@ -88,6 +80,9 @@ Powyższe wymagalne wierzytelności wynikają z [umowy nr [numer] zawartej
 dnia [data] / faktury VAT nr [numer] z dnia [data] / innej podstawy].
 Termin płatności upłynął dnia [data]. Wezwanie do zapłaty z dnia [data
 poprzedniego wezwania] pozostało bez odpowiedzi / zostało zignorowane.
+
+[Gdy dłużnik podał powód zwłoki lub odmowy: przytocz go i odpowiedz na niego wprost, jednym lub
+dwoma zdaniami, osobno na każdy powód. Uznanie długu przytocz dosłownie, z datą.]
 
                     KONSEKWENCJE BRAKU ZAPŁATY
 
@@ -129,26 +124,18 @@ Załączniki:
   z dobrymi obyczajami. Minimum 3 dni robocze jest bezpieczne.
 
 **Ryczałt windykacyjny (B2B):**
-- Przysługuje **z mocy prawa** — nie wymaga osobnej klauzuli umownej.
-- Liczyć wg kursu NBP z dnia wymagalności pierwotnej faktury/wierzytelności.
-- W przypadku wielu faktur — ryczałt od każdej oddzielnie (uchwała SN
-  III CZP 6/19 — weryfikuj na sn.pl).
+→ `view JUR:pisma-proste-spe-ostateczne-rekompensata` (sekcja „references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie”)
 
 **BIG / KRD:**
-- Konsument (art. 14 ust. 1 u.u.i.g., t.j. Dz.U. 2025 poz. 85): łącznie ≥ 200 zł,
-  wymagalne od ≥ 30 dni, upłynął CO NAJMNIEJ MIESIĄC od wysłania listem poleconym
-  (albo doręczenia do rąk własnych / na adres do doręczeń elektronicznych) wezwania
-  do zapłaty z ostrzeżeniem o zamiarze przekazania danych do biura (z firmą i
-  adresem biura), nie upłynęło 6 lat od wymagalności. B2B — warunki art. 15
-  (kwotę i terminy sprawdź w ELI). (Dodano warunek miesiąca — zgł. #168.)
+- Warunki wpisu (konsument / B2B): → `view JUR:pisma-proste-spe-ostateczne-rekompensata` (sekcja „references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie”).
 - W ostatecznym wezwaniu wystarczy sama zapowiedź — faktyczny wpis następuje
   po bezskutecznym upływie terminu.
-- RODO: nie wymaga zgody dłużnika — podstawa: uzasadniony interes prawny.
+- Zgoda dłużnika, podstawa przetwarzania: → `view JUR:pisma-proste-spe-ostateczne-rekompensata` (sekcja „references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie”).
 
 **Doręczenie:**
 - Wyłącznie **list polecony za zwrotnym potwierdzeniem odbioru** lub kurier
   z potwierdzeniem. Zachowaj dowód nadania i odpis pisma.
-- Opcjonalnie: doręczenie przez komornika (art. 139¹ KPC) — pewniejsze prawnie.
+- Doręczenie przez komornika: → `view JUR:pisma-proste-spe-ostateczne-rekompensata` (sekcja „references/SPE-ostateczne.md — rekompensata za koszty odzyskiwania, BIG, doręczenie”).
 
 **Jeśli dłużnik nie reaguje po ostatecznym wezwaniu:**
 → pisma-procesowe-v3 ([3] PISMO ZŁOŻONE) — pozew o zapłatę
@@ -159,4 +146,4 @@ Załączniki:
 *SPE-OSTATECZNE · v1.0 · 2026-05*
 *Moduł: pisma-proste-v2/references/SPE-ostateczne.md*
 *Powiązane: SPE (wezwanie zwykłe), dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KPC-egzekucja-windykacja.md, dr-06-podatki-finanse-publiczne-aml/modules/mod-OP-ordynacja-podatkowa.md*
-*Weryfikacja: ELI (RZĄD 1) · nbp.pl (kurs EUR) · sn.pl (uchwała III CZP 6/19)*
+*Weryfikacja: ELI (RZĄD 1) · nbp.pl (kurs EUR)*

@@ -1,6 +1,6 @@
 ---
 name: orzeczenia-sadowe-v2
-version: "2.39"
+version: "2.45"
 type: executive-analiza
 status: production
 compatibility: "live_web_lookup, file_read, cross_skill_file_read, optional_code_execution, optional_document_and_interactive_ui"
@@ -356,8 +356,9 @@ Pomiar z 2026-09-13 wykazał niedostępność CBOSA w tamtym środowisku, ale ni
 przenosić tego statusu na kolejną sesję bez świeżej próby. Dla każdego kanału
 stosuj aktualny pomiar z `shared/DOSTEP-MASZYNOWY-API.md` oraz poniższe reguły:
 - `orzeczenia.ms.gov.pl` — GET po sygnaturze, patrz Faza 1-S;
-- `sn.pl` — `snproxy` JSON, neutralny UA; przy 403 WAF/captcha nie obchodź ochrony —
-  Faza 1-0 D (sesja użytkownika, SAOS sprzed 2017, plik);
+- SN — API `repozytorium2.sn.pl` (`DOSTEP-MASZYNOWY-API` §3; konektor `sn` używa go sam), bez captcha;
+  zapasowo `sn.pl` `snproxy`, a przy 403 WAF/captcha nie obchodź ochrony —
+  Faza 1-0 D (weryfikacja przez użytkownika, SAOS sprzed 2017, plik);
 - `orzeczenia.nsa.gov.pl` (CBOSA) — **najpierw fresh probe**. Jeżeli portal zwraca
   właściwy HTML, wczytaj `references/CBOSA-ADAPTER.md` i użyj deterministycznego
   kontraktu `POST /cbo/search → /cbo/find?p=N → /doc/{ID}`; przy hoście z
@@ -385,7 +386,7 @@ obejmuje NSA i wszystkie 16 WSA.
 **Zasada 8 — Uchwały SN z mocą zasady prawnej (Kat. 6A — priorytet):**
 Uchwały pełnego składu SN, połączonych izb lub całej izby oraz uchwały
 składu 7 sędziów SN, którym nadano moc zasady prawnej (art. 87 § 1 ustawy
-z 8 grudnia 2017 r. o Sądzie Najwyższym, Dz.U. 2023 poz. 1093), tworzą kategorię
+z 8 grudnia 2017 r. o Sądzie Najwyższym, t.j. Dz.U. 2024 poz. 622; zm. po t.j. 2026/26 i 2026/1123 nie obejmują art. 87 — ELI 2026-12-16), tworzą kategorię
 6A — wyższą rangą niż zwykłe orzeczenia SN.
 Wiążą wszystkie składy orzekające SN (odstąpienie wymaga uchwały całej Izby).
 Sędziowie sądów powszechnych nie są nimi formalnie związani, lecz mają
@@ -522,9 +523,9 @@ ani żadnych NSA/WSA.
 | Sytuacja | Ścieżka |
 |---|---|
 | **A. Sygnatura znana** | od razu baza urzędowa po repertorium (`JUR:sygnatury-repertoria`, ROUTING BAZ; Faza 1-S). Bez `web_search`, bez SAOS. |
-| **B. Temat, orzeczenia nowsze** (SN po 2016, TK po 2015, KIO po 2018 albo dowolne z ostatnich ~2–3 lat) | **równolegle:** (1) `web_search` ogólny — szuka sygnatur w źródłach wtórnych (komunikaty prasowe sądów, serwisy prawnicze, artykuły kancelarii); (2) wyszukiwarki pełnotekstowe urzędowe: formularz `sn.pl` (pole treści), CBOSA (`wszystkieSlowa`), `orzeczenia.uzp.gov.pl`, TK. |
+| **B. Temat, orzeczenia nowsze** (SN po 2016, TK po 2015, KIO po 2018 albo dowolne z ostatnich ~2–3 lat) | **równolegle:** (1) `web_search` ogólny — szuka sygnatur w źródłach wtórnych (komunikaty prasowe sądów, serwisy prawnicze, artykuły kancelarii); (2) wyszukiwarki pełnotekstowe urzędowe: SN (`sn_szukaj` z `tresc` albo API repozytorium), CBOSA (`wszystkieSlowa`), `orzeczenia.uzp.gov.pl`, TK. |
 | **C. Temat, orzeczenia starsze albo sądy powszechne** | SAOS (Faza 1-T.1) + `web_search`; SAOS także jako **cytator** (późniejsze orzeczenia powołujące sygnaturę: `saos_cytator` / `saos_cite_check`) i do orzeczeń powołujących **przepis** (`saos_przepis`: akt po publikacji pierwotnej, np. KK 1997/553). Długie orzeczenie: `sn_pobierz` / `cbosa_pobierz` / `saos_pobierz` z `szukaj` albo `sekcja`, nie całość (`saos_pobierz` łączy wyrok SP z osobno opublikowanym uzasadnieniem). Wyrok TSUE: `eurlex_tekst` z `punkty` albo `szukaj` (urzędowe numery punktów). Tezę sądu bierz z `sekcja: wlasne_rozwazania`; relacja sądu niższej instancji i zarzuty stron to nie teza; `zakres_rozstrzygniecia.granice` ogranicza, na co orzeczenie można powołać. |
-| **D. `sn.pl` zablokowany** (403 WAF / captcha) | `web_search` po tropy + SAOS **tylko dla orzeczeń sprzed 2017**. Brak trafienia ≠ nieistnienie orzeczenia (`OUT_OF_SCOPE`). Użytkownik może przejść weryfikację `sn.pl` we własnej przeglądarce (aplikacja Lex Machina: okno weryfikacji `sn.pl`) albo dostarczyć plik. ⛔ Bez podmiany UA i obchodzenia WAF (`shared/DOSTEP-MASZYNOWY-API.md` §0–§1). |
+| **D. SN niedostępny** (API repozytorium nie odpowiada, a `sn.pl` żąda captcha) | `web_search` po tropy + SAOS **tylko dla orzeczeń sprzed 2017**. Brak trafienia ≠ nieistnienie orzeczenia (`OUT_OF_SCOPE`). Zaproponuj weryfikację przez użytkownika wg `shared/DOSTEP-MASZYNOWY-API.md` §0A: okno konektora `sn`, a w czacie bez konektora link i wklejony tekst albo plik. ⛔ Bez podmiany UA i obchodzenia WAF (`shared/DOSTEP-MASZYNOWY-API.md` §0–§1). |
 
 ⛔ **Zapytanie `web_search` (ścieżki B i D) = abstrakcyjna fraza prawna.** Zakaz
 danych sprawy i danych osobowych (nazwisk, firm, adresów, dat i kwot ze sprawy,
@@ -983,8 +984,10 @@ kierunki, kategoryzuj wyłącznie wg Fazy 2 (Kat. 3A/3B linia większościowa/mn
 
 ⛔ Klasa błędu (2026-10-13, aplikacja 0.1.27): prawdziwa sygnatura WSA
 (II SAB/Po 175/26, bezczynność w udostępnieniu informacji publicznej) podana
-jako orzeczenie o halucynacjach AI pełnomocnika — treść dopisana z pytania,
-nie z pobranego dokumentu.
+jako orzeczenie o halucynacjach AI pełnomocnika — rola pełnomocnika dopisana
+z pytania, nie z pobranego dokumentu (wyrok wspomina o AI ubocznie i w odniesieniu
+do pism samej skarżącej; potwierdzone wtórnie: pawelkowalski.ai, 2026-12-23;
+CBOSA niedostępna).
 
 Przed przedstawieniem każdego orzeczenia jako trafienia:
 
@@ -1221,7 +1224,7 @@ Skill wykrywa poziom automatycznie. Użytkownik może wpisać „tryb prawnik" /
 | Portal Tier 1–3 niedostępny | Przejdź do następnego w kolejności |
 | Wszystkie portale Tier 1–3 niedostępne | Wykonaj FALLBACK F-1 |
 | Brak wyników | Rozszerz frazę; SAOS tylko w zasięgu (Faza 1-0 C); rozważ Fazę 1-L (sieć lokalna) |
-| `sn.pl` 403 WAF / captcha | Faza 1-0 D: `web_search` po tropy, SAOS tylko sprzed 2017, sesja użytkownika albo plik; brak trafienia = `OUT_OF_SCOPE` |
+| `sn.pl` 403 WAF / captcha | najpierw API `repozytorium2.sn.pl`; gdy nie odpowiada, Faza 1-0 D: `web_search` po tropy, SAOS tylko sprzed 2017, weryfikacja przez użytkownika (§0A); brak trafienia = `OUT_OF_SCOPE` |
 | Portal lokalny (SA/SO/SR) sądu nieznany lub niedostępny | web_search nazwy sądu → zweryfikuj URL przez web_fetch; brak potwierdzenia → traktuj jak F-2 |
 | Sprzeczne orzeczenia | Kat. 3A + Kat. 3B — nigdy nie ukrywaj |
 | Liczna linia przeciwna do oczekiwanego rozstrzygnięcia | Wykonaj Fazę 1-D → oblicz BILANS (Faza 2) → alert 🔴/🟡 w Raporcie (Zasada 10) |

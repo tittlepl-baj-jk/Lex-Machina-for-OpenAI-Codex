@@ -2,10 +2,10 @@
 
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
-**Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619.
-**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UOpak (ustawa o gospodarce opakowaniami i odpadami opakowaniowymi) — t.j. Dz.U. 2026 poz. 619 (zm. po t.j.: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 8 pkt 7 lit. a, art. 10 ust. 1 pkt 5a (dod.), art. 26a i 26b (dod.: autoryzowany przedstawiciel), art. 56 ust. 1 pkt 10ba (dod.), art. 57 pkt 1; przyszłe ujęte w t.j.: 2026/176 [OD 2027-02-18: 2026/176] — art. 29 ust. 5 (uchylony), art. 40g ust. 7 (uchylony)).
+**Akt:** UIOS (ustawa o Inspekcji Ochrony Środowiska) — t.j. Dz.U. 2024 poz. 425 (zm. po t.j.: 2025/1863 od 2026-01-13 — art. 2; 2026/1157 od 2026-09-16 — art. 2, 4a, 18; 2026/1632 od 2026-12-22 — art. 5, 10aa).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Moduł dziedzinowy DR-09.** Obejmuje dwa rozporządzenia UE, które **stosuje
 > się bezpośrednio** i których **nie trzeba implementować ustawą**, żeby wiązały
@@ -54,17 +54,19 @@ tego modułu (13.09.2026) jest to stan **od miesiąca aktualny**, nie
 perspektywa. Opracowania pisane przed sierpniem 2026 opisują go w czasie
 przyszłym; to nie znaczy, że są „prawie aktualne".
 
-### Uchylenie dyrektywy 94/62/WE — z trzema wyjątkami
+### Uchylenie dyrektywy 94/62/WE — z czterema wyjątkami
 
 > Dyrektywa 94/62/WE **traci moc ze skutkiem od dnia 12 sierpnia 2026 r.**,
 > z wyjątkiem:
 > a) **art. 8 ust. 2** — stosuje się nadal przez **30 miesięcy** od wejścia
 >    w życie aktu wykonawczego przyjętego na podstawie **art. 12 ust. 6** PPWR;
 > b) **art. 9 ust. 1 i 2** — stosuje się nadal w odniesieniu do wymogów
->    zasadniczych (zakres szczegółowy — odczytać przepis w całości).
+>    zasadniczych z pkt 1 tiret pierwsze załącznika II — do **31 grudnia 2029 r.**;
+> c) **art. 5 ust. 2 i 3, art. 6 ust. 1 lit. d i e, art. 6a** — do **31 grudnia 2028 r.**;
+> d) **art. 12 ust. 3a, 3b, 3c i 4** — do **31 grudnia 2028 r.** (przekazywanie danych Komisji — do 31 grudnia 2029 r.).
 
 ⛔ **Powołanie dyrektywy 94/62/WE jako podstawy po 12.08.2026 jest błędem**
-poza dwoma wyjątkami wyżej. ⚠️ Wyjątek z lit. a jest **ruchomy** — jego koniec zależy od daty aktu
+poza wyjątkami wyżej. ⚠️ Wyjątek z lit. a jest **ruchomy** — jego koniec zależy od daty aktu
 wykonawczego z art. 12 ust. 6.
 
 ⛔ **PRÓBA WERYFIKACJI 2026-09-13 — NIEROZSTRZYGNIĘTA.** Wyszukiwarka EUR-Lex
@@ -91,7 +93,7 @@ opakowaniowymi):
 | Ustalenie | Wynik |
 |---|---|
 | tekst jednolity | `Dz.U. 2026 poz. 619`, obwieszczenie z **30.04.2026** |
-| nowelizacje **po** tekście jednolitym (KROK 2C) | **ZERO** |
+| nowelizacje **po** tekście jednolitym (KROK 2C) | stan 2026-09-13: **ZERO**; W-2 2026-12-16: `Dz.U. 2026 poz. 1605` [OD 2028-01-01: 2026/1605] — art. 7 ust. 1 pkt 1 i ust. 4 (informacje do oceny pomocy de minimis zamiast zaświadczeń/oświadczeń) — nie dotyczy PPWR; `Dz.U. 2026 poz. 1754` art. 5 [OD 2027-01-01: 2026/1754] — art. 26a i 26b: autoryzowany przedstawiciel wprowadzającego produkty w opakowaniach z zagranicy (w części przypadków obowiązkowy) |
 | ostatnia nowelizacja merytoryczna | `Dz.U. 2026 poz. 174` z **9.01.2026** (w życie 18.02.2026) |
 | czy poz. 174 dostosowuje do PPWR | ⛔ **NIE** — dotyczy **systemu kaucyjnego** (art. 21a, poziomy selektywnego zbierania); odczyt tekstu: **zero odesłań do rozporządzenia (UE) 2025/40** |
 
@@ -101,7 +103,10 @@ od 12.08.2026.** Ostatnia zmiana ustawy jest o **siedem miesięcy starsza** niż
 data rozpoczęcia stosowania rozporządzenia.
 
 ⚠️ **Co to znaczy praktycznie:** obowiązki z PPWR **wiążą przedsiębiorcę już
-teraz** (sekcja „PIERWSZA RZECZ"), ale brakuje krajowego organu i sankcji —
+teraz** (sekcja „PIERWSZA RZECZ"), z wyjątkiem tych, dla których sam artykuł podaje późniejszą
+datę — m.in. zharmonizowana etykieta (art. 12 ust. 1: 12.08.2028 lub później), klasy zdatności
+do recyklingu (art. 6 ust. 2–3: 1.01.2030 lub później), minimalny recyklat w tworzywach (art. 7
+ust. 1: 1.01.2030 lub później); datę zawsze odczytaj z artykułu, ale brakuje krajowego organu i sankcji —
 luka dotyczy **egzekwowania**, nie obowiązku. ⛔ Nie doradzać, że „skoro nie ma
 przepisów krajowych, to nie trzeba stosować".
 
@@ -135,6 +140,13 @@ Odczyt art. 38 z **wersji skonsolidowanej na 26.12.2025**:
 ⛔ **Wyjątek dla małych podmiotów NIE obejmuje produktów objętych załącznikiem
 do rozporządzenia (UE) nr 995/2010** — dla nich obowiązuje data podstawowa.
 
+⚠️ EUDR nie stosuje się do odnośnych produktów wyprodukowanych przed 29.06.2023 r. (art. 1 ust. 2);
+wyjątek dla drewna wprowadzanego do obrotu od 31.12.2029 r. — art. 37 ust. 3.
+
+⚠️ Rozporządzenie 995/2010 traci moc 30.12.2026 r., ale do **31 grudnia 2029 r.** stosuje się
+do drewna i produktów z drewna wyprodukowanych przed 29.06.2023 r. i wprowadzonych do
+obrotu od 30.12.2026 r. (art. 37 ust. 2 EUDR).
+
 ⛔⛔ **Powszechnie powtarzane daty 30.12.2025 i 30.06.2026 są NIEAKTUALNE.**
 Pierwotny tekst przewidywał 30.12.2024, rozporządzenie zmieniające z 2024 r.
 przesunęło go o rok, a kolejna zmiana — widoczna w wersji skonsolidowanej
@@ -157,12 +169,16 @@ skonsolidowanych.
 
 Rozporządzenie obejmuje **odnośne towary i produkty** wymienione w **załączniku I**,
 sklasyfikowane wg Nomenklatury scalonej (rozporządzenie EWG nr 2658/87).
+Załącznik I zmieniony rozporządzeniem delegowanym (UE) 2026/2102 (konsolidacja 18.09.2026);
+część nowych pozycji stosuje się dopiero od 30.12.2027 r.; skreślono m.in. skóry i skórki
+bydlęce (CN 4101, 4104, 4107), a poza zakresem są próbki i produkty do badań (przypis 5).
 ⛔ Kwalifikacja idzie po **kodzie CN**, nie po nazwie handlowej — przy sprawie
 ustalić kod, a nie opis produktu.
 
-⚠️ Wyłączenie z załącznika I: produkty uboczne procesu wytwarzania, w którym
-użyto materiału **niebędącego odpadem** w rozumieniu art. 3 pkt 1 dyrektywy
-2008/98/WE.
+⚠️ Wyłączenie z załącznika I: towary wyprodukowane **w całości** z materiału, który
+zakończył cykl życia i w innym przypadku zostałby odpadem w rozumieniu art. 3 pkt 1
+dyrektywy 2008/98/WE. Wyłączenie **nie obejmuje** produktów ubocznych procesu
+wytwarzania, w którym użyto materiału niebędącego odpadem — te podlegają EUDR.
 
 ### Styk z prawem polskim
 
@@ -179,9 +195,9 @@ ustawy o lasach, o Inspekcji Ochrony Środowiska albo do ustawy okołobudżetowe
 pod tytułem, który słowa „wylesianie" nie zawiera. Wyszukiwanie po tytule tego
 nie wykryje.
 
-⚠️ Termin ma jeszcze zapas: EUDR stosuje się od **30.12.2026**, więc brak
-ustawy w połowie września 2026 nie jest jeszcze zaległością — jest stanem do
-monitorowania. Przy sprawie sprawdzić ponownie, **bliżej daty**.
+⚠️ EUDR stosuje się od **30.12.2026** bezpośrednio, także bez polskiej ustawy (rozporządzenie UE).
+Ponowne wyszukanie w ELI 2026-12-24: nadal brak aktu z tym słowem w tytule. Organ właściwy i sankcje
+sprawdź przy każdej sprawie na nowo.
 
 ⚠️ Materia sąsiadująca: ustawa o lasach i ochrona przyrody →
 `mod-ustawa-lesna-lowiecka-ochrona-przyrody`, `mod-formy-ochrony-przyrody-obszary-chronione`.
@@ -198,7 +214,8 @@ krajów, obowiązki podmiotów i handlowców. To są setki stron; moduł daje
 w rozporządzeniu.
 
 ⛔ Nie rozstrzyga **kar** — ani unijnych ram (art. 25 EUDR, art. 68 PPWR), ani
-polskich przepisów sankcyjnych. Niezweryfikowane.
+polskich przepisów sankcyjnych. Niezweryfikowane. Przepisy krajowe o karach za naruszenie PPWR
+państwa członkowskie ustanawiają do 12 lutego 2027 r. (art. 68 PPWR).
 
 ⚠️ **Dlaczego tak:** moduł opisujący wymogi projektowe opakowań z pamięci
 byłby dokładnie tą klasą treści, którą audyt O-11 wycinał z systemu przez cały
@@ -227,7 +244,7 @@ niż moduł, który podaje próg recyklatu, którego nikt nie sprawdził.
 **Weryfikacja:** ✅ [VER] RZĄD 1 2026-09-13, EUR-Lex (CELEX 32025R0040,
 32023R1115 + wersja skonsolidowana 02023R1115-20251226).
 **Weryfikacja uzupełniająca:** ✅ 2026-09-13 — ustawa opakowaniowa
-(`DU/2013/888`, KROK 2C: zero nowelizacji po t.j. `Dz.U. 2026 poz. 619`;
+(`DU/2013/888`, KROK 2C 2026-09-13: zero nowelizacji po t.j. `Dz.U. 2026 poz. 619`; 2026-12-16: 2026/1605 [OD 2028-01-01: 2026/1605] — art. 7, nie dotyczy PPWR; 2026/1754 [OD 2027-01-01: 2026/1754] — art. 26a i 26b;
 ostatnia zmiana `Dz.U. 2026 poz. 174` nie dotyczy PPWR) oraz przeszukanie ELI
 po tytule dla EUDR (zero wyników).
 

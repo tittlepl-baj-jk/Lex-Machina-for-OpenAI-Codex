@@ -1,6 +1,6 @@
 ---
 name: dr-15-compliance-iso-governance-audyt
-version: "3.32"
+version: "3.47"
 description: "Compliance, governance i audyt: systemy zgodności, sygnaliści, AML instytucjonalny, zarządzanie ryzykiem, kontrole, ISO i audyt organizacyjno-prawny."
 dependencies:
   requires:
@@ -45,7 +45,7 @@ Ta sekcja zmienia wyłącznie wykonanie operacji technicznych. Merytoryka dziedz
 
 **Obszar compliance był intensywnie legislowany w 2024–2026:**
 - Ustawa o sygnalistach (Dz.U. 2024 poz. 928) — stosunkowo nowa, mogły wejść nowelizacje.
-- AI Act (Rozp. UE 2024/1689) stosowany etapami: zakazy 02.2025, GPAI 08.2025, pełne 08.2026.
+- AI Act (Rozp. UE 2024/1689) stosowany etapami: zakazy 02.2025, GPAI 08.2025, zasada ogólna 08.2026, systemy wysokiego ryzyka 2.12.2027 (zał. III) i 2.08.2028 (zał. I) — art. 113.
 - DORA (Rozp. UE 2022/2554) stosowane od 17.01.2025 — standardy techniczne RTS nadal publikowane.
 - Ustawa AML — weryfikuj aktualny tekst jednolity przed każdym użyciem.
 
@@ -105,16 +105,16 @@ PRAWO KRAJOWE — COMPLIANCE I NADZÓR:
 
   [✓] OK    mod-ustawa-sygnalisci
               (Dz.U. 2024 poz. 928 ze zm.; Dyrektywa UE 2019/1937;
-               kanał wewnętrzny, zgłoszenia zewnętrzne do RPO, ujawnienie publiczne,
+               kanał wewnętrzny, zgłoszenia zewnętrzne do RPO albo organu publicznego, ujawnienie publiczne,
                ochrona przed działaniami odwetowymi, obowiązki pracodawcy ≥ 50 prac.,
                rejestr zgłoszeń, odpowiedzialność karna za odwet i ujawnienie tożsamości)
 
   [✓] OK    mod-ustawa-antykorupcyjna-1997-ograniczenia
-              (Dz.U. 2025 poz. 499 t.j. ze zm.; ustawa z 21.08.1997 r.;
+              (Dz.U. 2026 poz. 1705 t.j.; ustawa z 21.08.1997 r.;
                ograniczenie prowadzenia działalności gospodarczej przez osoby
                pełniące funkcje publiczne, oświadczenia majątkowe, wygaśnięcie
                mandatu jako sankcja administracyjno-ustrojowa — NIE karna,
-               z wyjątkiem wąskiego art. 15 dot. nielegalnego zatrudnienia;
+               z wyjątkiem art. 14 (nieprawda w oświadczeniu majątkowym) i art. 15 (nielegalne zatrudnienie);
                ⚠️ dodany 2026-07-16, zarejestrowany dopiero 2026-07-26 —
                naprawiono niezarejestrowanie zgodnie z Regułą 2)
 
@@ -125,7 +125,7 @@ PRAWO KRAJOWE — COMPLIANCE I NADZÓR:
                ryzyka bezpieczeństwa infrastruktury krytycznej)
 
   [✓] OK    mod-ustawa-nauczyciele-uczelnie
-              (Karta Nauczyciela — Dz.U. 2023 poz. 984 ze zm.;
+              (Karta Nauczyciela — Dz.U. 2026 poz. 515 t.j. ze zm.;
                Prawo o szkolnictwie wyższym i nauce — Dz.U. 2026 poz. 1362 t.j.;
                dyscyplinarka nauczyciela/akademika, ocena pracy, awans,
                odpowiedzialność dyscyplinarna uczelni, dostosowania niepełnosprawności)
@@ -135,7 +135,8 @@ REGULACJE UE — COMPLIANCE SEKTOROWY:
               (Rozp. UE 2022/2554 — stosowane od 17.01.2025;
                5 filarów: zarządzanie ryzykiem ICT, incydenty, testy TLPT,
                ryzyko dostawców ICT, wymiana informacji;
-               raportowanie do KNF: 4h / 24h / 1 miesiąc;
+               raportowanie do KNF: wstępne 4 h od klasyfikacji (najpóźniej 24 h od wiedzy) /
+               śródokresowe 72 h od wstępnego / końcowe miesiąc od śródokresowego;
                RTS — standardy techniczne EBA/ESMA/EIOPA — Dz.Urz. UE L 2024–2025)
 
 NORMY ISO — ZARZĄDZANIE I CERTYFIKACJA:
@@ -165,7 +166,8 @@ NORMY ISO — ZARZĄDZANIE I CERTYFIKACJA:
                AI Act — Rozp. UE 2024/1689; zakazy AI od 02.02.2025;
                systemy wysokiego ryzyka — obowiązki dostawcy art. 16, deployera art. 26;
                GPAI od 08.2025; kary: do 35 mln EUR lub 7% obrotu rocznego;
-               organ krajowy ds. AI: Polska — wyznaczenie w toku [WERYFIKUJ])
+               organ krajowy ds. AI: Komisja Rozwoju i Bezpieczeństwa Sztucznej
+               Inteligencji, ustawa Dz.U. 2026 poz. 1003, art. 5)
   [✓] NOWY  mod-ustawa-dostepnosc-produktow-uslug-EAA
               (dostępność produktów i usług Dz.U. 2024 poz. 731 od 28.06.2025: zakres art. 3, wyłączenie mikroprzedsiębiorców, skarga konsumenta, organy nadzoru, PFRON, przejściowe do 2030)
 ```
@@ -185,6 +187,7 @@ view dr-15-compliance-iso-governance-audyt/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-15-compliance-iso-governance-audyt/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-15-compliance-iso-governance-audyt/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

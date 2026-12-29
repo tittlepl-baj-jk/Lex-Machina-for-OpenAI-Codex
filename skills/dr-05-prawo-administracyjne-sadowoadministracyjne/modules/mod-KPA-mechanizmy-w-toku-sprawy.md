@@ -1,9 +1,9 @@
 # Moduł — KPA: mechanizmy w toku sprawy (zawieszenie, dowody, rozprawa)
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy i progi porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⚠️ TEN moduł jest CZĘŚCIĄ RODZINY plików KPA, PODZIELONEJ
 > 2026-08-12 (NOTA-4, audyt-systemu-v4/references/CHECKLIST-DEDUP.md — moduł
@@ -75,11 +75,14 @@ niepokryta w poprzedniej rundzie audytu — dotąd CAŁKOWICIE nieobecne
   dokonał tych CZYNNOŚCI (⭐ "niższy" stopień UTRWALENIA niż
   protokół — DLA czynności mniejszej WAGI)
 
+⛔ §5: w sprawach prostych i powtarzalnych wskazanych w rozporządzeniu
+  metryki się NIE prowadzi — sprawdź to przed zarzutem jej braku
+
 ⭐⭐ PRAKTYCZNE znaczenie: BRAK metryki LUB jej NIEAKTUALNOŚĆ może
   być PODNOSZONY jako zarzut NARUSZENIA przepisów postępowania —
   choć SAMODZIELNIE zazwyczaj NIE stanowi podstawy DO uchylenia
   decyzji (chyba że WPŁYNĘŁO to na wynik SPRAWY — zasada Z art. 145
-  §1 pkt 1 lit. c KPA/PPSA), stanowi ISTOTNY dowód POMOCNICZY przy
+  §1 pkt 1 lit. c PPSA), stanowi ISTOTNY dowód POMOCNICZY przy
   ustalaniu, KTO faktycznie PODEJMOWAŁ decyzje W toku postępowania
   (np. PRZY zarzucie wyłączenia PRACOWNIKA — powiązanie Z
   mod-KPA-postepowanie-administracyjne.md §2a)
@@ -105,18 +108,13 @@ strony do wglądu w akta)
     notatek, KOPII lub odpisów — prawo TO przysługuje RÓWNIEŻ po
     zakończeniu POSTĘPOWANIA
   §1a: czynności z §1 SĄ dokonywane W lokalu organu ADMINISTRACJI
-    publicznej W obecności PRACOWNIKA tego organu — NA wniosek
-    strony, organ MOŻE zapewnić dokonanie TYCH czynności ZA pomocą
-    środków komunikacji ELEKTRONICZNEJ, jeśli NIE narusza to
-    ważnego INTERESU publicznego, a STAN techniczny akt SPRAWY na
-    to POZWALA
-  §2: czynności z §1 SĄ dokonywane BEZPŁATNIE
-  §3: strona MOŻE żądać uwierzytelnienia SPORZĄDZONYCH przez
-    siebie odpisów Z akt sprawy LUB wydania jej UWIERZYTELNIONYCH
-    odpisów, JEŻELI jest to UZASADNIONE ważnym interesem STRONY —
-    ⭐ za TE czynności organ MOŻE pobierać OPŁATĘ (powiązanie Z
-    Działem IX — koszty postępowania, mod-KPA-tryby-nadzwyczajne-i-
-    strategia.md §8a)
+    publicznej W obecności PRACOWNIKA tego organu
+  §2: strona MOŻE żądać uwierzytelnienia odpisów lub KOPII akt sprawy
+    LUB wydania jej UWIERZYTELNIONYCH odpisów, O ILE jest to UZASADNIONE
+    ważnym interesem STRONY
+  §3: organ MOŻE zapewnić dokonanie czynności z §1 w swoim SYSTEMIE
+    TELEINFORMATYCZNYM, po UWIERZYTELNIENIU strony (art. 20a ust. 1 albo
+    2 ustawy o informatyzacji) — to możliwość organu, nie roszczenie strony
 
 ⭐⭐⭐ ART. 74 — WYŁĄCZENIE prawa strony DO wglądu w AKTA (⭐
   wyjątek OD reguły z art. 73 — WĄSKI, enumeratywny):
@@ -131,14 +129,10 @@ strony do wglądu w akta)
     powiązanie Z mod-KPA-decyzja-i-odwolanie.md §3e — postanowienia
     i zażalenia)
 
-⭐ ART. 74a — PRAWO dostępu do DANYCH osobowych (RODO): przepisy
-  art. 73-74 STOSUJE się odpowiednio DO udostępniania danych
-  OSOBOWYCH osobie, KTÓREJ dane DOTYCZĄ, na PODSTAWIE art. 15
-  RODO, w ZAKRESIE nieuregulowanym W tym rozporządzeniu (⭐
-  przepis ŁĄCZĄCY reżim KPA z reżimem OCHRONY danych osobowych —
-  strona MOŻE dochodzić dostępu DO swoich danych ZARÓWNO na
-  podstawie ART. 73 KPA, jak I art. 15 RODO, w ZALEŻNOŚCI od
-  zakresu żądania)
+⭐ ART. 74a — PRAWO dostępu do DANYCH osobowych (RODO): art. 73 § 1 NIE
+  NARUSZA prawa osoby, KTÓREJ dane DOTYCZĄ, do skorzystania z uprawnień
+  z art. 15 RODO (⭐ dwa NIEZALEŻNE uprawnienia: wgląd w akta — tylko
+  strona, art. 73 KPA; dostęp do własnych danych — art. 15 RODO)
 
 ⭐⭐ PRAKTYCZNA checklista — wniosek O udostępnienie akt:
   □ Czy WNIOSKODAWCA jest STRONĄ postępowania (art. 28 KPA —
@@ -146,8 +140,8 @@ strony do wglądu w akta)
     prawo Z art. 73 przysługuje TYLKO stronie, NIE osobom trzecim
   □ Czy AKTA zawierają informacje NIEJAWNE lub PODLEGAJĄ wyłączeniu
     ze WZGLĘDU na ważny interes PAŃSTWOWY (art. 74 §1)
-  □ Czy strona ŻĄDA formy ELEKTRONICZNEJ (art. 73 §1a) — sprawdź
-    stan TECHNICZNY akt i ewentualną KOLIZJĘ z interesem publicznym
+  □ Czy strona ŻĄDA formy ELEKTRONICZNEJ (art. 73 §3) — sprawdź, czy
+    organ udostępnia akta w swoim systemie i UWIERZYTELNIENIE strony
   □ Czy ODMOWA została wydana W formie postanowienia Z
     uzasadnieniem — CZY przysługuje i CZY wniesiono zażalenie
 
@@ -176,15 +170,24 @@ omówieniem art. 74a jako przepisu łączącego z RODO]).
   5) na WNIOSEK Bankowego Funduszu GWARANCYJNEGO (podmiot W
      restrukturyzacji)
 
-⭐⭐ ART. 98 — FAKULTATYWNE zawieszenie: NA wniosek STRONY, GDY nie
+⭐⭐ ART. 98 — FAKULTATYWNE zawieszenie: NA wniosek STRONY, na której
+  żądanie wszczęto postępowanie, GDY nie
   sprzeciwiają się INNE strony ORAZ nie ZAGRAŻA to interesowi
   społecznemu
 
 ⭐⭐⭐ TERMIN 3 LAT — DWA różne, WAŻNE skutki:
-  → PRZY zawieszeniu obligatoryjnym (art. 97 §1 pkt 1-3a): JEŻELI
-    W okresie **3 LAT** od zawieszenia NIE ustąpią PRZYCZYNY —
-    organ MOŻE wydać DECYZJĘ o UMORZENIU (JEŚLI nie sprzeciwiają
-    się POZOSTAŁE strony i NIE zagraża interesowi SPOŁECZNEMU)
+  → PRZY zawieszeniu obligatoryjnym (art. 97 §1 pkt 1-3a) w
+    postępowaniu WSZCZĘTYM NA ŻĄDANIE STRONY (art. 97 § 4–7, od
+    13.07.2025 — Dz.U. 2025 poz. 769): JEŻELI W okresie **3 LAT** od
+    zawieszenia NIE ustąpią PRZYCZYNY — organ MOŻE wydać DECYZJĘ o
+    UMORZENIU (JEŚLI nie sprzeciwiają się POZOSTAŁE strony i NIE
+    zagraża interesowi SPOŁECZNEMU); wcześniej wyznacza pozostałym
+    stronom 7 DNI na sprzeciw — sprzeciw choćby jednej blokuje
+    umorzenie; decyzję o umorzeniu wobec stron z § 1 pkt 1–3a
+    pozostawia się w aktach ze skutkiem doręczenia. Sprawy wszczęte
+    przed 13.07.2025 — KPA w brzmieniu dotychczasowym (art. 31 ust. 1
+    ustawy 2025/769). (KOREKTA 2026-12-16: brak przesłanki "na
+    żądanie strony", § 5–7 i daty; t.j. 2025/1691)
   → ⭐⭐ PRZY zawieszeniu FAKULTATYWNYM (art. 98, na wniosek
     strony): JEŻELI w OKRESIE 3 lat ŻADNA ze stron NIE zwróci się
     O podjęcie — żądanie WSZCZĘCIA postępowania UWAŻA się za
@@ -193,9 +196,10 @@ omówieniem art. 74a jako przepisu łączącego z RODO]).
     zawieszaniu NA jej wniosek
 
 ⭐ ART. 99-100 — OBOWIĄZKI organu W trakcie ZAWIESZENIA:
-  → art. 99: organ, KTÓRY zawiesił Z przyczyny 97 §1 pkt 1-3a Z
-    URZĘDU — PODEJMUJE równocześnie NIEZBĘDNE kroki DO usunięcia
-    przeszkody
+  → art. 99: organ, KTÓRY z przyczyny 97 §1 pkt 1-3a zawiesił
+    postępowanie WSZCZĘTE Z URZĘDU (a wszczęte na żądanie — gdy przemawia
+    za tym interes społeczny) — PODEJMUJE równocześnie NIEZBĘDNE kroki DO
+    usunięcia przeszkody
   → art. 100 §1: PRZY zawieszeniu Z powodu zagadnienia WSTĘPNEGO —
     organ WYSTĘPUJE do właściwego organu/sądu O rozstrzygnięcie
     ALBO wzywa STRONĘ do wystąpienia W oznaczonym terminie
@@ -204,6 +208,9 @@ omówieniem art. 74a jako przepisu łączącego z RODO]).
     szkodą SPOŁECZNĄ — organ ZAŁATWIA sprawę SAM, rozstrzygając
     zagadnienie WSTĘPNE we WŁASNYM zakresie (BEZ czekania na inny
     organ/sąd)
+  → §3: TAK SAMO, gdy strona mimo wezwania NIE wystąpiła o
+    rozstrzygnięcie zagadnienia albo gdy zawieszenie groziłoby
+    NIEPOWETOWANĄ szkodą dla STRONY (wtedy organ może żądać zabezpieczenia)
 
 ⭐⭐ ART. 101 — PROCEDURA: §1 — o postanowieniu W sprawie
   zawieszenia/PODJĘCIA organ ZAWIADAMIA strony — §3: NA
@@ -244,25 +251,33 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   dokumenty urzędowe sporządzone W przepisanej FORMIE przez
   powołane DO tego organy PAŃSTWOWE (W ich zakresie DZIAŁANIA) —
   STANOWIĄ dowód TEGO, co ZOSTAŁO w NICH urzędowo STWIERDZONE — ⭐
-  SZCZEGÓLNA moc dowodowa, WYŻSZA niż dowody "zwykłe"
+  SZCZEGÓLNA moc dowodowa, WYŻSZA niż dowody "zwykłe"; §3: domniemanie
+  jest WZRUSZALNE — dopuszczalny dowód przeciwko treści dokumentu
 
 ⭐⭐⭐ ART. 77 §1 — CIĘŻAR DOWODU — KLUCZOWA, ODWROTNA zasada
   względem PRAWA cywilnego: organ MA obowiązek W sposób
   WYCZERPUJĄCY zebrać CAŁY materiał DOWODOWY — ⭐⭐⭐ CIĘŻAR dowodu
   SPOCZYWA na ORGANIE administracyjnym, NIE na STRONIE —
-  POTWIERDZONE wyrokiem NSA (7.06.2000, sygn. I SA/Kr 638/98):
+  POTWIERDZONE wyrokiem NSA (7.06.2000, sygn. I SA/Kr 638/98: "Ciężar
+  dowodu na mocy art. 77 § 1 KPA obciąża organ administracyjny") oraz
+  wyrokiem WSA w Warszawie (21.06.2007, sygn. I SA/Wa 34/07) [oba
+  potwierdzone wtórnie: i-kancelaria.pl, 2026-12-23; CBOSA niedostępna]:
   "W postępowaniu ADMINISTRACYJNYM NIE znajduje ZASTOSOWANIA
   zasada, iż ciężar DOWODU spoczywa NA osobie, KTÓRA z określonego
   FAKTU wywodzi SKUTKI prawne (art. 6 KC)" — ⭐ FUNDAMENTALNA
   różnica względem PROCESU cywilnego, GDZIE to STRONA musi
   UDOWODNIĆ swoje twierdzenia
+  ⚠️ Granica: przepisy odrębne mogą wymagać od STRONY wykazania faktów
+  (art. 81a §2 pkt 2), a w sprawie na JEJ żądanie organ przed decyzją
+  wskazuje przesłanki zależne od strony, niespełnione lub niewykazane —
+  strona może wtedy złożyć dodatkowe dowody (art. 79a)
 
 ⭐ ART. 78 — WNIOSKI dowodowe stron: §1 żądanie STRONY dotyczące
   przeprowadzenia DOWODU — NALEŻY uwzględnić, JEŻELI przedmiotem
   dowodu JEST okoliczność MAJĄCA znaczenie DLA sprawy — §2: organ
   MOŻE nie uwzględnić ŻĄDANIA niezgłoszonego W toku przeprowadzania
   DOWODÓW/rozprawy, JEŚLI dotyczy okoliczności JUŻ stwierdzonych
-  innymi DOWODAMI
+  innymi DOWODAMI, CHYBA że mają one znaczenie dla sprawy
 
 ⭐⭐ ART. 79 — UDZIAŁ strony W przeprowadzeniu dowodu: §1 strona
   POWINNA być zawiadomiona O miejscu i TERMINIE przeprowadzenia
@@ -283,7 +298,11 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
 ⭐ ART. 81A — ZASADA rozstrzygania WĄTPLIWOŚCI na KORZYŚĆ strony
   (⭐ analogiczna DO zasady in DUBIO pro tributario Z Ordynacji
   podatkowej — POWIĄZANIE międzydziedzinowe Z dr-06/mod-OP-
-  ordynacja-podatkowa.md)
+  ordynacja-podatkowa.md): §1 tylko co do STANU FAKTYCZNEGO i tylko przy
+  nałożeniu OBOWIĄZKU albo ograniczeniu/odebraniu UPRAWNIENIA; §2 NIE
+  stosuje się: sporne interesy stron lub wpływ na osoby trzecie, przepisy
+  odrębne wymagające wykazania faktów, ważny interes publiczny, sprawy
+  osobowe funkcjonariuszy i żołnierzy zawodowych
 
 ⭐ ART. 82 — BEZWZGLĘDNE zakazy DOWODOWE (kto NIE może być
   świadkiem): (1) osoby NIEZDOLNE do spostrzegania/komunikowania
@@ -291,9 +310,14 @@ checklistem, BEZ samej materialnej TREŚCI przepisów
   informacji NIEJAWNYCH (chyba że ZWOLNIONE), (3) DUCHOWNI co do
   faktów OBJĘTYCH tajemnicą spowiedzi
 
+⭐ ART. 83 — PRAWO ODMOWY: zeznań — małżonek, wstępni, zstępni, rodzeństwo
+  i powinowaci I stopnia strony, osoby związane przysposobieniem, opieką
+  lub kuratelą (§1); odpowiedzi na pytanie — §2
+
 ⭐ POZOSTAŁE instytucje: art. 84 (BIEGŁY), art. 85 (OGLĘDZINY), art.
-  86 (PRZESŁUCHANIE strony), art. 87 (ZLECENIE przeprowadzenia
-  postępowania DOWODOWEGO innemu organowi), art. 88 (kara GRZYWNY
+  86 (PRZESŁUCHANIE strony), art. 87 (organ KOLEGIALNY może zlecić
+  postępowanie DOWODOWE swojemu CZŁONKOWI lub pracownikowi; pomoc innego
+  organu — art. 52), art. 88 (kara GRZYWNY
   dla świadka/biegłego ZA nieusprawiedliwione niestawiennictwo/
   odmowę zeznań)
 
@@ -369,17 +393,19 @@ zasygnalizowanych luk W tym module, dotąd CAŁKOWICIE nieobecna
   ich POPARCIE
 
 ⭐ ART. 96: ZA niewłaściwe zachowanie SIĘ w czasie ROZPRAWY —
-  strony, świadkowie, biegli I inne osoby UCZESTNICZĄCE mogą
-  podlegać SANKCJI (analogicznie do art. 88, kara GRZYWNY dla
-  świadka/biegłego — patrz sekcja 3b wyżej)
+  strony, świadkowie, biegli I inne osoby UCZESTNICZĄCE mogą być, PO
+  UPRZEDNIM OSTRZEŻENIU, WYDALONE z miejsca rozprawy oraz ukarane
+  GRZYWNĄ do 100 zł (na postanowienie o grzywnie — zażalenie)
 
 ⭐⭐ PROTOKÓŁ z rozprawy (odesłanie DO art. 67 §1-2): organ
   SPORZĄDZA protokół Z każdej czynności POSTĘPOWANIA mającej
   ISTOTNE znaczenie — MUSI wynikać KTO/kiedy/gdzie/JAKICH
   czynności DOKONAŁ — protokół ODCZYTUJE się WSZYSTKIM obecnym,
-  KTÓRZY powinni GO podpisać — ⭐ POTWIERDZONE wyrokiem WSA
-  Gorzów Wlkp. (27.02.2019, sygn. II SA/Go 755/18): ODMOWA lub
-  BRAK podpisu JAKIEJKOLWIEK osoby — NALEŻY omówić W protokole
+  KTÓRZY powinni GO podpisać — ODMOWĘ lub BRAK podpisu
+  KTÓREJKOLWIEK osoby NALEŻY omówić W protokole (art. 68 § 2); notatka
+  przedstawicieli jednej strony NIE zastępuje protokołu podpisanego przez
+  wszystkich uczestników (WSA Gorzów Wlkp., 27.02.2019, II SA/Go 755/18;
+  pełny tekst: anylawyer.com, 2026-12-25)
 
 Potwierdzone w 7+ zgodnych źródeł, w tym BEZPOŚREDNIO dosłowny
 tekst art. 89-96 (e-prawnik.pl, lexlege.pl, arslege.pl,
@@ -429,13 +455,13 @@ mediacji" przy okazji Działu IX, bez opisu SAMEJ procedury)
   nadzwyczajne-i-strategia.md §6a1) O możliwości przeprowadzenia
   mediacji
 
-⭐ ART. 96c — NIEWYRAŻENIE zgody na mediację: BRAK odpowiedzi w
-  wyznaczonym TERMINIE traktuje się JAKO brak ZGODY na mediację
+⭐ ART. 96c — NIEWYRAŻENIE zgody na mediację w terminie 14 DNI od
+  doręczenia zawiadomienia (art. 96b § 3) — mediacji NIE przeprowadza się
 
 ⭐⭐⭐ ART. 96d — SKIEROWANIE sprawy do mediacji: organ WYDAJE
   postanowienie O skierowaniu sprawy do MEDIACJI — NA postanowienie
-  to NIE służy zażalenie (⭐ wyjątek OD reguły ogólnej Z art. 141 —
-  powiązanie Z mod-KPA-decyzja-i-odwolanie.md §3e)
+  to NIE służy zażalenie (⭐ skutek reguły z art. 141 § 1 — przepis go nie
+  przewiduje; powiązanie Z mod-KPA-decyzja-i-odwolanie.md §3e)
 
 ⭐⭐ ART. 96f — MEDIATOR: osoba FIZYCZNA posiadająca PEŁNĄ zdolność
   do czynności PRAWNYCH i korzystająca Z pełni PRAW publicznych, w
@@ -443,9 +469,10 @@ mediacji" przy okazji Działu IX, bez opisu SAMEJ procedury)
   do WYKAZU instytucji i osób UPRAWNIONYCH do prowadzenia
   postępowania MEDIACYJNEGO (prowadzonych przez PREZESA sądu
   okręgowego), lub NA listę prowadzoną PRZEZ organizację
-  pozarządową LUB uczelnię (⭐ katalog OTWARTY co do ŹRÓDŁA
-  kwalifikacji — kluczowe SĄ przesłanki zdolności PRAWNEJ i praw
-  publicznych, NIE formalny wpis)
+  pozarządową LUB uczelnię (§1); §2: gdy organ prowadzący postępowanie
+  jest UCZESTNIKIEM mediacji — WYŁĄCZNIE mediator wpisany na taką listę
+  lub do wykazu; §3: mediatorem NIE może być pracownik organu, przed
+  którym toczy się postępowanie
 
 ⭐⭐ ART. 96k — PROWADZENIE mediacji: mediator PROWADZI mediację,
   DĄŻĄC do polubownego ROZWIĄZANIA sporu, W TYM przez wspieranie
@@ -457,7 +484,8 @@ mediacji" przy okazji Działu IX, bez opisu SAMEJ procedury)
 ⭐⭐ ART. 96m — PROTOKÓŁ z przebiegu mediacji:
   §1: mediator SPORZĄDZA protokół Z przebiegu mediacji
   §2: protokół ZAWIERA: czas i MIEJSCE przeprowadzenia mediacji,
-    imiona I nazwiska uczestników, PODPIS mediatora oraz
+    imiona I nazwiska oraz adresy uczestników i mediatora, dokonane
+    USTALENIA co do załatwienia sprawy (pkt 4), PODPIS mediatora oraz
     uczestników mediacji (a JEŻELI ktoś nie MOŻE podpisać —
     wzmiankę O przyczynie braku PODPISU)
   ⭐ mediator NIEZWŁOCZNIE przedkłada protokół ORGANOWI administracji
@@ -479,8 +507,9 @@ mediacji" przy okazji Działu IX, bez opisu SAMEJ procedury)
   trakcie negocjacji, NIE staje się automatycznie DOWODEM W
   sprawie)
 
-⭐ ART. 96a §3 (uzupełnienie): W przypadku NIEOSIĄGNIĘCIA celów
-  mediacji określonych W art. 96a §3 W wyznaczonym TERMINIE —
+⭐ ART. 96e: rozpatrzenie sprawy ODRACZA się na okres DO 2 MIESIĘCY (§1),
+  z przedłużeniem najwyżej o MIESIĄC (§2); §3: W przypadku NIEOSIĄGNIĘCIA
+  celów mediacji określonych W art. 96a §3 w tym TERMINIE —
   organ WYDAJE postanowienie O zakończeniu mediacji I załatwia
   sprawę W trybie ZWYKŁYM (⭐ mediacja NIEUDANA nie BLOKUJE dalszego
   biegu postępowania)
@@ -527,7 +556,8 @@ postepowanie-administracyjne.md zawierał TYLKO terminy KONKRETNYCH
     jest DNIEM wolnym ani SOBOTĄ (⭐ SOBOTA traktowana RÓWNORZĘDNIE
     z dniem wolnym — ROZSTRZYGNIĘTE ostatecznie nowelizacją PO
     wcześniejszych rozbieżnościach ORZECZNICZYCH, uchwała NSA
-    7 sędziów z 15.06.2011, I OPS 1/11)
+    7 sędziów z 15.06.2011, I OPS 1/11, ONSAiWSA 2011 nr 5 poz. 95;
+    treść za orzeczeniami SN III PZ 1/12 i III KK 289/11, SAOS 2026-12-23)
   ⭐⭐ §5: termin UWAŻA się za ZACHOWANY, gdy PRZED jego upływem
     pismo ZOSTAŁO: 1) wysłane NA adres do doręczeń ELEKTRONICZNYCH
     organu Z potwierdzonym dowodem OTRZYMANIA, 2) NADANE w POLSKIEJ
@@ -539,7 +569,7 @@ postepowanie-administracyjne.md zawierał TYLKO terminy KONKRETNYCH
   ⭐ WAŻNE zastrzeżenie ORZECZNICZE: nadanie ZA pośrednictwem
     operatora INNEGO niż wyznaczony (np. KURIER prywatny, NIE
     Poczta Polska) — zachowanie TERMINU ocenia się WEDŁUG daty
-    WPŁYWU do organu, NIE według daty NADANIA (NSA 21.09.2017)
+    WPŁYWU do organu, NIE według daty NADANIA (wynika z art. 57 § 5 pkt 2 KPA)
 
 ⭐⭐⭐ ART. 58 — PRZYWRÓCENIE terminu:
   §1: PRZESŁANKA — na PROŚBĘ zainteresowanego, JEŻELI uprawdopodobni,
@@ -585,10 +615,12 @@ postepowanie-administracyjne.md zawierał TYLKO terminy KONKRETNYCH
 
 Potwierdzone w 7+ zgodnych źródeł, w tym KRZYŻOWO w Rządzie 2
 (arslege.pl, lexlege.pl, przepisy.gofin.pl [z historią zmian I
-zastrzeżeniem TK Dz.U. 2019 poz. 2196 co DO art. 57 §5 pkt 2],
+wyrokiem TK P 1/18, Dz.U. 2019 poz. 2196, co DO art. 57 §5 pkt 2 w
+brzmieniu do 2.07.2019 — obecnego brzmienia NIE dotyczy],
 e-prawnik.pl [×2], dlajurysty.pl) oraz dodatkowo doktryną i
-orzecznictwem (uchwała NSA I OPS 1/11, NSA 21.09.2017, WSA Kielce
-I SA/Ke 670/17, lublinadwokaci.pl).
+orzecznictwem (uchwała NSA I OPS 1/11, WSA Kielce
+I SA/Ke 670/17 [⚠️ nie znaleziono poza modułem 2026-12-23 (CBOSA
+niedostępna) — sprawdź przed powołaniem], lublinadwokaci.pl).
 ```
 
 ---

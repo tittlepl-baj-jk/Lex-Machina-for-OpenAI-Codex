@@ -11,7 +11,7 @@
 
 ---
 
-## ⭐ POKREWIEŃSTWO I POWINOWACTWO — PRZEPISY OGÓLNE (art. 617-618 KRO) — dodano 2026-08-15, naprawa F-73
+## ⭐ POKREWIEŃSTWO I POWINOWACTWO — PRZEPISY OGÓLNE (art. 61⁷-61⁸ KRO) — dodano 2026-08-15, naprawa F-73
 
 ⭐ NAJMNIEJSZY fragment KRO — Dział I Tytułu II, tylko 2 artykuły,
 definicyjne. Potwierdzone zgodnie w 4 źródłach (lexlege.pl, ustawa
@@ -20,7 +20,7 @@ gofin.pl, prawo.egospodarka.pl — wszystkie zgodne, brak zmian
 merytorycznych od wprowadzenia w 2008 r.).
 
 ```
-Art. 617 — Pokrewieństwo, linia i stopień:
+Art. 61⁷ — Pokrewieństwo, linia i stopień:
   §1: Krewnymi W LINII PROSTEJ są osoby, z których JEDNA pochodzi od
       DRUGIEJ (np. rodzic-dziecko-wnuk). Krewnymi W LINII BOCZNEJ są
       osoby, które pochodzą od WSPÓLNEGO PRZODKA, a NIE są krewnymi
@@ -30,13 +30,13 @@ Art. 617 — Pokrewieństwo, linia i stopień:
       dziadek-wnuk = 2 stopnie, rodzeństwo = 2 stopnie przez wspólnego
       rodzica).
 
-Art. 618 — Powinowactwo:
+Art. 61⁸ — Powinowactwo:
   §1: Z MAŁŻEŃSTWA wynika POWINOWACTWO między małżonkiem a KREWNYMI
       DRUGIEGO małżonka (np. teściowie, szwagier/szwagierka). Trwa
       ono MIMO USTANIA małżeństwa (rozwód, śmierć — powinowactwo NIE
       wygasa automatycznie).
   §2: LINIĘ i STOPIEŃ powinowactwa określa się WEDŁUG linii i stopnia
-      POKREWIEŃSTWA (odpowiednie zastosowanie zasad z art. 617).
+      POKREWIEŃSTWA (odpowiednie zastosowanie zasad z art. 61⁷).
 
 **Znaczenie praktyczne:** te definicje są PODSTAWĄ dla przepisów w innych
 częściach systemu prawa odwołujących się do pokrewieństwa/powinowactwa
@@ -46,7 +46,7 @@ krąg osób zobowiązanych alimentacyjnie (art. 128 i n. KRO — patrz sekcja
 OBOWIĄZEK ALIMENTACYJNY SZERSZEGO KRĘGU KREWNYCH w pliku
 `czesc-04-alimenty.md`), przesłanki
 przeszkód małżeńskich (art. 14-15 KRO — pokrewieństwo/powinowactwo jako
-przeszkoda). Trwałość powinowactwa mimo rozwodu (art. 618 §1 zd. 2) bywa
+przeszkoda). Trwałość powinowactwa mimo rozwodu (art. 61⁸ §1 zd. 2) bywa
 istotna praktycznie przy ustalaniu kręgu osób wyłączonych od orzekania
 lub zeznawania w sprawach dotyczących byłego współmałżonka.
 ```
@@ -56,7 +56,7 @@ lub zeznawania w sprawach dotyczących byłego współmałżonka.
 
 ---
 
-## ⭐ MACIERZYŃSTWO — USTALENIE I ZAPRZECZENIE (art. 619, 6110-6116 KRO) — dodano 2026-08-15, naprawa F-73
+## ⭐ MACIERZYŃSTWO — USTALENIE I ZAPRZECZENIE (art. 61⁹, 61¹⁰-61¹⁶ KRO) — dodano 2026-08-15, naprawa F-73
 
 Oddział 1 Rozdziału I Działu IA — instytucja odrębna od SUROGACJI opisanej
 wyżej (ta sekcja dotyczy ustalania/zaprzeczania FORMALNEGO stosunku
@@ -72,11 +72,11 @@ dziecka — rok od dowiedzenia się). Drugi udokumentowany przypadek po UPEA
 terminu zawitego.
 
 ```
-Art. 619 — Zasada podstawowa (mater semper certa est):
+Art. 61⁹ — Zasada podstawowa (mater semper certa est):
   MATKĄ dziecka jest KOBIETA, która je URODZIŁA. Definicja czysto
   biologiczna/faktyczna — punkt wyjścia dla całego Oddziału.
 
-Art. 6110 — Ustalenie macierzyństwa:
+Art. 61¹⁰ — Ustalenie macierzyństwa:
   §1: Jeżeli sporządzono akt urodzenia dziecka NIEZNANYCH rodziców ALBO
       macierzyństwo kobiety wpisanej jako matka ZOSTAŁO ZAPRZECZONE —
       można żądać USTALENIA macierzyństwa.
@@ -86,13 +86,13 @@ Art. 6110 — Ustalenie macierzyństwa:
   §3: MATKA wytacza powództwo PRZECIWKO DZIECKU (lub kuratorowi, jeśli
       dziecko nie żyje).
 
-Art. 6111 — Ograniczenie czasowe dla matki:
+Art. 61¹¹ — Ograniczenie czasowe dla matki:
   MATKA NIE MOŻE wytoczyć powództwa o ustalenie macierzyństwa PO
   osiągnięciu przez dziecko PEŁNOLETNOŚCI. ⭐ Asymetria: dziecko takiego
   ograniczenia nie ma. Jeżeli dziecko zmarło przed pełnoletnością — matka
   może wytoczyć powództwo do dnia, w którym dziecko osiągnęłoby pełnoletność.
 
-Art. 6112 — Zaprzeczenie macierzyństwa — przesłanka:
+Art. 61¹² — Zaprzeczenie macierzyństwa — przesłanka:
   §1: Jeżeli w akcie urodzenia wpisana jest jako matka kobieta, KTÓRA
       dziecka NIE URODZIŁA — można żądać ZAPRZECZENIA macierzyństwa.
 
@@ -116,13 +116,14 @@ Art. 61¹⁵ — Ograniczenie po śmierci dziecka:
   §2: w razie śmierci dziecka, które wytoczyło powództwo — zaprzeczenia
       mogą dochodzić jego zstępni. (Prokurator — art. 61¹⁶ niżej.)
 
-Art. 6116 — Legitymacja prokuratora:
+Art. 61¹⁶ — Legitymacja prokuratora:
   Powództwo o ustalenie LUB zaprzeczenie macierzyństwa może wytoczyć
   TAKŻE prokurator, gdy wymaga tego DOBRO DZIECKA lub OCHRONA INTERESU
   SPOŁECZNEGO. Jeżeli dziecko zmarło PRZED pełnoletnością — prokurator
   może wytoczyć powództwo o zaprzeczenie DO DNIA, w którym dziecko
   osiągnęłoby pełnoletność. Wytoczenie przez prokuratora NIEDOPUSZCZALNE,
-  jeżeli dziecko zmarło PO osiągnięciu pełnoletności. (⭐ to brzmienie
+  jeżeli dziecko zmarło PO osiągnięciu pełnoletności (dotyczy powództwa
+  o zaprzeczenie). (⭐ to brzmienie
   zastąpiło poprzednie, węższe z 2008 r. — zmiana ustawą z 16.05.2019 r.,
   rozszerzająca możliwość działania prokuratora po śmierci dziecka w
   określonych granicach czasowych — potwierdzone: orka.sejm.gov.pl, druk
@@ -133,11 +134,11 @@ sąd rejonowy (powództwo o prawa stanu, art. 17 pkt 1 KPC).
 ```
 
 ⚠️ **KONTEKST AKTUALNY (do dalszego śledzenia, POZA zakresem tej naprawy):**
-wyrok ETPC z 7.10.2025 r. (A.W. p. Polsce, skarga 1307/21) dotyczący
+wyrok ETPC z 9.10.2025 r. (A.W. p. Polsce, skarga 1307/21; ostateczny 9.01.2026) dotyczący
 nieprawidłowości w postępowaniach o ustalenie pochodzenia dziecka;
 Komisja Kodyfikacyjna Prawa Rodzinnego wydała stanowisko 18.03.2026 r.
 sygnalizujące możliwą potrzebę zmian ustawowych lub wytycznych
-metodycznych dot. art. 6116 i art. 86 KRO (analogiczny przepis dla
+metodycznych dot. art. 61¹⁶ i art. 86 KRO (analogiczny przepis dla
 ojcostwa) — dotyczy głównie art. 86 (nie objętego tą naprawą), ale
 sygnalizuje że temat prokuratorskiej legitymacji w sprawach pochodzenia
 dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
@@ -165,7 +166,8 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
    ⚠️ Domniemanie NIE DZIAŁA, gdy dziecko urodziło się PO UPŁYWIE 300 DNI
    od ORZECZENIA SEPARACJI (nie samego jej wniosku)
    ⚠️ Jeśli matka zawarła DRUGIE małżeństwo przed upływem 300 dni od
-   ustania pierwszego — domniemywa się ojcostwo DRUGIEGO męża
+   ustania pierwszego — domniemywa się ojcostwo DRUGIEGO męża (wyjątek:
+   procedura medycznie wspomaganej prokreacji za zgodą pierwszego męża)
 
 2. UZNANIE OJCOSTWA (art. 72-83 KRO) — dla dzieci POZAMAŁŻEŃSKICH,
    DOBROWOLNE:
@@ -173,19 +175,26 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
      opiekuńczym; za granicą — przed polskim KONSULEM), że JEST ojcem
    □ MATKA POTWIERDZA jednocześnie LUB w ciągu 3 MIESIĘCY od oświadczenia
      mężczyzny — bez potwierdzenia matki uznanie NIE JEST skuteczne
-   □ MOŻLIWE PRZED URODZENIEM dziecka już POCZĘTEGO (art. 75 KRO)
+   □ MOŻLIWE PRZED URODZENIEM dziecka już POCZĘTEGO (art. 75 KRO);
+     NIEDOPUSZCZALNE po osiągnięciu przez dziecko pełnoletności
+     (art. 76 § 1) i gdy toczy się sprawa o ustalenie ojcostwa (art. 72 § 2)
+   □ Uznający lub matka od 16 lat bez pełnej zdolności do czynności
+     prawnych — oświadczenie TYLKO przed sądem opiekuńczym (art. 77)
    □ BEZPŁATNE (opłata sądowa dotyczy TYLKO ścieżki sądowej)
    □ Szczególny wariant przy PROKREACJI MEDYCZNIE WSPOMAGANEJ z użyciem
      komórek/zarodka od ANONIMOWEGO DAWCY — mężczyzna może oświadczyć
-     PRZED poczęciem, że będzie ojcem, z potwierdzeniem kobiety
+     TYLKO przed kierownikiem USC i PRZED przeniesieniem komórek/zarodka
+     do organizmu kobiety, że będzie ojcem; kobieta potwierdza
+     jednocześnie albo w 3 MIESIĄCE; skuteczne, gdy dziecko urodziło się
+     w ciągu 2 LAT od oświadczenia mężczyzny (art. 75¹)
 
 3. SĄDOWE USTALENIE OJCOSTWA (art. 84-86 KRO) — gdy NIE DOSZŁO do
    uznania (spór/odmowa/brak porozumienia):
    □ UPRAWNIENI do powództwa: DZIECKO, MATKA, DOMNIEMANY OJCIEC,
      PROKURATOR (gdy wymaga tego dobro dziecka lub interes społeczny,
-     art. 86 KRO) — ⚠️ BIOLOGICZNY ojciec sam NIE MA legitymacji do
-     wytoczenia powództwa, może jedynie ZWRÓCIĆ SIĘ do prokuratora o
-     zainicjowanie sprawy
+     art. 86 KRO) — ⚠️ domniemany ojciec (mężczyzna podający się za
+     biologicznego) pozywa SAM (art. 84 § 1); nie ma legitymacji tylko do
+     ZAPRZECZENIA ojcostwa męża matki — tu może zwrócić się do prokuratora
    □ DOMNIEMANIE z art. 85 KRO: ojcem dziecka jest TEN, KTO OBCOWAŁ z
      matką NIE WCZEŚNIEJ niż w 300., a NIE PÓŹNIEJ niż w 181. dniu
      PRZED urodzeniem dziecka — obalane, gdy z okoliczności wynika, że
@@ -193,11 +202,14 @@ dziecka jest obecnie żywy. Nie stanowi jeszcze zmiany przepisu.
    □ DOWÓD: badanie DNA (praktyczny standard — profile 15-24 markerów
      STR, prawdopodobieństwo zwykle >99,99% przy zgodności, 0% przy
      niezgodności ≥3 niezależnych loci)
-   □ BRAK krótkiego terminu zawitego dla powództwa O USTALENIE (w
-     PRZECIWIEŃSTWIE do zaprzeczenia — patrz różnica niżej)
+   □ TERMIN: matka i domniemany ojciec — TYLKO do pełnoletności dziecka
+     (art. 84 § 2); dziecko — bez terminu (inaczej niż przy
+     zaprzeczeniu — patrz różnica niżej)
    □ TRYB: procesowy, sąd REJONOWY (wydział rodzinny) właściwy dla
-     miejsca zamieszkania dziecka
-   □ OPŁATA: 200 zł od pozwu (⚠️ zweryfikuj aktualność kwoty)
+     pozwanego albo — do wyboru — dla miejsca zamieszkania osoby
+     uprawnionej (art. 32 KPC)
+   □ OPŁATA: strona dochodząca USTALENIA ojcostwa ZWOLNIONA od kosztów
+     (art. 96 ust. 1 pkt 1 KSCU); 200 zł — przy ZAPRZECZENIU (art. 27 KSCU)
 ```
 
 ### ⚡ ZAPOWIEDZIANA REFORMA (2026, status: PROJEKT, NIE uchwalone)
@@ -221,8 +233,8 @@ stanu prawnego, zweryfikuj status legislacyjny PRZED każdym użyciem.**
 □ Czy doszło już do UZNANIA — jeśli TAK, dalsze "ustalanie" jest zbędne
   (chyba że kwestionuje się samo uznanie — inny tryb)
 □ Kto wytacza powództwo o USTALENIE — sprawdź legitymację (dziecko,
-  matka, domniemany ojciec, prokurator — NIE sam biologiczny ojciec
-  bezpośrednio)
+  matka, domniemany ojciec, prokurator); przy ojcostwie męża matki
+  najpierw ZAPRZECZENIE — do niego biologiczny ojciec nie ma legitymacji
 □ Czy klientowi zależy na SZYBKIEJ, bezpłatnej ścieżce (uznanie w USC
   za zgodą obu stron) czy sytuacja WYMAGA postępowania sądowego (spór)?
 □ ⚠️ Sprawdź AKTUALNY status projektu reformy art. 62 KRO — może zmienić
@@ -248,6 +260,9 @@ Domniemanie ojcostwa (art. 62 KRO):
   LUB przed upływem 300 dni od ustania/unieważnienia/separacji
 
 WSZYSTKIE TERMINY BIEGNĄ OD DOWIEDZENIA SIĘ — NIE OD URODZENIA.
+
+⛔ Zaprzeczenie NIEDOPUSZCZALNE, gdy dziecko urodziło się w następstwie procedury medycznie
+  wspomaganej prokreacji, na którą mąż matki wyraził zgodę (art. 68).
 
 TERMINY NA ZAPRZECZENIE:
   Mąż matki (art. 63): ROK od dowiedzenia się, że dziecko od niego nie
@@ -275,6 +290,9 @@ BEZSKUTECZNOŚĆ UZNANIA OJCOSTWA:
     urodzenia. Art. 64–65 odpowiednio.
   Matka, która potwierdziła (art. 79): odpowiednio jak mężczyzna.
   Po pełnoletności dziecka — ani matka, ani uznający (art. 80).
+  Po śmierci dziecka — niedopuszczalne, chyba że zmarło po wszczęciu
+    postępowania (art. 83 § 1); wyjątki: uznanie po śmierci dziecka
+    (art. 83 § 2) i prokurator (art. 86).
   Dziecko (art. 81 § 2): po pełnoletności — ROK od dowiedzenia się; gdy
     wcześniej — rok od pełnoletności.
   Procedura medycznie wspomaganej prokreacji (art. 81¹): bezskuteczność
@@ -297,10 +315,12 @@ kobieta, która je URODZIŁA (surogatka), niezależnie od materiału
 genetycznego — rodzice INTENCJONALNI nie mają automatycznego statusu.
 
 SKUTKI: umowa o macierzyństwo zastępcze — wg dominującego poglądu
-BEZWZGLĘDNIE NIEWAŻNA (art. 58 §1 KC). Możliwy zbieg z art. 211a §2 KK
-("nielegalna adopcja") — głównie przy surogacji KOMERCYJNEJ; surogacja
-ALTRUISTYCZNA (bez korzyści majątkowej) prawdopodobnie poza tym
-przepisem. Surogacja dobrowolna NIE mieści się, wg dominującego
+BEZWZGLĘDNIE NIEWAŻNA (art. 58 §1 KC). Możliwy zbieg z art. 211a KK
+("nielegalna adopcja"): zgoda rodzica na adopcję w celu korzyści
+majątkowej LUB OSOBISTEJ zatajonym przed sądem (§ 2 pkt 1) albo
+Z POMINIĘCIEM postępowania o przysposobienie, także BEZ korzyści
+(§ 2 pkt 2); tak samo karany jest przyjmujący dziecko (§ 3). Surogacja
+ALTRUISTYCZNA nie jest więc wyłączona z tego przepisu. Surogacja dobrowolna NIE mieści się, wg dominującego
 poglądu, w definicji handlu ludźmi (art. 115 §22 KK).
 
 PRAKTYCZNE KONSEKWENCJE: OJCIEC biologiczny MOŻE ustalić ojcostwo

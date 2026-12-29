@@ -56,6 +56,7 @@ poz. 1608 od 3.01.2027 nie dotyczy art. 89 ani 126]. Przed oddaniem pisma każdy
 | Podpis strony / przedstawiciela / pełnomocnika | § 1 pkt 6; e-pismo: § 5 | zawsze |
 | Wymienienie załączników i ich dołączenie | § 1 pkt 7, § 1¹ | zawsze |
 | Przedmiot sporu; miejsce zamieszkania/siedziba i adresy stron; adresy przedstawicieli i pełnomocników; PESEL/NIP lub KRS powoda | § 2 pkt 1, 1¹, 2, 3 | pierwsze pismo w sprawie |
+| Wartość przedmiotu sporu / zaskarżenia, w złotych, w górę do pełnego złotego | art. 126¹ | gdy zależy od niej właściwość, opłata lub dopuszczalność środka, a przedmiotem nie jest oznaczona kwota |
 | Sygnatura akt | § 2¹ | dalsze pisma |
 | Pełnomocnictwo albo uwierzytelniony odpis; przy e-piśmie elektroniczne; numer wpisu pełnomocnika na listę (adwokat, radca, rzecznik patentowy) | § 3; art. 89 § 1 | pierwsze pismo pełnomocnika |
 | Odpis pełnomocnictwa dla strony przeciwnej | art. 89 § 1 | pierwsza czynność pełnomocnika |
@@ -71,17 +72,24 @@ pod reprezentowaną stroną „reprezentowany przez:” z pełnomocnikiem i adre
 gdy dotyczy; „Sygn. akt” wytłuszczona; tytuł wersalikami, wyśrodkowany. Nie myl stron: rolę bierz z akt
 (pozew, wezwanie, zarządzenie), nie z opisu użytkownika.
 
+**Wyróżnienia w uzasadnieniu:** każdy punkt rozdziału zaczyna się numerem i krótką tezą wytłuszczoną razem z nim, po niej
+zwykły tekst: „**1. Brak wskazania naruszenia.** Wezwanie powołuje się na…”. Teza ma 2–8 słów i mówi, co punkt wykazuje
+(nie „Uwagi ogólne”); sąd ma z samych tez odczytać tok argumentacji. Numeracja od 1 w każdym rozdziale; akapit, który
+rozwija ten sam punkt, bez numeru i bez wytłuszczenia. Wytłuszczone są też nagłówki rozdziałów, kolumn tabeli i etykieta
+„Podsumowanie.”. Wewnątrz zdań nie wytłuszczaj: wyróżnienie wszystkiego nie wyróżnia niczego. Petitum i lista dowodów bez tez.
+Rozdział z jednym krótkim akapitem nie wymaga tezy.
+
 ## 3. Minimalna mapa podstaw formalnych
 
 | Tryb | Podstawowe przepisy do sprawdzenia |
 |---|---|
 | KPC — pismo procesowe | art. 126–130 k.p.c.; przy pozwie także art. 187 k.p.c. |
-| KPC — apelacja | art. 367–373 k.p.c.; w szczególności art. 368–370 k.p.c. |
+| KPC — apelacja | art. 367–369, 371 i 373 k.p.c. (art. 370 i 372 uchylone); wymogi pisma: art. 368 k.p.c.; portal informacyjny (apelacja, zażalenie, wniosek o uzasadnienie i inne z katalogu): adwokat lub radca może przez niego wnosić (art. 14 ust. 2 ustawy Dz.U. 2025 poz. 1172), a od 1.03.2027 musi (art. 125¹ § 2 k.p.c.); pismo spoza katalogu wniesione portalem jest bezskuteczne (art. 125³ § 2 k.p.c.) |
 | KPC — zażalenie | przepisy o zażaleniu właściwe dla danego rodzaju postanowienia; sprawdź aktualny model zażaleniowy |
 | KPC — sprzeciw / zarzuty | właściwy przepis dla nakazu zapłaty i trybu, w którym został wydany |
 | KPK — pisma | art. 119–120 k.p.k. oraz przepisy szczególne dla środka zaskarżenia / zawiadomienia |
-| KPA — podania | art. 63–64 k.p.a. oraz przepisy szczególne dla odwołania, zażalenia, ponaglenia |
-| PPSA | przepisy PPSA właściwe dla skargi, zażalenia, skargi kasacyjnej i braków formalnych |
+| KPA — podania | art. 63–64 k.p.a. oraz przepisy szczególne dla odwołania, zażalenia, ponaglenia; ⛔ podanie na zwykły e-mail organu co do zasady pozostaje bez rozpoznania (art. 63 § 1) — pismo, e-Doręczenia albo konto w systemie organu |
+| PPSA | art. 46 (pierwsze pismo: PESEL albo KRS wnoszącego), 49 (braki: 7 dni, potem bez rozpoznania), 57 (skarga), 176 (skarga kasacyjna) oraz przepisy o zażaleniu |
 | Koszty cywilne | ustawa o kosztach sądowych w sprawach cywilnych, zwłaszcza właściwe przepisy o opłacie stałej / stosunkowej |
 
 ### 3a. Zapis powołań aktów
@@ -140,8 +148,9 @@ Decyzja: ✅ / ⚠️ / ⛔
 ```
 osoba fizyczna M  → Powód / Pozwany / Wnioskodawca
 osoba fizyczna F  → Powódka / Pozwana / Wnioskodawczyni
-spółka z o.o. / S.A. / spółka cywilna / fundacja / stowarzyszenie / gmina
-                  → Pozwana / Powódka (rodzaj żeński — "spółka")
+spółka z o.o. / S.A. / spółka jawna / fundacja / gmina
+                  → Pozwana / Powódka (rodzaj żeński)
+spółka cywilna    → nie ma zdolności sądowej (art. 64 § 1¹ KPC); stronami są wspólnicy
 bank / zakład ubezpieczeń / Skarb Państwa / powiat
                   → Pozwany (rodzaj męski)
 ```

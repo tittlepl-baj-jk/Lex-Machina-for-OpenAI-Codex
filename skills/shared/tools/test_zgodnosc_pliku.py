@@ -51,6 +51,10 @@ class Zgodnosc(unittest.TestCase):
     def test_numeracja_nieciagla(self):
         self.assertEqual(kody(PROJEKT, PROJEKT.replace("2. wezwanie", "3. wezwanie")), ["P6", "P7"])
 
+    def test_spis_pod_naglowkiem_markdown(self):
+        for naglowek in ("## ZAŁĄCZNIKI", "### **Załączniki:**"):
+            self.assertEqual(kody(PROJEKT.replace("Załączniki:", naglowek), PROJEKT), [])
+
     def test_czesc_robocza_pominieta(self):
         plik = PROJEKT + "\nCZĘŚĆ ROBOCZA\nkwota kontrolna 999 zł z 01.01.2020\n"
         self.assertEqual(kody(PROJEKT, plik), [])
@@ -71,6 +75,56 @@ class Zgodnosc(unittest.TestCase):
         self.assertEqual(wynik.returncode, 4, wynik.stdout + wynik.stderr)
         self.assertIn("FILE CHECK FAIL", wynik.stdout)
         self.assertIn("2 500,00", wynik.stdout)
+
+    def test_docx_lista_numerowana_automatycznie(self):
+        # Word i docx-js zapisują numer listy w w:numPr, nie w tekście: spis nadal ma 2 pozycje.
+        import docx
+        with tempfile.TemporaryDirectory() as tmp:
+            projekt = os.path.join(tmp, "projekt.md")
+            with open(projekt, "w", encoding="utf-8") as f:
+                f.write(PROJEKT)
+            d = docx.Document()
+            tresc, spis = PROJEKT.split("Załączniki:")
+            for linia in tresc.split("\n"):
+                d.add_paragraph(linia)
+            d.add_paragraph("Załączniki:")
+            for pozycja in ("umowa z 12.03.2026", "wezwanie do zapłaty"):
+                d.add_paragraph(pozycja, style="List Number")
+            plik = os.path.join(tmp, "pismo.docx")
+            d.save(plik)
+            wynik = subprocess.run([sys.executable, os.path.join(_TU, "zgodnosc_pliku.py"), "--projekt", projekt,
+                                    "--plik", plik], capture_output=True, text=True)
+        self.assertEqual(wynik.returncode, 0, wynik.stdout + wynik.stderr)
+
+    def test_kolumna_zalacznik_w_tabeli_dowodow_nie_jest_spisem(self):
+        # Kolumna „Załącznik” w wykazie dowodów zasłaniała spis pod pismem: „w projekcie 2, w pliku 0”.
+        import docx
+        wiersze = [("Lp.", "Dowód", "Załącznik"), ("1", "umowa", "nr 1"), ("2", "wezwanie", "nr 2")]
+        with tempfile.TemporaryDirectory() as tmp:
+            projekt = os.path.join(tmp, "projekt.md")
+            tresc, spis = PROJEKT.split("Załączniki:")
+            with open(projekt, "w", encoding="utf-8") as f:
+                f.write(tresc + "| " + " |\n| ".join(" | ".join(w) for w in wiersze) + " |\n\n**Załączniki:**" + spis)
+            d = docx.Document()
+            for linia in tresc.split("\n"):
+                d.add_paragraph(linia)
+            tabela = d.add_table(rows=0, cols=3)
+            for w in wiersze:
+                for komorka, tekst in zip(tabela.add_row().cells, w):
+                    komorka.text = tekst
+            for linia in ("Załączniki:" + spis).split("\n"):
+                d.add_paragraph(linia)
+            plik = os.path.join(tmp, "pismo.docx")
+            d.save(plik)
+            wynik = subprocess.run([sys.executable, os.path.join(_TU, "zgodnosc_pliku.py"), "--projekt", projekt,
+                                    "--plik", plik], capture_output=True, text=True)
+        self.assertEqual(wynik.returncode, 0, wynik.stdout + wynik.stderr)
+
+    def test_naglowek_bez_listy_nie_zaslania_spisu(self):
+        pozycje, reszta = z.spis_zalacznikow("Załącznik\nnr 1\n\n**Załączniki:****\n1. umowa\n2. faktura\n")
+        self.assertEqual(pozycje, [(1, "umowa"), (2, "faktura")])
+        self.assertIn("nr 1", reszta)
+        self.assertEqual(z.spis_zalacznikow("Załącznik\nnr 1\n")[0], [])
 
     def test_self_test(self):
         self.assertEqual(z.self_test(), 0)

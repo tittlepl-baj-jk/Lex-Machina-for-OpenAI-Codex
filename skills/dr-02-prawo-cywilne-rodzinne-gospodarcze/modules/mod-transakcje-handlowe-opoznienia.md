@@ -18,7 +18,7 @@ w transakcjach handlowych; t.j. Dz.U. 2023 poz. 1790.
 [Metryka ELI](https://eli.gov.pl/eli/DU/2023/1790/ogl) {RZĄD: 1};
 [tekst urzędowy](https://eli.gov.pl/api/acts/DU/2023/1790/text.html) {RZĄD: 1}.
 Metrykę, treść wskazanych niżej jednostek i sześć obwieszczeń odczytano
-27.08.2026. Jest to zapis wykonanej kontroli, NIE zwolnienie z HARD GATE:
+27.08.2026, siódme (M.P. 2026 poz. 1231) po jego ogłoszeniu 16.12.2026. Jest to zapis wykonanej kontroli, NIE zwolnienie z HARD GATE:
 przy zastosowaniu ponownie odczytaj przepis i każde potrzebne obwieszczenie.
 
 **Historia/aktualność:** wyszukiwania zmian z lat 2024–2026 nie ujawniły
@@ -50,6 +50,8 @@ Nieznanej dacie/statusowi nadaj **NIEUSTALONE**, nie przyjmuj ich domyślnie.
 3. Status publiczny ustal przez art. 4 pkt 2 i właściwe odesłanie do PZP.
    Status MŚP/dużego przedsiębiorcy wymaga kryteriów wskazanego w art. 4
    załącznika I do rozporządzenia 651/2014; sam wpis CEIDG/KRS nie wystarcza.
+   Od 1.01.2027 to rozporządzenie zastępuje (UE) 2026/2814 (art. 85), a ustawa nadal odsyła do 651/2014 —
+   przed zastosowaniem sprawdź, czy odesłanie zmieniono, i odczytaj definicję MŚP w obu załącznikach I.
    Nie wyliczaj progów ani powiązań z pamięci — odczytaj załącznik.
 4. Niższa stopa dotyczy wyłącznie dłużnika **publicznego będącego podmiotem
    leczniczym** w ustawowym rozumieniu art. 4 pkt 4. Inny publiczny dłużnik
@@ -79,7 +81,7 @@ Przy terminie ponad 120 dni zbadaj dodatkowo uprawnienie do zakończenia
 umowy i jego przesłanki z art. 7 ust. 3a–3b; samo przekroczenie 120 dni
 nie wystarcza bez pozostałych warunków.
 
-## 5. Pełny szereg stawek dla zakresu 2024–2026 — art. 4 pkt 3, art. 11b–11c
+## 5. Pełny szereg stawek dla zakresu od 1.01.2024 do 30.06.2027 — art. 4 pkt 3, art. 11b–11c
 
 Stopy procentowe rocznie. W każdym wierszu zweryfikowano oba warianty.
 Są to odsetki USTAWOWE za opóźnienie w transakcjach handlowych, nie
@@ -93,8 +95,9 @@ odsetki kapitałowe ani każda umowna stopa; odrębnie zbadaj umowę i jej grani
 | 2025-07-01 | 2025-12-31 | 13,25 | 15,25 | [M.P. 2025 poz. 602](https://eli.gov.pl/eli/MP/2025/602/ogl/pol/pdf) {RZĄD: 1} |
 | 2026-01-01 | 2026-06-30 | 12,00 | 14,00 | [M.P. 2025 poz. 1257](https://eli.gov.pl/eli/MP/2025/1257/ogl/pol/pdf) {RZĄD: 1} |
 | 2026-07-01 | 2026-12-31 | 11,75 | 13,75 | [M.P. 2026 poz. 642](https://eli.gov.pl/eli/MP/2026/642/ogl/pol/pdf) {RZĄD: 1} |
+| 2027-01-01 | 2027-06-30 | 11,75 | 13,75 | [M.P. 2026 poz. 1231](https://eli.gov.pl/eli/MP/2026/1231/ogl/pol/pdf) {RZĄD: 1} |
 
-**STOP poza zakresem:** data przed 01.01.2024 albo po 31.12.2026 = LUKA;
+**STOP poza zakresem:** data przed 01.01.2024 albo po 30.06.2027 = LUKA;
 pozyskaj kolejne obwieszczenia. Nie ekstrapoluj stopy z sąsiedniego okresu.
 Nie zmieniaj stopy w środku półrocza tylko dlatego, że RPP zmieniła stopę:
 ustawa wskazuje stany na 1 stycznia/1 lipca. Odrębnie kontroluj zmianę prawa.
@@ -128,7 +131,7 @@ tabelę NBP; data wystawienia faktury, data pozwu i bieżący kurs nie są zamie
 Waluta długu inna niż PLN wymaga osobnego, uzasadnionego ustalenia wartości
 do progów — nie używaj bez uzasadnienia kursu służącego przeliczeniu EUR.
 Ryczałt wiąż z transakcją, nie automatycznie z każdą fakturą. Przy prawidłowo
-uzgodnionych ratach sprawdź art. 11 ust. 2. Nie dubluj rekompensaty za tę samą
+uzgodnionych ratach ryczałt przysługuje od każdej niezapłaconej części (art. 11 ust. 2). Nie dubluj rekompensaty za tę samą
 podstawę. Roszczenie o rekompensatę nie podlega zbyciu (art. 10 ust. 4).
 Ponad ryczałt udokumentuj uzasadnione koszty odzyskania, w części go
 przewyższającej (art. 10 ust. 2). Art. 6 sam nie jest wskazany w art. 10
@@ -142,6 +145,9 @@ spoczywa na dłużniku (art. 11a); badaj okoliczności, nie sam podpis wierzycie
 Przy MŚP jako wierzycielu i dużym dłużniku zbadaj bezskuteczność zakazu
 przelewu po braku zapłaty, z wyłączeniem publicznego dłużnika (art. 9a).
 Nie utożsamiaj tego ze zbywalnością rekompensaty.
+Ustalenia, że termin zapłaty był rażąco nieuczciwy, wierzyciel może żądać przed
+upływem 3 lat od dnia, w którym zapłata nastąpiła lub zgodnie z ustawą powinna
+nastąpić; zrzeczenie się tego roszczenia jest nieważne (art. 11a ust. 3–4).
 Przedawnienie długu i odsetek ustal według podstawy roszczenia i historii;
 ustawa nie daje jednego uniwersalnego terminu dla wszystkich należności.
 Oceniaj zarzuty niewykonania, wad, potrącenia, zapłaty, niewłaściwego statusu

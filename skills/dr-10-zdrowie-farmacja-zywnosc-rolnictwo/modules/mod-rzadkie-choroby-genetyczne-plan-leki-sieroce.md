@@ -1,11 +1,11 @@
 # mod-rzadkie-choroby-genetyczne-plan-leki-sieroce
 
-**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38d, 38e).
-**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 7, 10, 14, 26, 30a, 30b, 35; 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
-**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132c, 132d; 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a, 189a, 189b; 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a).
-**Akt:** USIOZ (ustawa o systemie informacji w ochronie zdrowia) — t.j. Dz.U. 2026 poz. 1304.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** URef (ustawa o refundacji leków, środków spożywczych specjalnego przeznaczenia żywieniowego oraz wyrobów medycznych) — t.j. Dz.U. 2026 poz. 253 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 38e (dodany)).
+**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
+**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 19a, 20, 23c–23e, 23g–23i (dodane), 42d, 42f, 42i, 42j, 47c, 59b, 87a, 106, 154a (dodany), 188, 188e; 2025/1537 od 2026-07-01 — art. 20 ust. 10d, 23, 23f (dodany); 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 [OD 2026-12-31: 2026/1713] — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); przejściowe art. 7–10 ustawy 2026/1713).
+**Akt:** USIOZ (ustawa o systemie informacji w ochronie zdrowia) — t.j. Dz.U. 2026 poz. 1304 (zm. po t.j.: 2026/1607 [OD 2027-01-04: 2026/1607] — art. 7; przyszłe ujęte w t.j.: 2025/1705 [OD 2027-01-01: 2025/1705] — art. 3 ust. 3 pkt 11, art. 5 ust. 1 pkt 2 lit. c, art. 5 ust. 3a, art. 24).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-20
 **Rola w systemie:** odpowiedź na pytanie użytkownika o rzadkie choroby
@@ -14,7 +14,7 @@ genetyczne i wsparcie państwa — dotąd CAŁKOWITA LUKA w całym systemie.
 > ⛔ HARDGATE — zweryfikuj aktualny stan wdrożenia Planu dla Chorób
 > Rzadkich i listy refundacyjnej na ISAP/gov.pl przed użyciem — to
 > obszar w CIĄGŁEJ rozbudowie (kolejne edycje planu, kolejne listy
-> refundacyjne co 2 miesiące).
+> refundacyjne co 3 miesiące, art. 37 ust. 6 ustawy refundacyjnej).
 
 ---
 
@@ -65,15 +65,15 @@ genetyczne i wsparcie państwa — dotąd CAŁKOWITA LUKA w całym systemie.
     otwarte, MZ rozważa kolejne edycje, ale bez konkretnego zobowiązania.
   - ⚠️ **"MARTWY PUNKT" (mzdrowie.pl, czerwiec 2026):** ostateczne
     wdrożenie Systemu dla Chorób Rzadkich UZALEŻNIONE od wejścia w
-    życie odrębnej ustawy o systemie informacji w ochronie zdrowia
-    (SIOZ) — prace informatyczne ZAKOŃCZONE, ale system czeka na
+    życie NOWELIZACJI ustawy o systemie informacji w ochronie zdrowia
+    (sama ustawa obowiązuje — t.j. Dz.U. 2026 poz. 1304) — prace informatyczne ZAKOŃCZONE, ale system czeka na
     podstawę prawną do uruchomienia. To realne, aktualne wąskie
     gardło — nie samo istnienie Planu, tylko brak ustawowej podstawy
     dla jego kluczowego elementu informatycznego.
   ⭐ **Wniosek praktyczny:** przy sprawie dot. dostępu pacjenta do
   OECR/rejestru — Plan formalnie ISTNIEJE i jest aktywny (do końca
   2026), ale System dla Chorób Rzadkich (rejestr + karta pacjenta) NIE
-  jest jeszcze operacyjny z powodu braku ustawy SIOZ — to rozróżnienie
+  jest jeszcze operacyjny z powodu braku nowelizacji ustawy o SIOZ — to rozróżnienie
   ma znaczenie przy ocenie realnych praw pacjenta "na papierze" vs "w
   praktyce".
 ```
@@ -110,6 +110,15 @@ F) MONITOROWANIE realizacji planu
   szczególnie istotny przy CHOROBACH RZADKICH, gdzie personel medyczny
   spoza specjalizacji często NIE MA wiedzy o konkretnej jednostce
   chorobowej), Platforma Informacyjna "Choroby Rzadkie"
+□ [OD 2026-12-31: 2026/1713] PODSTAWA USTAWOWA — art. 47j–47r USOZ (rozdział 3b):
+  OECR = komórka organizacyjna zakładu leczniczego; OECR genetyczne / kliniczne
+  (art. 47j ust. 2); status nadaje minister zdrowia decyzją na 5 lat z certyfikatem
+  (art. 47j ust. 4, art. 47k, art. 47n); członek Europejskich Sieci Referencyjnych —
+  na dokument członkostwa (ust. 5), pozostali — po spełnieniu warunków z kwestionariusza
+  (ust. 6–8); cofnięcie decyzją (art. 47l); ponowny wniosek na rok przed upływem
+  okresu (art. 47r); obowiązki OECR (art. 47q). Przejściowe: status nadany przed
+  2026-12-31 trwa na czas przynależności do ERN, najdłużej 5 lat (art. 7 ustawy 2026/1713).
+  Do 2026-12-30 — brak regulacji ustawowej (status z aktów planu).
 ```
 
 ---
@@ -118,10 +127,16 @@ F) MONITOROWANIE realizacji planu
 
 ```
 □ DEFINICJA (prawo UE): "sierocy produkt leczniczy" — lek przeznaczony
-  do diagnozowania/zapobiegania/leczenia chorób RZADKICH, wobec
-  którego NIE OPŁACAŁOBY SIĘ producentowi ponosić normalnych kosztów
-  opracowania BEZ zachęt regulacyjnych — podstawa: Rozporządzenie (WE)
+  do diagnozowania/zapobiegania/leczenia stanu zagrażającego życiu lub
+  powodującego chroniczny ubytek zdrowia, gdy występuje u nie więcej niż
+  5 na 10 000 osób ALBO gdy bez zachęt zwrot kosztów opracowania byłby
+  mało prawdopodobny; ponadto brak zadowalającej metody albo znacząca
+  korzyść (art. 3 ust. 1) — podstawa: Rozporządzenie (WE)
   nr 141/2000 Parlamentu Europejskiego i Rady z 16.12.1999 r.
+  [OD 2028-12-24: rozporządzenie (UE) 2026/2648] — nowe rozporządzenie farmaceutyczne (Dz.U. L 2026/2648
+  z 3.12.2026, w życie 23.12.2026) uchyla rozporządzenia 141/2000, 726/2004 i 1901/2006 (art. 185).
+  Oznaczenia sierocego przyznane wcześniej pozostają, a 7-letni okres ważności liczy się od 24.12.2028;
+  wyłączność rynkowa ze starych wniosków — nadal według art. 8 rozp. 141/2000 (art. 186)
 
 ⭐ PROBLEM SYSTEMOWY (odnotowany przez ekspertów): leki sieroce
   stosowane w chorobach rzadkich HISTORYCZNIE KONKUROWAŁY o refundację
@@ -149,13 +164,20 @@ POSTĘP (stan na 2024-2025):
 
 Checklist praktyczny (refundacja):
 □ Sprawdź, czy KONKRETNY lek dla danej choroby rzadkiej figuruje na
-  AKTUALNEJ liście refundacyjnej (aktualizowanej co 2 miesiące) —
+  AKTUALNEJ liście refundacyjnej (aktualizowanej co 3 miesiące) —
   gov.pl/web/zdrowie → wykazy refundacyjne
-□ Jeśli lek NIE jest refundowany — rozważ ścieżkę WNIOSKU o objęcie
-  refundacją (procedura AOTMiT) lub RATUNKOWY DOSTĘP DO TECHNOLOGII
-  LEKOWEJ (RDTL, ⚠️ mechanizm istniejący w polskim systemie ochrony
-  zdrowia dla sytuacji wyjątkowych — NIE opracowany w pełni w tym
-  module, punkt startowy, sprawdź odrębnie)
+□ Jeśli lek NIE jest refundowany — pacjent NIE składa wniosku o objęcie
+  refundacją (składa go wnioskodawca, m.in. podmiot odpowiedzialny —
+  art. 2 pkt 27, art. 24 ust. 1 URef); dla pacjenta:
+  → RATUNKOWY DOSTĘP DO TECHNOLOGII LEKOWEJ (RDTL, art. 47d USOZ) —
+    uruchamia ŚWIADCZENIODAWCA (szpital), gdy wyczerpano technologie
+    finansowane ze środków publicznych i jest pozytywna opinia
+    konsultanta krajowego albo wojewódzkiego; do 3 miesięcy albo trzech
+    cykli, z możliwością kontynuacji; lek dopuszczony do obrotu i
+    dostępny na rynku; wyłączenia, m.in. po odmowie refundacji (art. 47f
+    ust. 3)
+  → lek sprowadzany z zagranicy na zapotrzebowanie — wniosek pacjenta o
+    refundację do ministra zdrowia (art. 39 URef)
 ```
 
 ---
@@ -172,9 +194,11 @@ Checklist praktyczny (refundacja):
 □ Czy pacjent POSIADA Paszport Pacjenta z Chorobą Rzadką — przydatny
   przy KAŻDYM kontakcie z placówką medyczną SPOZA specjalizacji
 □ Czy lek potrzebny pacjentowi jest już REFUNDOWANY — sprawdź
-  AKTUALNĄ listę, a jeśli nie — rozważ ścieżkę wnioskową
+  AKTUALNĄ listę, a jeśli nie — RDTL przez szpital albo wniosek o
+  refundację leku sprowadzanego z zagranicy (sekcja 4)
 □ Czy sprawa dotyczy DZIECKA urodzonego z ciężką/nieuleczalną chorobą —
-  sprawdź ŚWIADCZENIE "ZA ŻYCIEM" (4000 zł jednorazowo) i pozostałe
+  sprawdź ŚWIADCZENIE "ZA ŻYCIEM" (4000 zł jednorazowo; wniosek w 12 miesięcy
+  od narodzin — art. 10 ustawy, Dz.U. 2024 poz. 1829) i pozostałe
   świadczenia opiekuńcze — patrz `mod-ustawa-swiadczenia-rodzinne.md`
   (DR-04, rozbudowany 2026-07-20) dla PEŁNEGO opracowania wsparcia dla
   RODZIN i OPIEKUNÓW

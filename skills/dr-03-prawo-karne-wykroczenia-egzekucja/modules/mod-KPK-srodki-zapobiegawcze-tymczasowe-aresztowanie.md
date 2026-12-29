@@ -1,10 +1,10 @@
 # mod-KPK-srodki-zapobiegawcze-tymczasowe-aresztowanie
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 i 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k–607zb; 2026/901 od 2026-07-21 — art. 87).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Akt:** KPK — t.j. Dz.U. 2026 poz. 490 (zm. po t.j., w mocy: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/760 od 2026-06-12 — art. 213, 332; 2026/638 od 2026-05-28 — art. 25; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; przyszłe: 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
 **Akt:** KW — t.j. Dz.U. 2026 poz. 1372 (po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-18 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-18 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 2.0.0 | **Dodano:** 2026-08-13 | **Zaktualizowano:** 2026-08-25
 **Podstawa urzędowa:** KPK, Dz.U. 2026 poz. 490 t.j., tekst odczytany
@@ -33,7 +33,8 @@ zapobieżenia nowemu ciężkiemu przestępstwu.
   najmniej 8 lat pozbawienia wolności albo nieprawomocne skazanie przez
   sąd I instancji na co najmniej 3 lata; grożąca surowa kara może
   uzasadniać obawę utrudniania, ale nie zwalnia z indywidualnej oceny;
-- § 3: wyjątkowa podstawa prewencyjna dotycząca obawy nowego przestępstwa
+- § 3: wyjątkowa podstawa prewencyjna (tylko przy zarzucie zbrodni lub
+  umyślnego występku) dotycząca obawy nowego przestępstwa
   przeciwko życiu, zdrowiu lub bezpieczeństwu powszechnemu;
 - § 4: sąd uwzględnia rodzaj, charakter i nasilenie konkretnych obaw.
 
@@ -44,14 +45,14 @@ zapobieżenia nowemu ciężkiemu przestępstwu.
   nie wystarczy.
 - Art. 259 § 1: co do zasady odstąpienie przy poważnym zagrożeniu życia lub
   zdrowia albo wyjątkowo ciężkich skutkach dla oskarżonego lub rodziny.
-- Art. 259 § 2: TA nie stosuje się, gdy można przewidywać karę z
-  warunkowym zawieszeniem albo karę łagodniejszą niż pozbawienie wolności,
-  chyba że oskarżony ukrywa się, uporczywie nie stawia na wezwania lub w
-  inny bezprawny sposób utrudnia postępowanie albo nie można ustalić jego
-  tożsamości.
+- Art. 259 § 2: TA nie stosuje się, gdy można przewidywać karę z warunkowym
+  zawieszeniem lub łagodniejszą **albo że okres TA przekroczy przewidywany wymiar
+  kary bez zawieszenia**.
 - Art. 259 § 3: TA nie może być stosowane, gdy czyn jest zagrożony karą
-  pozbawienia wolności nieprzekraczającą roku, chyba że zachodzą wyjątki
-  wskazane w tym przepisie.
+  pozbawienia wolności nieprzekraczającą roku.
+- Art. 259 § 4 — wyjątki od § 2 i 3: ukrywanie się, uporczywe niestawiennictwo,
+  inne bezprawne utrudnianie, nieustalona tożsamość; od § 2 także wysokie
+  prawdopodobieństwo środka zabezpieczającego w zakładzie zamkniętym.
 
 ---
 
@@ -61,8 +62,9 @@ zapobieżenia nowemu ciężkiemu przestępstwu.
 
 - Prokurator niezwłocznie udostępnia podejrzanemu i obrońcy część akt
   zawierającą treść dowodów **dołączonych do wniosku** o zastosowanie albo
-  przedłużenie TA. Wyjątek dotyczy zeznań świadka, którego danych nie
-  ujawnia się na podstawie art. 184 § 1 KPK (art. 250 § 2b).
+  przedłużenie TA. Wyjątek: przy uzasadnionej obawie niebezpieczeństwa dla
+  życia, zdrowia albo wolności świadka lub osoby dla niego najbliższej prokurator
+  dołącza dowody z jego zeznań w wyodrębnionym zbiorze (art. 250 § 2b).
 - Podstawę orzeczenia o zastosowaniu albo przedłużeniu TA mogą stanowić
   ustalenia oparte na dowodach jawnych dla oskarżonego i obrońcy, z
   wyjątkiem dowodów z art. 250 § 2b (art. 249a § 1).
@@ -116,8 +118,10 @@ zastosowaniu TA”, jeżeli sąd w rzeczywistości odmówił zastosowania środk
   w którego okręgu prowadzi się postępowanie.
 - Droga zażalenia na postanowienie sądu wynika z zasad ogólnych; nie wolno
   z art. 252 wyprowadzać uniwersalnej reguły „ten sam sąd w składzie trzech
-  sędziów”. Art. 426 § 2 przewiduje zażalenia poziome tylko w wymienionych
-  tam sytuacjach.
+  sędziów” (wyjątek: art. 254 § 3). Art. 426 § 2 przewiduje zażalenia poziome
+  tylko w wymienionych tam sytuacjach, m.in. gdy sąd odwoławczy zastosuje TA
+  dopiero na skutek zażalenia prokuratora: zażalenie do innego równorzędnego
+  składu tego sądu.
 - Art. 460: termin wniesienia zażalenia wynosi 7 dni od ogłoszenia
   postanowienia, a gdy doręczenie jest wymagane — od doręczenia.
 - Art. 463 § 2: zażalenie dotyczące TA przekazuje się do rozpoznania w
@@ -125,7 +129,12 @@ zastosowaniu TA”, jeżeli sąd w rzeczywistości odmówił zastosowania środk
 - Art. 252 § 3: sąd rozpoznaje zażalenie dotyczące TA nie później niż w
   ciągu 7 dni od przekazania go wraz z niezbędnymi aktami.
 - Art. 254: oskarżony może w każdym czasie żądać uchylenia lub zmiany
-  środka; nowe okoliczności należy udokumentować.
+  środka; rozstrzyga najpóźniej w ciągu 3 dni prokurator, a po wniesieniu aktu
+  oskarżenia sąd (§ 1); nowe okoliczności należy
+  udokumentować. Zażalenie na rozstrzygnięcie wniosku TYLKO, gdy wniosek
+  złożono po co najmniej 3 miesiącach od postanowienia w przedmiocie środka
+  (§ 2); na postanowienie sądu rozpoznaje je ten sam sąd w składzie trzech
+  sędziów (§ 3).
 
 ---
 
@@ -189,9 +198,10 @@ obywatelskie, a art. 244 zatrzymanie przez Policję.
 
 ## 7. KONTAKT Z OBROŃCĄ PO 14 DNIACH — ART. 73 § 2–4
 
-W postępowaniu przygotowawczym prokurator może zastrzec swoją obecność
-przy porozumiewaniu się tymczasowo aresztowanego z obrońcą, a w szczególnie
-uzasadnionych wypadkach także kontrolę korespondencji. Zastrzeżenia te nie
+W postępowaniu przygotowawczym prokurator może — tylko w szczególnie
+uzasadnionych wypadkach i ze względu na dobro postępowania — zastrzec obecność
+swoją lub osoby upoważnionej przy porozumiewaniu się z obrońcą (§ 2) oraz
+kontrolę korespondencji (§ 3). Zastrzeżenia te nie
 mogą być utrzymywane ani dokonane po upływie 14 dni od dnia TA.
 
 Po upływie terminu ograniczenie wygasa z mocy ustawy. Obrońca powinien

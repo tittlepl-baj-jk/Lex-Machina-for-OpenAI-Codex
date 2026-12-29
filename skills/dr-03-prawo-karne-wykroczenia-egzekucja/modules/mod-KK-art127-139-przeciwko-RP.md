@@ -1,8 +1,8 @@
 # mod-KK-art127-139-przeciwko-RP
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-17
 **Rola w systemie:** wypełnia lukę PODNIESIONĄ DO WYSOKIEGO PRIORYTETU
@@ -41,8 +41,10 @@ nieadekwatne do bieżącej sytuacji geopolitycznej.
 
 ## 2. ART. 130 — SZPIEGOSTWO (radykalnie zaostrzone reformą z 17.08.2023)
 
-**Kontekst reformy:** ustawa z 13.01.2023 r., w życie od **17.08.2023 r.**
-— bezpośrednia reakcja ustawodawcy na wzrost zagrożenia szpiegowskiego
+**Kontekst reformy:** ustawa z 17.08.2023 r. (Dz.U. 2023 poz. 1834) —
+art. 130 i 131 w brzmieniu od **1.10.2023 r.** (art. 12 tej ustawy; reszta
+ustawy, w tym art. 112a KK, od 23.09.2023) (KOREKTA 2026-12-16: było
+„ustawa z 13.01.2023 r., w życie od 17.08.2023 r.”; ELI DU/2023/1834) — bezpośrednia reakcja ustawodawcy na wzrost zagrożenia szpiegowskiego
 związany z wojną Rosji przeciwko Ukrainie. Sankcje wzrosły DRASTYCZNIE
 względem stanu sprzed nowelizacji.
 
@@ -58,7 +60,7 @@ względem stanu sprzed nowelizacji.
 | 6 | Udział w działalności obcego wywiadu NIESKIEROWANEJ przeciwko RP, prowadzonej na jej terytorium BEZ ZGODY właściwego organu (⚠️ ZGODA właściwego organu działa jako KONTRATYP — ta sama działalność ZA ZGODĄ nie jest karalna) | **6 miesięcy - 8 lat** |
 | **7** | ⭐ **Kto, biorąc udział w działalności obcego wywiadu albo działając na jego rzecz, dokonuje DYWERSJI, SABOTAŻU lub dopuszcza się przestępstwa o charakterze TERRORYSTYCZNYM** — **BEZPOŚREDNI POMOST między szpiegostwem a sabotażem infrastruktury krytycznej** (patrz `mod-KK-art163-172-bezpieczenstwo-powszechne.md`) | nie krócej niż **10 lat ALBO dożywocie** |
 | 8 | Przygotowanie do przestępstwa z §7 | **6 miesięcy - 8 lat** |
-| 9 | "Szpiegostwo NIEUMYŚLNE" — kto wiadomość, której ujawnienie/wykorzystanie może wyrządzić szkodę RP, przekazuje podmiotowi, co do którego NA PODSTAWIE TOWARZYSZĄCYCH OKOLICZNOŚCI powinien i może przypuszczać, że bierze udział w działalności wywiadowczej (⚠️ przepis KONTROWERSYJNY w doktrynie — patrz niżej) | ⚠️ dokładny wymiar niepotwierdzony w pełni w tej sesji (fragment źródłowy urwany na "od trzech...") |
+| 9 | DEZINFORMACJA na rzecz obcego wywiadu — kto, biorąc udział w działalności obcego wywiadu albo działając na jego rzecz, rozpowszechnia nieprawdziwe lub wprowadzające w błąd informacje w celu wywołania poważnych zakłóceń w ustroju lub gospodarce RP, państwa sojuszniczego lub organizacji międzynarodowej, której członkiem jest RP, albo skłonienia ich organu do podjęcia/zaniechania czynności (KOREKTA 2026-12-16: było „Szpiegostwo NIEUMYŚLNE … powinien i może przypuszczać”; takiego typu nie ma w art. 130 — t.j. 2026/1342, brzmienie z 2023/1834) | nie krócej niż **8 lat** |
 
 **§7 — kluczowe dla kontekstu obecnej sytuacji bezpieczeństwa:** ten
 paragraf penalizuje DYWERSJĘ i SABOTAŻ dokonywane W RAMACH działalności
@@ -70,9 +72,12 @@ systemy sterowania, jeśli istnieje powiązanie z obcym wywiadem — możliwy
 ZBIEG kwalifikacji (art. 130 §7 + art. 165 §1 pkt 3/4), z art. 130 §7
 jako surowszym (min. 10 lat/dożywocie) ze względu na element wywiadowczy.
 
-**§9 — kontrowersja doktrynalna (odnotowana uczciwie):** krytycy (cyt. za
+**Kontrowersja doktrynalna dot. projektowanego „szpiegostwa nieumyślnego”
+(odnotowana uczciwie):** ⚠️ typ ten NIE występuje w art. 130 w t.j.
+2026/1342 (§9 dotyczy dezinformacji na rzecz obcego wywiadu — tabela wyżej;
+KOREKTA 2026-12-16: było „§9 — kontrowersja doktrynalna”); krytycy (cyt. za
 publikacją Uniwersytetu Wrocławskiego, seria "Nowa Kodyfikacja Prawa
-Karnego" 2023) wskazują, że przepis o "szpiegostwie nieumyślnym" używa
+Karnego" 2023) wskazywali, że przepis o "szpiegostwie nieumyślnym" używa
 "nieodpowiednich narzędzi", które MOGĄ POSŁUŻYĆ jako środek wywierania
 presji na działaczy organizacji pozarządowych (NGO) — z uwagi na
 nieostre kryterium "powinien i może przypuszczać" na podstawie
@@ -109,8 +114,10 @@ WARIANT 2 (§2) — dla DOKONANEGO art. 128 §2, 129, 130 §3/6/8:
 **Znaczenie strategiczne:** to jeden z NIEWIELU sposobów uniknięcia
 odpowiedzialności w tym rozdziale — kluczowe narzędzie dla obrony przy
 wczesnym etapie postępowania (przed pełnym wdrożeniem działalności
-szpiegowskiej). Wymaga ŁĄCZNEGO spełnienia obu przesłanek (zaniechanie +
-ujawnienie), nie wystarczy samo przerwanie działania.
+szpiegowskiej). Wymaga ŁĄCZNEGO spełnienia wszystkich przesłanek (§1: zaniechanie +
+ujawnienie; §2: także istotne starania o zapobieżenie), nie wystarczy samo
+przerwanie działania. Dokonany czyn z art. 130 §1, 2, 4, 5, 7 i 9 NIE jest
+objęty.
 
 ---
 
@@ -161,7 +168,7 @@ formalne zatrudnienie).
 **Znaczenie praktyczne w obecnym kontekście:** §2 oznacza, że polskie
 prawo karne może ścigać SZPIEGOSTWO i ZAMACH STANU wymierzone w PAŃSTWO
 SOJUSZNICZE (np. inne państwo NATO) na takich samych zasadach jak wobec
-RP — pod warunkiem wzajemności traktatowej. To bezpośrednio istotne przy
+RP — pod warunkiem, że państwo to zapewnia wzajemność (umowa nie jest wymagana). To bezpośrednio istotne przy
 sprawach o charakterze transgranicznym związanych z konfliktem na
 Wschodzie (np. działalność wywiadowcza wymierzona w państwo sojusznicze
 prowadzona z terytorium lub przy udziale osób w Polsce).
@@ -183,7 +190,10 @@ aktualność na isap.sejm.gov.pl przed użyciem w piśmie.
 
 ```
 START: Czy działanie jest wymierzone w niepodległość/integralność
-       terytorialną/ustrój konstytucyjny RP z użyciem/groźbą przemocy?
+       terytorialną/ustrój konstytucyjny RP (w art. 127 przemoc jest
+       znamieniem tylko przy zmianie ustroju, a § 1 wymaga też porozumienia z innymi;
+       w art. 128 § 1 celem jest usunięcie organu PRZEMOCĄ, § 3 — przemoc lub groźba
+       bezprawna)?
   TAK → art. 127 (zamach stanu) lub 128 (zamach na organ konstytucyjny)
   NIE → KROK 2
 
@@ -192,8 +202,9 @@ KROK 2: Czy sprawca ma formalne upoważnienie do reprezentowania RP
   TAK → art. 129 (zdrada dyplomatyczna)
   NIE → KROK 3
 
-KROK 3: Czy działanie wiąże się z OBCYM wywiadem działającym PRZECIWKO RP
-        (udział, wiadomości, organizacja, przygotowanie)?
+KROK 3: Czy działanie wiąże się z OBCYM wywiadem — przeciwko RP (udział,
+        wiadomości, organizacja, przygotowanie, dywersja, dezinformacja) albo
+        nieskierowanym przeciwko RP, lecz bez zgody na jej terytorium (§6)?
   TAK → art. 130 (szpiegostwo) — dobierz § wg tabeli sekcji 2, sprawdź
         czynny żal z art. 131 jeśli sprawca dobrowolnie zaprzestał
   NIE → KROK 4
@@ -210,7 +221,7 @@ KROK 5: Czy dotyczy znieważenia Narodu/RP/Prezydenta/przedstawiciela
 
 KROK 6: Czy poszkodowanym jest PAŃSTWO SOJUSZNICZE (nie RP)?
   TAK → sprawdź art. 138 §2 — możliwe odpowiednie zastosowanie
-        art. 127/128/130/131 pod warunkiem wzajemności traktatowej
+        art. 127/128/130/131, jeżeli państwo to zapewnia wzajemność
 ```
 
 ---

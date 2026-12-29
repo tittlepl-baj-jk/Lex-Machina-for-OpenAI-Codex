@@ -1,5 +1,20 @@
 # CHANGELOG — Analizator Umów v1
 
+- 1.77 (2026-12-27): korekta umowy IT: odesłanie do dokładnej polskiej sekcji; w pakiecie Rwandy wpis BRAK opracowania
+- 1.76 (2026-12-27): Uwagi z ocen pism: najem w interesie wynajmującego, korekta umowy IT, numer rachunku i rekompensata w wezwaniu, sprzeciw SPA-7 (KC, KPC, PrAut, UTH, charakterystyka energetyczna; ELI 2026-12-27)
+- 1.75 (2026-12-27): Regulamin sklepu: lista kompletności § 1a przed oddaniem, pouczenie i formularz odstąpienia jako załączniki
+- 1.74 (2026-12-27): Najem w interesie wynajmującego: przeliczenie kary dziennej na czynsz, próg zaległości, zasady usunięcia nakładów
+- 1.73 (2026-12-27): Umowy: lista typowych luk przed zamknięciem projektu, pozostałe ryzyka w wykazie, kontrola pod osobnym nagłówkiem; pisma proste: dane spółki i podpis (art. 206 KSH, ELI 2026-12-27), dowody we wniosku, założenia i sposób wniesienia w części roboczej
+- 1.72 (2026-12-27): Kontrola gotowego tekstu: limit kar a kara za odstąpienie, odbiór przed kolejnym etapem, serwis w godzinach pracy klienta; moduł IT: lista ochrony zamawiającego (SD-5); najem: kaucja a waloryzacja, bez ograniczania roszczeń wynajmującego
+- 1.71 (2026-12-27): Notatka i wykaz zmian językiem klienta; bez ustępstw z własnej inicjatywy w pierwszej wersji; najem komercyjny: lista ochrony wynajmującego
+- 1.70 (2026-12-27): Osobne ścieżki: korekta umowy i pisanie umowy (workflows/korekta-umowy.md, generator-umowy.md KROK 6); kontrola końcowa AU-POST przed AU-STRIP, żeby jej poprawki weszły do tekstu i pliku
+- 1.69 (2026-12-24): drugi przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-24)
+- 1.68 (2026-12-22): Porządki licencyjne: NOTICE (własna adaptacja commercial-legal-pl, ustalenia o API z prawo-pl-eli), teksty licencji Apache-2.0 i MIT, uzupełniona atrybucja
+- 1.67 (2026-12-22): PRZEGLĄD ŚCIEŻEK: spójne kroki i checkpointy, zasada wtrąceń (CP-GATE §3D), naprawa odesłań
+- 1.66 (2026-12-20): AKTUALNOŚĆ: rejestr zmian prawa 2023–2026 dla umów (praca, B2B, B2C i nieruchomości, IT/IP; ELI 2026-12-20), terminologia stara → obecna, korekta przesłanek użytkownika, zakaz orzeczeń z pamięci — JUR:umowy-aktualnosc
+- 1.65 (2026-12-19): J22: umowy nazwane KC (sprzedaż B2B, dostawa, dzierżawa, użyczenie, komis, przewóz, spedycja, przechowanie, skład, poręczenie, darowizna, dożywocie) — JUR:umowy-j22-kc-umowy-nazwane
+- 1.64 (2026-12-19): Wiersz J20: umowa spółki z o.o., wspólnicy, akcjonariusze, umowa wspólników (SHA)
+- 1.63 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
 - 1.62 (2026-12-08): konektory zus, knf, uokik we wtyczce (wzor aplikacji): interpretacje ZUS z BIP (skan jako obrazy stron), KNF/UKNF w pelnym zakresie dat, rejestr klauzul UOKiK z eksportu CSV; przypisanie do dr-02/04/06/15 i analizator-umow-v1
 - 1.61 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
 - 1.60 (2026-12-08): szukaj_klauzul_uokik.py: adres CSV rejestru zweryfikowany 2026-12-08 (7463 wpisy, windows-1250, srednik); tresc z kolumny 'Postanowienie wzorca umowy...', ostrzezenie przy kolumnie Uwagi (wynik apelacji/kasacji)

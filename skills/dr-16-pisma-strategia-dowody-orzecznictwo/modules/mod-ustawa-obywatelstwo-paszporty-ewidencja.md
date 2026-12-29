@@ -1,8 +1,14 @@
 # mod-DX — Obywatelstwo, paszporty, USC, ewidencja ludności i dokumenty publiczne
 
-**Stan prawny na dzień:** nieustalony w module — ustal w ELI przed powołaniem.
+**Akt:** UOP (ustawa o obywatelstwie polskim) — t.j. Dz.U. 2025 poz. 1611; sprawdzone z t.j. w ELI 2026-12-22.
+**Akt:** UEL (ustawa o ewidencji ludności) — t.j. Dz.U. 2026 poz. 384 (przyszłe: 2026/1206 [OD 2027-01-11: 2026/1206] — art. 23m ust. 1 pkt 3, 49a ust. 1; 2026/1656 [OD 2027-01-12: 2026/1656] — art. 49a (nowe brzmienie; udostępnianie z rejestru PESEL danych dowodów osobistych bankom, SKOK, firmom inwestycyjnym, TFI, zakładom ubezpieczeń); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 46 ust. 1 pkt 2); sprawdzone z t.j. w ELI 2026-12-22.
+**Akt:** UDO (ustawa o dowodach osobistych) — t.j. Dz.U. 2025 poz. 1753 (przyszłe: 2026/1206 [OD 2027-01-11: 2026/1206] — art. 68a ust. 1 pkt 3); sprawdzone z t.j. w ELI 2026-12-22.
+**Akt:** UDP (ustawa o dokumentach paszportowych) — t.j. Dz.U. 2026 poz. 196 (zm. po t.j.: 2026/1733 [OD 2027-06-19: 2026/1733] — art. 21 ust. 1 pkt 17 (dodany), ust. 3 pkt 2, 4); sprawdzone z t.j. w ELI 2026-12-22.
+**Akt:** PrASC — t.j. Dz.U. 2026 poz. 393; sprawdzone z t.j. w ELI 2026-12-22.
 
-**Hasła spraw:** wymeldowanie, zameldowanie, meldunek, wymeldować byłego partnera, paszport, dowód osobisty, PESEL, obywatelstwo polskie, akt urodzenia z zagranicy, transkrypcja.
+**Stan prawny na dzień:** 2026-12-18 (t.j. i nowelizacje w nagłówku **Akt:**; zmiany późniejsze sprawdź w ELI).
+
+**Hasła spraw:** wymeldowanie osoby, która wyprowadziła się z mieszkania, wymeldowanie, zameldowanie, meldunek, wymeldować byłego partnera, paszport, dowód osobisty, PESEL, obywatelstwo polskie, akt urodzenia z zagranicy, transkrypcja.
 
 ## Status modułu
 
@@ -24,7 +30,7 @@ Podstawą jest ISAP. Brzmienie przepisu, Dz.U., status aktu, tekst jednolity, no
 Nabycie/potwierdzenie/utrata obywatelstwa, paszport, dowód osobisty, PESEL, meldunek, akty urodzenia/małżeństwa/zgonu, transkrypcja aktów zagranicznych, sprostowanie/uzupełnienie aktów, odmowy organów.
 
 ## Organy i ścieżki instancyjne
-Wojewoda, minister właściwy, konsul, kierownik USC, organ gminy, WSA/NSA, sądy powszechne przy niektórych sprawach stanu cywilnego.
+Prezydent RP (nadanie obywatelstwa, zgoda na zrzeczenie), wojewoda, minister właściwy, konsul, kierownik USC, organ gminy, WSA/NSA, sądy powszechne przy niektórych sprawach stanu cywilnego.
 
 ## Intake — pytania obowiązkowe
 
@@ -38,7 +44,7 @@ Wojewoda, minister właściwy, konsul, kierownik USC, organ gminy, WSA/NSA, sąd
 8. Jaki jest cel klienta: uchylenie aktu, odszkodowanie, zabezpieczenie, dostęp do informacji, wstrzymanie wykonania, odpowiedzialność osoby, dowód do innej sprawy?
 
 ## Procedura
-Ustal, czy sprawa dotyczy statusu osoby, dokumentu, rejestru czy aktu stanu cywilnego. Statusowe sprawy wymagają pełnych dokumentów źródłowych i tłumaczeń. Przy odmowie stosuj KPA/PPSA, ale sprawdź tryby szczególne.
+Ustal, czy sprawa dotyczy statusu osoby, dokumentu, rejestru czy aktu stanu cywilnego. Statusowe sprawy wymagają pełnych dokumentów źródłowych i tłumaczeń. Przy odmowie stosuj KPA/PPSA, ale sprawdź tryby szczególne. Wyjątek: w sprawach nadania obywatelstwa i zgody na jego zrzeczenie KPA (poza doręczeniami) i PPSA nie stosuje się (art. 10 ust. 1 UOP), więc nie ma odwołania ani skargi do WSA. Od decyzji wojewody w sprawach obywatelstwa odwołanie rozpoznaje minister właściwy do spraw wewnętrznych (art. 10 ust. 4 UOP).
 
 ## Dowody
 Dowody: akty stanu cywilnego, dokumenty zagraniczne, apostille/legalizacja, tłumaczenia przysięgłe, decyzje, potwierdzenia obywatelstwa, dokumenty rodziców, historia meldunkowa, potwierdzenia PESEL.

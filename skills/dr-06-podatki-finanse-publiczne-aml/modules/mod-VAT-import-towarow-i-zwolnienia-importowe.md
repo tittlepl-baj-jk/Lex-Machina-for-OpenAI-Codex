@@ -1,16 +1,16 @@
 # Moduł — VAT: import towarów — wymiar i pobór (Dział VII, art. 33–40), procedura uproszczona art. 33a, miejsce świadczenia przy imporcie (art. 26a), zwolnienia z tytułu importu (Dział VIII rozdz. 3, art. 45–82a)
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i).
-**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
-**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 [OD 2027-01-01: 2026/1270] — m.in. art. 17, 33, 33a, 37, 83, 99, 103; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Akt:** UWT (ustawa o wychowaniu w trzeźwości i przeciwdziałaniu alkoholizmowi) — t.j. Dz.U. 2023 poz. 2151 (zm. po t.j.: 2026/875 [OD 2027-01-01: 2026/875] — art. 18; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 2¹, 9², 9³, 9⁶, 9⁷, 12, 13, 13¹, 13¹ᵃ, 13¹ᵇ, 13², 13³, 14, 14¹, 15, 21, 45², 45⁴, 45⁵, 46 (art. 13 ust. 1d — po upływie 18 mies., art. 13 ust. 1c i 45⁵ pkt 2 — po upływie 24 mies. od ogłoszenia 2026-12-15, art. 9 noweli); 2026/1703 [OD 2028-01-01: 2026/1703] — art. 11¹).
 **Akt:** UTyt (ustawa o ochronie zdrowia przed następstwami używania tytoniu) — t.j. Dz.U. 2026 poz. 1214.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**.
-> ⚠️ t.j. 2026/1263 OBEJMUJE Dz.U. 2025 poz. 894, 896, 1203, 1541, 1811; Dz.U. 2026 poz. 507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 846. ⏳ Po t.j.: Dz.U. 2026 poz. 1270 [OD 2027-01-01: 2026/1270] — sprawdź w ELI przed każdym powołaniem.
+> ⚠️ Ten tekst jednolity obejmuje nowele 2025/894, 2025/896, 2025/1203, 2025/1541, 2025/1811, 2026/507 (⛔ art. 6 — art. 96 ust. 3e–3f — w życie dopiero 1.11.2028, art. 31 pkt 4; do tej daty NIE stosować), 2026/846. ⏳ Zmiany po t.j. — wiersz „Akt: VAT” powyżej; każdą sprawdź w ELI przed powołaniem.
 >
 > ⛔ **HARD GATE — `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md`.** Ten moduł opisuje obszar
 > o najwyższej w całej ustawie gęstości odesłań do prawa celnego UE (UKC)
@@ -80,13 +80,36 @@
   procedury z art. 33a.
 
 ⭐ art. 33 ust. 2–3 — organ celny OKREŚLA podatek w drodze decyzji,
-  gdy kwota w zgłoszeniu jest nieprawidłowa.
-⭐ art. 33b — DEKLARACJA IMPORTOWA (VAT-IM, VAT-IM/A) przy odprawie
-  scentralizowanej.
-⭐ art. 34–37 — decyzje organu celnego, korekty, zabezpieczenia.
-⭐ art. 38–40 — odpowiednie stosowanie przepisów celnych; zwrot podatku
-  nienależnie pobranego. ⛔ Zweryfikuj zakres odesłania w ISAP przed
-  budowaniem argumentacji na przepisach UKC.
+  gdy kwota w zgłoszeniu jest nieprawidłowa: stwierdzona PRZED zwolnieniem
+  towaru — ust. 2, PO zwolnieniu — ust. 2a (decyzja co do różnicy).
+  [OD 2027-01-01: 2026/1270] ust. 1 pkt 3 — przy uproszczeniach z art. 166
+  i 182 UKC podatek wykazuje się w zgłoszeniu uzupełniającym.
+⭐ art. 33b — DEKLARACJA IMPORTOWA przy odprawie scentralizowanej;
+  do naczelnika UCS i z wpłatą podatku do 16. dnia miesiąca po miesiącu
+  powstania obowiązku, nie później niż przed złożeniem deklaracji podatkowej
+  (ust. 2–3; wpłata z zastrzeżeniem art. 33a);
+  w brzmieniu od 2026-11-18 (2026/1446): ust. 1a — przy zgłoszeniu przez
+  przedstawiciela pośredniego deklarację składa podatnik, na rzecz
+  którego składane jest zgłoszenie; ust. 2 — składana za pomocą środków
+  komunikacji elektronicznej; ust. 2a — zakres danych; ust. 5 — nowa
+  delegacja (dotychczasowe rozporządzenie z art. 33b ust. 5 — wzory
+  VAT-IM — utraciło moc, art. 6 noweli; nowe: Dz.U. 2026 poz. 1494 od
+  2026-11-18, składanie przez PUESC). Deklaracje za okresy sprzed
+  2026-11-18 — przepisy dotychczasowe (art. 2 noweli).
+⭐ art. 34 — decyzja w innych przypadkach (ust. 1, 1a); odwołanie do
+  dyrektora IAS za pośrednictwem naczelnika UCS (ust. 3), zakres
+  odesłania do UKC, Prawa celnego i OP — ust. 4. Art. 35–36 uchylone.
+⭐ art. 37 — zapłata w 10 DNI od doręczenia decyzji (ust. 1); odsetki:
+  zasada — PEŁNA stawka od dnia po powstaniu obowiązku podatkowego
+  (ust. 1a); 50 % — tylko gdy wniosek z art. 33 ust. 3 złożono w 6 mies.
+  od przyjęcia zgłoszenia i zapłacono w 10 dni od powiadomienia
+  (ust. 1aa pkt 1); 150 % — przy kontroli z urzędu, gdy zaniżenie
+  przekracza 25 % kwoty należnej i 5-krotność minimalnego wynagrodzenia
+  (ust. 1aa pkt 2), oraz przy decyzji z art. 34 (ust. 1ab).
+  [OD 2027-01-01: 2026/1270] stawka 50 % (ust. 1aa pkt 1) UCHYLONA;
+  odsetki z ust. 1a — tylko przy długu celnym z art. 79 UKC lub kontroli.
+⛔ art. 40 — nadpłacony podatek importowy NIE podlega zwrotowi, jeżeli
+  pomniejszył podatek należny.
 ```
 
 ### ⭐⭐⭐ PROCEDURA UPROSZCZONA (art. 33a) — rozliczenie w JPK_V7
@@ -100,29 +123,34 @@
   środków.
 
 ⭐⭐ WARUNKI (art. 33a ust. 2 i n.) — sprawdzaj ŁĄCZNIE:
-  □ status **zarejestrowanego podatnika VAT CZYNNEGO**
+  □ status **zarejestrowanego podatnika VAT CZYNNEGO** (ust. 1;
+    ust. 2 pkt 1 lit. b — „potwierdzenie zarejestrowania” — uchylona
+    w brzmieniu od 2026-11-18, 2026/1446: dokumentu już się nie składa)
   □ przedstawienie naczelnikowi urzędu celno-skarbowego zaświadczeń
     o BRAKU ZALEGŁOŚCI we wpłatach należnych podatków oraz składek
-    na ubezpieczenie społeczne (⭐ zaświadczenia mają ograniczony
-    okres ważności — w praktyce ok. 6 miesięcy; zweryfikuj aktualny
-    wymóg, bo bywa zastępowany OŚWIADCZENIEM)
-  □ zawiadomienie/wniosek do naczelnika UCS o zamiarze stosowania
-    art. 33a
-  □ ⭐ ALTERNATYWA: status **AEO** (upoważniony przedsiębiorca,
-    art. 38 UKC) albo pozwolenie na stosowanie uproszczeń celnych
-    (art. 166 UKC — zgłoszenie uproszczone / wpis do rejestru
-    zgłaszającego) — daje łagodniejszy reżim
+    na ubezpieczenie społeczne przekraczających 3 % (odrębnie z każdego
+    tytułu), wydanych nie wcześniej niż 6 miesięcy przed importem
+    (ust. 2 pkt 1), albo OŚWIADCZEŃ tej samej treści pod rygorem
+    odpowiedzialności karnej (ust. 2a–2b)
+  □ zgłoszenia celne dokonywane przez PRZEDSTAWICIELA bezpośredniego
+    lub pośredniego (ust. 2 pkt 3)
+  □ ⭐ z warunku przedstawiciela (i tylko z niego) zwalnia status **AEO**
+    (art. 38 UKC) albo pozwolenie na uproszczenie z art. 166 oraz
+    art. 182 UKC (ust. 2d)
+  □ odrębnego zawiadomienia o zamiarze stosowania art. 33a ustawa nie
+    wymaga (ust. 2 pkt 2 i ust. 4 uchylone)
 
 ⛔⛔ SKUTEK UBOCZNY, KTÓRY BYWA POMIJANY: skorzystanie z art. 33a
-  wiąże się z obowiązkiem rozliczania VAT **MIESIĘCZNIE** — dla firmy
-  na kwartałach oznacza to trwałą zmianę rytmu sprawozdawczego.
+  wiąże się z obowiązkiem rozliczania VAT **MIESIĘCZNIE** (art. 99
+  ust. 3a pkt 3) — powrót do kwartałów nie wcześniej niż po 12 miesiącach
+  od ostatniego miesiąca kwartału, w którym był import (art. 99 ust. 4a).
   ⭐ SPRZĘŻENIE: to jest realny konflikt z art. 21 (metoda kasowa)
   i art. 99 ust. 2–3 → `mod-VAT-rejestracja-zaplata-metoda-kasowa-
   likwidacja.md`, sekcja 6c. Doradzając art. 33a małemu podatnikowi,
   policz koszt utraty kwartalnego rozliczenia.
 ```
 
-### ⛔⛔ SANKCJA ZA NIEROZLICZENIE — MECHANIZM DWUSTOPNIOWY
+### ⛔⛔ SKUTKI NIEROZLICZENIA — KOREKTA, POTEM UTRATA PRAWA DLA ZGŁOSZENIA
 
 ```
 ⭐ KROK 1 — OKNO NAPRAWCZE: gdy podatnik nie rozliczył w całości
@@ -138,23 +166,17 @@
 
 ⛔ KROK 2 — UTRATA PRAWA: po bezskutecznym upływie terminu podatnik
   TRACI prawo do rozliczania w deklaracji podatku z tego zgłoszenia
-  celnego → obowiązek ZAPŁATY kwoty podatku WRAZ Z ODSETKAMI.
+  celnego → obowiązek ZAPŁATY kwoty podatku WRAZ Z ODSETKAMI (ust. 7).
+  ⛔ Zapłata obciąża SOLIDARNIE przedstawiciela bezpośredniego lub
+  pośredniego (ust. 8), chyba że działa dla podatnika z AEO albo
+  z pozwoleniem z art. 166 oraz art. 182 UKC (ust. 8a).
 
-⛔⛔ KROK 3 — SANKCJA SYSTEMOWA (najdotkliwsza): naczelnik urzędu
-  celno-skarbowego może w drodze decyzji POZBAWIĆ podatnika prawa
-  do korzystania z procedury uproszczonej na okres **36 MIESIĘCY**,
-  licząc od okresu rozliczeniowego następującego po miesiącu
-  doręczenia decyzji.
-  ⭐ DECYZJA MA CHARAKTER FAKULTATYWNY („może") — to jest KLUCZOWY
-  punkt zaczepienia obrony: należy wykazać okoliczności przemawiające
-  za odstąpieniem (incydentalność, brak uszczuplenia, natychmiastowa
-  korekta). ⛔ Zweryfikuj aktualne brzmienie i linię orzeczniczą
-  w orzeczenia.nsa.gov.pl przez `orzeczenia-sadowe-v2`.
-  ⭐ Decyzja → odwołanie 14 dni (Ordynacja) → `mod-OP-ordynacja-podatkowa`.
+⭐ POZBAWIENIE PRAWA DO PROCEDURY NA 36 MIESIĘCY — już NIE obowiązuje
+  (art. 33a ust. 9–12 uchylone); nie powoływać i nie straszyć klienta.
 
-⭐ KOREKTA PO ZAPŁACIE: gdy podatnik zapłacił podatek organowi celnemu
-  (z uwagi na niedochowanie wymogów), a wykazał go też w deklaracji —
-  koryguje w deklaracji za okres, w którym dokonał wpłaty.
+⛔ KOREKTA PO ZAPŁACIE „w deklaracji za okres wpłaty” — już NIE
+  obowiązuje: podstawą był dawny art. 33a ust. 9, dziś uchylony; nie
+  powoływać. O korekcie deklaracji stanowi dziś ust. 6a.
 ```
 
 ### ⭐ SYSTEMY I DOKUMENTY
@@ -191,31 +213,42 @@
   □ towarów objętych procedurą USZLACHETNIANIA CZYNNEGO
   □ towarów objętych ODPRAWĄ CZASOWĄ z całkowitym zwolnieniem
     od należności celnych przywozowych
+  □ (pkt 11) towarów w przesyłkach do 150 EUR rozliczanych w IOSS — gdy
+    przy imporcie podano organowi celnemu ważny numer IOSS (nie dotyczy
+    wyrobów akcyzowych)
   □ towarów POWRACAJĄCYCH z państwa trzeciego, zwolnionych od cła,
     dokonywany przez podatnika, który wcześniej te towary wywiózł
     (⭐ tzw. powrotny przywóz — częste przy reklamacjach i targach)
   □ przywożonych do portów własnych połowów przez podmioty
     rybołówstwa morskiego
+  ⛔ ust. 2–3: zwolnienia dla uszlachetniania czynnego, odprawy czasowej
+    i połowów NIE stosuje się, gdy powstaje obowiązek uiszczenia cła
+    (przy uszlachetnianiu czynnym także po zamknięciu procedury zgodnie
+    z art. 324 rozporządzenia 2015/2447)
 
 ⭐ art. 46–50 — definicje i zwolnienia dla mienia osobistego /
   przesiedlenia (⭐ warunki co do okresu posiadania i zamieszkiwania
   — zweryfikuj w ISAP przy konkretnej sprawie)
 
 ⛔⛔ art. 51 — PRZESYŁKI O MAŁEJ WARTOŚCI (historycznie: równowartość
-  **22 EUR**) — ⚠️⚠️ **STATUS WYMAGA BEZWZGLĘDNEJ WERYFIKACJI**:
+  **22 EUR**) — ⛔ **UCHYLONY** (t.j. 2026/1263), zwolnienia nie ma:
   pakiet VAT e-commerce zniósł na poziomie unijnym zwolnienie dla
   małych przesyłek (usunięcie tytułu IV dyrektywy 2009/132/WE
-  **z dniem 1 lipca 2021 r.**). ⛔ NIE POWOŁUJ progu 22 EUR bez
-  sprawdzenia aktualnego statusu art. 51 w ISAP — dostępne opracowania
+  **z dniem 1 lipca 2021 r.**). ⛔ NIE POWOŁUJ progu 22 EUR — opracowania
   opisujące ten próg pochodzą sprzed reformy i są mylące.
   ⭐ W miejsce zniesionego zwolnienia weszła **IOSS** dla przesyłek
   ≤150 EUR → `mod-VAT-podatek-od-towarow-i-uslug.md` (OSS/IOSS)
-  oraz art. 138a–138h.
+  oraz art. 138a–138h. Bez IOSS: art. 138i — zgłaszający operator pocztowy
+  lub AEO może pobrać VAT od odbiorcy najpóźniej przy doręczeniu i wpłacić
+  go do 16. dnia następnego miesiąca; od 2026-11-04 (2026/1446) musi złożyć
+  naczelnikowi UCS oświadczenie o tym rozliczaniu (ust. 2 pkt 2 lit. b), a do
+  16. dnia następnego miesiąca także deklarację miesięczną (ust. 5).
 
 ⚠️ art. 52 — przesyłki OD OSOBY FIZYCZNEJ DO OSOBY FIZYCZNEJ
-  (równowartość **45 EUR**), przy warunkach: brak przeznaczenia
-  handlowego, brak odpłatności wobec nadawcy; z LIMITAMI ILOŚCIOWYMI
-  dla alkoholu, tytoniu, perfum (przekroczenie limitu = CAŁKOWITE
+  (równowartość **45 EUR**), przy ŁĄCZNYCH warunkach: brak przeznaczenia
+  handlowego, brak odpłatności wobec nadawcy, OKAZJONALNY charakter
+  przesyłek (ust. 1 pkt 1–3); z LIMITAMI ILOŚCIOWYMI
+  dla alkoholu, tytoniu, perfum, kawy i herbaty (przekroczenie limitu = CAŁKOWITE
   wyłączenie zwolnienia dla danej kategorii).
   ⛔⛔ ALERT ORZECZNICZY: TSUE zakwestionował polską konstrukcję
   art. 52 ust. 1 w zakresie warunku „odbiorcy PRZEBYWAJĄCEGO na
@@ -230,17 +263,20 @@
   zastosował wprost wykładnię TSUE z C-405/24, uwzględniając skargę
   spółki obsługującej celnie import paczek dla odbiorców w Polsce i w
   innych państwach UE. Potwierdzone 3+ źródłami (studio.pwc.pl, mddp.pl,
-  lex4you.pl) — BEZPIECZNE do powołania. ⚠️ NIE POTWIERDZONE w tej
-  sesji: czy przepis krajowy (art. 52 ust. 1) został formalnie
-  ZNOWELIZOWANY w ślad za tym wyrokiem, czy funkcjonuje nadal w
-  brzmieniu niezgodnym (z obowiązkiem prounijnej wykładni przez organy)
-  — sprawdź aktualny stan w ELI (RZĄD 1) przed powołaniem w piśmie.
+  lex4you.pl) — BEZPIECZNE do powołania. ✅ art. 52 ust. 1 w brzmieniu
+  od 2026-11-04 (2026/1446, art. 1 pkt 7 i art. 7 noweli): z wprowadzenia
+  do wyliczenia SKREŚLONO wyrazy „przebywającej na terytorium kraju” —
+  ustawa nie wymaga już przebywania odbiorcy w Polsce. Dla importu
+  sprzed 2026-11-04 — dotychczasowe brzmienie z wykładnią prounijną
+  (C-405/24, I FSK 110/21).
 
 ⭐ art. 53–80 — kazuistyka zwolnień celowych (m.in. towary dla
   organizacji charytatywnych, dla osób niepełnosprawnych, próbki,
   materiały reklamowe, dokumenty, wyposażenie naukowe, paliwo
   w standardowych zbiornikach).
-⭐ art. 81–82a — delegacje i zwolnienia rozporządzeniowe.
+⭐ art. 81 — zwolnienia z art. 47–80 tylko wtedy, gdy zastosowano zwolnienie
+  od CŁA (wyjątki: art. 56 i art. 74 ust. 1 pkt 19).
+⭐ art. 82–82a — delegacje i zwolnienia rozporządzeniowe.
   ⭐⭐ AKT WYKONAWCZY KLUCZOWY: rozporządzenie MF z 20.12.2013
   w sprawie zwolnień od podatku od towarów i usług oraz warunków
   stosowania tych zwolnień — ✅ t.j. **Dz.U. 2025 poz. 832**
@@ -272,8 +308,8 @@
   w postaci obowiązku rozliczeń MIESIĘCZNYCH?
 □ Przy uchybieniu w art. 33a — czy okno korekty 4 MIESIĄCE jeszcze
   biegnie? Czy podatnik ma status AEO/art. 166 UKC (dłuższy termin)?
-□ Przy decyzji o pozbawieniu prawa na 36 miesięcy — podniesiono
-  FAKULTATYWNOŚĆ decyzji jako podstawę obrony?
+□ Czy ustalono solidarną odpowiedzialność przedstawiciela celnego
+  (art. 33a ust. 8–8a)?
 □ Przy zwolnieniu importowym — sprawdzono STATUS przepisu w ISAP,
   a nie w opracowaniu sprzed 2021 r.? (⛔ pułapka art. 51 / 22 EUR)
 □ Czy sprawa nie wymaga równoległego sprawdzenia mod-UCC-clo,
@@ -301,13 +337,8 @@
   państwie UE → WNT w Polsce)
 - DR-06/`mod-OP-ordynacja-podatkowa` (odwołanie od decyzji, odsetki)
 - `orzeczenia-sadowe-v2` (TSUE ws. art. 52 — ✅ ZWERYFIKOWANE 2026-08-20,
-  patrz wyżej; NSA ws. sankcji 36-miesięcznej — ⚠️ F-19 punkt e
-  CZĘŚCIOWO: mechanizm ustawowy [art. 33a ust. 10-11 — fakultatywność
-  decyzji, wyjątek dla uchybień "nieistotnych"/"sporadycznych"]
-  POTWIERDZONY wielokrotnie w źródłach wtórnych, ALE konkretna
-  sygnatura NSA budująca "linię orzeczniczą" NIE ZNALEZIONA w tej
-  sesji — punkt startowy dla przyszłej sesji, jeśli teza sądowa
-  [a nie tylko ustawowa] będzie potrzebna w konkretnej sprawie)
+  patrz wyżej; sankcja 36-miesięczna — przepis [art. 33a ust. 9–12]
+  uchylony, F-19 punkt e bezprzedmiotowy)
 
 ---
 
@@ -320,7 +351,7 @@ RZĄD 2 — lexlege.pl / przepisy.gofin.pl (zakresy artykułów, brzmienie
   art. 45, 51, 52)
 RZĄD 2 — praktyka art. 33/33a: mddp.pl (01.2026), taxmachine.pl (05.2026 —
   AIS/IMPORT PLUS od 19.06.2025), porozmawiajmyopodatkach.pl, lexplay.pl
-  (sankcja 36 miesięcy, fakultatywność decyzji), asl.pl (02.2026)
+  (sankcja 36 miesięcy — opis nieaktualny, przepis uchylony), asl.pl (02.2026)
 RZĄD 2 — eur-lex.europa.eu: usunięcie tytułu IV dyrektywy 2009/132/WE
   z 1.07.2021 (zniesienie zwolnienia dla przesyłek ≤22 EUR)
 RZĄD 2 — studio.pwc.pl: sygnalizacja wyroku TSUE ws. art. 52 ust. 1

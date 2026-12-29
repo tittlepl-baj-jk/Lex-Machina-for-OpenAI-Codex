@@ -1,9 +1,9 @@
 # Fałszerstwa dokumentów, pieniędzy i papierów wartościowych (art. 270-277d, 310 KK) v1.0.0 (dodany 2026-07-16)
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 1, 87, 122; 2026/846 od 2026-10-01 — art. 16b, 80f, 133, 137, 138, 140).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Akt:** KKS — t.j. Dz.U. 2025 poz. 633 (zm. po t.j., w mocy: 2026/347 od 2026-03-18 — art. 80cb–80cc; 2026/421 od 2026-04-14 — art. 113; 2026/901 od 2026-07-21 — art. 122; 2026/846 od 2026-10-01 — art. 16b (uchylony), 80f, 133, 140; 2026/846 [OD 2026-12-26: 2026/846] — art. 137, 138, 140 § 1 zd. 1 (art. 35 pkt 2 ustawy 2026/846); przyszłe: 2026/1509 [OD 2029-07-01: 2026/1509] — art. 53 § 30c, uchylenie art. 80g; do czynów sprzed 2029-07-01 brzmienie dotychczasowe — art. 6 ustawy 2026/1509).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ Do 2026-07-16 Rozdział XXXIV KK ("Przestępstwa przeciwko wiarygodności
 > dokumentów", art. 270-277d) i Rozdział XXXVII KK (art. 310-316, obrót
@@ -51,13 +51,16 @@ dokumentu jako autentycznego (niekoniecznie sam go fałszując)?
 │  autentyczny (np. żart, wzór szkoleniowy nigdy nie użyty) → BRAK
 │  przestępstwa z art. 270 (element celu jest znamieniem koniecznym —
 │  SN uchylał wyroki za pominięcie tego w opisie czynu)
+│  ⚠️ Wzór/żart o cechach dokumentu PUBLICZNEGO: wytworzenie, oferowanie, zbycie,
+│  przechowywanie w celu zbycia repliki → art. 58 ustawy o dokumentach publicznych
+│  (Dz.U. 2026 poz. 1208) — do 2 lat PW
 │
 └─ TAK → SPRAWDŹ WARIANT
    │
    ├─ Podrobienie/przerobienie DOKUMENTU ZWYKŁEGO (nie tożsamości) w celu
    │  użycia za autentyczny, LUB użycie takiego dokumentu
-   │   → ART. 270 §1 KK — grzywna, ograniczenie wolności albo pozbawienie
-   │     wolności OD 3 MIESIĘCY DO LAT 5
+   │   → ART. 270 §1 KK — pozbawienie wolności OD 3 MIESIĘCY DO LAT 5
+   │     (grzywna lub ograniczenie wolności: §2a — wypadek mniejszej wagi)
    │
    ├─ Wypełnienie BLANKIETU/WEKSLA IN BLANCO opatrzonego cudzym podpisem,
    │  NIEZGODNIE z wolą podpisanego i NA JEGO SZKODĘ (lub użycie takiego)
@@ -65,9 +68,8 @@ dokumentu jako autentycznego (niekoniecznie sam go fałszując)?
    │
    ├─ Podrobienie/przerobienie DOKUMENTU TOŻSAMOŚCI (dowód, paszport,
    │  prawo jazdy, legitymacja) w celu użycia za autentyczny
-   │   → ART. 270 §2 KK (wariant tożsamościowy w niektórych ujęciach
-   │     doktryny bywa numerowany odrębnie) — surowsze traktowanie w
-   │     praktyce orzeczniczej ze względu na wagę dokumentu
+   │   → ART. 270 §1 KK (typ ogólny; §2 dotyczy blankietu) — waga dokumentu
+   │     wpływa na wymiar kary, nie na kwalifikację
    │
    ├─ WYPADEK MNIEJSZEJ WAGI (np. jednorazowy, niska szkodliwość,
    │  sprawca niekarany, dokument mało istotny)
@@ -117,10 +119,11 @@ okoliczności MAJĄCEJ ZNACZENIE PRAWNE?
 fałszywy (forma/autentyczność); w art. 271 dokument jest autentyczny
 (prawdziwy wystawca), ale jego TREŚĆ kłamie. Klasyczny błąd kwalifikacyjny:
 mylenie "kto podpisał" (270) z "co jest napisane" (271).
-⚠️ Zbieg z prawem podatkowym: nierzetelna faktura bywa kwalifikowana jako
-art. 62 §2 KKS (lex specialis) zamiast art. 271 KK — SN, postanowienie
-z 15.11.2013, II KK 295/13. Sprawdź też warianty fakturowe 270a/271a/277a-d
-w mod-KKS-karny-skarbowy-i-AML.md — NIE dubluj tych dwóch ścieżek.
+⚠️ Zbieg z prawem podatkowym: nierzetelna faktura — dawniej art. 62 §2 KKS
+traktowano jako lex specialis wobec art. 271 KK; od uchwały SN z 24.01.2013,
+I KZP 19/12, przyjmuje się idealny zbieg (art. 8 §1 KKS) i stosuje KAŻDY
+z tych przepisów — tak SN, postanowienie z 15.11.2013, II KK 295/13. Sprawdź
+też warianty fakturowe 270a/271a/277a-d w mod-KKS-karny-skarbowy-i-AML.md.
 ```
 
 ---
@@ -132,8 +135,9 @@ w mod-KKS-karny-skarbowy-i-AML.md — NIE dubluj tych dwóch ścieżek.
 │   → ART. 274 KK — grzywna, ograniczenie wolności albo pozbawienie
 │     wolności DO LAT 2
 │
-├─ Sprawca POSŁUGUJE SIĘ dokumentem tożsamości innej osoby (lub jej
-│  prawami majątkowymi) ALBO taki dokument KRADNIE/PRZYWŁASZCZA
+├─ Sprawca POSŁUGUJE SIĘ dokumentem stwierdzającym tożsamość innej osoby
+│  albo jej prawa majątkowe (także bezprawnie wywozi/przesyła go za
+│  granicę — §2, ta sama kara) ALBO taki dokument KRADNIE/PRZYWŁASZCZA
 │   → ART. 275 §1 KK — grzywna, ograniczenie wolności albo pozbawienie
 │     wolności DO LAT 2
 │
@@ -172,23 +176,23 @@ uczestnictwo w spółce (akcja, obligacja, weksel, list zastawny)?
 │  przechowywanie/przewożenie/przesyłanie/pomoc w zbyciu lub ukryciu W TYM
 │  CELU
 │   → ART. 310 §2 KK — pozbawienie wolności OD ROKU DO LAT 10
+│   ⚠️ Sprawca sam otrzymał falsyfikat jako prawdziwy i puścił go w obieg
+│   → ART. 312 KK — grzywna / ograniczenie wolności / do roku PW
 │
 ├─ WYPADEK MNIEJSZEJ WAGI
 │   → ART. 310 §3 KK — sąd MOŻE zastosować nadzwyczajne złagodzenie kary
 │     (fakultatywne, nie automatyczne obniżenie ustawowego zagrożenia)
 │
 └─ PRZYGOTOWANIE do czynu z §1 lub §2
-    → ART. 310 §4 KK — kara pozbawienia wolności (odrębny, złagodzony
-      wymiar — zweryfikuj aktualną górną/dolną granicę w ISAP przed
-      cytowaniem w piśmie, źródła rozbieżne co do precyzyjnego brzmienia)
+    → ART. 310 §4 KK — od 3 miesięcy do 5 lat pozbawienia wolności
 
 ⚠️ NIE MYLIĆ z art. 306 KK (usuwanie/podrabianie/przerabianie znaku
 identyfikacyjnego, daty produkcji/przydatności towaru) — inny rozdział,
 inne dobro chronione (uczciwość obrotu gospodarczego, nie pieniądz).
 ⚠️ Pieniądz BEZGOTÓWKOWY (zapis na koncie) nie może być "podrobiony" w
-sensie fizycznym — przedmiotem czynu może być tu co najwyżej NOŚNIK
-(np. sfałszowana karta), co często prowadzi do kwalifikacji z innych
-przepisów (oszustwo komputerowe art. 287 KK, przestępstwa kartowe).
+sensie fizycznym — przedmiotem czynu może być tu co najwyżej NOŚNIK.
+Podrobiona lub przerobiona karta płatnicza to „inny środek płatniczy” z art. 310
+§1 KK (SN, V KK 39/03, 7.10.2003); inne czyny bez fałszu nośnika — m.in. art. 287 KK.
 ```
 
 ---
@@ -212,8 +216,10 @@ PODPIS FAKSYMILOWY (mechaniczne odwzorowanie podpisu — pieczątka, druk):
 
 KOPIA / REPRODUKCJA DOKUMENTU (skan, kserokopia, zdjęcie):
   → NIE ma mocy dokumentu urzędowego dopóki nie zostanie POŚWIADCZONA ZA
-    ZGODNOŚĆ Z ORYGINAŁEM (art. 129 §2 KPC) — przez notariusza, adwokata/
-    radcę prawnego w zakresie prowadzonej sprawy, lub organ.
+    ZGODNOŚĆ Z ORYGINAŁEM (art. 129 §2 KPC) — przez notariusza albo
+    występującego w sprawie pełnomocnika strony: adwokata, radcę
+    prawnego, rzecznika patentowego, albo radcę/referendarza Prokuratorii
+    Generalnej RP; na żądanie przeciwnika trzeba złożyć oryginał (§1).
   → NIEODPOWIEDNIO poświadczona reprodukcja to PROBLEM DOWODOWY (sąd może
     odmówić mocy dowodowej, żądać oryginału — art. 129 §4 KPC), nie
     automatycznie przestępstwo — ale jeśli ktoś świadomie przedstawia
@@ -249,7 +255,7 @@ dowodowy.
 | Art. 310 §1 | Podrabianie pieniędzy/papierów wartościowych | 5 – 25 lat |
 | Art. 310 §2 | Puszczanie w obieg | 1 – 10 lat |
 | Art. 310 §3 | Wypadek mniejszej wagi | nadzw. złagodzenie (fakultatywne) |
-| Art. 310 §4 | Przygotowanie | ⚠️ zweryfikuj dokładny wymiar w ISAP |
+| Art. 310 §4 | Przygotowanie | 3 m-ce – 5 lat |
 
 ⚠️ WSZYSTKIE wartości do potwierdzenia na isap.sejm.gov.pl przed użyciem
 w piśmie procesowym — ta tabela to punkt startowy analizy, nie substytut

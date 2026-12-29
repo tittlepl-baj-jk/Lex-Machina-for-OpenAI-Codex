@@ -1,7 +1,7 @@
 # Ochrona zabytków / obiekty użyteczności publicznej — część 4: DPS/hospicja, linie napowietrzne
 
-**Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389.
-**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 1, 2, 8f, 8g, 8h, 14, 15, 17, 20, 37ea, 37eb, 37eba, 37ebb, 37ec, 37ed, 37ee, 37eea, 37ef, 37efa, 37g; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
+**Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389 (przyszłe ujęte w t.j.: 2025/1792 [OD 2027-06-17: 2025/1792] — art. 7a ust. 1 pkt 6 lit. b tiret trzecie (uchylone), art. 7a ust. 3 (dodany), art. 24 ust. 6 (dodany)).
+**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 [OD 2027-01-01: 2026/781] — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 
 > Część modułu `mod-ochrona-zabytkow-obiekty-uzytecznosci-publicznej.md`
@@ -21,16 +21,23 @@
   2025 poz. 51** (na podstawie art. 57 ust. 8 ustawy o pomocy
   społecznej) — dostępny na sip.lex.pl/isap.sejm.gov.pl
 
-WYMOGI LOKALOWE (art. 6 rozporządzenia):
+WYMOGI LOKALOWE (§ 6 ust. 1 rozporządzenia):
+  → Liczba miejsc w domu: nie większa niż **100** (pkt 1 lit. d)
+  → Budynek i otoczenie bez barier architektonicznych; wielokondygnacyjny —
+    winda dla osób niepełnosprawnych (w domach z art. 56 pkt 3–5 ustawy
+    zalecana) (pkt 1 lit. a–b)
+  → System przyzywowo-alarmowy i system sygnalizacji pożarowej (pkt 1
+    lit. c); w budynku dla nie więcej niż 10 mieszkańców, ze stale obecnym
+    personelem, dopuszczalne autonomiczne czujki dymu (ust. 1b)
   → Pokój JEDNOOSOBOWY: min. **9 M²**
   → Pokój WIELOOSOBOWY: min. **6 M²/OSOBĘ**, przy czym:
     • dla osób poruszających się SAMODZIELNIE: max **3 OSOBY** w pokoju
     • dla osób LEŻĄCYCH: max **4 OSOBY** w pokoju
   → Wyposażenie KAŻDEGO mieszkańca: łóżko/tapczan, szafa, stół,
     krzesła, szafka nocna + odpowiednia liczba wyprowadzeń
-    elektrycznych (w domach dla osób UZALEŻNIONYCH — wyprowadzenia
-    MUSZĄ być zabezpieczone przed dostępem dzieci — nietypowy,
-    specyficzny wymóg dla tej podkategorii)
+    elektrycznych (w domach dla DZIECI I MŁODZIEŻY niepełnosprawnych
+    intelektualnie, art. 56 pkt 5 ustawy, wyprowadzenia MUSZĄ być
+    zabezpieczone przed dostępem dzieci)
   → TOLERANCJA: pokój nadal SPEŁNIA normy, jeśli odstępstwo poniżej
     wymaganej wartości NIE przekracza **5%**
 
@@ -41,16 +48,18 @@ INDYWIDUALNY PLAN WSPARCIA MIESZKAŃCA — OBOWIĄZKOWY TERMIN:
     uznana za konieczną dla tej specyficznej grupy)
   → Koordynacja: "pracownik pierwszego kontaktu" wskazany przez
     mieszkańca (jeśli stan zdrowia na to pozwala); w domach dla osób
-    uzależnionych — koordynuje WYŁĄCZNIE specjalista/instruktor
-    terapii uzależnień
+    uzależnionych — koordynuje specjalista psychoterapii/instruktor
+    terapii uzależnień LUB osoba przeszkolona w oddziaływaniach
+    terapeutyczno-rehabilitacyjnych
 
 USŁUGI OBOWIĄZKOWE (katalog minimalny): praca socjalna, terapia
   zajęciowa, dostęp do biblioteki/prasy, organizacja świąt/uroczystości,
   możliwość kontaktu z duchownym zgodnie z wyznaniem, regularny
   kontakt z dyrektorem domu
 
-ZEZWOLENIE NA PROWADZENIE: wymaga określonych dokumentów (wg wzoru
-  wniosku), wydawane w trybie odrębnym od zwykłego zezwolenia na
+ZEZWOLENIE NA PROWADZENIE: WOJEWODA właściwy ze względu na położenie
+  domu (art. 57 ust. 1–2 ustawy o pomocy społecznej; także dla JST);
+  wymaga określonych dokumentów (wg wzoru wniosku), wydawane w trybie odrębnym od zwykłego zezwolenia na
   działalność gospodarczą — kontrola STANDARDU usług, nie tylko
   warunków lokalowych
 
@@ -60,8 +69,12 @@ ZEZWOLENIE NA PROWADZENIE: wymaga określonych dokumentów (wg wzoru
   `dr-10-zdrowie-farmacja-zywnosc-rolnictwo/modules/mod-ustawa-dzialalnosc-lecznicza-pacjent.md`) — WYMOGI
   lokalowe/sanitarne WYNIKAJĄ z OGÓLNYCH przepisów dla podmiotów
   leczniczych (nie z odrębnej, specyficznej dla hospicjów normy
-  powierzchniowej analogicznej do DPS) — NIE ZNALEZIONO w tej sesji
-  dedykowanego rozporządzenia analogicznego do tego dla DPS — jeśli
+  powierzchniowej analogicznej do DPS) — sprawdź
+  rozp. MZ z 26.03.2019 ws. szczegółowych wymagań dla pomieszczeń i
+  urządzeń podmiotu leczniczego (t.j. Dz.U. 2022 poz. 402), a przy
+  świadczeniach finansowanych przez NFZ także rozp. MZ z 29.10.2013 ws.
+  świadczeń gwarantowanych z zakresu opieki paliatywnej i hospicyjnej
+  (t.j. Dz.U. 2022 poz. 262) — jeśli
   potrzebna GŁĘBSZA analiza wymogów hospicyjnych, WYMAGA odrębnego,
   dedykowanego wyszukiwania w przyszłej turze
 
@@ -84,7 +97,9 @@ między różnymi poradnikami internetowymi):
   (C) PAS OCHRONNY — uwzględnia BEZPIECZNE ODSTĘPY IZOLACYJNE między
       przewodem pod napięciem a innymi obiektami — SZERSZY niż (A)/(B)
   (D) ⚠️ ODRĘBNA, CZWARTA kategoria: STREFA OCHRONNA ze względu na
-      POLE ELEKTROMAGNETYCZNE (limit 1 kV/m) — NIE jest tym samym co
+      POLE ELEKTROMAGNETYCZNE (limit 1 kV/m dla 50 Hz — tylko tereny
+      przeznaczone pod zabudowę mieszkaniową; miejsca dostępne dla
+      ludności: 10 kV/m, Dz.U. 2019 poz. 2448, załącznik) — NIE jest tym samym co
       odległość izolacyjna! Dla 110 kV to **14,5 M**, dla 400 kV to
       **33 M** — ZNACZĄCO WIĘKSZE niż "proste" odległości izolacyjne
       cytowane w wielu poradnikach (stąd pozorne rozbieżności między
@@ -134,9 +149,13 @@ ORIENTACYJNE WARTOŚCI ODLEGŁOŚCI IZOLACYJNEJ (pozioma, wg norm PN —
 
 SŁUŻEBNOŚĆ PRZESYŁU: jeśli linia/słup już istnieje na działce z
   ustanowioną służebnością — WŁAŚCICIEL NIE MOŻE żądać usunięcia; BEZ
-  ustanowionej służebności — właściciel MOŻE wnioskować o przesunięcie
-  linii LUB o odszkodowanie (patrz DR-02 dla pełnych szczegółów
-  cywilnoprawnych służebności przesyłu)
+  ustanowionej służebności — właściciel MOŻE żądać odpowiedniego
+  WYNAGRODZENIA w zamian za ustanowienie służebności (art. 305² § 2 KC)
+  albo usunięcia naruszeń (art. 222 § 2 KC); NAJPIERW sprawdź inny tytuł
+  przedsiębiorcy: decyzję ograniczającą korzystanie z nieruchomości
+  (art. 124 UGN i dawne odpowiedniki) oraz ZASIEDZENIE służebności (art.
+  292 KC; co do okresu sprzed 3.08.2008 — wyrok TK z 2.12.2025, P 10/16,
+  skutki sporne) → DR-02 `kc-zobowiazania/czesc-04-aneks-d-sluzebnosci.md`
 
 WOLNOSTOJĄCA STACJA TRANSFORMATOROWA (odrębny budynek, NIE wbudowana
   — uzupełnienie do sekcji 7 wyżej): odległość od INNYCH budynków

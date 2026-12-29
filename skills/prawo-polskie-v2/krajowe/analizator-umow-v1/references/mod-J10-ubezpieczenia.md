@@ -9,8 +9,13 @@
 >
 > ⛔ ZAKRES vs J8: jeśli ubezpieczającym jest KONSUMENT (osoba fizyczna, cel niezwiązany
 > z działalnością) → wczytaj `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-J8-b2c.md` (klauzule abuzywne, rejestr UOKiK).
+> ⛔ CARGO/STATKI W ŻEGLUDZE MORSKIEJ i REASEKURACJA: art. 805–834 KC NIE stosuje się (art. 820 KC); ubezpieczenia
+> morskie reguluje Kodeks morski (art. 292 i n., Dz.U. 2023 poz. 1309 t.j. ze zm.), także gdy umowa obejmuje
+> dowóz lądowy związany z przewozem morskim (art. 292 § 2).
 > Przy ubezpieczeniu grupowym pracowniczym, gdzie ubezpieczonym jest konsument —
 > wczytaj OBA moduły (relacja ubezpieczający-pracodawca = B2B; ochrona ubezpieczonego = B2C).
+> Klauzule abuzywne (art. 385¹–385³ KC) stosuje się odpowiednio także, gdy ubezpieczającym jest
+> osoba fizyczna prowadząca działalność (art. 805 § 4 KC) — wtedy również wczytaj J8.
 
 ---
 
@@ -40,9 +45,9 @@ PRAWO (art. 807 §1 KC — weryfikuj): postanowienia OWU lub umowy SPRZECZNE z p
   → Wiele przepisów KC o ubezpieczeniach jest semiimperatywnych: OWU mogą odbiegać
     TYLKO NA KORZYŚĆ uprawnionego (np. art. 817 §3 — korzystniejsze terminy wypłaty).
 
-PRAWO (art. 812 §8 KC — weryfikuj brzmienie): jeżeli treść umowy/OWU różni się na
-  NIEKORZYŚĆ ubezpieczającego od wcześniej przedstawionych warunków, ubezpieczyciel
-  ma obowiązek zwrócić na to uwagę na piśmie przy zawarciu — inaczej zmiany nie wiążą.
+PRAWO (art. 812 §8 KC — weryfikuj brzmienie): różnicę między treścią umowy a OWU
+  ubezpieczyciel przedstawia ubezpieczającemu na piśmie PRZED zawarciem umowy — inaczej nie może
+  powołać się na różnicę niekorzystną dla ubezpieczającego (nie dotyczy umów negocjowanych).
 
 ⚠ SEKWENCJA ANALITYCZNA OWU:
   KROK 1: ustal dział i grupę (DUiR) → reżim szczególny?
@@ -94,12 +99,13 @@ REKOMENDACJA:
 PRAWO (art. 815 KC — weryfikuj): ubezpieczający ma obowiązek podać znane okoliczności,
   o które ubezpieczyciel pytał. Podanie nieprawdy → ubezpieczyciel nie odpowiada za skutki.
 PRAWO (art. 818 KC): OWU mogą nakładać obowiązek zawiadomienia o wypadku w terminie;
-  naruszenie → możliwość odpowiedniego zmniejszenia świadczenia (jeśli wpłynęło na szkodę).
+  naruszenie z winy umyślnej lub rażącego niedbalstwa → możliwość odpowiedniego zmniejszenia
+  świadczenia, jeżeli zwiększyło szkodę lub uniemożliwiło ustalenie okoliczności wypadku (§ 3).
 PRAWO (art. 826 KC): obowiązek ratowania przedmiotu / minimalizacji szkody.
 
 PUŁAPKA: OWU przewidują utratę CAŁOŚCI świadczenia za drobne uchybienie proceduralne
   (np. spóźnione zgłoszenie o 1 dzień) bez związku z rozmiarem szkody.
-  → Często sprzeczne z KC (art. 818 §3 — zmniejszenie tylko w zakresie wpływu na szkodę).
+  → Często sprzeczne z KC (art. 818 §3 — tylko odpowiednie zmniejszenie, przy winie umyślnej lub rażącym niedbalstwie).
 
 REKOMENDACJA:
   → sankcje proporcjonalne i tylko gdy naruszenie wpłynęło na ustalenie/rozmiar szkody
@@ -109,15 +115,20 @@ REKOMENDACJA:
 **UB-4 — Termin wypłaty i zaliczki (MEDIUM)**
 ```
 PRAWO (art. 817 KC — weryfikuj): świadczenie w terminie 30 DNI od zawiadomienia o wypadku;
-  gdy wyjaśnienie okoliczności niemożliwe w tym terminie — w ciągu 14 dni od ich wyjaśnienia,
+  gdy wyjaśnienie okoliczności niemożliwe w tym terminie — w ciągu 14 dni od dnia, w którym
+  przy zachowaniu należytej staranności wyjaśnienie było MOŻLIWE (nie od faktycznego wyjaśnienia),
   ale BEZSPORNĄ część należy wypłacić w 30 dni. OWU mogą przewidzieć terminy KORZYSTNIEJSZE.
 
 PUŁAPKA: OWU wydłużające termin ponad KC → nieważne (art. 807 — pogorszenie pozycji).
+UBEZPIECZENIA OBOWIĄZKOWE (np. OC zawodowa): dodatkowo limit 90 dni od zawiadomienia o szkodzie, chyba że
+  ustalenie odpowiedzialności lub wysokości zależy od procesu karnego albo cywilnego (art. 14 ust. 2 ustawy, Dz.U. 2026 poz. 783)
 REKOMENDACJA: klauzula zaliczki na poczet bezspornej części + odsetki za opóźnienie.
 ```
 
 **UB-5 — D&O i OC zawodowa: zakres czasowy i triggery (HIGH RISK)**
 ```
+PRAWO (art. 822 § 2–3 KC): jeżeli umowa nie stanowi inaczej, OC obejmuje zdarzenia z okresu
+  ubezpieczenia; strony mogą przyjąć szkody powstałe, ujawnione lub zgłoszone w tym okresie.
 PUŁAPKA „claims-made" vs „act-committed": polisa claims-made pokrywa roszczenia
   ZGŁOSZONE w okresie ubezpieczenia → po wygaśnięciu polisy brak ochrony za dawne zdarzenia,
   jeśli nie wykupiono okresu dodatkowego zgłaszania (run-off / extended reporting).
@@ -154,9 +165,9 @@ WERYFIKUJ:
 PUŁAPKA: okresy karencji (brak ochrony przez pierwsze miesiące), wyłączenie chorób
   „istniejących przed zawarciem", sankcja za niepełną deklarację zdrowotną.
 
-PRAWO (art. 815 + art. 834 KC — weryfikuj): w ubezpieczeniu na życie po upływie
-  określonego czasu (np. 3 lat) ubezpieczyciel co do zasady nie może podnosić zarzutu
-  zatajenia — sprawdź aktualne brzmienie i wyjątki.
+PRAWO (art. 815 + art. 834 KC — weryfikuj): w ubezpieczeniu na życie, jeżeli do
+  wypadku doszło po upływie 3 lat od zawarcia umowy, ubezpieczyciel nie może podnieść zarzutu podania
+  nieprawdziwych wiadomości ani zatajenia choroby (liczy się data wypadku, nie data zgłoszenia ani odmowy); umowa/OWU mogą ten termin tylko SKRÓCIĆ (art. 834).
 
 REKOMENDACJA: precyzyjne pytania ankiety medycznej; unikać klauzul „dowolnej" odmowy.
 ```
@@ -164,8 +175,12 @@ REKOMENDACJA: precyzyjne pytania ankiety medycznej; unikać klauzul „dowolnej"
 **UB-8 — Wypowiedzenie i odstąpienie (MEDIUM)**
 ```
 PRAWO (art. 812 §4 KC — weryfikuj): przy umowie na okres > 6 miesięcy ubezpieczający
-  ma prawo odstąpienia w terminie 30 dni, a gdy jest przedsiębiorcą — 7 dni od zawarcia.
-PRAWO (art. 830 KC): ubezpieczający może wypowiedzieć ubezpieczenie na życie w każdym czasie;
+  ma prawo odstąpienia w terminie 30 dni, a gdy jest przedsiębiorcą — 7 dni od zawarcia;
+  składka za okres udzielonej ochrony i tak się należy.
+PRAWO (art. 26 ust. 1 i 4 DUiR): UFK — odstąpienie także w 60 dni od otrzymania pierwszej rocznej informacji;
+  zakład wypłaca wartość jednostek pomniejszoną najwyżej o 4% (i ewentualny koszt ochrony).
+PRAWO (art. 830 KC): ubezpieczający może wypowiedzieć ubezpieczenie osobowe w każdym czasie, z zachowaniem
+  terminu z umowy lub OWU, a w razie jego braku ze skutkiem natychmiastowym (§ 1);
   ubezpieczyciel — tylko w przypadkach wskazanych w ustawie (art. 830 §3 — weryfikuj).
 ```
 
@@ -179,11 +194,13 @@ Gdy spór dotyczy nie treści polisy, lecz SPOSOBU jej zaproponowania:
 □ APK — analiza wymagań i potrzeb (art. 8 ust. 1 ustawy o dystrybucji — weryfikuj):
   dystrybutor miał obowiązek ustalić wymagania/potrzeby klienta i zaproponować
   umowę z nimi zgodną (art. 8 ust. 3). Brak APK / niezgodność = podstawa odpowiedzialności.
-□ IPID — ustandaryzowany dokument o produkcie (dla działu II) — czy doręczony przed zawarciem?
+□ IPID — ustandaryzowany dokument o produkcie (dla działu II; art. 8 ust. 4) — czy doręczony przed zawarciem?
+  Wyjątek: przy dużych ryzykach dystrybutor nie ma obowiązku przekazania tych informacji (art. 9 ust. 8)
 □ Obowiązki informacyjne dystrybutora, konflikt interesów (zwł. produkty inwestycyjne).
 □ Rola pośrednika: agent (działa za zakład) vs broker (działa za klienta) — różna odpowiedzialność.
 
-→ Roszczenia z mis-sellingu: Rzecznik Finansowy (rf.gov.pl), sąd powszechny.
+→ Roszczenia z mis-sellingu: sąd powszechny; Rzecznik Finansowy (rf.gov.pl) tylko dla klienta będącego
+  OSOBĄ FIZYCZNĄ, także przedsiębiorcy (art. 2 pkt 1 ustawy, Dz.U. 2026 poz. 823) — nie dla spółek.
 ```
 
 ---

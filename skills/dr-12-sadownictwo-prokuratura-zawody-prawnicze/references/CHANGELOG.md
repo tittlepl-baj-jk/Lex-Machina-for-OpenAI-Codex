@@ -1,5 +1,29 @@
 # CHANGELOG — dr-12-sadownictwo-prokuratura-zawody-prawnicze
 
+- 4.69 (2026-12-23): przegląd modułów z pełnym odczytem przepisów (ELI 2026-12-23)
+- 4.68 (2026-12-23): Weryfikacja sygnatur w źródłach alternatywnych: SN niedostępne w bazie, sądy powszechne, NSA i WSA; sprostowane tezy, daty i sygnatury
+- 4.67 (2026-12-23): Orzeczenia SN sprawdzone w pełnych tekstach z API SN: poprawione tezy, daty i cytaty
+- 4.66 (2026-12-23): Inspekcja modułów DR z ELI (partie 9-15): poprawki przepisów, terminów i kwot; migawka stanu 2026-12-23
+- 4.65 (2026-12-23): inspekcja 155 modułów i map z ELI 2026-12-23: poprawki terminów, kar, właściwości, organów, numerów t.j.
+- 4.64 (2026-12-23): Inspekcja kolejnych 75 najstarszych modulow DR: korekty z ELI (KK, KW, KP, KPA, PrFarm, cudzoziemcy, compliance)
+- 4.63 (2026-12-23): Inspekcja 68 najstarszych modulow DR: terminy, organy, kary, progi i numery pomocowe porownane z ELI/EUR-Lex 2026-12-23; T28: 4 nowe wzorce
+- 4.62 (2026-12-22): Kontrola treści z ELI (W-9), test różnicowy artykułów przy zmianie t.j. (W-10), kontrola odwrotna; poprawki treści i brakujące wiersze aktów w modułach
+- 4.61 (2026-12-22): Sądy dyscyplinarne izb adwokackich: przegląd 24 izb z listy NRA, drugie i trzecie orzeczenie Poznania (SD 30/21, SD 20/22) z biblioteki plików; gdzie szukać orzeczeń WSD KIRP po zamknięciu portalu
+- 4.60 (2026-12-22): Przegląd ustaw i modułów (ELI 2026-12-22, poz. 1–1756): nowelizacje 2026/1752 i 2026/1754, przepisy 2026/1621, 2026/1605 i 2026/1632 już w mocy, daty stanu prawnego modułów zgodne z datą sprawdzenia
+- 4.59 (2026-12-22): Nowy moduł dr-09/mod-PRD-rejestracja-pojazdow; check_nowelizacje.py: nowelizacje aktów bez t.j. i dalsze etapy wejścia w życie (T58); uzupełnione nagłówki i rejestr zmian (ELI 2026-12-22)
+- 4.58 (2026-12-22): migawka stanu prawnego przeliczona po scaleniu z main (2026-12-22)
+- 4.57 (2026-12-22): przegląd PrEn: 2026/1709 (data przeglądu)
+- 4.56 (2026-12-19): NOWY mod-ustawa-nieodplatna-pomoc-prawna (t.j. 2026/44)
+- 4.55 (2026-12-19): indeks WZORY-URZEDOWE.md: formularze urzędów (ZUS, KRUS, KAS, MS, biznes.gov.pl, e-Justice) jako spis kategorii z liczbą i odesłaniem do indeks-<URZĄD>.md w JUR:wzory-urzedowe
+- 4.54 (2026-12-19): WZORY-URZEDOWE.md dziedziny: wzory z rozporządzeń (rejestr JUR:wzory-urzedowe, ELI), czytane przez indeks prawa aplikacji z codzienną kontrolą zmian; odesłanie w SKILL.md
+- 4.53 (2026-12-18): W-6 z wyprzedzeniem: PUSP 2026/1621 od 2026-12-19 (art. 5, 157, 175da) — nagłówki 8 modułów, katalog t.j.; migawka zamknięta
+- 4.52 (2026-12-18): W-6: KPK 2026/1600 w mocy od 2026-12-18 — znaczniki [OD] zamienione w pozostałych modułach i katalogu t.j.; migawka zamknięta
+- 4.51 (2026-12-18): mod-ustawa-adwokatura i mod-ustawa-radcowie-prawni: sekcja 7a „Uchybienie terminu przez pełnomocnika” — przywrócenie terminu (art. 168–172 KPC: tydzień od ustania przyczyny, równoczesne dokonanie czynności, rok) i odpowiedzialność odszkodowawcza (art. 471, 750, 118 KC); KPK 2026/1600 weszła 2026-12-18 — poza zakresem modułów; mod-ustawa-regulatorzy: PrEn zm. 2026/1709 od 2026-12-31 (art. 7, 8, 9c, 16); migawka DR-12 zamknięta 2026-12-18, otwarte 0 (ELI 2026-12-18)
+- 4.50 (2026-12-16): W-5: zmiany przyszłe ujęte w t.j. w nagłówkach modułów (288 wpisów, odczyt W-4 37 par); znaczniki [OD] dla 2023/1904, 2026/507, 2026/176; rejestr zmian w czasie (W-4 11 nowelizacji); podstawy prawne pism prostych w warstwie PL (PODSTAWY-PISM-PROSTYCH.md, klucze pisma-proste-*-podstawy); uzupełnienia DR-02/03/04/08/09; KATALOG-TJ z segmentem przyszłych zmian (ELI 2026-12-16)
+- 4.49 (2026-12-16): KATALOG-TJ: t.j. i nowelizacje po t.j. odświeżone z ELI (stan 2026-12-16, reguła check_nowelizacje); dziedziny aktów spoza nagłówków z podstawy prawnej/tytułu zamiast pętli przez katalog aplikacji; korekta t.j. 2026/1512 (rozp. o KW teleinformatycznych)
+- 4.48 (2026-12-16): mapa_dzu: t.j. Dz.U. 2026 poz. 1603 (UPPC, ELI 2026-12-16) — synchronizacja T11
+- 4.47 (2026-12-16): Etap 2 aktualizacji prawa: nowelizacje po t.j. wdrożone w modułach DR-01–DR-16 (nagłówki W-2, brzmienie od/do i przepisy przejściowe W-4–W-6, odczyt z text.pdf w ELI 2026-12-16; check_nowelizacje 1435 -> 9 znalezisk, pozostałe 9 to moduły metodyczne DR-16 bez jednego aktu); korekty merytoryczne potwierdzone w ELI (m.in. KK art. 205 uchylony, art. 67 § 3 KK, art. 190 KPK, VAT art. 100 ust. 3–7, ryczałt 12,5%, PrFarm art. 94a i 129b od 2026-12-03, UPPC t.j. 2026/1603); REJESTR-ZMIAN-W-CZASIE tabele B i C; migawka stanu zamknięta na 2026-12-16 (T52 PASS, otwarte 0)
+- 4.46 (2026-12-16): Migawka stanu prawnego (W-8, T52): sekcja migawki 2026-12-16 w MAPA-AKTOW każdej DR i w ROUTING-MAP (t.j. i akty pierwotne z nagłówków, nowelizacje po nich wg ELI, otwarte pozycje). DR-10: usunięty błędny nagłówek „UDL — t.j. 2026/15→1628” (to t.j. ustawy o zawodach pielęgniarki i położnej; UDL = t.j. 2026/156, zm. 2026/972 — art. 27a), nagłówek UZPP t.j. 2026/1628 (obejmuje 2026/26, 203, 986, 1123; art. 16 ust. 2026/1123 od 2027-01-01). DR-08: skrót USP z pełną nazwą (samorząd powiatowy ≠ ustrój sądów). KATALOG-TJ przebudowany (mapy_tj.py).
 - 4.45 (2026-12-08): konektory sp, tk, kio, etpcz, umowy, ceidg w pluginie; zrodla tylko w aplikacji (search_case_law BAZA, court_for_address, read_national_legislation) przypisane do skilli
 - 4.44 (2026-12-08): Zgł. #172 pkt 3/4/6/7/8/11: nagłówek „Stan prawny na dzień” w modułach DR (T45 D); WT 2002→2026 tabela odpowiedników (DU/2026/1579); konektory lex-dzu (dzienniki wojewódzkie) i lex-bzp (BZP); moduły BHP-oświetlenie-monitory (t.j. 2003/1650, 2025/58, 2026/927) i termomodernizacja-CEEB (t.j. 2026/920); lista domen w README (ELI 2026-12-08)
 - 4.43 (2026-12-02): Akty spoza map, plan P1: 36 przepisów wprowadzających (przepisy intertemporalne) w modułach zbiorczych DR-01..DR-13

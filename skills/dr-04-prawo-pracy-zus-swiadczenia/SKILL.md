@@ -1,6 +1,6 @@
 ---
 name: dr-04-prawo-pracy-zus-swiadczenia
-version: "3.72"
+version: "3.109"
 description: "Prawo pracy, ZUS i świadczenia: KP, zatrudnienie, rozwiązanie stosunku pracy, ubezpieczenia społeczne, emerytury, renty, KRUS, PFRON i pomoc społeczna."
 dependencies:
   requires:
@@ -83,7 +83,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   odpowiednia praca / bezrobotny
   ✅ ZAKTUALIZOWANO: ustawa o promocji zatrudnienia UCHYLONA 01.06.2025,
   definicje przeniesione bez zmiany substancji do art. 2 pkt 1/14/16 ustawy
-  o rynku pracy i służbach zatrudnienia (Dz.U. 2025 poz. 620). NOWOŚĆ:
+  o rynku pracy i służbach zatrudnienia (t.j. Dz.U. 2026 poz. 1575). NOWOŚĆ:
   rolnicy >2 ha przeliczeniowe bez stałych dochodów mogą się rejestrować
   jako bezrobotni; nowa kategoria "osoby bierne zawodowo" (emeryci,
   studenci, urlop wychowawczy — objęci wsparciem PUP, nie są bezrobotnymi)
@@ -95,7 +95,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
 - BAS-W05 Urlop wypoczynkowy — definicja funkcjonalna (MRiPS 2023)
 - BAS-W15 Choroba zawodowa — 2 przesłanki (art. 235¹ KP + wykaz RM)
 - BAS-W16 Godziny ponadwymiarowe nauczycieli (Karta Nauczyciela art. 35)
-- BAS-W20 Mobbing — granice (art. 94³ KP — 5 przesłanek, "ofiara rozsądna")
+- BAS-W20 Mobbing — granice (art. 94³ KP: od 5.11.2026 uporczywe nękanie — powtarzalne, nawracające lub stałe; 5 przesłanek tylko dla stanów wcześniejszych, "ofiara rozsądna")
 - BAS-W36 ⚠️ TERMIN 02.12.2027 (zał. III, przesunięty z 02.08.2026 rozp. (UE) 2026/1744): AI Act — system AI wysokiego ryzyka (Annex III
   pkt 4) — rekrutacja, ocena kandydatów, decyzje o awansie/zwolnieniu,
   monitorowanie wydajności pracowników przez AI. Obowiązki: FRIA, nadzór
@@ -107,7 +107,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   prawo-polskie-v2/krajowe/shared/mod-niewidomy-prawa-prawne.md, prawo-polskie-v2/krajowe/shared/mod-prawa-obywatelskie-srodki-karne.md)
 
 <!-- lex:wykonuje-aplikacja: REJESTR-MODULOW -->
-## Moduły (51 łącznie — ✓ 51 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
+## Moduły (57 łącznie — ✓ 57 OK, ☐ 0 STUB; 1 przeniesiony do DR-05)
 
   [✓] OK    mod-KP-current-state-COV
   [✓] OK    mod-SUS-current-state-COV
@@ -278,7 +278,7 @@ AUDIT-JOURNAL.md`.
                od 1.03 gdy wskaźnik >105, termin 12 mies. prekluzyjny],
                renta rodzinna [65-74, krąg uprawnionych, wysokość
                85/90/95% wg liczby uprawnionych, NOWOŚĆ: "renta
-               wdowia" — zbieg 100%+15% od 1.07.2025], waloryzacja
+               wdowia" — zbieg 100%+15% od 1.07.2025, 100%+25% od 1.01.2027], waloryzacja
                [88-94, coroczna od 1 marca, wskaźnik dwuskładnikowy
                CPI+20% realnego wzrostu płac] + OBSERWACJA: projekt
                Prezydenta o minimalnej kwocie waloryzacji, w toku)
@@ -350,6 +350,18 @@ AUDIT-JOURNAL.md`.
               (KZP Dz.U. 2021 poz. 1666: utworzenie (10 osób), członkostwo, fundusze, pożyczki, poręczyciele, likwidacja)
   [✓] NOWY  mod-ustawa-sady-pracy-1985-historyczna
               (ustawa z 1985 r. o rozpoznawaniu przez sądy spraw z prawa pracy i ubezpieczeń społecznych — historyczna; dziś KPC, USP, KP dział XII)
+  [✓] NOWY  mod-ustawa-swiadczenie-wychowawcze-800plus
+              (800 plus Dz.U. 2026 poz. 508: uprawnieni, wniosek do ZUS, okres świadczeniowy, nienależne świadczenie, odwołanie)
+  [✓] NOWY  mod-ustawa-fundusz-alimentacyjny
+              (fundusz alimentacyjny Dz.U. 2026 poz. 79: próg dochodowy, bezskuteczna egzekucja, dłużnik alimentacyjny, SKO)
+  [✓] NOWY  mod-ustawa-rodzicielskie-swiadczenie-uzupelniajace
+              (RSU (mama 4+) Dz.U. 2025 poz. 1577: przesłanki, ZUS, ponowne rozpatrzenie, odwołanie do sądu)
+  [✓] NOWY  mod-ustawa-renta-socjalna
+              (renta socjalna Dz.U. 2026 poz. 377: niezdolność do pracy z przyczyn przed 18/25 r.ż., zbieg, zawieszenie, odwołanie)
+  [✓] NOWY  mod-ustawa-karta-duzej-rodziny
+              (Karta Dużej Rodziny Dz.U. 2024 poz. 1512: 3+ dzieci, rodzice dożywotnio, wniosek, odmowa decyzją)
+  [✓] NOWY  mod-ustawa-FUS-renta-niezdolnosc-do-pracy
+              (renta z tytułu niezdolności do pracy FUS Dz.U. 2026 poz. 1533: art. 12-14, 57-62, sprzeciw 14 dni, staż, 18 miesięcy, odwołanie)
   [✓] NOWY  mod-przepisy-wprowadzajace-DR04
               (przepisy wprowadzające (DR-04): przepisy intertemporalne i przejściowe ustaw wprowadzających, z pominięciem przepisów zmieniających)
 ```
@@ -367,6 +379,7 @@ view dr-04-prawo-pracy-zus-swiadczenia/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-04-prawo-pracy-zus-swiadczenia/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-04-prawo-pracy-zus-swiadczenia/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

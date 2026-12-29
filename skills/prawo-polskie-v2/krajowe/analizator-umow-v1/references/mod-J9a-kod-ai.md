@@ -278,10 +278,10 @@ Przed powołaniem w umowie, opinii albo piśmie: pełny tekst z uzasadnieniem i 
 
 | Źródło | Teza (odczytana) | Status |
 |---|---|---|
-| SN 14.02.2014, II CSK 281/13 | „Twórcą może zatem być — co wynika z samej natury procesu twórczego — wyłącznie osoba fizyczna” (art. 8 ust. 1) | sygnatura FOUND (SAOS zastępczo, sn.pl: captcha); teza odczytana z uzasadnienia 2026-12-08; przed powołaniem — karta sn.pl |
-| SN 25.01.2006, I CK 281/05 | praca techniczna: „przewidywalność i powtarzalność osiągniętego rezultatu”; nowość nie jest niezbędna | jw. |
+| SN 14.02.2014, II CSK 281/13 | „Twórcą może zatem być — co wynika z samej natury procesu twórczego — wyłącznie osoba fizyczna” (art. 8 ust. 1) | ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23 (pełny tekst) |
+| SN 25.01.2006, I CK 281/05 | praca techniczna: „przewidywalność i powtarzalność osiągniętego rezultatu”; nowość nie jest niezbędna | zweryfikowano w pełnym tekście (API SN) 2026-12-23 |
 | SN 19.02.2014, V CSK 180/13 | ustalenie twórczego i indywidualnego charakteru wymaga wiadomości specjalnych (biegły); analogiczny rezultat innych autorów nie wyklucza indywidualności | jw. |
-| NSA 7.12.2023, II FSK 812/22 | fragment kodu (podprogram) może być samodzielnie chroniony (kontekst IP Box) | 🟨 snapshot, niezweryfikowane: CBOSA HTTP 503 w dniu weryfikacji; bez awansu, przed użyciem odczyt w CBOSA |
+| NSA 7.12.2023, II FSK 812/22 | fragment kodu (podprogram) może być samodzielnie chroniony (kontekst IP Box) | data i cytat tezy potwierdzone w interpretacjach KIS (EUREKA, m.in. 0114-KDIP3-1.4011.970.2026.2.MŁ) 2026-12-23; CBOSA niedostępna, przed użyciem odczyt pełnego tekstu |
 | TSUE 16.07.2009, C-5/08 Infopaq; 1.12.2011, C-145/10 Painer; 12.09.2019, C-683/17 Cofemel; 13.11.2018, C-310/17 Levola Hengelo | pojęcie utworu: własna twórczość intelektualna, swobodne i twórcze wybory, wyrażenie dostatecznie precyzyjne i obiektywne | FOUND EUR-Lex (metadane, ECLI) 2026-12-08; punkty wyroku odczytaj przed cytatem |
 | TSUE 2.05.2012, C-406/10 SAS Institute; 22.12.2010, C-393/09 BSA; 17.10.2024, C-159/23 Sony v Datel | zakres ochrony programu: funkcjonalność, język, format danych, GUI, treści zmiennych w pamięci | jw. |
 | Dyrektor KIS 29.04.2025, 0115-KDIT1.4011.190.2025.1.MN | treści wygenerowane wyłącznie przez AI nie są utworami (koszty 50 %) | FOUND EUREKA, aktualna; interpretacja podatkowa — niewiążąca w sprawach cywilnych |
@@ -294,13 +294,13 @@ IP Box: interpretacja podatkowa nie dowodzi ochrony kodu GenAI prawem autorskim 
 
 ## 7. Jak używać
 
-1. **Audyt** (`workflows/triage-szybki.md`, raport F.1): ustal rezultat, wymagany zakres ochrony, sposób użycia AI,
+1. **Audyt** (`analizator-umow-v1/workflows/triage-szybki.md`, raport F.1): ustal rezultat, wymagany zakres ochrony, sposób użycia AI,
    źródła komponentów i łańcuch nabycia praw; przeprowadź test (sekcja 2) dla istotnych Jednostek; ryzyko braku
    ochrony i ryzyko naruszenia cudzych praw oceniaj odrębnie; przypisz każde ryzyko stronie.
-2. **Generowanie** (`workflows/generator-umowy.md`): dobierz wariant do podziału ryzyka; przed przedstawieniem tekstu
+2. **Generowanie** (`analizator-umow-v1/workflows/generator-umowy.md`): dobierz wariant do podziału ryzyka; przed przedstawieniem tekstu
    jako gotowego ustal Jednostki, wyłączenia, kwoty, terminy, limity, procedurę obrony, narzędzia i dane — brak
    informacji oznacz jako decyzję do uzgodnienia. **Nie wymyślaj list komponentów, twórców, narzędzi ani wyników kontroli.**
-3. **Spójność** (`workflows/weryfikacja-spojnosci-odeslan.md`): przeniesienie praw, licencje, odbiór, wady,
+3. **Spójność** (`analizator-umow-v1/workflows/weryfikacja-spojnosci-odeslan.md`): przeniesienie praw, licencje, odbiór, wady,
    rozwiązanie, odpowiedzialność, poufność i dane; definicje według `JUR:umowy-slownik-pojec`. Wynik skanera
    podobieństwa lub analizy licencji nie dowodzi „pełnej czystości prawnej” kodu.
 

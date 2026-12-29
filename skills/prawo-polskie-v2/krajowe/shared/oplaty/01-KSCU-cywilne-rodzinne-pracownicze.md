@@ -9,8 +9,9 @@
 
 **Akt:** ustawa z 28.07.2005 o kosztach sądowych w sprawach cywilnych.
 **Tekst jednolity:** `Dz.U. 2025 poz. 1228` ✅ [VER] RZĄD 1 2026-09-10t.
-⛔ **KROK 2C:** jedna nowelizacja po tekście jednolitym — `Dz.U. 2026 poz. 473`
-(ustawa z 11.03.2026 o zmianie ustawy o PIP, w życie 8.07.2026).
+⛔ **KROK 2C:** nowelizacje po tekście jednolitym — `Dz.U. 2026 poz. 473`
+(ustawa z 11.03.2026 o zmianie ustawy o PIP, w życie 8.07.2026), `Dz.U. 2026 poz. 1003`
+oraz `Dz.U. 2026 poz. 346` (od 30.09.2028).
 
 ### ⛔⛔ PUŁAPKA, KTÓRA UNIEWAŻNIA NAJCZĘŚCIEJ PODAWANĄ KWOTĘ
 
@@ -22,7 +23,8 @@ odnośnikami. Odczyt treści (`/text.pdf`, 2026-09-10t):
 | 2) | 200 000 zł | „obowiązuje **do wejścia w życie** zmiany z odnośnika 3" |
 | 3) | **100 000 zł** | ustalone ustawą z 25.07.2025 (`Dz.U. 2025 poz. 1157`), **w życie 23.09.2025** |
 
-⛔ **Na dziś obowiązuje cap 100 000 zł.** Powszechnie powtarzana kwota
+⛔ **Na dziś obowiązuje cap 100 000 zł** (do pism wniesionych przed 23.09.2025
+stosuje się przepisy dotychczasowe — art. 2 ustawy `Dz.U. 2025 poz. 1157`). Powszechnie powtarzana kwota
 200 000 zł jest **nieaktualna** od 23.09.2025. Kto czyta tekst jednolity bez
 odnośników, przepisze wartość nieobowiązującą — a jest to jedna z najczęściej
 cytowanych liczb w postępowaniu cywilnym.
@@ -43,6 +45,8 @@ je wyłącznie przypis.
 | ponad 10 000 do 15 000 zł | 750 zł |
 | ponad 15 000 do 20 000 zł | 1 000 zł |
 | **ponad 20 000 zł** | **5% WPS, nie więcej niż 100 000 zł** (art. 13 ust. 2) |
+
+WPS a odsetki: żądane obok kwoty głównej — poza WPS (art. 20 KPC); od innej kwoty niż dochodzona — samodzielne roszczenie, doliczane do WPS (postanowienie SN z 22.04.2010, II CZ 13/10).
 
 ⚠️ Powyższe to art. 13. **Dla wielu kategorii spraw art. 13a–13f i dalsze
 ustanawiają opłaty odrębne** (m.in. czynności bankowe — opłata stała 1000 zł
@@ -119,11 +123,11 @@ pomijany w każdej znanej tabeli satelickiej.** Przy nakazie nakazowym na
 | skarga na orzeczenie referendarza | wysokość opłaty od wniosku o wydanie tego orzeczenia, **nie więcej niż 100 zł** | art. 25 ust. 2 |
 | rozszerzenie powództwa / zmiana zwiększająca WPS | **różnica** między opłatą od powództwa rozszerzonego a dotychczasową, nie mniej niż 30 zł | art. 25a |
 | wniosek o doręczenie **wyroku albo postanowienia co do istoty sprawy** z uzasadnieniem | **100 zł** | art. 25b ust. 1 |
-| wniosek o doręczenie **innego postanowienia lub zarządzenia** z uzasadnieniem | **30 zł** | art. 25b ust. 2 |
-| wniosek o **udzielenie, zmianę lub uchylenie zabezpieczenia** | **100 zł** | art. 68 pkt 1 |
+| wniosek o doręczenie **innego postanowienia lub zarządzenia** z uzasadnieniem | **30 zł** (obie opłaty zalicza się na poczet opłaty od środka zaskarżenia, ust. 3) | art. 25b ust. 2 |
+| wniosek o **udzielenie, zmianę lub uchylenie zabezpieczenia** (wniosek o udzielenie zabezpieczenia zgłoszony **w piśmie rozpoczynającym postępowanie** — **bez opłaty**, art. 95 ust. 1 pkt 1) | **100 zł** | art. 68 pkt 1 |
 | wniosek o zabezpieczenie **roszczenia pieniężnego złożony przed** wniesieniem pisma wszczynającego | **1/4** opłaty należnej od pozwu o to roszczenie | art. 69 ust. 1 |
 | wniosek o wyjawienie majątku, o ukaranie grzywną dłużnika, o wykonanie zastępcze i in. | 200 zł | art. 70 |
-| wniosek o **nadanie klauzuli wykonalności** (tytuł inny niż orzeczenie sądu, ugoda sądowa, nakaz zapłaty, ugoda przed mediatorem z postanowienia sądu; przeciw małżonkowi dłużnika; przeciw następcy prawnemu; przeciw wspólnikowi) | **50 zł** | art. 71 pkt 1–6 |
+| wniosek o **nadanie klauzuli wykonalności** (tytuł inny niż orzeczenie sądu, ugoda sądowa, nakaz zapłaty, ugoda przed mediatorem z postanowienia sądu; przeciw małżonkowi dłużnika; przeciw następcy prawnemu dłużnika lub na rzecz następcy prawnego wierzyciela; przeciw wspólnikowi) | **50 zł** | art. 71 pkt 1–4 |
 | poświadczony odpis, wypis, wyciąg, odpis ze stwierdzeniem prawomocności lub wykonalności, zaświadczenie | **20 zł za każde rozpoczęte 10 stron** | art. 77 ust. 1 |
 | zapis dźwięku albo obrazu i dźwięku z posiedzenia | 20 zł **za każdy nośnik** | art. 77 ust. 1a |
 | **pierwszy** wniosek strony, która wszczęła postępowanie, o odpis orzeczenia kończącego z klauzulą wykonalności | **bez opłaty** | art. 77a |
@@ -146,15 +150,17 @@ jest źródło pomyłki.
 | usunięcie niezgodności treści KW; pozbawienie tytułu wykonalności; zwolnienie zajętego przedmiotu od egzekucji — WPS ponad **40 000 zł** | stała **2000 zł** | art. 13c |
 | prawa majątkowe w **postępowaniu grupowym** | **połowa** opłaty z art. 13/13a/13b, nie mniej niż 100 zł i nie więcej niż 200 000 zł | art. 13d |
 | powód **przed** wytoczeniem powództwa wziął udział w **mediacji** z umowy o mediację albo złożył wniosek do sądu polubownego konsumenckiego / o pozasądowe rozwiązanie sporu | opłata od pozwu **obniżona o 2/3, nie więcej niż o 400 zł** | art. 13e |
-| skarga pauliańska przy roszczeniu stwierdzonym tytułem, WPS ponad 20 000 zł | stała **1000 zł** | art. 13f |
+| skarga pauliańska, WPS ponad 20 000 zł, gdy roszczenie stwierdzono prawomocnym orzeczeniem sądu, orzeczeniem sądu polubownego ze stwierdzoną wykonalnością albo ugodą sądową, przed sądem polubownym lub mediacyjną zatwierdzoną przez sąd (akt notarialny z art. 777 KPC nie wystarcza — wtedy opłata z art. 13) | stała **1000 zł** | art. 13f |
 
-⚠️ **Art. 13e to jedyna w KSCU premia za mediację i jest systematycznie
-pomijana.** Obniżka działa z mocy prawa, ale wymaga **wykazania** udziału
+⚠️ **Art. 13e to premia za mediację PRZED pozwem i jest systematycznie
+pomijana** (odrębnie: zwrot opłaty przy ugodzie w toku sprawy, art. 79 ust. 1
+pkt 1 lit. h i pkt 2 lit. a, ab). Obniżka działa z mocy prawa, ale wymaga **wykazania** udziału
 w mediacji przed wytoczeniem powództwa.
 
 ⛔ **Nie istnieje w KSCU „opłata w sprawach gospodarczych 5 % z capem 20 000 zł".**
 Sprawy gospodarcze podlegają art. 13 na zasadach ogólnych, chyba że wchodzi
-przepis szczególny z tabeli wyżej. Twierdzenie o odrębnym capie 20 000 zł
+przepis szczególny z tabeli wyżej albo z art. 29–34 KSCU (np. **5000 zł** od pozwu o uchylenie
+lub stwierdzenie nieważności uchwały wspólników, art. 29). Twierdzenie o odrębnym capie 20 000 zł
 zostało w tej sesji **sprawdzone w treści aktu i nie znalazło podstawy**.
 
 ---
@@ -236,10 +242,10 @@ pkt 4 i art. 14 ust. 3.
 | **pracodawca** — pozew, odpowiedź na pozew, pisma w toku I instancji | opłata **nie jest pobierana** (art. 35 ust. 1 wymienia zamknięty katalog pism) | art. 35 ust. 1 zd. 1 |
 | pracodawca — **apelacja, zażalenie, skarga kasacyjna, skarga o stwierdzenie niezgodności z prawem** | **opłata podstawowa 30 zł** | art. 35 ust. 1 zd. 1 w zw. z art. 14 ust. 3 |
 | **WPS ponad 50 000 zł** — apelacja pracownika **i** pracodawcy | opłata wg art. 13, liczona **od nadwyżki ponad 50 000 zł** | art. 35 ust. 1 zd. 2 |
-| pracodawca w sprawie o ustalenie istnienia stosunku pracy z powództwa **inspektora pracy** | opłata podstawowa od pism z ust. 1 | art. 35 ust. 2 |
+| pracodawca w sprawie o ustalenie istnienia lub treści stosunku pracy z powództwa **okręgowego inspektora pracy** | opłata podstawowa od pism z ust. 1 | art. 35 ust. 2 |
 | **ubezpieczenia społeczne** i odwołania rozpoznawane przez sąd pracy i ubezpieczeń społecznych | opłata podstawowa **wyłącznie** od apelacji, zażalenia, skargi kasacyjnej i skargi o stwierdzenie niezgodności z prawem | art. 36 ust. 1 |
-| strona wnosząca **odwołanie** do sądu pracy i ubezpieczeń społecznych | art. 36 ust. 1 **nie ma zastosowania** — odwołanie bez opłaty | art. 36 ust. 2 w zw. z art. 96 ust. 1 pkt 4 |
-| **inspektor pracy i związki zawodowe** w sprawach z zakresu prawa pracy | bez obowiązku uiszczenia kosztów sądowych | art. 96 ust. 1 pkt 8 |
+| strona wnosząca **odwołanie** do sądu pracy i ubezpieczeń społecznych | art. 36 ust. 1 **nie ma zastosowania** — odwołanie, a także jej apelacja, zażalenie i skarga kasacyjna bez opłaty podstawowej; wyjątek: odwołanie od decyzji w sprawie interpretacji indywidualnej GIP (art. 14b ust. 8 ustawy o PIP), apelacja i skarga o stwierdzenie niezgodności z prawem prawomocnego orzeczenia w takiej sprawie — **200 zł** | art. 36 ust. 2 w zw. z art. 96 ust. 1 pkt 4; art. 36a |
+| **Główny Inspektor Pracy, okręgowy inspektor pracy i związki zawodowe** w sprawach z zakresu prawa pracy | bez obowiązku uiszczenia kosztów sądowych | art. 96 ust. 1 pkt 8 |
 | ochrona roszczeń pracowniczych przy niewypłacalności pracodawcy | bez obowiązku uiszczenia kosztów sądowych | art. 96 ust. 1 pkt 14 |
 
 ⛔ **Trzy błędy, które ten przepis generuje najczęściej:**

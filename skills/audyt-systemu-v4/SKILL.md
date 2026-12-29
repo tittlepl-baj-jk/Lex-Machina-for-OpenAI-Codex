@@ -4,7 +4,7 @@ description: "Audyt jakości, spójności i bezpieczeństwa systemu prawnych ski
 dependencies:
   requires:
     - shared
-version: "6.280"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
+version: "6.329"   # zawsze w cudzysłowie (6.10 bez niego = float 6.1)
 type: governance-audit
 compatibility: "host-neutral; file read/write, fresh legal-source lookup and optional archive/UI operations mapped by the runtime adapter"
 entrypoint: SKILL.md
@@ -18,6 +18,9 @@ widgets:
   - widgets/WIDGET-MENU.md
 references:
   - references/AUDIT-JOURNAL.md
+  - references/STAN-PRZEGLADU-TJ.json
+  - references/KONTROLA-TRESCI.json
+  - references/ROZNICE-TJ.json
   - references/F-113-PREFLIGHT-2026-08-26.md
   - references/HISTORIA-ZMIAN-PLIKOW.md
   - references/CHANGELOG.md
@@ -48,6 +51,19 @@ references:
   - references/REJESTR-KORPUSU-POMIAROWEGO.md
   - references/migracja-jurysdykcji/PLAN-I-MAPA.md
   - references/migracja-jurysdykcji/E2-MD5-terminy.tsv
+  - references/migracja-jurysdykcji/E4-SPN-wypowiedzenie.tsv
+  - references/migracja-jurysdykcji/E4-pisma-proste-podstawy.tsv
+  - references/migracja-jurysdykcji/E4-dowody.tsv
+  - references/migracja-jurysdykcji/E4-analiza-sadowa.tsv
+  - references/migracja-jurysdykcji/E4-male.tsv
+  - references/migracja-jurysdykcji/E4-pisma-procesowe.tsv
+  - references/migracja-jurysdykcji/E4-pisma-proste-2.tsv
+  - references/migracja-jurysdykcji/E4-umowy-a.tsv
+  - references/migracja-jurysdykcji/E4-umowy-b.tsv
+  - references/migracja-jurysdykcji/E4-shared-dowody.tsv
+  - references/migracja-jurysdykcji/E4-shared-zrodla.tsv
+  - references/migracja-jurysdykcji/E4-shared-walidacja.tsv
+  - references/migracja-jurysdykcji/E4-audyt.tsv
 scripts:
   - scripts/check_wartosci_prawne.py
   - scripts/check_oplaty_mapa.py
@@ -72,6 +88,7 @@ scripts:
   - scripts/check_tabele_satelickie.py
   - scripts/check_podmiana_aktu.py
   - scripts/check_jurysdykcja.py
+  - scripts/check_jurysdykcje_krajow.py
   - scripts/check_gauntlet_akceptacja.py
   - scripts/mapa_jurysdykcji.py
   - scripts/check_widmowe_pokrycie.py
@@ -81,6 +98,14 @@ scripts:
   - scripts/test_module_registration.py
   - scripts/test_module_count.py
   - scripts/test_cross_map_dzu.py
+  - scripts/test_audit_tj_przyrostowy.py
+  - scripts/test_check_uchylone.py
+  - scripts/test_check_procedowane.py
+  - scripts/test_check_nowelizacje.py
+  - scripts/kontrola_tresci.py
+  - scripts/roznice_artykulow.py
+  - scripts/kontrola_odwrotna.py
+  - scripts/test_kontrola_tresci.py
   - scripts/test_header_snapshot.py
   - scripts/test_title_scope_match.py
   - scripts/test_moved_to_shared.py
@@ -99,6 +124,13 @@ scripts:
   - scripts/audit_tj_inventory.py
   - scripts/check_uchylone.py
   - scripts/check_nowelizacje.py
+  - scripts/migawka_stanu.py
+  - scripts/mapy_aktow_kraju.py
+  - scripts/korekty_eli.py
+  - scripts/wzory_urzedowe.py
+  - scripts/wzory/crawl_zus_krus.py
+  - scripts/wzory/crawl_kas.py
+  - scripts/wzory/crawl_ms_biznes_ejustice.py
   - scripts/check_procedowane.py
   - scripts/audit_amendment_scope.py
   - scripts/check_status_podstaw.py
@@ -1299,6 +1331,8 @@ z WARN-OTWARTE.md, dodaj pełny wpis do AUDIT-JOURNAL.md.
 > `dist/lex-mcp.mjs`, manifest rozszerzenia MCPB, instalator, skrypt budowy, README) — łącznie **192 pliki** (6.144: +`mcp-servers/LICENSE`). Drzewo niżej nie
 > rozpisuje `mcp-servers/` — opis w `mcp-servers/README.md`. Licznik w pierwszej linii drzewa jest
 > historyczny (stan 2026-09-09b).
+> ⚡ **2026-12-16b:** +`scripts/korekty_eli.py` (T53): błędne powiązania aktów w ELI poprawione według tekstu Dz.U. (`JUR:korekty-eli`, `prawo-polskie-v2/krajowe/shared/KOREKTY-ELI.md`), stosowane w `check_nowelizacje.changes_after`; `--eli` wykrywa nowe i zbędne korekty.
+> ⚡ **2026-12-16:** +`scripts/migawka_stanu.py` (T52, METODYKA-MODULY-DR W-8): migawka stanu prawnego — zamknięcie t.j. i nowelizacji na datę w `dr-XX/MAPA-AKTOW.md` i w `prawo-polskie-v2/ROUTING-MAP.md`; `--od-migawki` bada akty ogłoszone po dacie migawki; `--sprawdz` w regresji.
 > ⚡ **2026-11-06:** migracja prawa polskiego E0–E2: +`scripts/mapa_jurysdykcji.py` (inwentarz `--inwentarz`, plan per skill `--plan`, mapa kategorii; raport `references/migracja-jurysdykcji/PLAN-I-MAPA.md`), +`scripts/check_jurysdykcja.py` (T50: klucze `JUR:` i równoważność wierszy z `references/migracja-jurysdykcji/E2-MD5-terminy.tsv`).
 > ⚡ **2026-10-04e:** +`scripts/check_mapy_aktow.py` (T45) — **189 plików**.
 > ⚡ **2026-10-04d:** +`scripts/check_osiagalnosc_shared.py` (T44) — **188 plików**.
@@ -1350,4 +1384,4 @@ audyt-systemu-v4/                               ← 89 plików (stan 2026-09-09b
 
 ---
 
-*Wersja: 6.280 | Ostatnia aktualizacja: 2026-12-08 (Zgł. #172 pkt 3/4/6/7/8/11). Stopkę aktualizuj razem z polem `version`.*
+*Wersja: 6.329 | Ostatnia aktualizacja: 2026-12-27 (wzory urzędowe: uchylone upoważnienia). Stopkę aktualizuj razem z polem `version`.*

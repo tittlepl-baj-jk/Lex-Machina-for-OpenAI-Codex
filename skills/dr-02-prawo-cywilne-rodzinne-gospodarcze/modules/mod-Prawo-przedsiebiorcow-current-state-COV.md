@@ -8,9 +8,9 @@ source_policy: "RZĄD 1 only"
 
 # Prawo przedsiębiorców — current-state COV
 
-**Akt:** PrPrzeds (Prawo przedsiębiorców) — t.j. Dz.U. 2026 poz. 1484 (stan 2026-10-28; obejmuje 2025/1795, 2025/1826 i 2026/507 — art. 5 ust. 2, art. 17 ust. 1 w brzmieniu od 2026-10-14; po t.j. bez zmian, ELI 2026-11-14).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PrPrzeds (Prawo przedsiębiorców) — t.j. Dz.U. 2026 poz. 1484 (stan 2026-10-28; obejmuje 2025/1795, 2025/1826 i 2026/507 — art. 5 ust. 2 i 4, art. 17 ust. 1 w brzmieniu od 2026-10-14; zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] — art. 47 ust. 1c (dod.: bez okresowej analizy prawdopodobieństwa naruszenia prawa przy kontroli warunków decyzji o wsparciu z ustawy o wspieraniu nowych inwestycji); ELI 2026-12-16).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło urzędowe
 
@@ -57,7 +57,7 @@ Nie wyprowadzaj obowiązku uzyskania koncesji, zezwolenia albo wpisu wyłącznie
 
 ## 6. Kontrola działalności gospodarczej
 
-Przy kontroli przedsiębiorcy sprawdź łącznie Prawo przedsiębiorców oraz podstawę działania konkretnego organu kontrolnego. Lex specialis może modyfikować ogólne reguły kontroli.
+Przy kontroli przedsiębiorcy sprawdź łącznie Prawo przedsiębiorców oraz podstawę działania konkretnego organu kontrolnego. Lex specialis może modyfikować ogólne reguły kontroli. Rozdziału 5 w ogóle nie stosuje się do kontroli celno-skarbowej, kontroli z Prawa atomowego i kontroli Inspekcji Ochrony Środowiska w zakresie gospodarki odpadami (art. 65).
 
 Dla kontroli administracji/inspekcji użyj także właściwego modułu DR-08; dla kontroli podatkowo-celnej — DR-06.
 
@@ -67,11 +67,11 @@ Nie utrwalaj progów ani parametrów statusu MŚP bez fresh gate. Jeżeli skutek
 
 ## 8. Intertemporalność
 
-Dla zdarzeń historycznych ustal wersję ustawy obowiązującą w relewantnym dniu oraz przepisy przejściowe nowelizacji. Tekst jednolity 2025/1480 jest punktem wejścia do stanu bieżącego, nie automatyczną podstawą dla wcześniejszych stanów faktycznych.
+Dla zdarzeń historycznych ustal wersję ustawy obowiązującą w relewantnym dniu oraz przepisy przejściowe nowelizacji. Tekst jednolity 2026/1484 jest punktem wejścia do stanu bieżącego, nie automatyczną podstawą dla wcześniejszych stanów faktycznych.
 
 ## 9. Quality gate
 
-- [ ] potwierdzono Dz.U. 2025 poz. 1480 i późniejsze zmiany w ELI;
+- [ ] potwierdzono Dz.U. 2026 poz. 1484 i późniejsze zmiany w ELI;
 - [ ] ustalono status przedsiębiorcy i działalności gospodarczej;
 - [ ] sprawdzono lex specialis sektorowy;
 - [ ] dla reglamentacji ustalono konkretną podstawę i organ;

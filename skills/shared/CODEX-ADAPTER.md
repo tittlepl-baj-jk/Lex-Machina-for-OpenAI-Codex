@@ -15,6 +15,12 @@ kopii każdego skilla w sesji. Wersję odczytuj z oryginalnego YAML w SKILL.md.
 Nie odczytuj starego CODEX-SOURCE-FRONTMATTER.yaml: ta edycja zachowuje źródłowe
 metadane bez przepisywania i nie wymaga hotfixu T38.
 
+`view JUR:<klucz>` rozwiąż według aktywnej jurysdykcji przez jej plik
+`JURYSDYKCJA.md`, jak opisuje UNIVERSAL-RUNTIME-ADAPTER.md §1B. Polska:
+`prawo-polskie-v2/JURYSDYKCJA.md`; moduły mogą należeć także do
+`prawo-polskie-moduly-v1`. Pakiety innych krajów znajdują się pod
+`jurysdykcje/<kraj>/`; nie zastępuj brakującego modułu prawem innego kraju.
+
 ## Operacje i artefakty
 
 `view` oznacza świeży odczyt pliku; web_search/web_fetch odpowiadają narzędziom

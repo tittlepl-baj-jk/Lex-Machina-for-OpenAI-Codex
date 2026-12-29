@@ -346,7 +346,7 @@ dowód istnienia orzeczenia):** lista przykładowa, nie zamknięta:
   tematyczna, aktualizowana)
 - biznes.gov.pl — wyłącznie treści poradnikowe/informacyjne (odróżnij od
   aktów prawnych i oficjalnych interpretacji organów — te, gdy dostępne
-  bezpośrednio na stronach urzędowych, np. podatki.gov.pl/eureka, należą
+  bezpośrednio na stronach urzędowych, np. eureka.mf.gov.pl, należą
   do Rzędu 1/2A, nie do tej listy)
 - inne duże portale o podobnym profilu: redakcja zawodowa/wydawnicza,
   systematyczna aktualizacja po nowelizacjach, rozpoznawalna marka —
@@ -374,8 +374,7 @@ medialna + praktyka regularnej aktualizacji treści po zmianach przepisów →
 niższe ryzyko dezaktualizacji niż Rząd 3, ale nadal NIE jest to wykładnia
 wiążąca — zawsze 📚, nigdy ✅ [VER].
 
-Ten rząd dotyczy WYŁĄCZNIE brzmienia przepisu — obowiązuje tu
-`prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` bez wyjątków.
+Ten rząd NIGDY nie służy do ustalenia brzmienia przepisu — do tego wyłącznie RZĄD 1.
 
 ## RZĄD 3 — TRZECIORZĘDNE (WYSOKIE RYZYKO DEZAKTUALIZACJI)
 

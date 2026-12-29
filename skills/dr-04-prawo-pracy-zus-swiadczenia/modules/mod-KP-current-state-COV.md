@@ -1,19 +1,19 @@
 # Kodeks pracy — current-state COV
 
-**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³d, 94³, 94³ᵃ: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-12-16; przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Stan weryfikacji:** 2026-08-28  
 **Tekst jednolity bazowy:** Dz.U. 2026 poz. 1245  
-**Stan prawny tekstu jednolitego:** 2025-02-07  
+**Stan prawny tekstu jednolitego:** 2026-08-27  
 **Źródło kanoniczne:** ELI/ISAP  
 **Status:** **B+ / COV** — aktualna struktura kodeksu jest zmapowana do rodziny modułów prawa pracy; brak deklaracji `FULL` artykuł-po-artykule.
 
 ## 1. Bramka źródłowa
 
-ELI: `https://eli.gov.pl/eli/DU/2025/277/ogl`
+ELI: `https://eli.gov.pl/eli/DU/2026/1245/ogl`
 
 ELI wskazuje akty zmieniające po tekście jednolitym. Przed użyciem konkretnej jednostki sprawdź tekst ujednolicony oraz datę wejścia w życie właściwej nowelizacji. Nie utrwalaj w module dynamicznych kwot minimalnego wynagrodzenia, limitów zależnych od wynagrodzenia ani danych rocznych.
 
@@ -73,9 +73,9 @@ Zakres: obowiązki pracodawcy i pracownika, obiekty i pomieszczenia, maszyny, cz
 
 Przy normach technicznych i czynnikach szkodliwych zawsze dołącz aktualne rozporządzenia wykonawcze.
 
-### Dział XI — Układy zbiorowe pracy
+### Dział XI — Układy zbiorowe pracy (uchylony)
 
-Zakres: układy ponadzakładowe i zakładowe. Sprawdź również aktualne prawo związkowe i przepisy szczególne, jeżeli sprawa dotyczy reprezentatywności lub sporu zbiorowego.
+Dział XI KP uchylony od 13.12.2025 przez art. 40 pkt 8 ustawy z 5.11.2025 o układach zbiorowych pracy i porozumieniach zbiorowych (Dz.U. 2025 poz. 1661); układy zakładowe i ponadzakładowe, rejestracja w KEUZP — ta ustawa (`mod-ustawa-zwiazki-zawodowe-spory-zbiorowe.md`). Sprawdź również aktualne prawo związkowe i przepisy szczególne, jeżeli sprawa dotyczy reprezentatywności lub sporu zbiorowego. (KOREKTA 2026-12-16: było „Zakres: układy ponadzakładowe i zakładowe.”; t.j. 2026/1245)
 
 ### Dział XII — Rozpatrywanie sporów o roszczenia ze stosunku pracy
 
@@ -117,7 +117,7 @@ Przed analizą ustal:
 
 ## 5. Quality gate
 
-- [ ] aktualny Dz.U. 2025 poz. 277 i tekst ujednolicony sprawdzone w ELI;
+- [ ] aktualny Dz.U. 2026 poz. 1245 i tekst ujednolicony sprawdzone w ELI;
 - [ ] sprawdzono późniejsze nowelizacje i ich daty wejścia w życie;
 - [ ] ustalono prawidłową podstawę zatrudnienia;
 - [ ] zakładowe źródła prawa pracy skonfrontowano z ustawą;
@@ -128,6 +128,6 @@ Przed analizą ustal:
 
 ## 6. Źródła urzędowe
 
-- ELI — Kodeks pracy, Dz.U. 2025 poz. 277: `https://eli.gov.pl/eli/DU/2025/277/ogl`
+- ELI — Kodeks pracy, Dz.U. 2026 poz. 1245: `https://eli.gov.pl/eli/DU/2026/1245/ogl`
 
 **Zasada runtime:** ten plik jest indeksem pokrycia. Źródłem normy pozostaje aktualny tekst urzędowy i właściwe akty wykonawcze.

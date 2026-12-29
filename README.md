@@ -49,11 +49,11 @@ Wyniki testów oraz ich ograniczenia: [VALIDATION.md](VALIDATION.md).
 
 ## Źródło i wydanie
 
-- wydanie integracji: `v0.10.0-codex`;
+- wydanie integracji: `v0.11.0-codex`;
 - kanał: oficjalny rozwojowy `Wersja rozwojowa rozpakowana`;
-- przypięty commit autora: `211b61797f96137701dc0941ca403771dcf4e4c6`;
-- router: `3.81`; oryginalny frontmatter pozostaje zachowany;
-- 32 aktywne skille; dokładne wersje i hashe w `manifest.json`.
+- przypięty commit autora: `34d87650cbe58f319492b6c99146f149b7c06f08`;
+- router: `3.91`; oryginalny frontmatter pozostaje zachowany;
+- 33 aktywne skille, w tym nowy pakiet modułów prawa polskiego; pakiet Rwandy zachowany w katalogu jurysdykcji. Dokładne wersje i hashe w `manifest.json`.
 
 Zmiana commitu `main` u autora nie musi oznaczać zmiany stabilnego pakietu.
 Kontrola porównuje Git tree wybranego katalogu źródłowego, a nie tylko tagi portu.

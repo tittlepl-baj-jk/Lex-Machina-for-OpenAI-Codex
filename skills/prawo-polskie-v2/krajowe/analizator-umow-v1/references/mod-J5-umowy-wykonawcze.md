@@ -46,8 +46,11 @@ REKOMENDACJA:
 **DZ-2 — Rękojmia za wady dzieła bez limitu (HIGH RISK)**
 ```
 PRAWO: KC art. 637 (uchylony) → nowe: art. 638 KC odsyła do rękojmi przy sprzedaży
-  Rękojmia: 2 lata od wydania dzieła (art. 568 KC stosowany odpowiednio)
+  Rękojmia: 2 lata od wydania dzieła (art. 568 KC stosowany odpowiednio); wady nieruchomości: 5 lat
+  ⚠️ KONSUMENT (oraz JDG przy umowie bez charakteru zawodowego, art. 7aa PK) zamawiający dzieło będące towarem: nie rękojmia KC, lecz
+  niezgodność towaru z umową (art. 43a i n. ustawy o prawach konsumenta)
   Strony w B2B mogą ograniczyć lub wyłączyć rękojmię (art. 558 §1 KC)
+  — bezskutecznie, gdy wadę podstępnie zatajono (§2)
 
 REKOMENDACJA DLA WYKONAWCY:
   „§X. Strony ograniczają odpowiedzialność z tytułu rękojmi za wady Dzieła
@@ -58,7 +61,7 @@ REKOMENDACJA DLA WYKONAWCY:
 **DZ-3 — Wynagrodzenie ryczałtowe a zmiany zakresu (HIGH RISK)**
 ```
 PRAWO: KC art. 632 → wynagrodzenie ryczałtowe = stałe, bez podwyżki za dodatkową pracę
-  Wyjątek: "rażąca strata" (art. 632 §2 KC) → sąd może podwyższyć (rzadko stosowane)
+  Wyjątek: "rażąca strata" (art. 632 §2 KC) → sąd może podwyższyć ryczałt lub rozwiązać umowę (rzadko stosowane)
 
 PUŁAPKA: Klient zmienia zakres w trakcie ("scope creep") → wykonawca realizuje bez dodatkowej zapłaty
 
@@ -82,8 +85,12 @@ REKOMENDACJA:
 ```
 PRAWO: ustawa o minimalnym wynagrodzeniu za pracę → minimalna stawka godzinowa zlecenia
   → WERYFIKUJ aktualne stawki wyłącznie urzędowo: ISAP + gov.pl/rodzina lub właściwe rozporządzenie w Dzienniku Ustaw
-  → Obowiązek ewidencji czasu pracy (w umowie lub oddzielnie)
-  → Penalizacja: zleceniodawca odpowiada za wypłatę stawki minimalnej
+  → Sposób potwierdzania liczby godzin w umowie; bez zapisu przyjmujący przedkłada
+    informację o godzinach przed terminem wypłaty (art. 8b); dokumenty: 3 lata (art. 8c)
+  → WYJĄTKI (art. 8d): m.in. gdy przyjmujący sam decyduje o miejscu i czasie I ma wyłącznie prowizję
+  → Zrzeczenie się stawki niedopuszczalne; umowa dłuższa niż miesiąc: wypłata co najmniej
+    raz w miesiącu (art. 8a ust. 4 i 6)
+  → Penalizacja: zleceniodawca odpowiada za wypłatę stawki minimalnej (grzywna 1000–30 000 zł, art. 8e)
 
 PUŁAPKA: "Wynagrodzenie ryczałtowe [X] zł miesięcznie" przy pracy 200h/m-c
   → Stawka godzinowa może wyjść poniżej minimum → naruszenie prawa
@@ -95,6 +102,8 @@ PRAWO: KC art. 746:
   → Dający zlecenie może wypowiedzieć ZAWSZE, nawet bez powodu
   → ALE: musi zwrócić zleceniobiorcy wydatki + zapłacić za wykonaną część
   → Jeśli wypowiada bez ważnego powodu → naprawia szkodę
+  → Przyjmujący zlecenie też może wypowiedzieć w każdym czasie (§2; odpłatne i bez ważnego
+    powodu → odpowiada za szkodę); wypowiedzenia z ważnych powodów nie można się zrzec (§3)
 
 PUŁAPKA: Umowa "na rok" → zleceniodawca wypowiada po miesiącu (legalne!)
   → Zleceniobiorca traci planowane wynagrodzenie za 11 miesięcy
@@ -112,7 +121,7 @@ REKOMENDACJA:
 
 ## J.11 UGODA I POROZUMIENIE
 
-**Podstawa: KC art. 917–919**
+**Podstawa: KC art. 917–918**
 
 ### Pułapki:
 
@@ -126,22 +135,27 @@ PROBLEM: "Strony potwierdzają, że wszelkie roszczenia między nimi zostały
 OCHRONA:
   → Wylistuj konkretnie roszczenia objęte ugodą
   → Dodaj klauzulę: "Ugoda nie obejmuje roszczeń związanych z [katalog wyłączeń]"
-  → Przy wątpliwościach: ugoda sądowa > ugoda pozasądowa (sąd bada świadomość stron)
+  → Przy wątpliwościach: ugoda sądowa > ugoda pozasądowa (sąd bada zgodność z prawem i zasadami
+    współżycia oraz obejście prawa — art. 223 §2 w zw. z art. 203 §4 KPC; w sprawach pracowniczych
+    także słuszny interes pracownika — art. 469 KPC)
 
 PAMIĘTAJ: Zrzeczenie wynagrodzenia pracowniczego → art. 84 KP → nieważne
-  Nawet w ugodzie pracownik nie może się zrzec wypłaconego wynagrodzenia
+  Nawet w ugodzie pracownik nie może się zrzec prawa do wynagrodzenia
 ```
 
 **UG-2 — Ugoda zawarta pod wpływem błędu lub przymusu (HIGH RISK)**
 ```
 PRAWO: KC art. 918 → uchylenie się od ugody:
-  Możliwe gdy: strona była w błędzie co do okoliczności faktycznych,
-  które ugoda miała regulować, i błąd był istotny
+  Możliwe tylko gdy: błąd dotyczy stanu faktycznego, który według treści ugody obie strony
+  uważały za niewątpliwy, a spór albo niepewność nie powstałyby, gdyby znały prawdziwy stan (§ 1)
+  Odnalezienie dowodów co do roszczeń nie wystarcza, chyba że ugodę zawarto w złej wierze (§ 2)
   UWAGA: Błąd co do prawa NIE jest podstawą uchylenia (weryfikuj aktualnie: sn.pl)
 
 PUŁAPKA: "Rozwiązanie sporu" gdy jedna strona nie znała kluczowych faktów
-  (np. nieznane faktury, ukryte wady, fałszywe dokumenty)
-  → Uchylenie możliwe w ciągu roku od wykrycia błędu (art. 88 KC)
+  (np. nieznane faktury, ukryte wady) → samo to nie wystarcza (art. 918 KC); przy podstępie
+  lub fałszywych dokumentach rozważ art. 86 KC i art. 918 § 2 in fine
+  → Uchylenie możliwe w ciągu roku od wykrycia błędu, a przy groźbie od ustania stanu obawy
+    (art. 88 §2 KC); oświadczenie na piśmie (§1)
 ```
 
 ---

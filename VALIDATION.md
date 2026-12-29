@@ -1,16 +1,16 @@
-# Walidacja edycji 0.10.0
+# Walidacja edycji 0.11.0
 <!-- Autor: [CODEX] | Utworzony: 2026-10-26 -->
 
-Źródło autora: `211b61797f96137701dc0941ca403771dcf4e4c6`, kanał rozwojowy,
-Git tree `1db078b3627127f309ab9474efef1dfd0bdbbcd7`.
+Źródło autora: `34d87650cbe58f319492b6c99146f149b7c06f08`, kanał rozwojowy,
+Git tree `9da0c68dbf98d6c8c80cb25766be7bc6a208c936`.
 
-- Odtwarzalna budowa: 32 skille; dwa identyczne manifesty po 1591 plików.
-- Testy integracyjne: 6/6 PASS, wraz z porównaniem metadanych ze źródłem autora.
-- Natywny Codex: 32/32 skille i metadane UI, cztery poprawne odczyty fs/readFile.
-- Fikcyjny test routingu: router 3.81 i skill świadka; nie jest pełną analizą.
-- Regresja autora: PASS STRUKTURALNY, test mutacyjny T49 PASS (36 mutacji); T34/T49 użyły testowej paczki ZIP odpowiadającej badanemu drzewu. T4 i T5 są ręczne i nie były wykonywane.
-- T3: dwie heurystyczne rozbieżności tytułów - porównano ustawy z ustawami je wprowadzającymi; nie stanowią dowodu rozbieżności tego samego aktu.
-- T15 (ELI): dwa wskazania nowszego tekstu jednolitego tej samej ustawy o zawodach pielęgniarki i położnej; weryfikuj źródła urzędowe w każdej sprawie.
-- Pełny test fikcyjnej sprawy K1-K5 nie został wykonany. W poprzednim wydaniu osobna próba odczytu routera została zablokowana przez politykę środowiska; test routingu nie zastępuje pełnej analizy.
+- Walidacja integralności i prywatności: 33 skille, PASS.
+- Testy integracji z porównaniem metadanych ze źródłem: 7/7 PASS.
+- Kontrakt routera T17: PASS; klucze PL T50: 178/178, PASS; pakiet Rwandy T61: PASS.
+- Testy jednostkowe T48: 4 katalogi, 228 testów, 220 PASS i 8 pominiętych.
+- Kontrola treści T59: 6 testów PASS po dostosowaniu separatorów ścieżek Windows; test mock ELI PASS.
+- Regresja na wcześniejszym kandydacie: 46 z 48 mutacji wykrytych; po poprawce Windows i przygotowaniu testowego ZIP obie pozostałe mutacje T59 i T34 wykryte na finalnym kandydacie. Cała suita nie została ponownie wykonana na finalnym kandydacie.
+- Kontrola T15 przez ELI nie została wykonana z powodu ograniczenia dostępu sieciowego. T4 i T5 są ręczne i nie zostały wykonane.
+- Test rzeczywistego loadera Codex dla 33 skilli i pełna fikcyjna analiza K1-K5 nie zostały wykonane.
 
 Wyniki techniczne nie dowodzą poprawności każdej analizy prawnej ani kompletności prawa.

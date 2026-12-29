@@ -8,17 +8,16 @@ source_policy: "RZĄD 1 only"
 
 # Ordynacja podatkowa — uzupełnienie pokrycia
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622.
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/846 od 2026-06-26 — art. 60; 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło i alert temporalny
 
 Aktualny tekst jednolity: **Dz.U. 2026 poz. 622**, stan prawny 21.04.2026.
-Na dzień 27.08.2026 są już ogłoszone zmiany z późniejszym wejściem w życie,
-w tym Dz.U. 2026 poz. 825 i 846. Nie stosuj przyszłego brzmienia przed
-jego datą wejścia w życie.
+Zmiany po t.j. Dz.U. 2026 poz. 825 (od 24.09.2026) i 846 (od 1.10.2026) **już obowiązują**;
+Dz.U. 2026 poz. 875 wchodzi w życie 1.01.2027. Dobierz brzmienie do daty zdarzenia.
 
 **Nowelizacje po t.j. — stan na 2026-09-22 (F-195)** ✅ [VER: api.sejm.gov.pl/eli,
 DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 2026-09-22]:
@@ -26,17 +25,22 @@ DU/1997/926 references + art. końcowe DU/2026/825, 846, 875, 1098, 1154, 1206, 
 | Akt | Zmienione jednostki OP | Wejście w życie |
 |---|---|---|
 | 2026/825 | art. 14i, 14j | 24.09.2026 |
-| 2026/846 art. 1 | m.in. art. 12, 14b, 17, 17a, 18c, 21, 52, 59–63, 67a, 67d, 73–81b, 86a–86i, 119g, 165 (szeroka nowelizacja) | 1.10.2026; art. 1 pkt 9 — od 26.06.2026 |
-| 2026/1154 art. 2 | art. 39k, 299 § 3 | 16.09.2026 (w mocy) |
-| 2026/875 [OD 2027-01-01: 2026/875] art. 6 | art. 13, 67a | ⏳ 1.01.2027 |
-| 2026/1098 [OD 2027-01-01: 2026/1098] art. 35 | m.in. art. 2, 3b, 13, 182, 297–299c, 306 (osobiste konta inwestycyjne) | ⏳ 1.01.2027 |
+| 2026/846 art. 1 | m.in. art. 12, 14b, 17, 17a, 18c, 21, 52, 59–63, 67a, 67d, 73–81b, 86a–86i, 119m, 165 (szeroka nowelizacja) | 1.10.2026; art. 1 pkt 9 — od 26.06.2026 |
+| 2026/1154 art. 2 | art. 299 § 3 pkt 17 | 16.09.2026 (w mocy) |
+| 2026/875 [OD 2027-01-01: 2026/875] art. 6 | art. 67a | ⏳ 1.01.2027 |
+| 2026/1098 [OD 2027-01-01: 2026/1098] art. 35 | art. 3b, 297, 298, 299, 299c, 306 (osobiste konta inwestycyjne) | ⏳ 1.01.2027 |
+| 2026/1542 [OD 2027-01-01: 2026/1542] art. 9 | art. 299 § 3 pkt 22 (informacje dla ministra właściwego ds. gospodarki — wsparcie nowych inwestycji) | ⏳ 1.01.2027 |
 | 2026/1206 [OD 2027-01-11: 2026/1206] art. 3 | art. 119zg pkt 1 | ⏳ 11.01.2027 |
 
 ⛔ Lista jednostek to inwentarz dyspozycji nowelizującej, NIE treść. Przed
 powołaniem któregokolwiek z tych przepisów odczytaj brzmienie z aktu
 zmieniającego i sprawdź datę zdarzenia względem kolumny „Wejście w życie".
 Art. 67a jest zmieniany DWUKROTNIE (846 od 1.10.2026, 875 od 1.01.2027) —
-trzy wersje czasowe.
+trzy wersje czasowe. Od 1.01.2027 dochodzi milczące załatwienie wniosku o
+umorzenie po 60 dniach — do kwoty minimalnego wynagrodzenia w roku
+podatkowym (§ 4); nie działa m.in. po wezwaniu z art. 155 § 1 lub 169 § 1 (§ 5).
+Dotyczy tylko wniosków złożonych w roku podatkowym rozpoczynającym się od
+1.01.2027; wniosek z 2026 r. nie korzysta z § 3–15 (art. 20 noweli 875).
 
 - https://eli.gov.pl/eli/DU/2026/622/ogl
 
@@ -52,7 +56,7 @@ Warstwa ogólna:
 Przed użyciem zasady interpretacyjnej sprawdź, czy spór rzeczywiście dotyczy
 nieusuwalnej wątpliwości prawnej, a nie dowodowej.
 
-## 3. Dział II — organy i właściwość, art. 13–20r
+## 3. Dział II — organy i właściwość, art. 13–20
 
 Ustal:
 - organ podatkowy pierwszej instancji;
@@ -78,7 +82,7 @@ Ustal sposób powstania zobowiązania:
 - podatnik/płatnik/inkasent i zakres ich odpowiedzialności;
 - deklaracja a decyzja organu.
 
-## 6. Terminy płatności, zaległość i wygaśnięcie — art. 47–66a
+## 6. Terminy płatności, zaległość i wygaśnięcie — art. 47–66
 
 Mapa:
 - termin płatności zależny od sposobu powstania zobowiązania;
@@ -102,7 +106,7 @@ Przy fuzji, podziale, przekształceniu, spadku lub przejęciu majątku ustal
 rodzaj sukcesji i datę zdarzenia; połącz z KSH/KC.
 
 ### Odpowiedzialność osób trzecich
-Wymaga konkretnej podstawy ustawowej i co do zasady decyzji. Przy członku
+Wymaga konkretnej podstawy ustawowej i zawsze decyzji (art. 108 § 1); egzekucja z niej dopiero po bezskuteczności egzekucji z majątku podatnika lub w innych wypadkach z art. 108 § 4. Przy członku
 zarządu użyj pełnego aktualnego art. 116, nie skrótu z KSH.
 
 ## 9. STIR — art. 119zg–119zzk
@@ -111,12 +115,14 @@ Przy blokadzie rachunku:
 - ustal organ i podstawę ryzyka;
 - rodzaj blokady i jej czas;
 - rachunek/podmiot kwalifikowany;
-- środek zaskarżenia i terminy;
+- środek zaskarżenia i terminy: żądanie blokady na 72 h (art. 119zv) bez
+  zażalenia; postanowienie o przedłużeniu do 3 miesięcy (art. 119zw) —
+  zażalenie, 7 dni (art. 119zzb, 236 § 2), rozpatrywane w 7 dni;
 - relację bank–KAS–podatnik.
 
 To środek o natychmiastowym skutku; terminy muszą pochodzić ze świeżego tekstu.
 
-## 10. Postępowanie podatkowe — art. 120–177
+## 10. Postępowanie podatkowe — art. 120–179
 
 Uzupełnienie wejściowe:
 - zasady ogólne i wyłączenie pracownika/organu;
@@ -160,7 +166,8 @@ kompetencyjne. Nie używaj ich zamiennie.
 
 ## 15. Quality gate
 
-- [ ] wersja temporalna z uwzględnieniem przyszłych zmian 825/846;
+- [ ] wersja temporalna z uwzględnieniem zmian 825/846 (w mocy od
+      24.09 i 1.10.2026) oraz przyszłych 875/1098/1206/1542;
 - [ ] właściwy organ podatkowy ustalony;
 - [ ] zobowiązanie z mocy prawa vs decyzji rozdzielone;
 - [ ] osoba trzecia ma konkretną podstawę odpowiedzialności;

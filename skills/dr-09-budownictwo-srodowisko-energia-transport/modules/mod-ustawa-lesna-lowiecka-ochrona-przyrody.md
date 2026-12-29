@@ -1,11 +1,11 @@
-# mod-CP-lesne-lowieckie-przyroda.md — Prawo leśne, łowieckie i ochrona przyrody
+# mod-ustawa-lesna-lowiecka-ochrona-przyrody.md — Prawo leśne, łowieckie i ochrona przyrody
 
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
 **Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Status: moduł prawa polskiego klasy wzorcowej. Stan metodyczny: 2026-05-28. Źródła prawa muszą być każdorazowo weryfikowane w ELI (RZĄD 1) / Dzienniku Ustaw; LEX/Legalis dopuszczalne pomocniczo przy braku praktycznego dostępu do aktu albo dla komentarza.
 
@@ -181,6 +181,7 @@ Przed odpowiedzią lub pismem zastosuj:
 - [ ] Wersja temporalna: stan prawny na dzień zdarzenia i na dzień orzekania?
 - [ ] Właściwy organ (zarząd/decyzja/kontrola) ustalony?
 - [ ] Termin na odwołanie (14 dni) i na skargę do WSA (30 dni) obliczony?
+- [ ] Szkody łowieckie — inny tryb: odwołanie do nadleśniczego PGL LP 7 dni od PODPISANIA protokołu (art. 46d ust. 1 PrLow); decyzja nadleśniczego ostateczna (art. 46e ust. 2), dalej powództwo do sądu w 3 miesiące od doręczenia (art. 46e ust. 4), nie skarga do WSA → `mod-szkody-lowieckie-szacowanie-odszkodowanie.md`
 - [ ] Brzmienie przepisów ze źródeł, nie z pamięci modelu?
 - [ ] Ryzyka formalne i procesowe ocenione?
 

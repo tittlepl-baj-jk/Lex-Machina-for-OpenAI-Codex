@@ -1,7 +1,7 @@
 # Moduł — KPA: tryby nadzwyczajne, bezczynność, kary, skarga do WSA, strategia — INDEKS
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -39,14 +39,14 @@
 >
 > **⚠️ AUDYT 2026-08-13 — 4 luki uzupełnione** (zgodnie z ZASADĄ 7
 > OUTPUT-COMPLETENESS, audyt-systemu-v4): art. 106/106a (współdziałanie
-> organów, Dział II Rozdz. 5a), art. 189g-189k (przedawnienie/zaległość/
+> organów, Dział II Rozdz. 7), art. 189g-189k (przedawnienie/zaległość/
 > ulgi kar administracyjnych, Dział IVa), art. 265-267 (ściąganie
 > należności, odpowiedzialność pracownika, zwolnienie strony, Dział IX),
 > art. 22 §3 (katalog podmiotów uprawnionych do wniosku o rozpatrzenie
 > sporu kompetencyjnego przez NSA, doprecyzowanie wcześniej otwartej
 > flagi). Kontynuacja tej samej sesji: art. 189a-189c/189e (zakres
 > stosowania, definicja, lex mitior, siła wyższa) DOMKNIĘTE — Dział IVa
-> KPA (189a-189k) pokryty w CAŁOŚCI. Przy tej okazji WYKRYTO i
+> KPA (189a-189l) pokryty w CAŁOŚCI. Przy tej okazji WYKRYTO i
 > NAPRAWIONO regresję: wcześniejsza edycja niezamierzenie usunęła
 > treść art. 189d/189f (miarkowanie/odstąpienie) — przywrócona i
 > rozszerzona w sekcji 6.0a. Szczegóły: CHECKLIST-DEDUP.md, NOTA-11
@@ -72,9 +72,9 @@
 | 5 (Dział I) | Załatwianie spraw, bezczynność i przewlekłość, ponaglenie | `czesc-02-bezczynnosc-europejska-wspolpraca.md` |
 | 5 (Dział VIIIa) | Europejska współpraca administracyjna | `czesc-02-bezczynnosc-europejska-wspolpraca.md` |
 | 5a | Udział prokuratora (Dział IV, art. 182-189) | `czesc-03-prokurator-kary-administracyjne.md` |
-| 6 | Kary administracyjne — Dział IVa (art. 189a-189k) w CAŁOŚCI | `czesc-03-prokurator-kary-administracyjne.md` |
+| 6 | Kary administracyjne — Dział IVa (art. 189a-189l) w CAŁOŚCI | `czesc-03-prokurator-kary-administracyjne.md` |
 | 6a | Postępowanie uproszczone (Dział II, Rozdz. 14) | `czesc-04-uproszczone-wspoldzialanie.md` |
-| 6a1 | Współdziałanie organów (Dział II, Rozdz. 5a, art. 106/106a) | `czesc-04-uproszczone-wspoldzialanie.md` |
+| 6a1 | Współdziałanie organów (Dział II, Rozdz. 7, art. 106/106a) | `czesc-04-uproszczone-wspoldzialanie.md` |
 | 6b | Właściwość organów (Dział I, Rozdz. 4, art. 19-23, spory kompetencyjne) | `czesc-05-wlasciwosc-organow.md` |
 | 7 | Skarga do WSA — wymogi formalne (w tym §7a: akty prawa miejscowego/nadzoru) | `czesc-06-skarga-wsa-dowody.md` |
 | 8 | Dowody | `czesc-06-skarga-wsa-dowody.md` |

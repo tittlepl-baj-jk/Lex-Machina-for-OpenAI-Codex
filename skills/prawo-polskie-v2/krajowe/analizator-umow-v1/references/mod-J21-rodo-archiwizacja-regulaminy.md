@@ -7,8 +7,10 @@
 > przetwarzania danych osobowych, wyznaczenie IOD, instrukcja kancelaryjna /
 > polityka archiwizacji i retencji dokumentów, regulamin pracy, regulamin
 > wynagradzania, regulamin ZFŚS, regulamin korzystania ze sprzętu służbowego/
-> poczty/Internetu, procedura zgłaszania naruszeń (whistleblowing — patrz
-> rozgraniczenie poniżej).
+> poczty/Internetu, procedura zgłaszania naruszeń ochrony danych (J21.3).
+> Procedura zgłoszeń wewnętrznych sygnalistów (ustawa z 14.06.2024, Dz.U. 2024
+> poz. 928; od 50 osób, a w usługach finansowych, AML, bezpieczeństwie transportu
+> i ochronie środowiska bez progu — art. 23 ust. 3; konsultacje 5–10 dni) → DR-15/mod-ustawa-sygnalisci.md.
 >
 > **Status:** moduł NOWY — utworzony 2026-06-15, kontynuacja serii J20
 > (dokumenty założycielskie). ✅ VER online 2026-06-15.
@@ -54,8 +56,10 @@
 >   weryfikuj aktualny t.j. w ELI (RZĄD 1)
 > Kodeks pracy — t.j. Dz.U. 2026 poz. 1245 ze zm.
 >   ✅ VER: nowelizacja Dz.U. 2026 poz. 25 (ustawa z 4.12.2025, w życie
->   26/27.01.2026 — sprawdź dokładną datę w ELI (RZĄD 1)) — KLUCZOWA dla regulaminu
->   pracy/wynagradzania, patrz J21.4
+>   27.01.2026 wg ELI) — forma "papierowa lub elektroniczna" wniosków KP,
+>   art. 171 § 4–5; NIE zmienia progów regulaminu pracy/wynagradzania
+>   (KOREKTA 2026-12-16: było „w życie 26/27.01.2026 … KLUCZOWA dla
+>   regulaminu pracy/wynagradzania”; ELI DU/2026/25), patrz J21.4
 > Ustawa o ZFŚS — t.j. Dz.U. 2024 poz. 288 ze zm.
 >   ✅ VER: zmieniona RÓWNIEŻ przez Dz.U. 2026 poz. 25 (reprezentacja
 >   pracowników przy uzgadnianiu regulaminu ZFŚS w braku związków
@@ -73,7 +77,7 @@
 
 | Dokument | Podstawa prawna | Kiedy wymagany | Sekcja |
 |---|---|---|---|
-| Polityka prywatności (strona/aplikacja) | RODO art. 13/14, ustawa o świadczeniu usług drogą elektroniczną (cookies) | praktycznie zawsze przy zbieraniu danych online | J21.2 |
+| Polityka prywatności (strona/aplikacja) | RODO art. 13/14, Prawo komunikacji elektronicznej art. 399 (cookies) | praktycznie zawsze przy zbieraniu danych online | J21.2 |
 | Klauzula informacyjna (art. 13/14 RODO) | RODO art. 13 (zbieranie od osoby) / art. 14 (od osoby trzeciej) | KAŻDE zbieranie danych osobowych | J21.2 |
 | Rejestr czynności przetwarzania (RCP) | RODO art. 30 ust. 1 | administrator ≥250 osób ZATRUDNIONYCH LUB przetwarzanie nie-okazjonalne / dane szczególnych kategorii / wysokie ryzyko (wyjątki art. 30 ust. 5 — WERYFIKUJ) | J21.3 |
 | Rejestr kategorii czynności przetwarzania (RCO) | RODO art. 30 ust. 2 | dla podmiotów przetwarzających (processor) | J21.3 |
@@ -82,10 +86,10 @@
 | Wyznaczenie IOD (DPO) | RODO art. 37 | sektor publiczny / przetwarzanie na dużą skalę / monitorowanie regularne i systematyczne / dane szczególnych kategorii na dużą skalę (art. 37 ust. 1 — WERYFIKUJ kryteria) | J21.3 |
 | Procedura zgłaszania naruszeń ochrony danych | RODO art. 33/34 | każdy administrator (procedura wewnętrzna) | J21.3 |
 | Instrukcja kancelaryjna / polityka archiwizacji i retencji | przepisy sektorowe (Ordynacja podatkowa, KP, ustawa o rachunkowości) + RODO (zasada ograniczenia przechowywania, art. 5 ust. 1 lit. e) | każdy podmiot — zakres i forma zależą od wielkości | J21.6 |
-| Regulamin pracy | KP art. 104 i n. | ⚡ NOWY PRÓG: pracodawca ≥50 pracowników (od 26/27.01.2026, wcześniej ≥20) — patrz J21.4 | J21.4 |
-| Regulamin wynagradzania | KP art. 77² | ⚡ analogiczny próg ≥50 (wcześniej ≥20) — patrz J21.4 | J21.4 |
+| Regulamin pracy | KP art. 104 i n. | pracodawca ≥50 pracowników (art. 104 § 1¹); 20–49 na wniosek zakładowej organizacji związkowej (§ 3) — progi istniejące już w t.j. Dz.U. 2018 poz. 917, nie zmienione przez 2026/25 (KOREKTA 2026-12-16: było „NOWY PRÓG … od 26/27.01.2026, wcześniej ≥20”) — patrz J21.4 | J21.4 |
+| Regulamin wynagradzania | KP art. 77² | próg ≥50 (art. 77² § 1; bez zmian w 2026/25 — KOREKTA 2026-12-16: było „analogiczny próg ≥50 (wcześniej ≥20)”) — patrz J21.4 | J21.4 |
 | Regulamin ZFŚS | ustawa o ZFŚS | przy obowiązku/decyzji tworzenia ZFŚS — zmieniona procedura uzgadniania przy braku ZZ (Dz.U. 2026 poz. 25) | J21.5 |
-| Regulamin korzystania ze sprzętu/poczty/Internetu, monitoring | KP art. 22¹–22³ (monitoring) | przy wprowadzaniu monitoringu — obowiązek informacyjny i regulaminowy | J21.7 |
+| Regulamin korzystania ze sprzętu/poczty/Internetu, monitoring | KP art. 22²–22³ (monitoring) | przy wprowadzaniu monitoringu — obowiązek informacyjny i regulaminowy | J21.7 |
 | Polityka korzystania z AI w organizacji | AI Act (Rozp. UE 2024/1689) art. 4 (kompetencje), art. 50 (transparentność) | KAŻDA firma korzystająca z AI, niezależnie od wielkości — art. 4 już obowiązuje, bez wyłączeń dla MŚP | J21.7a |
 
 ---
@@ -129,10 +133,12 @@ dokładne brzmienie):
 
 ⚠️ ART. 14 vs ART. 13: jeśli dane NIE pochodzą od osoby, której dotyczą
 (np. dane pozyskane od innej spółki grupy, z rejestru publicznego) —
-stosuje się art. 14 z DODATKOWYM elementem: ŹRÓDŁO POCHODZENIA DANYCH oraz
-informacja, czy pochodzą ze źródeł publicznie dostępnych. Terminy
-poinformowania osoby — odrębne dla art. 14 (zwykle 1 miesiąc — weryfikuj
-art. 14 ust. 3).
+stosuje się art. 14 z DODATKOWYMI elementami: KATEGORIE DANYCH (ust. 1 lit. d)
+oraz ŹRÓDŁO POCHODZENIA DANYCH i informacja, czy pochodzą ze źródeł publicznie
+dostępnych (ust. 2 lit. f). Terminy
+poinformowania osoby — odrębne dla art. 14 ust. 3: najpóźniej w ciągu miesiąca,
+a gdy dane służą do kontaktu z osobą — najpóźniej przy pierwszej komunikacji; gdy mają być
+ujawnione innemu odbiorcy — najpóźniej przy pierwszym ujawnieniu.
 
 PUŁAPKI:
 □ polityka prywatności "kopiuj-wklej" z innej firmy — często nieaktualne
@@ -140,9 +146,9 @@ PUŁAPKI:
   przetwarzania — KAŻDA polityka musi odpowiadać RZECZYWISTYM procesom
   (audyt przed redakcją!)
 □ brak rozróżnienia cookies analitycznych/marketingowych vs niezbędnych —
-  cookies niezbędne nie wymagają zgody, inne — wymagają (Prawo
-  telekomunikacyjne / ustawa o świadczeniu usług drogą elektroniczną,
-  weryfikuj aktualny status po implementacji ePrivacy)
+  cookies niezbędne nie wymagają zgody, inne — wymagają (art. 399
+  Prawa komunikacji elektronicznej, Dz.U. 2024 poz. 1221; zwolnienie
+  z ust. 3 — transmisja komunikatu lub usługa żądana przez użytkownika)
 □ podstawa prawna "zgoda" dla procesu, który faktycznie odbywa się na
   podstawie umowy/obowiązku prawnego — błędna podstawa = ryzyko, że osoba
   może "wycofać zgodę" dla procesu, który administrator chce/musi
@@ -183,7 +189,7 @@ zlecenie): nazwa/kontakt procesora i każdego administratora w jego imieniu,
 kategorie przetwarzań dla każdego administratora, przekazania do państw
 trzecich, opis środków bezpieczeństwa.
 
-FORMAT: RODO nie przewiduje formy — najczęściej tabela/arkusz (Excel,
+FORMAT: forma pisemna, w tym elektroniczna (art. 30 ust. 3 RODO) — najczęściej tabela/arkusz (Excel,
 dedykowany system). Praktyczna rekomendacja: jeden wiersz = jeden proces
 przetwarzania, aktualizacja przy KAŻDEJ zmianie procesu.
 ```
@@ -224,7 +230,9 @@ polecenie)
 
 ⚠️ TERMINOLOGIA: poprzednia ustawa o ochronie danych osobowych (1997)
 WYMAGAŁA formalnych "upoważnień" z imiennym rejestrem. RODO nie nazywa tego
-dokumentu wprost, ale WYMÓG FUNKCJONALNY pozostaje (art. 29/32 ust. 4) —
+dokumentu wprost, ale WYMÓG FUNKCJONALNY pozostaje (art. 29/32 ust. 4), a PISEMNE
+upoważnienie jest obowiązkowe dla danych szczególnych kategorii pracowników i kandydatów
+(art. 22¹ᵇ § 3 KP) oraz danych o zdrowiu w ZFŚS (art. 8 ust. 1b UZFŚS); poza tym
 praktyka rynkowa kontynuuje wydawanie upoważnień jako dowód realizacji tego
 wymogu.
 
@@ -256,7 +264,9 @@ szczególnych kategorii (art. 9) lub danych o wyrokach (art. 10)
 monitorowania" — wytyczne EDPB/UODO, eur-lex.europa.eu
 
 DOKUMENTY: decyzja/uchwała o wyznaczeniu IOD, zakres obowiązków (art. 39),
-zgłoszenie danych kontaktowych IOD do UODO (obowiązek notyfikacji),
+zawiadomienie Prezesa UODO w 14 dni od wyznaczenia, a także od zmiany danych lub
+odwołania IOD, w postaci elektronicznej z podpisem kwalifikowanym albo zaufanym
+(art. 10 ust. 1, 4 i 6 ustawy z 10.05.2018, Dz.U. 2019 poz. 1781),
 publikacja danych kontaktowych IOD (np. w polityce prywatności)
 
 JEŚLI IOD NIE JEST WYMAGANY: rekomendacja wyznaczenia osoby/zespołu
@@ -273,8 +283,8 @@ TERMINY (✅ VER eur-lex.europa.eu, RODO art. 33):
   zwłoki)
 □ wyjątek: jeśli naruszenie nie skutkuje ryzykiem dla praw/wolności osób —
   zgłoszenie do UODO NIE jest wymagane (ale UDOKUMENTUJ tę ocenę!)
-□ zawiadomienie osób (art. 34): jeśli naruszenie powoduje WYSOKIE ryzyko —
-  bez zbędnej zwłoki
+□ zawiadomienie osób (art. 34): jeśli naruszenie MOŻE POWODOWAĆ WYSOKIE ryzyko —
+  bez zbędnej zwłoki (wyjątki: art. 34 ust. 3, np. dane skutecznie zaszyfrowane)
 
 ELEMENTY PROCEDURY WEWNĘTRZNEJ:
 □ kto przyjmuje zgłoszenie wewnętrzne (pierwszy punkt kontaktu)
@@ -290,22 +300,17 @@ ELEMENTY PROCEDURY WEWNĘTRZNEJ:
 
 ---
 
-## J21.4 REGULAMIN PRACY I REGULAMIN WYNAGRADZANIA — ⚡ ZMIANA PROGÓW 2026
+## J21.4 REGULAMIN PRACY I REGULAMIN WYNAGRADZANIA — progi i forma po 2026/25
 
 ```
-⚡⚡⚡ KRYTYCZNA ZMIANA — ✅ VER online 2026-06-15:
+(KOREKTA 2026-12-16: blok opisywał „zmianę progów 20→50” przez Dz.U.
+2026 poz. 25 „w życie 26/27.01.2026”. Ustawa 2026/25 (w życie 27.01.2026
+wg ELI) NIE zmienia art. 104 ani 77² KP — zmienia formę czynności
+(„w postaci papierowej lub elektronicznej”), art. 171 § 4–5 KP oraz
+art. 4 ust. 3 i art. 8 ust. 2 UZFŚS. Progi poniżej obowiązywały już
+przed nią, m.in. w t.j. Dz.U. 2018 poz. 917; aktualny t.j. KP 2026/1245.)
 
-Ustawa z 4.12.2025 r. o zmianie ustawy – Kodeks pracy oraz ustawy o
-zakładowym funduszu świadczeń socjalnych, Dz.U. 2026 poz. 25, w życie
-26/27.01.2026 (sprawdź dokładną datę publikacji vs wejścia w życie w ELI (RZĄD 1) —
-źródła podają 26.01 i 27.01, rozbieżność do wyjaśnienia przed cytowaniem)
-
-PRZED zmianą (do 25/26.01.2026):
-- regulamin pracy (art. 104 §1 KP) — obowiązkowy dla pracodawców
-  zatrudniających ≥20 pracowników (chyba że obowiązuje układ zbiorowy)
-- regulamin wynagradzania (art. 77² KP) — analogicznie ≥20 pracowników
-
-PO zmianie (od 26/27.01.2026) — art. 104 KP nowe brzmienie:
+BRZMIENIE OBOWIĄZUJĄCE — art. 104 KP (t.j. 2026/1245):
 - § 1¹: pracodawca zatrudniający CO NAJMNIEJ 50 PRACOWNIKÓW wprowadza
   regulamin pracy (chyba że obowiązuje układ zbiorowy w zakresie § 1)
 - § 2: pracodawca <50 pracowników MOŻE wprowadzić regulamin pracy
@@ -313,26 +318,22 @@ PO zmianie (od 26/27.01.2026) — art. 104 KP nowe brzmienie:
 - § 3: pracodawca zatrudniający ≥20 i <50 pracowników WPROWADZA regulamin
   pracy, JEŚLI zakładowa organizacja związkowa WYSTĄPI Z WNIOSKIEM o jego
   wprowadzenie (chyba że obowiązuje układ zbiorowy)
-- analogiczna zmiana dla regulaminu wynagradzania (art. 77² — próg ≥50,
-  z odpowiednikiem zasady "na wniosek ZZ" dla 20-49)
-
-BRAK PRZEPISÓW PRZEJŚCIOWYCH — zmiana weszła w życie jednolicie dla
-wszystkich pracodawców tego samego dnia (✅ VER: poradnikprzedsiebiorcy.pl,
-2026-06-15 — potwierdź w ISAP).
+- regulamin wynagradzania (art. 77² KP): ≥50 — obowiązek (§ 1); <50 —
+  fakultatywnie (§ 1¹); 20–49 — na wniosek zakładowej organizacji
+  związkowej (§ 1²); do regulaminu wynagradzania stosuje się odpowiednio
+  art. 7 ust. 1, 10 ust. 3, 16 ust. 4–6 i 18 ust. 1 ustawy o układach
+  zbiorowych pracy 2025/1661 (art. 77² § 5, od 13.12.2025)
 
 PRAKTYCZNA KONSEKWENCJA DLA KLIENTÓW SILNIKA:
-□ pracodawca z 20-49 pracownikami, który WCZEŚNIEJ miał obowiązek
-  regulaminu (stan prawny do 01.2026) i go wprowadził — regulamin NIE
-  PRZESTAJE automatycznie obowiązywać (akt wewnętrzny, dalej wiąże jako
-  źródło prawa pracy w zakładzie, art. 9 KP), ALE pracodawca może
-  rozważyć jego UCHYLENIE jeśli chce (z zachowaniem procedury — konsultacja
-  ze związkami/przedstawicielami, okres wypowiedzenia warunków jeśli
-  postanowienia są dla pracowników korzystniejsze niż ustawa — art. 24113
-  KP, weryfikuj)
-□ pracodawca z 20-49 pracowników, który NIE miał regulaminu — od 01.2026
-  NIE MA obowiązku, chyba że ZZ złoży wniosek
-□ pracodawca z ≥50 pracowników — obowiązek bez zmian (próg już go
-  obejmował i nadal obejmuje)
+□ pracodawca z 20-49 pracowników bez regulaminu — obowiązek tylko na
+  wniosek zakładowej organizacji związkowej
+□ pracodawca z ≥50 pracowników — obowiązek (o ile nie obowiązuje układ
+  zbiorowy w odpowiednim zakresie)
+□ wprowadzenie mniej korzystnych postanowień regulaminu wynagradzania —
+  art. 77² § 5 KP w zw. z art. 16 ust. 4–6 ustawy 2025/1661 (dawny
+  art. 241¹³ KP uchylony wraz z działem XI przez 2025/1661 art. 40 pkt 8)
+(KOREKTA 2026-12-16: usunięto opis „stanu do 01.2026 (≥20)” i
+odesłanie do art. 241¹³ KP — dział XI KP uchylony; t.j. 2026/1245)
 
 CHECKLIST TREŚCI REGULAMINU PRACY (art. 104¹ KP — weryfikuj aktualne
 brzmienie po nowelizacji, część przepisów zmieniona z "na piśmie" na
@@ -349,6 +350,16 @@ brzmienie po nowelizacji, część przepisów zmieniona z "na piśmie" na
 □ obowiązki dotyczące BHP i ochrony przeciwpożarowej
 □ przyjęty u pracodawcy sposób potwierdzania przybycia/obecności i
   usprawiedliwiania nieobecności
+□ pora nocna (pkt 4), wykaz lekkich prac dla młodocianych (pkt 7a), informacja o
+  karach porządkowych (§ 2)
+□ OD 5.11.2026 (Dz.U. 2026 poz. 1046): reguły, procedury i częstotliwość działań
+  przeciw naruszaniu godności, nierównemu traktowaniu, dyskryminacji i mobbingowi
+  (pkt 10), chyba że wydano odrębny regulamin z art. 94³ᵃ KP — ten obowiązkowy już
+  od 10 pracowników, uzgadniany z ZZ albo przedstawicielami pracowników;
+  dostosowanie w 6 miesięcy od wejścia ustawy w życie (art. 4 ustawy)
+□ uzgodnienie z zakładową organizacją związkową; gdy jej nie ma albo treści nie uzgodniono
+  w ustalonym przez strony terminie, regulamin ustala pracodawca (art. 104² KP); wejście w życie po
+  2 tygodniach od podania do wiadomości (art. 104³ KP)
 □ ⚡ FORMA SKŁADANIA WNIOSKÓW (po Dz.U. 2026/25): regulamin powinien
   odzwierciedlać, że dla wielu czynności (monitoring — art. 22² §8,
   przejście zakładu — art. 23¹ §3, wnioski o czas wolny/urlop bezpłatny —
@@ -377,16 +388,19 @@ czy wydano nowszy t.j. po tej nowelizacji)
 
 OBOWIĄZEK TWORZENIA ZFŚS: pracodawcy ≥50 pracowników w przeliczeniu na
 pełne etaty (próg ISTNIEJĄCY już wcześniej, NIE zmieniony przez tę
-nowelizację — nie myl z progiem regulaminu pracy/wynagradzania, który
-DOPIERO TERAZ zrównano na 50)
+nowelizację; 20–49 — na wniosek zakładowej organizacji związkowej, art. 3
+ust. 1c UZFŚS; jednostki budżetowe i samorządowe zakłady budżetowe — bez względu na liczbę
+pracowników, art. 3 ust. 2; progi regulaminu pracy/wynagradzania również nie zmienione —
+KOREKTA 2026-12-16: było „który DOPIERO TERAZ zrównano na 50”)
 
 ⚡ ZMIANA — REPREZENTACJA ZAŁOGI PRZY UZGADNIANIU REGULAMINU ZFŚS W BRAKU
 ZWIĄZKÓW ZAWODOWYCH:
 - u pracodawców ≥50 pracowników (oraz 20-49 nieobjętych układem zbiorowym)
   BEZ działającej zakładowej organizacji związkowej — postanowienia
-  regulaminu ZFŚS dotyczące w szczególności WYSOKOŚCI ODPISU na Fundusz
-  lub DECYZJI O JEGO NIETWORZENIU WYMAGAJĄ UZGODNIENIA z pracownikami
-  WYBRANYMI PRZEZ ZAŁOGĘ do reprezentowania jej interesów
+  REGULAMINU WYNAGRADZANIA o WYSOKOŚCI ODPISU na Fundusz lub o JEGO
+  NIETWORZENIU WYMAGAJĄ UZGODNIENIA z pracownikami WYBRANYMI PRZEZ ZAŁOGĘ
+  do reprezentowania jej interesów (art. 4 ust. 3 UZFŚS); z tymi samymi
+  pracownikami uzgadnia się regulamin ZFŚS (art. 8 ust. 2 UZFŚS)
 - cel: zwiększenie reprezentacji pracowniczej i ujednolicenie sposobu
   reprezentacji w różnych sprawach prawa pracy (jeden mechanizm
   reprezentacji, nie ad hoc dla każdej sprawy)
@@ -399,15 +413,12 @@ CHECKLIST PRZY REDAKCJI/AKTUALIZACJI REGULAMINU ZFŚS:
 □ czy postanowienia o wysokości odpisu / nietworzeniu Funduszu zostały
   UZGODNIONE z tymi przedstawicielami (nie tylko "skonsultowane")?
 □ kwoty odpisów na ZFŚS — WERYFIKUJ aktualne stawki online (zmieniają się
-  rocznie, podstawa = przeciętne wynagrodzenie w gospodarce z II połowy
-  poprzedniego roku — patrz DR-04/mod-ustawa-ZFSS.md)
+  rocznie, podstawa = przeciętne wynagrodzenie w gospodarce w roku poprzednim
+  lub w jego II półroczu, jeżeli było wyższe — patrz DR-04/mod-ustawa-ZFSS.md)
 
-⚠️ KOREKTA DLA DR-04/mod-ustawa-ZFSS.md: moduł ten ma datę weryfikacji
-2026-05-31, PRZED pełnym zidentyfikowaniem wpływu Dz.U. 2026/25 na procedurę
-uzgadniania (próg 50 pracowników dla obowiązku tworzenia ZFŚS był już
-poprawny i NIE zmienił się — zmieniła się PROCEDURA uzgadniania regulaminu
-przy braku ZZ). Rekomendacja: przy następnym audycie DR-04 dodać tę
-procedurę do mod-ustawa-ZFSS.md z odesłaniem do tego modułu (J21.5).
+POWIĄZANIE: DR-04/mod-ustawa-ZFSS.md zawiera już procedurę uzgadniania
+po Dz.U. 2026/25 i odsyła tutaj (J21.5); próg 50 pracowników dla obowiązku
+tworzenia ZFŚS nie zmienił się.
 ```
 
 ---
@@ -479,15 +490,20 @@ prawu do usunięcia w tym zakresie (art. 17 ust. 3 lit. b RODO).
 ## J21.7 INNE REGULAMINY WEWNĘTRZNE (MONITORING, SPRZĘT, BHP)
 
 ```
-REGULAMIN MONITORINGU (KP art. 22¹–22³):
+REGULAMIN MONITORINGU (KP art. 22²–22³; cele, zakres i sposób ustala układ zbiorowy,
+regulamin pracy albo obwieszczenie — art. 22² § 6):
 □ cel monitoringu (bezpieczeństwo pracowników, ochrona mienia, kontrola
   produkcji, zachowanie tajemnicy — katalog z art. 22² §1, weryfikuj)
-□ zakres (pomieszczenia/obszar) — WYŁĄCZENIA: pomieszczenia sanitarne,
-  szatnie, palarnie, pomieszczenia ZZ (poza zgodą — weryfikuj wyjątki)
-□ okres przechowywania nagrań (WERYFIKUJ aktualny termin w KP)
-□ obowiązek informacyjny: oznaczenie monitorowanych obszarów + poinformowanie
-  pracowników PRZED rozpoczęciem monitoringu (forma — po Dz.U. 2026/25
-  możliwa "postać papierowa lub elektroniczna", art. 22² §8)
+□ zakres (pomieszczenia/obszar) — WYŁĄCZENIA: pomieszczenia ZZ — bezwzględnie
+  (§ 1¹); sanitarne, szatnie, stołówki, palarnie — chyba że niezbędne i bez
+  naruszenia godności, a w sanitarnych także uprzednia zgoda ZZ lub
+  przedstawicieli pracowników (§ 2)
+□ okres przechowywania nagrań: do 3 miesięcy (art. 22² § 3 KP; dłużej, gdy
+  nagranie jest lub może być dowodem — § 4)
+□ obowiązki informacyjne: pracownicy — nie później niż 2 tygodnie przed uruchomieniem
+  (art. 22² § 7); nowy pracownik — przed dopuszczeniem do pracy, w postaci papierowej
+  lub elektronicznej (§ 8); oznaczenie terenu — nie później niż dzień przed
+  uruchomieniem (§ 9)
 □ analogicznie: monitoring poczty elektronicznej/innych narzędzi (art.
   22³) — odrębne wymogi celowości i proporcjonalności
 
@@ -496,18 +512,17 @@ REGULAMIN KORZYSTANIA ZE SPRZĘTU SŁUŻBOWEGO / POCZTY / INTERNETU:
   / dozwolony)
 □ zasady bezpieczeństwa (hasła, VPN, urządzenia mobilne — BYOD jeśli
   dotyczy)
-□ konsekwencje naruszenia (odpowiedzialność porządkowa wg KP — kary
-  porządkowe wymagają regulaminu pracy jako podstawy!)
+□ konsekwencje naruszenia (odpowiedzialność porządkowa wg art. 108 KP;
+  regulamin pracy ma zawierać informację o karach — art. 104¹ § 2 KP)
 □ POWIĄZANIE z monitoringiem poczty/Internetu (art. 22³ KP) — regulamin
   powinien być spójny z regulaminem monitoringu
 
-⚠️ JEŚLI PRACODAWCA NIE MA REGULAMINU PRACY (po zmianie progów — patrz
-J21.4, pracodawcy <50 bez wniosku ZZ): kary porządkowe (upomnienie, nagana,
-kara pieniężna — art. 108 i n. KP) WYMAGAJĄ podstawy w regulaminie pracy
-LUB w samej ustawie. Sprawdź, czy brak regulaminu ogranicza możliwość
-stosowania kar porządkowych za naruszenia regulaminu sprzętu/monitoringu —
-może być potrzebna podstawa w UMOWIE O PRACĘ lub odrębnym dokumencie
-zaakceptowanym przez pracownika.
+⚠️ JEŚLI PRACODAWCA NIE MA REGULAMINU PRACY (patrz J21.4:
+pracodawcy <50 bez wniosku ZZ): kary porządkowe (upomnienie, nagana,
+kara pieniężna) stosuje się wprost na podstawie art. 108 KP. Sprawdź, czy
+zasady korzystania ze sprzętu należą do ustalonej i znanej pracownikowi
+organizacji i porządku pracy (§ 1); kara pieniężna tylko w przypadkach z § 2.
+Katalogu kar nie można rozszerzyć umową ani regulaminem.
 ```
 
 ### J21.7a POLITYKA KORZYSTANIA Z AI W ORGANIZACJI (dodane 2026-07-30)
@@ -528,18 +543,21 @@ Art. 4 AI Act — obowiązek kompetencyjny (AI literacy):
   □ Obowiązuje OD 2.02.2025 r. — to już aktualne prawo, nie przyszły wymóg
   □ Obejmuje pracowników ORAZ osoby trzecie działające w imieniu organizacji
     (podwykonawcy, konsultanci)
-  □ Standard: "wystarczający poziom znajomości AI", dostosowany do wiedzy
+  □ Standard (brzmienie po zmianie 2026/1744): środki wspierające rozwój
+    kompetencji, bez obowiązku zapewnienia określonego poziomu u poszczególnych
+    osób; dostosowane do wiedzy
     technicznej, doświadczenia, wykształcenia i kontekstu użycia (np. dyrektor
     finansowy używający AI do prognoz i asystentka piszą maile z AI — różne
     programy szkoleniowe, obie udokumentowane)
-  □ Jednorazowe, ogólne szkolenie NIE wystarcza — wymagane podejście
-    systematyczne, ciągłe, z dokumentacją (programy, wskaźniki uczestnictwa,
+  □ Przepis nie narzuca formy środków; dobra praktyka: zamiast jednorazowego
+    ogólnego szkolenia podejście systematyczne, ciągłe, z dokumentacją (programy, wskaźniki uczestnictwa,
     wyniki ocen, regularne aktualizacje)
 
-Art. 50 AI Act — obowiązki transparentności (⚠️ stosowany OD 2.08.2026 r.
-  — sprawdź AKTUALNĄ datę względem dnia sesji, to nadchodzący/świeży termin):
-  □ Obowiązek informowania o interakcji z AI (chatboty, asystenci głosowi)
-    — nie dotyczy, gdy jest to całkowicie oczywiste z kontekstu
+Art. 50 AI Act — obowiązki transparentności (stosowany OD 2.08.2026 r.;
+  art. 50 ust. 2 dla systemów sprzed tej daty — od 2.12.2026, art. 111 ust. 4):
+  □ Obowiązek informowania o interakcji z AI (chatboty, asystenci głosowi) — adresatem
+    jest DOSTAWCA systemu (ust. 1), obowiązki z ust. 3–4 (m.in. deepfake, teksty niżej) ciążą na
+    podmiocie stosującym — nie dotyczy, gdy jest to całkowicie oczywiste z kontekstu
   □ Obowiązek ujawniania treści typu deepfake (obrazy/wideo/audio generowane
     lub zmanipulowane przez AI, przypominające realistyczne obiekty/osoby/
     zdarzenia) — WYJĄTEK dla treści fikcyjnych obiektów nieistniejących
@@ -627,6 +645,9 @@ RÓŻNICA WOBEC KLAUZUL KONTRAKTOWYCH (mod-shared-ai-act.md):
      podobnie znaczących (ust. 3 lit. a). Konsultacja z IOD, jeśli wyznaczony (ust. 2).
 
 3. AI ACT — ✅ [VER: https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX:02024R1689-20260727, 2026-11-27]
+   ⛔ ZAKAZ od 2.02.2025 (art. 5 ust. 1 lit. f): system AI do wyciągania wniosków na temat
+     emocji osoby fizycznej w miejscu pracy — wyjątek tylko ze względów medycznych lub
+     bezpieczeństwa. Sprawdź analizę głosu, tonu i mimiki (def. art. 3 pkt 39: dane biometryczne).
    □ Zał. III pkt 4 lit. b: system AI do „monitorowania lub oceny wydajności i zachowania
      osób pozostających w takich stosunkach” (oraz decyzje o warunkach pracy, awansie,
      rozwiązaniu, przydziale zadań) = system WYSOKIEGO RYZYKA.
@@ -663,7 +684,8 @@ sprawdź DODATKOWO:
 □ AUDYT PRZED REDAKCJĄ: czy dokument (polityka prywatności, RCP, regulamin)
   odpowiada RZECZYWISTYM procesom organizacji, nie jest "kopiuj-wklej"?
 □ PRÓG ZATRUDNIENIA: czy sprawdzono AKTUALNY stan zatrudnienia względem
-  progów (50 — regulamin pracy/wynagradzania/ZFŚS po Dz.U. 2026/25; 250 —
+  progów (50 / 20–49 na wniosek ZZ — regulamin pracy/wynagradzania/ZFŚS,
+  bez zmian w Dz.U. 2026/25 — KOREKTA 2026-12-16; 250 —
   wyjątek od RCP wg art. 30 ust. 5 RODO, z zastrzeżeniami)?
 □ SPÓJNOŚĆ MIĘDZY DOKUMENTAMI: polityka prywatności ↔ RCP (te same procesy,
   te same okresy retencji) ↔ polityka retencji ↔ regulamin pracy
@@ -692,7 +714,7 @@ sprawdź DODATKOWO:
 | Regulaminy organów korporacyjnych (zarząd/RN/walne) | `prawo-polskie-v2/krajowe/analizator-umow-v1/references/mod-FA-founders-dokumenty-zalozycielskie.md` (J20) |
 | Archiwizacja/dostęp do akt — sektor publiczny, spór | DR-16/`mod-ustawa-archiwa-dokumentacja.md` |
 | Okresy przechowywania dokumentacji podatkowej | DR-06/`mod-OP-ordynacja-podatkowa.md` |
-| ZFŚS — odpisy, świadczenia | DR-04/`mod-ustawa-ZFSS.md` (⚠️ wymaga aktualizacji o Dz.U. 2026/25 — patrz J21.5) |
+| ZFŚS — odpisy, świadczenia | DR-04/`mod-ustawa-ZFSS.md` |
 | Cyberbezpieczeństwo, monitoring, art. 267 KK | DR-03/`mod-KK-cyberprzestepstwa-szczegolowy.md`, DR-11 |
 | Zwolnienia grupowe (próg 20 — odrębny od progu regulaminu) | DR-04/`mod-ustawa-zwolnienia-grupowe.md` |
 | Spór pracowniczy — pismo procesowe | `pisma-procesowe-v3` |
@@ -714,6 +736,6 @@ web_search: "regulamin ZFŚS uzgodnienie przedstawiciele załogi 2026 Dz.U. poz.
 ---
 *MODUŁ J21 / analizator-umow-v1 · utworzony 2026-06-15*
 *⚡ Sekcje J21.4 i J21.5 dotyczą zmian Dz.U. 2026 poz. 25 (w życie
-26/27.01.2026) — BARDZO ŚWIEŻA nowelizacja, dokładną datę wejścia w życie i
-finalną numerację artykułów ZAWSZE weryfikuj w ELI (RZĄD 1) przed cytowaniem.*
+27.01.2026 wg ELI; KOREKTA 2026-12-16: było „26/27.01.2026”) — numerację
+artykułów ZAWSZE weryfikuj w ELI (RZĄD 1) przed cytowaniem.*
 *Prawo weryfikuj ZAWSZE w ELI (RZĄD 1)/EUR-LEX/UODO.*

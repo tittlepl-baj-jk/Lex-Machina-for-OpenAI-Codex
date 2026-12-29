@@ -1,6 +1,6 @@
 ---
 name: pisma-proste-v2
-version: "2.37"
+version: "2.53"
 type: executive-pisma
 status: production
 description: "Proste pisma prawne i urzędowe: wezwania, wnioski, odpowiedzi i krótsze dokumenty; kompletność danych, aktualna weryfikacja prawa i walidacja przed wygenerowaniem pliku."
@@ -111,6 +111,7 @@ Nie cytuj przepisów ani orzeczeń z pamięci bez weryfikacji online.
 | **M4 — Struktura i nagłówek** | `references/M4-struktura.md` | ZAWSZE przy redagowaniu pisma |
 | **M5 — Terminy zawite** | view JUR:terminy-procesowe | Gdy pismo ma termin zawity (sprzeciw, zarzuty, uzasadnienie, apelacja) |
 | **M6 — Opłaty sądowe** | `JUR:pisma-proste-m6-oplaty` | Gdy pismo wymaga opłaty lub pytasz o jej wysokość |
+| **M-WZORY — Wzory urzędowe** | `JUR:wzory-urzedowe` | Gdy wzór urzędowy, formularz urzędowy, druk lub deklaracja na urzędowym wzorze |
 | **M7 — Eskalacja i orzecznictwo** | `references/M7-eskalacja.md` | Gdy sprawa może wymagać pisma-procesowe-v3 lub orzecznictwa |
 | **M8 — Lista kontrolna** | `references/M8-checklista.md` | ZAWSZE przed wydaniem gotowego pisma |
 | **M-FAKTY — Weryfikacja faktyczna** | *(wbudowana — patrz sekcja poniżej)* | ZAWSZE gdy pismo z dostarczonych dokumentów/akt |
@@ -134,7 +135,7 @@ Nie cytuj przepisów ani orzeczeń z pamięci bez weryfikacji online.
 | **SPK — Skarga do UODO** | `references/SPK-skarga-do-UODO.md` | Skarga do Prezesa UODO na administratora naruszającego RODO (art. 77 RODO, po wyczerpaniu ścieżki bezpośredniej) |
 | **SPL — Skarga na komornika** | `JUR:pisma-proste-spl-skarga-komornik` | Skarga na czynności komornika / na zaniechanie (art. 767 KPC) — **UWAGA: wnosi się do komornika, nie bezpośrednio do sądu**, patrz sekcja "Adresat" w pliku |
 | **SPL-GIP — Interpretacja GIP** | `references/SPL-interpretacja-GIP.md` | Wniosek o interpretację indywidualną Głównego Inspektora Pracy (kwalifikacja modelu współpracy) — kod „SPL” zajęty przez skargę na komornika, stąd sufiks (AUDYT-2026-10-04b) |
-| **SPM-KIS — Interpretacja podatkowa** | `references/SPM-interpretacja-podatkowa.md` | Wniosek o interpretację indywidualną Dyrektora KIS — kod „SPM” zajęty przez oświadczenie SKD, stąd sufiks (AUDYT-2026-10-04b) |
+| **SPM-KIS — Interpretacja podatkowa** | `references/SPM-interpretacja-podatkowa.md` | Wniosek o interpretację indywidualną Dyrektora KIS, Wniosek o interpretację podatkową, Interpretacja przepisów prawa podatkowego — kod „SPM” zajęty przez oświadczenie SKD, stąd sufiks (AUDYT-2026-10-04b) |
 | **SPM — Oświadczenie SKD** | `references/SPM-skd-oswiadczenie.md` | Oświadczenie o skorzystaniu z sankcji kredytu darmowego (art. 45 u.k.k.) — **UWAGA: wczytaj najpierw** `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md` **dla podstawy prawnej i sporu o termin z art. 45 ust. 5**; jeśli sprawa wymaga od razu pozwu o zapłatę → `pisma-procesowe-v3` |
 | **SPN — Wypowiedzenie umowy** | `references/SPN-wypowiedzenie.md` | Wypowiedzenie najmu, Wypowiedzenie dzierżawy, Wypowiedzenie zlecenia, Wypowiedzenie usług, Wypowiedz najem, Wypowiedz dzierżawę, Wypowiedz zlecenie, Wypowiedz usługi, Wypowiedz agencyjną, Wypowiedz pożyczkę, Wypowiedz rachunek, Wypowiedz ubezpieczenie, Wypowiedz licencję, Wypowiedz udział, Wypowiedz współpracę, Wypowiedz franczyzę, Wypowiedz abonament, Wypowiedz internet, Wypowiedz energię (umowy najmu, dzierżawy, zlecenia, usług, agencyjne, pożyczki, rachunku, ubezpieczenia, licencji, spółki cywilnej, energii, telekomunikacyjne i inne ciągłe; art. 673, 688, 704, 746, 750, 365¹ KC; najem lokalu mieszkalnego przez wynajmującego — art. 11 u.o.p.l., forma pisemna i przyczyna pod rygorem nieważności) — **UWAGA: umowa o pracę → dr-04**; spór o skuteczność wypowiedzenia lub eksmisja → `pisma-procesowe-v3` |
 | **SPO — Reklamacja** | `references/SPO-reklamacja.md` | Reklamacja (towar, usługa, treść cyfrowa; odpowiedź przedsiębiorcy — art. 7a u.p.k.) — **UWAGA: wczytaj najpierw** `dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-KC-konsumenckie.md` (reżim konsumencki, zmiana 2023, hierarchia uprawnień) |
@@ -152,7 +153,7 @@ KROK 1  → Wczytaj references/M1-zasady.md             [zawsze]
 KROK 2  → Wczytaj references/M2-intake.md             [zawsze — ustal typ pisma i dane]
 KROK 3  → Wczytaj:
            view JUR:terminy-procesowe            [jeśli pismo ma termin zawity]
-KROK 4  → Wczytaj właściwy schemat SPA–SPM albo SPE-O [na podstawie wyniku M2; dla wezwania ostatecznego: references/SPE-ostateczne.md; dla SPM wczytaj NAJPIERW dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md]
+KROK 4  → Wczytaj właściwy schemat z tabeli schematów (SPA–SPR, SPE-O, SPL-GIP, SPM-KIS) [na podstawie wyniku M2; dla wezwania ostatecznego: references/SPE-ostateczne.md; dla SPM wczytaj NAJPIERW dr-02-prawo-cywilne-rodzinne-gospodarcze/modules/mod-ustawa-kredyt-konsumencki-SKD.md]
 KROK 5  → Wczytaj JUR:pisma-proste-m6-oplaty             [jeśli pismo wymaga opłaty]
 KROK 6  → Wczytaj references/M3-weryfikacja.md        [jeśli kwota/przepis wymaga weryfikacji]
 KROK 7  → Wczytaj references/M7-eskalacja.md          [jeśli sprawa może być złożona lub wymaga orzecznictwa]
@@ -204,7 +205,7 @@ Przed redagowaniem ustal (patrz references/M2-intake.md — szczegóły):
 □ TYP PISMA:    [sprzeciw / klauzula / egzekucja / wezwanie / zawezwanie / inne]
 □ SĄD / ORGAN:  [nazwa sądu, wydział, miejscowość]
 □ SYGNATURA:    [jeśli dotyczy istniejącego postępowania]
-□ STRONY:       [wnioskodawca/powód — imię, nazwisko/firma, adres, PESEL/NIP]
+□ STRONY:       [wnioskodawca/powód — imię, nazwisko/firma, adres, NIP firmy; PESEL tylko, gdy wymagany (M2-intake)]
                 [pozwany/dłużnik — dane + adres do doręczeń]
 □ KWOTA:        [wartość przedmiotu + odsetki + koszty, jeśli dotyczy]
 □ PODSTAWA:     [co chcemy uzyskać, co się stało]
@@ -267,7 +268,7 @@ Jeśli użytkownik nie podał wszystkich danych — zapytaj o brakujące
 | Czynność | Termin | Skutek uchybienia |
 |----------|--------|-------------------|
 | Sprzeciw od nakazu (zwykły/EPU) | 14 dni od doręczenia | Nakaz prawomocny |
-| Zarzuty od nakazu nakazowego | miesiąc od doręczenia (PL i UE); 3 miesiące poza UE (art. 480^2 § 2 pkt 3–4 KPC) | Nakaz prawomocny |
+| Zarzuty od nakazu nakazowego | miesiąc od doręczenia (PL i UE); 3 miesiące poza UE (art. 480² § 2 pkt 3–4 KPC) | Nakaz prawomocny |
 | Zażalenie | 7 dni od doręczenia postanow. | Postanowienie prawomocne |
 | Wniosek o uzasadnienie | 7 dni od ogłoszenia | Utrata prawa do apelacji |
 | Apelacja cywilna | 14 dni od doręczenia uzasad. | Wyrok prawomocny |
@@ -378,6 +379,9 @@ SYTUACJA C — niestandardowy stan faktyczny
 ─── TREŚĆ PISMA ──────────────────────────────────────────────
 [pełna treść gotowa do skopiowania / wysłania]
 
+─── KONIEC PISMA ─────────────────────────────────────────────
+CZĘŚĆ ROBOCZA (nie wysyłać i nie składać)
+
 💡 UWAGI PRAKTYCZNE
    [1–3 krótkie wskazówki dotyczące tego konkretnego pisma]
 
@@ -404,7 +408,7 @@ SYTUACJA C — niestandardowy stan faktyczny
 ```
 CHECKLISTA FINALNA (pisma proste)
 □ TERMIN ZAWITY     Czy nie upłynął? Alert terminowy wyświetlony?
-□ DANE STRON        Imię, nazwisko, adres, PESEL/NIP — kompletne?
+□ DANE STRON        Imię, nazwisko, adres, NIP firmy — kompletne? PESEL tylko tam, gdzie wymaga go przepis lub formularz?
 □ SYGNATURA AKT     Wpisana poprawnie? (lub „—" dla nowego postęp.)
 □ PODSTAWA PRAWNA   Zweryfikowana online? Pełne oznaczenie?
 □ OPŁATA SĄDOWA     Podana z artykułem KSCU? Sposób uiszczenia?
@@ -419,6 +423,9 @@ CHECKLISTA FINALNA (pisma proste)
                     Czy pismo powstało z dostarczonych dokumentów? → OBOWIĄZKOWE.
                     Żadna fikcja faktyczna w treści pisma (⛔ = błąd krytyczny)?
 □ HYBRID-VALIDATION Uruchomiony? Raport braków wyświetlony? Licznik ⬛ podany?
+□ RT (F-243)        view shared/MOD-REJESTR-TWIERDZEN.md — cytaty i (od 2. wersji) regresja
+                    narzędziem tools/rejestr_twierdzen.py, RT-9 lista/werdykty (weryfikator
+                    bez kontekstu autora); wynik w raporcie przed plikiem.
 □ [ANTY-FASADA + AF-6] Wykonaj self-check antyfasadowy z modułu kanonicznego:
     view shared/SELF-CHECK-ANTY-FASADA.md
   ⛔ Treść listy NIE jest tu kopiowana (F-115, 2026-08-23i). Poprzednia kopia

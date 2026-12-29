@@ -2,9 +2,9 @@
 
 **Źródła:** PrUp t.j. [Dz.U. 2026 poz. 913](https://api.sejm.gov.pl/eli/acts/DU/2026/913/text.pdf), PrRestr t.j. [Dz.U. 2026 poz. 533](https://api.sejm.gov.pl/eli/acts/DU/2026/533/text.pdf); oba „obowiązuje” ✅ [VER: isap_lookup, 2026-10-08].
 **Akt:** PrUp — t.j. Dz.U. 2026 poz. 913 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 452, 456).
-**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i wartości zgodne z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 214 (dokumenty i informacje z art. 37 ustawy o pomocy publicznej; przejściowy art. 23), poza zakresem modułu).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i wartości zgodne z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 **Status pokrycia (08.10.2026):** wszystkie moduły tematyczne obu ustaw w klasie **A / COV-ART** — każdy aktywny artykuł omówiony z tekstu t.j.; plan i metryki: `references/insolvency/plan-pokrycia.md`.
 **ZASADA:** przed powołaniem przepisu odczyt `scripts/prup.py` / `scripts/prrestr.py article N --verify-online`; reżim czasowy sprawy — `references/insolvency/wersje-i-przepisy-przejsciowe.md` (tabela nowelizacji ze zmienionymi jednostkami i przepisami przejściowymi).
 
@@ -12,7 +12,7 @@
 
 1. Zdolność dłużnika: PrRestr art. 4 (wyłączenia: SP, JST, banki, SKOK, ubezpieczyciele, fundusze, instytucje finansowe) i PrUp art. 5–6 → banki, SKOK, ubezpieczyciele, emitenci — tytuły szczególne PrUp.
 2. Stan: niewypłacalność (PrUp art. 11) czy zagrożenie (PrRestr art. 6).
-3. Zbieg wniosków: PrUp art. 9a–9b i PrRestr art. 11–13 (pierwszeństwo restrukturyzacji; zakaz ogłoszenia upadłości od otwarcia PPU/PU/sanacji).
+3. Zbieg wniosków: PrUp art. 9a–9b i PrRestr art. 11–13 (pierwszeństwo restrukturyzacji; zakaz ogłoszenia upadłości od otwarcia PPU/PU/sanacji, a w PZU od obwieszczenia o ustaleniu dnia układowego — PrUp art. 9a ust. 1–2).
 4. Tryb restrukturyzacji: próg 15% spornych (PrRestr art. 3) → PZU / PPU / PU; sanacja bez progu.
 5. Daty zdarzeń → reżim nowelizacji (zwłaszcza DU/2025/1085 art. 4).
 

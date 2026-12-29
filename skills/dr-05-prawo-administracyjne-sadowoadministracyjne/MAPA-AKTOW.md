@@ -19,8 +19,8 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 | Ustawa o dostępie do informacji publicznej (UDIP) | Dz.U. 2022 poz. 902 t.j. ze zm. | `mod-UDIP-dostep-informacji-publicznej` | ✅ aktywny |
 | Ustawa o otwartych danych i ponownym wykorzystywaniu informacji sektora publicznego | Dz.U. 2023 poz. 1524 t.j. ze zm. | `mod-UDIP-dostep-informacji-publicznej` | ✅ aktywny |
 | Ustawa o cudzoziemcach | Dz.U. 2025 poz. 1079 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | ✅ aktywny; fresh gate |
-| Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | Dz.U. 2025 poz. 621 ze zm. | `mod-ustawa-cudzoziemcy-zatrudnianie` | ✅ aktywny; fresh gate |
-| Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP | Dz.U. 2026 poz. 862 t.j. ze zm. | `mod-ustawa-cudzoziemcy` | ✅ aktywny; fresh gate |
+| Ustawa o warunkach dopuszczalności powierzania pracy cudzoziemcom | Dz.U. 2026 poz. 1603 t.j. (akt pierwotny Dz.U. 2025 poz. 621; ELI 2026-12-16) | `mod-ustawa-cudzoziemcy-zatrudnianie` | ✅ aktywny; fresh gate |
+| Ustawa o udzielaniu cudzoziemcom ochrony na terytorium RP + rozporządzenia (UE) 2024/1348, 2024/1347, 2024/1351 (stosowane od 12.06.2026) | Dz.U. 2026 poz. 862 t.j.; EUR-Lex | `mod-ustawa-cudzoziemcy` | ✅ aktywny; fresh gate |
 | Reżim ochrony czasowej obywateli Ukrainy po zmianach z 2026 r. | ustawy właściwe dla ochrony cudzoziemców i pracy cudzoziemców; temporalność sprawdzana na dzień zdarzenia | `mod-ustawa-cudzoziemcy` + `mod-ustawa-cudzoziemcy-zatrudnianie` | ✅ routing aktualny; fresh gate |
 | Ustawa o skardze na naruszenie prawa strony do rozpoznania sprawy bez nieuzasadnionej zwłoki | Dz.U. 2023 poz. 1725 t.j. | `mod-ustawa-skargi-przewleklosc-dostep-sadu` + DR-01 `mod-przewleklosc-current-state-COV.md` | 🟢 B+/COV |
 | Ustawa o Rzeczniku Praw Obywatelskich | Dz.U. 2024 poz. 1264 t.j. | `mod-ustawa-RPO` | 🟢 B+/COV |
@@ -39,6 +39,7 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 |---|---|---|---|
 | Eurodac — udział RP (rozporządzenie 2024/1358) | Dz.U. 2026 poz. 760 (akt pierwotny, w życie 12.06.2026) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-Eurodac-EES-systemy-UE-granica` | 🟢 B |
 | System Wjazdu/Wyjazdu (EES) — udział RP | Dz.U. 2024 poz. 1688 (akt pierwotny, w życie z dniem z decyzji KE; zm. 2025/1794 art. 9) ✅ [VER] ELI 2026-12-02 | `mod-ustawy-Eurodac-EES-systemy-UE-granica` | 🟢 B; fresh gate (data uruchomienia) |
+| Ustawa o Karcie Polaka | Dz.U. 2026 poz. 76 t.j. ✅ [VER] ELI 2026-12-19 | `mod-ustawa-karta-polaka` | ✅ aktywny; kwalifikatory |
 | Przepisy wprowadzające ustawę - Prawo o ustroju sądów administracyjnych i ustawę - Prawo o postępowaniu przed sądami administracyjnymi | Dz.U. 2002 poz. 1271 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR05` | B; intertemporalne |
 | Przepisy wprowadzające ustawy reformujące funkcjonowanie gospodarki i administracji publicznej | Dz.U. 1996 poz. 497 (akt pierwotny; przepisy intertemporalne) ✅ [VER] ELI 2026-12-02 | `mod-przepisy-wprowadzajace-DR05` | B; intertemporalne |
 
@@ -49,3 +50,36 @@ Mapa runtime zawiera wyłącznie bieżące przypisanie **akt → moduł**. Histo
 - każdy fizyczny moduł DR-05 pozostaje jawnie rejestrowany w tej mapie zgodnie z `check_rejestracja_modulow.py`;
 - przy cudzoziemcach, ochronie czasowej i aktach często nowelizowanych obowiązuje fresh gate do ELI/ISAP przed użyciem konkretnego przepisu, terminu lub statusu temporalnego;
 - status `COV` oznacza udokumentowaną mapę struktury i routingu, nie kompletność artykuł-po-artykule (`FULL`).
+
+<!-- migawka:start -->
+## Migawka stanu prawnego
+
+**Zamknięcie stanu:** 2026-12-25 — teksty jednolite i nowelizacje po nich według ELI na ten dzień (`audyt-systemu-v4/scripts/migawka_stanu.py --zamknij`, METODYKA-MODULY-DR W-8). Następne sprawdzenie bada akty ogłoszone od 2026-12-25 włącznie (`--od-migawki`). „Otwarte” = nowelizacja nieodnotowana w nagłówku co najmniej jednego modułu — do wdrożenia (W-2…W-6), nie stan pozytywny.
+
+| Akt — t.j. albo akt pierwotny (ELI) | Nowelizacje po t.j. / po ogłoszeniu znane w migawce | Otwarte w modułach | Moduły |
+|---|---|---|---|
+| DU/1996/497 | — (+2 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2002/1271 | — (+13 ogłoszonych przed 2023 r.) | — | 1 |
+| DU/2018/570 | — | — | 1 |
+| DU/2018/870 | — | — | 1 |
+| DU/2022/902 | DU/2025/1844 (od 2026-07-01) | — | 1 |
+| DU/2023/292 | — | — | 1 |
+| DU/2023/1725 | — | — | 1 |
+| DU/2024/928 | — | — | 1 |
+| DU/2024/1264 | — | — | 1 |
+| DU/2024/1411 | — | — | 1 |
+| DU/2024/1688 | DU/2025/1794 (od 2025-12-18) | — | 1 |
+| DU/2025/428 | — | — | 1 |
+| DU/2025/621 | akt bazowy — t.j. DU/2026/1603 | — | 2 |
+| DU/2025/1079 | DU/2025/1794 (od 2026-01-01), DU/2026/203 (od 2026-03-05), DU/2026/1646 (od 2026-12-23) | — | 1 |
+| DU/2025/1158 | — | — | 1 |
+| DU/2025/1691 | — | — | 27 |
+| DU/2026/76 | — | — | 1 |
+| DU/2026/90 | — | — | 1 |
+| DU/2026/143 | DU/2026/846 (od 2026-06-26) | — | 24 |
+| DU/2026/158 | — | — | 1 |
+| DU/2026/760 | — | — | 1 |
+| DU/2026/862 | — | — | 1 |
+| DU/2026/1311 | — | — | 3 |
+| DU/2026/1603 | — | — | 2 |
+<!-- migawka:koniec -->

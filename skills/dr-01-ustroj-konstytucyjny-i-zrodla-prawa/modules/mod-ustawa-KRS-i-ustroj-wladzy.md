@@ -2,7 +2,7 @@
 
 **Status:** moduł klasy kancelaryjnej — poziom DR-03
 **Akt:** UKRS (ustawa o Krajowej Radzie Sądownictwa) — t.j. Dz.U. 2024 poz. 1186 (po t.j. bez zmian w ELI na 2026-11-14).
-**Akt:** URM (ustawa o Radzie Ministrów) — t.j. Dz.U. 2025 poz. 780 (zm. 2026/160 od 2026-02-27 — art. 8–8b, 9a–9b, 10c, 14b–14ca, 26, 35, 39).
+**Akt:** URM (ustawa o Radzie Ministrów) — t.j. Dz.U. 2025 poz. 780 (zm. 2026/160 od 2026-02-27 — art. 8a, 8b (dodane), 9b (dodany), 10c (uchylony), 14b, 14ca–14ce (dodane), 26, 35, 39).
 **Akt:** UMPS (ustawa o wykonywaniu mandatu posła i senatora) — t.j. Dz.U. 2026 poz. 1282.
 **Akt:** Konstytucja RP — Dz.U. 1997 nr 78 poz. 483 (art. 144–162, 173–187).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1; poprawki: art. 157 ust. 1 = odpowiedzialność solidarna, ust. 2 = indywidualna (były zamienione); art. 158–159 — większość ustawowej liczby posłów, wnioski 46 i 69 posłów, 7 dni; art. 160 — zwykła większość przy kworum, nie bezwzględna; t.j. ustawy o mandacie 2026/1282 zamiast 2018/1799).
@@ -26,8 +26,8 @@ zielona/żółta, unieważnienie uchwał dawnej KRS, powtórzenie konkursów) �
 projekt UTKNĄŁ w komisji sejmowej z braku kworum, odłożony "po
 wakacjach" (stan na ok. połowę sierpnia 2026). TO jest GŁÓWNE źródło
 ryzyka dla ważności orzeczeń — sprawdź status PRZED każdym użyciem tego
-modułu w konkretnej sprawie. Deadline ETPC (Wałęsa p. Polsce): listopad
-2026, nadal aktualny.
+modułu w konkretnej sprawie. Termin wyznaczony w sprawie ETPC Wałęsa p. Polsce
+(listopad 2026) minął — stan wykonania sprawdź w HUDOC-EXEC i u Komitetu Ministrów.
 
 **Zasada:** Każde brzmienie przepisu przed powołaniem → isap.sejm.gov.pl
 
@@ -68,7 +68,7 @@ Konstytucyjny podział władzy, Krajowa Rada Sądownictwa (kompetencje, zaskarż
 ```
 WŁADZA USTAWODAWCZA (art. 10 ust. 2 Konstytucji):
   Sejm (460 posłów) + Senat (100 senatorów)
-  → Uchwalanie ustaw, ratyfikacja umów (art. 89), kontrola rządu,
+  → Uchwalanie ustaw, ustawowa zgoda na ratyfikację umów (art. 89), kontrola rządu,
     wotum nieufności (art. 158–159), absolutorium (art. 226)
 
 WŁADZA WYKONAWCZA (art. 10 ust. 2 Konstytucji):
@@ -77,7 +77,8 @@ WŁADZA WYKONAWCZA (art. 10 ust. 2 Konstytucji):
     ratyfikacja umów, weto ustawodawcze (art. 122), orędzie,
     ułaskawienie (art. 139), nadawanie obywatelstwa (art. 137)
   Rada Ministrów — kolegialny organ władzy wykonawczej (art. 146)
-    Prezes RM (Premier) + ministrowie + sekretarze stanu (fakultatywnie)
+    Prezes RM (Premier) + ministrowie; fakultatywnie wiceprezesi RM i przewodniczący
+    komitetów określonych w ustawach (art. 147) — sekretarz stanu nie jest członkiem RM
     Kompetencje: kierowanie administracją, projekty ustaw,
     budżet państwa, rozporządzenia wykonawcze (art. 92)
 
@@ -94,14 +95,18 @@ WŁADZA SĄDOWNICZA (art. 10 ust. 2, art. 173 Konstytucji):
 |---|---|---|
 | Wniosek do Prezydenta o powołanie sędziego | KRS przedstawia kandydaturę; Prezydent powołuje | art. 179 Konstytucji |
 | Opiniowanie projektów aktów prawnych | Opinie do projektów dot. sądownictwa | ustawa o KRS — weryfikuj w ELI (RZĄD 1) |
-| Wniosek do TK | W sprawach zgodności z Konstytucją | art. 186 ust. 2 Konstytucji |
-| Postępowania dyscyplinarne | Uczestnictwo w trybie dyscyplinarnym sędziów | ustawa o KRS — weryfikuj w ELI (RZĄD 1) |
+| Wniosek do TK | O zgodność aktów normatywnych z Konstytucją — tylko w zakresie niezależności sądów i niezawisłości sędziów | art. 186 ust. 2 Konstytucji |
+| Postępowania dyscyplinarne | Żądanie podjęcia czynności wyjaśniających przez rzecznika dyscyplinarnego; odwołanie od wyroku sądu dyscyplinarnego I instancji w 30 dni od doręczenia | art. 114 § 1 i art. 121 § 1 PUSP (sędziowie sądów powszechnych) |
 
 **Zaskarżenie uchwały KRS:**
 ```
-web_search: "uchwała KRS zaskarżenie tryb 2025 2026 orzecznictwo SN NSA"
-⚠️ Kwestia zaskarżalności uchwał KRS jest przedmiotem sporu prawnego —
-   weryfikuj aktualny stan orzecznictwa przed sporządzeniem pisma.
+Odwołanie uczestnika postępowania do SĄDU NAJWYŻSZEGO z powodu sprzeczności uchwały z prawem
+(art. 44 ust. 1 ustawy o KRS); 2 tygodnie od doręczenia uchwały z uzasadnieniem
+(sędziowie sądów powszechnych: w systemie teleinformatycznym, skutek z chwilą zalogowania albo po 14 dniach od umieszczenia pisma, art. 32 ust. 1a), za
+pośrednictwem Przewodniczącego KRS (ust. 2); stosuje się przepisy KPC o skardze kasacyjnej
+bez przymusu adwokacko-radcowskiego z art. 87¹ KPC (ust. 3).
+Wyłączone: sprawy indywidualne powołania na sędziego SN (ust. 1 zd. 2) — tu sprawdź
+orzecznictwo TSUE i NSA. Status składu KRS i SN jest sporny — ryzyko opisz w piśmie.
 ```
 
 ### Rada Ministrów — odpowiedzialność i mechanizmy kontroli
@@ -112,10 +117,10 @@ web_search: "uchwała KRS zaskarżenie tryb 2025 2026 orzecznictwo SN NSA"
 |---|---|---|
 | Wotum nieufności konstruktywne | wniosek co najmniej 46 posłów ze wskazaniem kandydata na Prezesa RM; większość ustawowej liczby posłów; głosowanie nie wcześniej niż po 7 dniach od zgłoszenia | art. 158 ust. 1–2 |
 | Wotum nieufności wobec ministra | wniosek co najmniej 69 posłów; większość ustawowej liczby posłów; 7 dni (art. 158 ust. 2 odpowiednio) | art. 159 |
-| Wotum zaufania | Prezes RM zwraca się do Sejmu; większość głosów (zwykła) w obecności co najmniej połowy ustawowej liczby posłów | art. 160 |
+| Wotum zaufania | Prezes RM zwraca się do Sejmu; większość głosów (zwykła) w obecności co najmniej połowy ustawowej liczby posłów; nowo powołany rząd: większość bezwzględna (art. 154 ust. 2), w trybie art. 155 zwykła | art. 154, 155, 160 |
 | Odpowiedzialność solidarna | członkowie RM odpowiadają przed Sejmem solidarnie za działalność RM | art. 157 ust. 1 |
 | Odpowiedzialność indywidualna | za sprawy w kompetencji członka RM lub powierzone przez Prezesa RM | art. 157 ust. 2 |
-| Odpowiedzialność konstytucyjna | Przed Trybunałem Stanu; naruszenie Konstytucji lub ustaw | art. 156 |
+| Odpowiedzialność konstytucyjna | Przed Trybunałem Stanu; naruszenie Konstytucji lub ustaw, a także przestępstwa popełnione w związku z zajmowanym stanowiskiem | art. 156 |
 
 ### Rozporządzenia — kontrola zgodności
 
@@ -130,8 +135,9 @@ Przekroczenie upoważnienia lub brak → niezgodność z Konstytucją / ustawą
 
 Zaskarżenie rozporządzenia:
   → do TK: wniosek uprawnionego podmiotu (art. 188 pkt 3 Konstytucji)
-  → do NSA: gdy rozporządzenie stanowi podstawę decyzji administracyjnej
-    (NSA może odmówić stosowania rozporządzenia niezgodnego z ustawą)
+  → do WSA (skarga na decyzję), potem skarga kasacyjna do NSA: gdy rozporządzenie
+    stanowi podstawę decyzji administracyjnej (sąd administracyjny może odmówić
+    zastosowania rozporządzenia niezgodnego z ustawą)
   → sąd może pominąć rozporządzenie sprzeczne z ustawą (zasada hierarchii źródeł)
 ```
 
@@ -178,7 +184,8 @@ DWA RÓŻNE TRYBY WSZCZĘCIA — NIE MYLIĆ:
       katalog ZAMKNIĘTY/enumeratywny — NIKT inny nie ma uprawnienia):
       skazany, osoba uprawniona do wnoszenia na jego korzyść środków
       odwoławczych (obrońca, prokurator), KREWNI W LINII PROSTEJ
-      (wstępni/zstępni), RODZEŃSTWO, MAŁŻONEK (⚠️ NIE BYŁY małżonek),
+      (wstępni/zstępni), PRZYSPOSABIAJĄCY i PRZYSPOSOBIONY,
+      RODZEŃSTWO, MAŁŻONEK (⚠️ NIE BYŁY małżonek),
       osoba pozostająca ze skazanym WE WSPÓLNYM POŻYCIU (konkubent)
     → PROCEDURA: wniosek SKŁADA SIĘ za pośrednictwem sądu I instancji
       → sąd I instancji wydaje OPINIĘ → jeśli sprawa była
@@ -215,7 +222,13 @@ DWA RÓŻNE TRYBY WSZCZĘCIA — NIE MYLIĆ:
   PRAWOMOCNYM wyrokiem (a nawet przed rozpoczęciem/w trakcie procesu)?
   → PRZEWAŻAJĄCY POGLĄD DOKTRYNY I ORZECZNICTWA: NIE MOŻE — prawo
     łaski dotyczy WYŁĄCZNIE osób PRAWOMOCNIE skazanych — POTWIERDZONE
-    UCHWAŁĄ SIEDMIU SĘDZIÓW SĄDU NAJWYŻSZEGO (2017 r.)
+    UCHWAŁĄ SIEDMIU SĘDZIÓW SĄDU NAJWYŻSZEGO (31.05.2017, I KZP 4/17;
+    podtrzymał wyrok SN z 6.06.2023, II KK 96/23)
+  → PRZECIWNIE TK: wyrok z 17.07.2018, K 9/17 (Dz.U. poz. 1387) — art. 17 § 1 KPK,
+    art. 5 § 1 KPW i art. 15 § 1 KKW niezgodne z art. 139 zd. 1 Konstytucji w zakresie,
+    w jakim nie czynią aktu abolicji indywidualnej negatywną przesłanką postępowania;
+    postanowienie z 2.06.2023, Kpt 1/17 (M.P. poz. 549) — SN nie ma kompetencji do
+    kontroli wykonywania prawa łaski. W piśmie przedstaw obie linie
   → ⚠️ MIMO TO — GŁOŚNY, REALNY PRECEDENS SPORNY: Prezydent Andrzej
     Duda w 2015 r. ułaskawił byłych szefów CBA (Mariusza Kamińskiego,
     Macieja Wąsika) PRZED prawomocnym wyrokiem — sam określił to jako

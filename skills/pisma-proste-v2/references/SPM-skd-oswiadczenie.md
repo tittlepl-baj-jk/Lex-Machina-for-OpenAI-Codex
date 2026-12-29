@@ -13,18 +13,11 @@ skorzystaniu z sankcji kredytu darmowego (art. 45 u.k.k.), lub pyta o
 
 ---
 
-## PODSTAWA PRAWNA
+## PODSTAWA PRAWNA — `view JUR:pisma-proste-spm-skd-podstawy` (sekcja „SPM — Oświadczenie o Skorzystaniu z Sankcji Kredytu Darmowego (SKD) — podstawa prawna (prawo polskie)”)
 
-- **art. 45 ust. 1 u.k.k.** — sankcja: zwrot kredytu bez odsetek i innych
-  kosztów, przy naruszeniu art. 29 ust. 1, art. 30 ust. 1 pkt 1–8, 10, 11,
-  14–17, art. 31–33, art. 33a, art. 36a–36c u.k.k.
-- **art. 45 ust. 5 u.k.k.** — termin zawity 1 rok od wykonania umowy
-- **art. 410 §2 KC** — nienależne świadczenie (podstawa żądania zwrotu
-  nadpłaty w piśmie następczym / pozwie, jeśli pismo obejmuje też wezwanie
-  do zapłaty)
+Przepisy, terminy i organy dla tego pisma — w module klucza (pakiet jurysdykcji). Wczytaj go przed redakcją;
+brzmienie cytuj z ELI, nie z modułu.
 
-> ⚠ Weryfikuj aktualny t.j. ustawy o kredycie konsumenckim na ELI (RZĄD 1)
-> przed każdym użyciem — akt nowelizowany często.
 
 ---
 
@@ -54,7 +47,8 @@ PRZED redagowaniem pisma ustal z użytkownikiem:
      poinformuj użytkownika o ryzyku i zawrzyj w piśmie argumentację
      za wykładnią liczącą termin od pełnego wykonania umowy przez OBIE
      strony (patrz moduł DR-02 SKD, sekcja "SPÓR O WYKONANIE UMOWY")
-  5. web_search aktualnego stanu orzecznictwa TSUE C-828/25 przed
+  5. web_search aktualnego stanu orzecznictwa SN i TSUE (C-828/25
+     wykreślona 12.08.2026 bez rozstrzygnięcia) przed
      sformułowaniem argumentacji o terminie — stan zmienia się szybko
 ```
 
@@ -63,7 +57,7 @@ PRZED redagowaniem pisma ustal z użytkownikiem:
 ## DANE WYMAGANE (intake — M2-intake.md + poniżej)
 
 ```
-□ Imię, nazwisko, adres, PESEL konsumenta
+□ Imię, nazwisko i adres konsumenta (umowę identyfikuje jej numer; PESEL zbędny)
 □ Nazwa (firma), adres, KRS/NIP kredytodawcy
 □ Numer umowy kredytu / pożyczki
 □ Data zawarcia umowy
@@ -86,7 +80,7 @@ PRZED redagowaniem pisma ustal z użytkownikiem:
 ```
 [Miejscowość, data]
 
-[Dane konsumenta — imię, nazwisko, adres, PESEL]
+[Dane konsumenta — imię, nazwisko, adres]
 
 [Dane kredytodawcy — nazwa, adres]
 

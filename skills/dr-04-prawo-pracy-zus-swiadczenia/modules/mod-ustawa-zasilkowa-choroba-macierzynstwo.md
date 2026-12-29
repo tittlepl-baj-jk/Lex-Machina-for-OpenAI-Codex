@@ -8,10 +8,10 @@ source_policy: "RZĄD 1 only"
 
 # Ustawa zasiłkowa — choroba i macierzyństwo F-108/30
 
-**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³d, 94³, 94³ᵃ: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
-**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
+**Akt:** UZas (ustawa zasiłkowa) — t.j. Dz.U. 2026 poz. 854 (zm. 2026/441 od 2026-07-01 — art. 1, 2, 61b, 69; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 32; 2026/1752 [OD 2027-09-22: 2026/1752] — art. 49 ust. 1 pkt 5 (dod.), art. 50 ust. 3 (dod.) (doktoranci); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 9 ust. 4 (dodany), 17 ust. 1d i 1e (dodane), 18 ust. 3, 18 ust. 4–6 (uchylone), 23 ust. 6, 59 ust. 4a (dodany)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j.; W-1: 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło
 
@@ -65,7 +65,9 @@ Art. 4 przewiduje okres wyczekiwania:
 z ustawowymi wyjątkami, które trzeba sprawdzić dla konkretnej osoby.
 
 Art. 8: podstawowy okres zasiłkowy wynosi 182 dni, a w przypadkach wskazanych
-w ustawie — do 270 dni. Przy liczeniu okresu uruchom aktualne art. 8–9,
+w ustawie (gruźlica, ciąża) — do 270 dni. Po ustaniu tytułu ubezpieczenia
+zasiłek przysługuje najwyżej 91 dni, z wyjątkami dla gruźlicy, ciąży i dawców
+(art. 8 ust. 2). Przy liczeniu okresu uruchom aktualne art. 8–9,
 bo zasady sumowania okresów choroby są materialnie istotne.
 
 Art. 11: standardowo zasiłek chorobowy wynosi 80% podstawy, a ustawa
@@ -108,7 +110,9 @@ nie wywodź jednego z drugiego bez odczytu KP.
 Art. 18: świadczenie przysługuje po wyczerpaniu zasiłku chorobowego, gdy
 ubezpieczony nadal jest niezdolny do pracy, a dalsze leczenie lub rehabilitacja
 rokują odzyskanie zdolności do pracy. Maksymalny okres to 12 miesięcy.
-Pełne wyłączenia i tryb orzeczniczy wymagają odczytu art. 18–22.
+Pełne wyłączenia i tryb orzeczniczy wymagają odczytu art. 18–22. Od 1.01.2027
+orzeczenie lekarza orzecznika wydaje się w trybie ustawy o systemie ubezpieczeń
+społecznych (nowe brzmienie art. 18 ust. 3, uchylone ust. 4–6).
 
 ## 6. Zasiłek macierzyński — Rozdział 6
 
@@ -137,6 +141,13 @@ Najpierw zakwalifikuj ubezpieczonego:
 
 Dopiero potem stosuj właściwy rozdział. Nie mieszaj reguł wynagrodzenia
 pracowniczego z podstawą zadeklarowaną lub składkową przedsiębiorcy.
+
+Doktoranci **[OD 2027-09-22: 2026/1752]**: art. 49 ust. 1 pkt 5 — podstawą
+jest miesięczna kwota stypendium za miesiąc nabycia prawa do zasiłku;
+art. 50 ust. 3 — miesiące zmniejszone wskutek zawieszenia kształcenia
+(zasiłek, świadczenie rehabilitacyjne, ćwiczenia wojskowe) uzupełnia się
+do pełnej kwoty stypendium. Chorobowe staje się obowiązkowe (art. 11 ust. 1
+ustawy o systemie ubezpieczeń społecznych); do 2027-09-21 — dobrowolne.
 
 ## 9. Płatnik świadczenia — art. 61
 

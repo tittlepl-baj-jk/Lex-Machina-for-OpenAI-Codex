@@ -2,10 +2,10 @@
 
 **Hasła spraw:** spółka z o.o., zarząd spółki, członek zarządu, reprezentacja, rada nadzorcza, komisja rewizyjna, zgromadzenie wspólników, uchwała wspólników, zaskarżenie uchwały, prawo kontroli wspólnika
 
-**Akt:** KSH — t.j. Dz.U. 2024 poz. 18 (zm. 2024/96; 2026/176 [OD 2027-02-18: 2026/176] — S.A./PSA, nie art. 201–254; 2026/187 [OD 2028-05-19: 2026/187] — art. 88; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷, 421¹; **2026/1440 [OD 2026-12-03: 2026/1440]** — art. 238 § 1, 243 § 2; przepis przejściowy art. 3).
+**Akt:** KSH — t.j. Dz.U. 2024 poz. 18 (zm. 2024/96; 2026/176 [OD 2027-02-18: 2026/176] — art. 130, 300³², 300³³, 300³⁴, 300³⁵, 300³⁷, 304, 328², 328³, 328⁴, 328⁵, 328⁸, 328⁹, 328¹¹, 328¹³, 334 (uchylony), 337, 351, 352, 356, 361, 402², 406¹, 432, 434, 453, 476, 592, 593, 594 (S.A./PSA, nie art. 201–254); 2026/187 [OD 2028-05-19: 2026/187] — art. 88; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷ (dodany), 421¹ (dodany); **2026/1440 od 2026-12-03** — art. 238 § 1, 243 § 2 (także art. 300⁹⁵ § 2 — poza zakresem modułu); przepis przejściowy art. 3).
 **Brzmienie:** przed powołaniem pobierz z ELI (RZĄD 1): `isap_tekst` albo `https://api.sejm.gov.pl/eli/acts/DU/2024/18/text.pdf`; zmiany po t.j. — ELI, „Akty zmieniające” aktu DU/2000/1037.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-13.
-**Stan prawny na dzień:** 2026-11-13 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-13).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zarządu (art. 293–300), typy spółek, łączenie/podział/przekształcenie — `mod-KSH-spolki-handlowe`. Spółki osobowe — `mod-KSH-spolki-osobowe-rada-nadzorcza`.
 
@@ -43,7 +43,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | art. 207 | ograniczenia wobec spółki: ustawa, umowa, uchwały wspólników (chyba że umowa stanowi inaczej) — skutek tylko wewnętrzny (art. 204 § 2) |
 | art. 208 § 2–4 | prowadzenie spraw: każdy członek w zwykłych czynnościach bez uchwały; sprzeciw innego członka albo czynność ponad zwykły zarząd → uprzednia uchwała zarządu |
 | art. 208 § 5–5³ | uchwały: wszyscy prawidłowo zawiadomieni, bezwzględna większość; posiedzenie i uchwały zdalnie lub pisemnie oraz głos przez innego członka — chyba że umowa wyłącza |
-| art. 208 § 6–8 | prokura: powołanie — zgoda wszystkich członków zarządu, odwołanie — każdy; głos prezesa przy równości — tylko gdy przewiduje umowa |
+| art. 208 § 6–8 | (§ 2–8 — gdy umowa nie stanowi inaczej, § 1) prokura: powołanie — zgoda wszystkich członków zarządu, odwołanie — każdy; głos prezesa przy równości — tylko gdy przewiduje umowa |
 | art. 208¹ | protokół uchwał zarządu (porządek, obecni, głosy, zdanie odrębne, podpis prowadzącego) |
 | art. 209 | sprzeczność interesów (członek, małżonek, krewni i powinowaci do II stopnia, osoby powiązane osobiście): obowiązek ujawnienia i **wstrzymania się** od rozstrzygania; może żądać zaznaczenia w protokole |
 | art. 209¹ § 1–2 | staranność zawodowa i lojalność; tajemnica spółki także po wygaśnięciu mandatu |
@@ -59,7 +59,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | Przepis | Kwalifikator |
 |---|---|
 | art. 212 § 1 | prawo kontroli każdego wspólnika: księgi, dokumenty, bilans dla swego użytku, wyjaśnienia zarządu — w każdym czasie, także z upoważnioną osobą |
-| art. 212 § 2–4 | odmowa: uzasadniona obawa wykorzystania sprzecznego z interesem spółki i znacznej szkody; wspólnik → uchwała w ciągu miesiąca → wniosek do sądu rejestrowego w **7 dni** |
+| art. 212 § 2–4 | odmowa: uzasadniona obawa wykorzystania sprzecznego z interesem spółki i znacznej szkody; wspólnik → uchwała w ciągu miesiąca → wniosek do sądu rejestrowego w **7 dni** od zawiadomienia o uchwale albo — gdy zawiadomienia nie było — od upływu miesiąca od żądania uchwały |
 | art. 213 § 1–3 | RN lub komisja rewizyjna fakultatywne; **obowiązkowe** przy kapitale > 500 000 zł **i** > 25 wspólnikach (kumulatywnie); umowa może wyłączyć lub ograniczyć kontrolę indywidualną (art. 212) |
 | art. 214 § 1–3 | niepołączalność z członkostwem w RN/KR: członek zarządu, prokurent, likwidator, kierownik oddziału lub zakładu, zatrudniony główny księgowy, radca prawny, adwokat; osoby podległe bezpośrednio członkowi zarządu lub likwidatorowi; członkowie zarządu i likwidatorzy spółki lub spółdzielni zależnej |
 | art. 214¹ | staranność zawodowa, lojalność i tajemnica członka RN/KR |
@@ -79,7 +79,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | art. 222 § 1–4³ | kworum: połowa członków + zaproszenie wszystkich; zdalnie, pisemnie, głos przez innego członka (nie w sprawach wprowadzonych na posiedzeniu); jawność; bezwzględna większość; art. 209 odpowiednio |
 | art. 222 § 6–7 | regulamin RN — ZW albo RN z upoważnienia; § 1–6 odpowiednio do KR |
 | art. 222¹ | wynagrodzenie RN — umowa lub uchwała; zwrot kosztów |
-| art. 223–226 | rewident do spraw szczególnych: żądanie wspólników z ≥ 1/10 kapitału → sąd rejestrowy wyznacza firmę audytorską; koszty ponosi żądający, zwrot przy wykazaniu nadużycia (art. 226 § 3) |
+| art. 223–226 | rewident do spraw szczególnych: żądanie wspólników z ≥ 1/10 kapitału → sąd rejestrowy wyznacza firmę audytorską; koszty ponosi żądający, zwrot, gdy badanie wykaże nadużycie, działanie niekorzystne dla spółki lub rażące naruszenie prawa bądź umowy (art. 226 § 3) |
 
 ---
 
@@ -101,7 +101,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | art. 235 § 1–4 | zwołuje zarząd; RN/KR: ZZW po terminie, NZW gdy zarząd nie zwoła w **2 tygodnie** od żądania; umowa może uprawnić inne osoby; zwołujący może odwołać (z zastrzeżeniem art. 236 § 3) |
 | art. 236 § 1–3 | ≥ 1/10 kapitału: żądanie NZW (na miesiąc przed terminem); ≥ 1/20: sprawy do porządku najbliższego ZW (3 tygodnie przed); umowa może obniżyć progi |
 | art. 237 | zarząd nie zwołał w 2 tygodnie → sąd rejestrowy upoważnia wspólników i wyznacza przewodniczącego; ZW rozstrzyga o kosztach |
-| art. 238 § 1 | zawiadomienie: list polecony lub kurier ≥ **2 tygodnie** przed ZW; zamiast tego e-doręczenie lub e-mail za uprzednią zgodą wspólnika z adresem. do 2026-12-02: zgoda pisemna. **[OD 2026-12-03: 2026/1440]** zgoda w formie dokumentowej, umowa może zaostrzyć; zgody wyrażone przed 2026-12-03 — przepisy dotychczasowe (2026/1440 art. 3 ust. 1) |
+| art. 238 § 1 | zawiadomienie: list polecony lub kurier ≥ **2 tygodnie** przed ZW; zamiast tego e-doręczenie lub e-mail za uprzednią zgodą wspólnika z adresem; w brzmieniu od 2026-12-03 (2026/1440): zgoda w formie dokumentowej, umowa spółki może przewidywać surowsze warunki jej udzielenia. Do zgód wyrażonych przed 2026-12-03 — przepisy dotychczasowe (do 2026-12-02: zgoda pisemna) (2026/1440 art. 3 ust. 1) |
 | art. 238 § 2–3 | treść zaproszenia: dzień, godzina, miejsce, szczegółowy porządek; przy zmianie umowy — istotne elementy zmian; przy e-udziale — sposób uczestnictwa |
 | art. 239 § 1–2 | poza porządkiem obrad uchwała tylko przy całym kapitale i braku sprzeciwu; wyjątek: wniosek o NZW i wnioski porządkowe |
 | art. 240 | zgromadzenie bez formalnego zwołania: cały kapitał reprezentowany i brak sprzeciwu co do odbycia lub porządku |
@@ -109,7 +109,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | art. 241 | ważność ZW bez względu na liczbę udziałów, chyba że ustawa/umowa inaczej |
 | art. 242 | jeden głos na udział równy; przy nierównych — głos na każde 10 zł, chyba że umowa inaczej |
 | art. 243 § 1 | pełnomocnicy dopuszczalni, chyba że ustawa lub umowa ogranicza |
-| art. 243 § 2 | forma pełnomocnictwa: do 2026-12-02 — pisemna pod rygorem nieważności; **[OD 2026-12-03: 2026/1440]** dokumentowa, chyba że umowa przewiduje surowsze; pełnomocnictwa udzielone przed 2026-12-03 — przepisy dotychczasowe (2026/1440 art. 3 ust. 2); kopia do księgi protokołów |
+| art. 243 § 2 | forma pełnomocnictwa: w brzmieniu od 2026-12-03 (2026/1440) — dokumentowa, chyba że umowa spółki przewiduje surowsze wymogi; do pełnomocnictw udzielonych przed 2026-12-03 — przepisy dotychczasowe (do 2026-12-02: na piśmie pod rygorem nieważności) (2026/1440 art. 3 ust. 2); kopia do księgi protokołów |
 | art. 243 § 3 | pełnomocnikiem nie może być członek zarządu ani pracownik spółki |
 | art. 244 | wspólnik nie głosuje (ani jako pełnomocnik) w sprawach swojej odpowiedzialności wobec spółki, absolutorium, zwolnienia z zobowiązania, sporu ze spółką |
 | art. 245 | bezwzględna większość, chyba że ustawa/umowa inaczej |
@@ -117,7 +117,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 | art. 247 | jawność; tajne przy wyborach, odwołaniu, odpowiedzialności, sprawach osobowych i na żądanie choćby jednego wspólnika |
 | art. 248 | księga protokołów; treść protokołu (prawidłowość zwołania, uchwały, głosy, sprzeciwy, lista obecności) |
 | art. 249 § 1–2 | powództwo o **uchylenie**: sprzeczność z umową lub dobrymi obyczajami **i** godzenie w interes spółki albo cel pokrzywdzenia wspólnika; nie wstrzymuje postępowania rejestrowego |
-| art. 250 pkt 1–5 | legitymacja: organy i ich członkowie; wspólnik głosujący przeciw ze sprzeciwem do protokołu; niedopuszczony; nieobecny — tylko wadliwe zwołanie lub sprawa poza porządkiem; przy głosowaniu pisemnym — sprzeciw w 2 tygodnie |
+| art. 250 pkt 1–5 | legitymacja: organy i ich członkowie; wspólnik głosujący przeciw ze sprzeciwem do protokołu; niedopuszczony; nieobecny — tylko wadliwe zwołanie lub sprawa poza porządkiem; przy głosowaniu pisemnym — wspólnik pominięty, niezgadzający się na ten tryb albo głosujący przeciw, który zgłosił sprzeciw w 2 tygodnie od wiadomości o uchwale |
 | art. 251 | termin: **miesiąc** od wiadomości, nie później niż **6 miesięcy** od powzięcia |
 | art. 252 § 1–4 | powództwo o **stwierdzenie nieważności** uchwały sprzecznej z ustawą (legitymacja z art. 250; art. 189 KPC wyłączony); **6 miesięcy** od wiadomości, nie później niż **3 lata** od powzięcia; zarzut nieważności bez terminu |
 | art. 253 | pozwaną spółkę reprezentuje zarząd albo pełnomocnik z uchwały; brak obu → kurator wyznaczony przez sąd |
@@ -130,7 +130,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 - Art. 205 § 1 (reprezentacja łączna z ustawy) a art. 208 § 3 (prowadzenie spraw samodzielnie) — dwie różne normy; czynność jednego członka przy milczącej umowie wymaga drugiego członka albo prokurenta.
 - Art. 210 § 1: umowa z członkiem zarządu i spór z nim — nie zarząd; wyjątek jedynego wspólnika-członka zarządu (§ 2) wymaga aktu notarialnego.
 - Art. 230 zd. 2: brak uchwały nie unieważnia czynności (art. 17 § 1 wyłączony). Inne uchwały z art. 228 — skutek z art. 17 § 1–2 (nieważność, potwierdzenie w 2 miesiące); wymóg tylko z umowy — art. 17 § 3 (`mod-KSH-spolki-handlowe`).
-- Art. 238 i 243 [OD 2026-12-03: 2026/1440]: datę zgody na e-zawiadomienie i datę pełnomocnictwa ustal przed oceną wadliwości zwołania lub głosowania.
+- Art. 238 i 243 (w brzmieniu od 2026-12-03, 2026/1440): datę zgody na e-zawiadomienie i datę pełnomocnictwa ustal przed oceną wadliwości zwołania lub głosowania.
 - Rada nadzorcza sp. z o.o. nie zawiesza członka zarządu bez podstawy w umowie (art. 220); art. 383 § 1 (zawieszenie z ustawy, delegowanie do 3 miesięcy) dotyczy S.A., art. 300⁷⁰ — PSA.
 
 ---
@@ -161,7 +161,7 @@ Zakres: Tytuł III Dział I Rozdział 3 (art. 201–254). Odpowiedzialność zar
 ## QUALITY GATE
 
 - [ ] Brzmienie każdego powołanego przepisu pobrane z ELI (nie z kwalifikatora)?
-- [ ] Stan prawny na dzień zdarzenia ([OD 2026-12-03: 2026/1440] art. 238 § 1, 243 § 2; przepis przejściowy art. 3)?
+- [ ] Stan prawny na dzień zdarzenia (art. 238 § 1, 243 § 2 w brzmieniu od 2026-12-03 — 2026/1440; przepis przejściowy art. 3)?
 - [ ] Umowa spółki sprawdzona pod kątem odstępstw od ustawy?
 - [ ] Przy zaskarżeniu: rodzaj powództwa, legitymacja, oba terminy (subiektywny i obiektywny)?
 - [ ] Reprezentacja przy umowie lub sporze z członkiem zarządu (art. 210)?

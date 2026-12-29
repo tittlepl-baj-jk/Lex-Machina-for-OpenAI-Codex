@@ -1,6 +1,6 @@
 ---
 name: analizator-umow-v1
-version: "1.62"
+version: "1.77"
 type: executive-umowy
 status: production
 description: "Analiza, redakcja, negocjacje i generowanie umów oraz dokumentów korporacyjnych, HR i RODO: ryzyka klauzul, B2B/B2C, praca, najem, IT/SaaS, IP, founders, finansowanie i PZP."
@@ -41,6 +41,16 @@ Ta sekcja zmienia wyłącznie sposób wykonania operacji technicznych. Nie zmien
 > Jeśli źródło niedostępne → oznacz `⚠️ [NIEWERYFIKOWANE]` i kontynuuj bez treści przepisu.
 
 **STOP przed podaniem jakiegokolwiek artykułu, terminu, kwoty, kary, orzeczenia.**
+
+> ⛔ **[AKTUALNOŚĆ] — zmiany 2023–2026, przesłanki i terminologia użytkownika (dodane 2026-12-20).**
+> Model nie zna zmian po swojej dacie granicznej, a przyjmuje błędne przesłanki pytania (Dahl i in., J. Legal Analysis 2024).
+> Pytanie o „nowe przepisy”, termin wejścia w życie, bieżącą kwotę lub stawkę, przepis podany przez użytkownika jako fakt,
+> albo stary lub potoczny termin („rękojmia” w B2C, „telepraca”, „umowa śmieciowa”, WIBOR):
+> ```
+> view JUR:umowy-aktualnosc
+> ```
+> AKT.2: rejestr → odczyt t.j. i zmian po t.j.; wartości bieżące tylko z odczytu; przesłankę sprostuj (co, od kiedy, jakim aktem,
+> czy dotyczy umów zawartych wcześniej); PROJEKT to ryzyko, nie prawo; orzeczenie tylko po odczycie w bazie, inaczej bez sygnatury.
 
 > ⛔ **[WEJŚCIE-DOKUMENTU] — bramka materiału wejściowego (dodane 2026-09-26, F-200).**
 > Gdy w tej turze użytkownik dostarczył dokument, akta, korespondencję lub wklejony tekst:
@@ -148,7 +158,9 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
       (DPA/FM/waloryzacja/ZK/NDA/IP) nietriggerowane dla danego typu umowy
 
   FINALIZACJA (wspólna, obowiązkowa gdy powstaje dokument/raport wyjściowy):
-    AU-HYBRID → AU-STRIP → AU-POST → AU-DISC
+    AU-HYBRID → AU-POST → AU-STRIP → AU-DISC
+    (POST przed STRIP: poprawki z kontroli końcowej muszą wejść do tekstu i pliku;
+    STRIP zwraca pełny jednolity tekst z naniesionymi poprawkami, plik powstaje z niego)
 
   Pomiń w rejestrze pozycje nieistotne dla zadania (np. cała gałąź TRYB 1 gdy
   praca toczy się w TRYB 2) — oznacz "— N/A" z uzasadnieniem, nie usuwaj z raportu.
@@ -181,7 +193,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
   (F.1/F.1-LITE/F.2) — wyświetl PEŁNY REJESTR (✅/⚠️/—, zgodnie z FAZĄ 3
   shared/MOD-STEP-TRACKER.md).
 
-  Czy w gałęzi FINALIZACJA (AU-HYBRID/AU-STRIP/AU-POST/AU-DISC) istnieje
+  Czy w gałęzi FINALIZACJA (AU-HYBRID/AU-POST/AU-STRIP/AU-DISC) istnieje
   ≥1 wpis ⚠️ POMINIĘTY?
     TAK → ⛔ STOP BEZWZGLĘDNY. Oznacz dokument/raport jako
           ⚠️ DRAFT — NIEZWERYFIKOWANY. Wyświetl raport pominięć (format
@@ -226,8 +238,15 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 | Własność intelektualna: przeniesienie praw autorskich, licencje, IP (art. 41–68 PrAut), utwory nie-software (grafika, tekst, foto, muzyka, projekt) | **J9** | `view references/mod-J9-ip-prawa-autorskie.md` |
 | Kod tworzony z udziałem AI (GenAI, asystent kodu, vibecoding): test wkładu w 3 krokach, klauzule § A–H (narzędzia AI, dokumentowanie, zapewnienie twórczego charakteru, elementy niechronione, roszczenia osób trzecich, dane w narzędziach AI), warianty zamawiającego i wykonawcy | **J9a** | `view JUR:umowy-j9a-kod-ai` |
 | Ubezpieczenia: OWU/polisy majątkowe i życiowe poza B2C (mienie firmy, OC, D&O, cargo, UFK/IBIP, grupowe) | **J10** | `view JUR:umowy-j10-ubezpieczenia` |
-| Founders' agreement, umowa spółki/statut (akt założycielski), umowa spółki cywilnej, regulamin zarządu/RN/rady dyrektorów/walnego | **J20** | `view JUR:umowy-fa-founders-dokumenty-zalozycielskie` |
+| Founders' agreement, umowa spółki/statut (akt założycielski), umowa spółki z o.o., umowa spółki cywilnej, wspólnicy, wspólników, akcjonariusze, umowa wspólników (SHA), regulamin zarządu/RN/rady dyrektorów/walnego | **J20** | `view JUR:umowy-fa-founders-dokumenty-zalozycielskie` |
 | RODO: polityka prywatności, klauzule informacyjne, RCP/RCO, PBI, upoważnienia, IOD, naruszenia, archiwizacja/retencja, regulamin pracy/wynagradzania/ZFŚS/monitoringu | **J21** | `view JUR:umowy-j21-rodo-archiwizacja-regulaminy` |
+| Sprzedaż między przedsiębiorcami, dostawa towarów lub komponentów dla producenta, zastrzeżenie własności, sprzedaż na raty, prawo pierwokupu, odkup, zamiana | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Dzierżawa, poddzierżawa, wydzierżawienie | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Użyczenie, bezpłatne używanie | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Komis samochodowy, przewoźnik, spedycja, spedytor, logistyka, transport towarów, przechowanie, magazyn, przedsiębiorca składowy | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Poręczenie, poręczyciel | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Darowizna, darczyńca, obdarowany | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
+| Dożywocie, dożywotnik | **J22** | `view JUR:umowy-j22-kc-umowy-nazwane` |
 | Transakcje M&A (SPA / SHA / LOI) | **MA** | `view JUR:umowy-ma-transakcje` |
 | Routing wielotypowy / niejasny | **J0** | `view JUR:umowy-j0-routing` |
 
@@ -242,6 +261,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 | Brakujące klauzule (SaaS/B2C/B2B/IT/IoT/M&A) | **MCD** | `view references/mod-shared-missing-clause.md` |
 | Ocena czytelności i legal design (D1–D5, Omnibus/DSA/93/13) | **LD** | `view references/mod-shared-legal-design.md` |
 | Skaner regulacyjny (AI Act/Data Act/NIS2/DORA/CRA/eIDAS 2) | **RH** | `view references/mod-shared-regulatory-horizon.md` |
+| Zmiany prawa 2023–2026, „od kiedy”, bieżące kwoty, stary termin lub przesłanka użytkownika | **AKT** | `view JUR:umowy-aktualnosc` |
 | Analiza skończona → etap negocjacji | **NEG** | `view references/mod-shared-neg-strategia.md` |
 | Warianty klauzul (agresywna/umiarkowana/min.) | **ALT** | `view references/mod-shared-alt-drafts.md` |
 | Niejasna / wieloznaczna klauzula | **WYKLADNIA** | `view references/mod-shared-wykladnia.md` |
@@ -281,7 +301,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 | Brakujące dane w Fazie 0 (⬛ pola) | **INTAKE-GAP** | `view shared/INTAKE-GAP.md` |
 | Przed wygenerowaniem umowy / klauzul | **HYBRID-VALIDATION** | `view shared/HYBRID-VALIDATION.md` |
 | Przed eksportem .docx / przekazaniem umowy | **STRIP-VER-GATE** | `view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE` |
-| Po wygenerowaniu dokumentu — walidacja spójności | **POST-VALIDATION** | `view shared/POST-VALIDATION.md` |
+| Po napisaniu treści, PRZED STRIP-VER-GATE i plikiem — walidacja spójności | **POST-VALIDATION** | `view shared/POST-VALIDATION.md` |
 | Formalna walidacja pisma (bloki A–J) | **MOD-WALIDACJA** | `view shared/MOD-WALIDACJA_v2.md` |
 | Weryfikacja zgodności treści z faktami źródłowymi | **FAKTY** | `view shared/FAKTY_v2.md` |
 | Terminy procesowe KPC/KP/KPA | **terminy** | `view JUR:terminy-procesowe` |
@@ -294,7 +314,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 > **HYBRID-VALIDATION wczytaj ZAWSZE przed wygenerowaniem jakiegokolwiek dokumentu wyjściowego.**
 > **DISCLAIMER dodaj ZAWSZE na końcu każdej odpowiedzi zawierającej analizę prawną.**
 > **WERYFIKACJA-ŚLAD: każdy przepis/termin/orzeczenie — znacznik ✅ [VER: źródło] lub ⚠️ [NIEWERYFIKOWANE].**
-> **⛔ STRIP-VER-GATE: po HYBRID-VALIDATION, przed eksportem umowy / regulaminu / OWU / wzorca —**
+> **⛔ STRIP-VER-GATE: po HYBRID-VALIDATION i POST-VALIDATION, przed eksportem umowy / regulaminu / OWU / wzorca —**
 > **view shared/WERYFIKACJA-SLAD.md § STRIP-VER-GATE → SVG-1→SVG-2→SVG-3→SVG-4.**
 > **Blokada: nie generuj .docx ani nie przekazuj dokumentu bez zamknięcia SVG-1–SVG-3.**
 
@@ -315,7 +335,7 @@ ST-INIT: zainicjuj podzbiór REJESTRU właściwy dla wykrytego trybu:
 
 | Sygnał od użytkownika | Workflow | Essentialia z |
 |---|---|---|
-| *„wygeneruj/napisz/przygotuj umowę [typ]"* | `workflows/generator-umowy.md` | moduły G/H/I/J0–J10/MA (routing jak w analizie) |
+| *„wygeneruj/napisz/przygotuj umowę [typ]"* | `workflows/generator-umowy.md` | moduły G/H/I/J0–J10/MA (routing jak w analizie); notatka do projektu — KROK 6 |
 | *„wygeneruj/napisz regulamin [sklepu/SaaS/usług]"* | `workflows/generator-regulaminu.md` | `JUR:umowy-essentialia-regulaminy-i-korporacyjne § 1` + `JUR:umowy-shared-abusive-clauses` |
 | *„wygeneruj statut/umowę spółki"* | `workflows/generator-dokumentow-korporacyjnych.md` (Ścieżka A) | `JUR:umowy-fa-founders-dokumenty-zalozycielskie` (J20.5) |
 | *„przygotuj uchwałę/protokół zgromadzenia/zarządu"* | `workflows/generator-dokumentow-korporacyjnych.md` (Ścieżka B) | `JUR:umowy-essentialia-regulaminy-i-korporacyjne § 2` |
@@ -359,6 +379,7 @@ pliku) obowiązują generowanie identycznie jak analizę — bez wyjątku.
 | *„czy mogę to podpisać"*, *„szybki rzut oka"*, *„triage"* | `workflows/triage-szybki.md` | Szybszy filtr 🟢/🟡/🔴 PRZED decyzją o głębokości F.1/F.1-LITE/F.2 (FAZA 0) — nie zastępuje ich, poprzedza |
 | *„ocena drugiej strony"*, *„co mogą zarzucić"*, *„devil's advocate"*, *„red team"* | `workflows/ocena-drugiej-strony.md` | Komplementarny do Modułu D (audyt ryzyk z perspektywy KLIENTA) — ten patrzy z perspektywy OPONENTA |
 | *„popraw § X"*, wklejony fragment do korekty, przerwanie szerszego workflow dla jednej poprawki | `workflows/popraw-fragment.md` | Ustandaryzowana wersja Trybu 4 (UZUPEŁNIENIE) z E.1 `mod-core-checklist.md` dla POJEDYNCZEGO fragmentu |
+| *„popraw tę umowę"*, *„skoryguj umowę w interesie…"*, *„nanieś poprawki i daj pełny tekst"* | `workflows/korekta-umowy.md` | TRYB 2 dla CAŁEJ umowy: pełny czysty tekst i osobny wewnętrzny wykaz zmian; CAL-GATE przed redakcją |
 
 ---
 

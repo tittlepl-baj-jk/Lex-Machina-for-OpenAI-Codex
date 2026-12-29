@@ -9,64 +9,30 @@
 > ⛔ HARD GATE — przed podaniem art. KC, OPL, terminów wypowiedzenia weryfikuj w ELI (RZĄD 1):
 > isap.sejm.gov.pl → KC → art. 659–692 (najem)
 > isap.sejm.gov.pl → ustawa z 21.06.2001 r. o ochronie praw lokatorów (OPL) — tekst jedn.
-> isap.sejm.gov.pl → ustawa z 20.07.2017 r. o Krajowym Zasobie Nieruchomości (najem instytucjonalny)
+> isap.sejm.gov.pl → ustawa z 21.06.2001 r. o ochronie praw lokatorów (najem instytucjonalny: art. 19f i nast.) — szczegóły JUR:umowy-j1-najem-przepisy
 > Orzecznictwo: orzeczenia.ms.gov.pl — nie cytuj z pamięci.
 ## J.2 NAJEM MIESZKANIOWY
 
 **Podstawa prawna do weryfikacji:**
-```
-isap.sejm.gov.pl → ustawa z 21.06.2001 o ochronie praw lokatorów (OPL)
-isap.sejm.gov.pl → KC → art. 659–692 (najem)
-isap.sejm.gov.pl → OPL → rozdziały o najmie okazjonalnym i instytucjonalnym (to reżimy w OPL, nie osobna ustawa)
-```
+→ `view JUR:umowy-j1-najem-przepisy` (sekcja „J.2 — podstawa prawna najmu mieszkaniowego”)
 
 ### Pułapki dla Najemcy:
 
 **NM-1 — Kaucja bez górnego limitu (HIGH RISK)**
 ```
-⚠️ POPRAWIONE 2026-08-05 (FAZA 3E/ZASADA 14) — poprzednia wersja
-BŁĘDNIE podawała 6-krotność jako limit DLA NAJMU ZWYKŁEGO:
-
-PRAWO: OPL art. 6 ust. 1 → kaucja max **12-KROTNOŚĆ** miesięcznego
-  czynszu — DLA NAJMU ZWYKŁEGO (ten moduł) — ⚠️ 6-krotność DOTYCZY
-  WYŁĄCZNIE najmu OKAZJONALNEGO (art. 19a ust. 4) oraz
-  INSTYTUCJONALNEGO (art. 19f) — TO INNE, ODRĘBNE limity dla INNYCH
-  typów umowy — NIE MYLIĆ przy redagowaniu umowy najmu zwykłego
-PUŁAPKA: "kaucja w wysokości X" bez wskazania co wchodzi w kaucję
-  → Wynajmujący potrąca kaucję za "normalne zużycie" (niedopuszczalne)
-  → Normalne zużycie mieszkania NIE obciąża najemcy (OPL art. 6d)
-TERMIN ZWROTU: **1 MIESIĄC** od opróżnienia lokalu (art. 6 ust. 4) —
-  NIE sztywno "30 dni" (miesiąc kalendarzowy ≠ zawsze 30 dni)
-WALORYZACJA: kaucja PODLEGA obowiązkowej waloryzacji (art. 6 ust. 3)
-  — zwrot w kwocie odpowiadającej AKTUALNEJ (na dzień zwrotu) stawce
-  czynszu × krotność przyjęta przy pobieraniu, NIE MNIEJ niż kwota
-  pobrana
-WERYFIKUJ: ELI (RZĄD 1) → OPL → art. 6 (aktualne brzmienie!)
+→ `view JUR:umowy-j1-najem-przepisy` (sekcja „NM-1 — kaucja (OPL art. 6)”)
 
 REKOMENDACJA:
-  „§X. Kaucja w wysokości [X] zł (max 12-krotność czynszu) zostanie zwrócona
-  w terminie 1 miesiąca od opróżnienia lokalu, po potrąceniu jedynie udokumentowanych
-  szkód wykraczających poza normalne zużycie odpowiadające sposobowi korzystania
-  z lokalu (art. 6d ustawy o ochronie praw lokatorów).
+  „§X. Kaucja w wysokości [X] zł (nie więcej niż limit ustawowy — NM-1 w module)
+  zostanie zwrócona w terminie [termin ustawowy — NM-1] od opróżnienia lokalu,
+  po potrąceniu jedynie udokumentowanych szkód wykraczających poza normalne
+  zużycie odpowiadające sposobowi korzystania z lokalu [podstawa — NM-1 w module].
   Na żądanie Najemcy Wynajmujący przedstawi szczegółowe rozliczenie kaucji."
-
-Potwierdzone w 8+ zgodnych źródłach, w tym dosłowny tekst art. 6
-(dlajurysty.pl) i lexlege.pl.
 ```
 
 **NM-2 — Wypowiedzenie bez zachowania ustawowych przesłanek (CRITICAL)**
 ```
-PRAWO: OPL art. 11 → Wynajmujący może wypowiedzieć TYLKO z przyczyn ustawowych:
-  (1) zaległości czynszowe ≥ 3 miesiące (po wezwaniu z 1-miesięcznym terminem)
-  (2) używanie sprzecznie z umową / niszczenie (po wezwaniu)
-  (3) sublokator bez zgody (po wezwaniu)
-  (4) własna potrzeba mieszkaniowa (min. 6-miesięczne wypowiedzenie + lokal zamienny)
-
-PUŁAPKA: "Wynajmujący może wypowiedzieć umowę z 3-miesięcznym wyprzedzeniem bez podania przyczyny"
-  → NIEWAŻNE — OPL jest bezwzględnie wiążąca, strony nie mogą ograniczyć ochrony najemcy
-
-PUŁAPKA 2: Umowa na czas określony → OPL nie pozwala na wypowiedzenie POZA przyczynami z art. 11
-  → Musi trwać do końca lub wypowiedziana w trybie OPL
+→ `view JUR:umowy-j1-najem-przepisy` (sekcja „NM-2 — wypowiedzenie przez wynajmującego (OPL art. 11)”)
 
 REKOMENDACJA DLA NAJEMCY:
   → Nie podpisuj umowy zawierającej szersze podstawy wypowiedzenia niż OPL art. 11
@@ -93,15 +59,7 @@ REKOMENDACJA:
 
 **NM-4 — Najem okazjonalny — pułapki formalne (HIGH RISK)**
 ```
-PRAWO: ustawa o ochronie praw lokatorów → najem okazjonalny:
-  Wymogi: (1) właściciel = osoba fizyczna, (2) lokal mieszkalny,
-          (3) oświadczenie najemcy o dobrowolnym poddaniu się egzekucji (akt notarialny)
-          (4) wskazanie lokalu do zamieszkania po zakończeniu najmu
-          (5) zgłoszenie do US w terminie 14 dni od zawarcia
-
-PUŁAPKA: Brak zgłoszenia do US → umowa traktowana jak zwykły najem (pełna ochrona OPL)
-PUŁAPKA: Oświadczenie notarialne złożone po zawarciu umowy → wątpliwa skuteczność
-PUŁAPKA: "Lokal zastępczy" nie istnieje lub jest niedostępny → egzekucja niemożliwa
+→ `view JUR:umowy-j1-najem-przepisy` (sekcja „NM-4 — najem okazjonalny (OPL art. 19a–19e)”)
 
 REKOMENDACJA DLA WYNAJMUJĄCEGO:
   → Wszystkie formalności PRZED wydaniem lokalu, nie po
@@ -157,6 +115,39 @@ REKOMENDACJA:
   - rozwiązanie przez Najemcę → zwrot 50% niezamortyzowanych nakładów;
   Amortyzacja = [5] lat od daty wykonania. Wynajmujący nie może żądać
   przywrócenia stanu pierwotnego jeśli Najemca wyda pisemną zgodę na adaptację."
+```
+
+**NK-4 — Umowa w interesie Wynajmującego: lista ochrony**
+```
+NK-1…NK-3 pisane są z pozycji Najemcy. Gdy klientem jest Wynajmujący, sprawdź:
+□ Wypowiedzenie przez Wynajmującego: zamknięta lista konkretnych wypadków, a w niej także
+  powtarzające się opóźnienia w zapłacie (choćby spłacone), zaprzestanie działalności w lokalu,
+  podnajem bez zgody, brak zabezpieczenia lub ubezpieczenia, sprzedaż nieruchomości
+□ Skutek wypowiedzenia z winy Najemcy: naprawienie szkody za okres do ponownego wynajęcia
+  (z limitem miesięcy), niezależnie od kary za niewydanie lokalu
+□ Niewydanie lokalu w terminie: kara dzienna w wysokości, która przewyższa dzienny czynsz,
+  z limitem łącznym i prawem do odszkodowania ponad karę
+  → policz w notatce: czynsz brutto z opłatami za miesiąc ÷ 30; kara niższa od tej liczby = błąd do poprawienia
+□ Drobna zaległość nie jest wypadkiem wypowiedzenia ze skutkiem natychmiastowym: próg i uprzedzenie co najmniej
+  takie, jak w przepisie o zwłoce (NK-4 w module przepisów); łagodniejsze wypadki tylko z okresem wypowiedzenia
+□ Usunięcie nakładów i rzeczy po zakończeniu najmu: termin, zasady wejścia do lokalu (zgłoszenie, obecność
+  Wynajmującego), odpłatność za ten czas i skutek przekroczenia terminu
+□ Szybkie odzyskanie lokalu i zapłaty: akt notarialny o poddaniu się egzekucji co do zapłaty
+  (kwota z zapasem na opłaty, kary i szkodę) i co do wydania lokalu
+□ Kaucja: termin uzupełnienia po potrąceniu; zgoda małżonka Najemcy, gdy ma być egzekucja z majątku wspólnego
+□ Kaucja nadąża za czynszem: po waloryzacji Najemca uzupełnia ją do wielokrotności bieżącego czynszu brutto
+□ Wypadek zależny od samej woli klienta (uchwała jego własnych wspólników, „własne potrzeby”) jest najłatwiejszy
+  do podważenia: oprzyj go na sprawdzalnym zdarzeniu (np. pozwolenie na przebudowę, umowa sprzedaży, zgłoszona działalność),
+  daj dłuższy okres wypowiedzenia i wskaż go w notatce jako najsłabszy punkt
+□ Wypadki po stronie Najemcy tak samo zamknięte: „inna ważna przyczyna” albo „zbędność lokalu” dają mu wyjście
+  w każdej chwili. Gdy klient zgadza się na wcześniejsze wyjście, nazwij zdarzenie, wymagaj dokumentu i okresu wypowiedzenia
+□ Świadectwo charakterystyki energetycznej: przekazanie najemcy zapisz w umowie lub protokole i wpisz na listę
+  „Przed podpisaniem” (wyjątki i podstawa w module przepisów)
+□ Kara za niewydanie obok wynagrodzenia za korzystanie: podaj w notatce ich łączną kwotę za dzień i łączny limit kary
+□ Uprawnień Najemcy, o które klient nie prosił (np. obniżki czynszu przy sile wyższej), nie dodawaj: wymień je w notatce
+□ Roszczeń klienta sam nie ograniczaj: kary za niewydanie i wynagrodzenia za korzystanie z lokalu nie wyłączaj
+  wzajemnie, a szkody nie ucinaj na dniu, w którym Najemca mógłby wypowiedzieć. Ryzyko obniżenia przez sąd opisz w notatce
+Podstawy: `view JUR:umowy-j1-najem-przepisy` (sekcja „NK-4 — ochrona wynajmującego w najmie komercyjnym (KC, KPC, KRO)”)
 ```
 
 ---

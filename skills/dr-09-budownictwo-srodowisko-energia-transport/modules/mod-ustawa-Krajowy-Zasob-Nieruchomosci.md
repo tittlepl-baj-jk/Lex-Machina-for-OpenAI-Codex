@@ -1,13 +1,13 @@
 # Ustawa o Krajowym Zasobie Nieruchomości (KZN) v1.0.0 (dodany 2026-10-20)
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-10-02 — art. 1, 2, 12, 96, 99; 2026/1347 od 2026-10-17 — art. 9, 9a).
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
-**Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93).
-**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 1, 2, 8f, 8g, 8h, 14, 15, 17, 20, 37ea, 37eb, 37eba, 37ebb, 37ec, 37ed, 37ee, 37eea, 37ef, 37efa, 37g; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
-**Akt:** UKZN (ustawa o Krajowym Zasobie Nieruchomości) — t.j. Dz.U. 2026 poz. 1299.
+**Akt:** UGN (ustawa o gospodarce nieruchomościami) — t.j. Dz.U. 2026 poz. 399 (zm. po t.j.: 2026/912 od 2026-07-31 — art. 10; 2026/875 [OD 2027-01-01: 2026/875] — art. 93; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 37).
+**Akt:** UPZP (ustawa o planowaniu i zagospodarowaniu przestrzennym) — t.j. Dz.U. 2026 poz. 538 (zm. po t.j.: 2026/781 od 2026-07-01 — art. 2, 8g, 15, 17, 20, 37ea, 37eb, 37eba (dodany), 37ebb (dodany), 37ec, 37ed, 37eea (dodany), 37efa (dodany), 37g, 37i, 37k, 53, 54, 62, 67h (przez zmianę art. 1 ustawy 2023/1688), 67i (przez zmianę art. 1 ustawy 2023/1688); 2026/781 od 2026-10-01 — art. 8f (przez zmianę art. 1 ustawy 2023/1688), 8g ust. 1a, 8h; 2026/781 [OD 2027-01-01: 2026/781] — art. 52, 63, 64b; 2026/912 od 2026-07-31 — art. 8e, 17, 38b; 2026/864 od 2026-10-01 — art. 53).
+**Akt:** UKZN (ustawa o Krajowym Zasobie Nieruchomości) — t.j. Dz.U. 2026 poz. 1299 (zm. po t.j.: 2026/1542 [OD 2027-01-01: 2026/1542] — art. 10).
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > ⛔ Moduł dotyczy wyłącznie ustawy z 20.07.2017 o KZN. **Nie** zastępuje ugn
 > (`dr-09/mod-UGN-gospodarka-nieruchomosciami.md`) — ugn stosuje się tylko tam, gdzie ustawa o KZN
@@ -24,11 +24,11 @@
 
 ✅ [VER: ELI DU/2026/1299 text.pdf, RZĄD 1, 2026-10-20]
 
-✅ [VER: ELI DU/2017/1529 /references — „Akty zmieniające", RZĄD 1, 2026-10-20] — ostatnie zmiany: DU/2026/39 (w życie 28.01.2026), DU/2026/426 (14.04.2026), DU/2026/986 (7.08.2026) — **wszystkie uwzględnione w t.j.**; po t.j. brak aktów zmieniających w ELI na dzień odczytu.
+✅ [VER: ELI DU/2017/1529 /references — „Akty zmieniające", RZĄD 1, 2026-10-20] — ostatnie zmiany: DU/2026/39 (w życie 28.01.2026), DU/2026/426 (14.04.2026), DU/2026/986 (7.08.2026) — **wszystkie uwzględnione w t.j.**; po t.j. brak aktów zmieniających w ELI na dzień odczytu. W-2 2026-12-16: po t.j. — 2026/1542 [OD 2027-01-01: 2026/1542] (art. 18 ustawy z 22.10.2026 o zmianie ustawy o wspieraniu nowych inwestycji): art. 10 ust. 3 pkt 5 lit. f — skreślenie informacji o położeniu w specjalnej strefie ekonomicznej (ustawa o SSE traci moc z dniem 31.12.2027 — art. 29–30 ustawy 2026/1542).
 
 ⚠️ **Granice tej weryfikacji — czytaj przed użyciem w sprawie:**
 - Odczytany jest **tekst ustawy** (t.j. 2026 poz. 1299). Art. 112–128 (zmiany w innych ustawach) są w t.j. „pominięte".
-- **Akty wykonawcze** — treści nie czytano. ELI wskazuje m.in.: statut KZN (DU/2022/2837, t.j.; art. 4 ust. 6), przetargi (DU/2019/2382; art. 54 ust. 8), wzór wykazu (DU/2019/2300, t.j.; art. 17), wynagrodzenie RN (DU/2017/2061; art. 32 ust. 8). ⛔ Sprawdź aktualny t.j. przed powołaniem.
+- **Akty wykonawcze** — treści nie czytano. ELI wskazuje m.in.: statut KZN (t.j. Dz.U. 2026 poz. 824; art. 4 ust. 6), przetargi (DU/2019/2382; art. 54 ust. 8), wzór wykazu (t.j. Dz.U. 2025 poz. 480; art. 17), wynagrodzenie RN (DU/2017/2061; art. 32 ust. 8). ⛔ Sprawdź aktualny t.j. przed powołaniem.
 - **Orzecznictwo** (SN, NSA, sądy powszechne) — niezweryfikowane; `orzeczenia-sadowe-v2`.
 - Zmiany po 20.10.2026 — niezweryfikowane; ⛔ fresh gate przy sprawie.
 - Numeracja artykułów w uchylonych rozdz. 6–7 (między art. 66a a art. 96) i rozdz. 9 (między art. 107 a art. 112) **nie wynika z t.j.** — nie przypisuj im numerów.
@@ -78,7 +78,7 @@ Przepisy o nieruchomościach stosuje się odpowiednio do **części** i **udzia�
 
 ### 3.1 Wykazy (art. 10, 16–19)
 - Sporządzają: właściwe organy i spółki SP (art. 10 ust. 1). **Nie** zamieszcza się: pasa drogowego, wód płynących/stojących, nieruchomości Poczty Polskiej dla usług powszechnych, infrastruktury kolejowej, dworców (art. 10 ust. 1a).
-- Treść: EGiB, KW, MPZP / plan ogólny, WZ, stan prawny (obciążenia, roszczenia, postępowania), pozwolenia, ograniczenia środowiskowe itd. (art. 10 ust. 2–7). Wzór — rozporządzenie (art. 17).
+- Treść: EGiB, KW, MPZP / plan ogólny, WZ, stan prawny (obciążenia, roszczenia, postępowania), pozwolenia, ograniczenia środowiskowe itd. (art. 10 ust. 2–7). Art. 10 ust. 3 pkt 5 lit. f (położenie na terenie SSE lub w sąsiedztwie) — do 2026-12-31; [OD 2027-01-01: 2026/1542] uchylona. Wzór — rozporządzenie (art. 17).
 - **Terminy:** stan na 31.12; starosta → wojewoda do **31.01** (art. 18 ust. 1); wojewoda sprawdza w **60 dni** (art. 18 ust. 2), wezwanie do uzupełnienia **21 dni** (art. 18 ust. 4); po pozytywnej weryfikacji starosta przekazuje do KZN niezwłocznie (art. 18a ust. 1). KOWR, AMW, spółki SP → KZN do **31.01** (art. 18a ust. 2); Prezes KZN sprawdza w 60 dni, wezwanie 21 dni (art. 19 ust. 1–2).
 - Do **30.04** Prezes KZN informuje spółkę SP, o które nieruchomości wystąpi w danym roku; wniosek o nieruchomość spoza informacji jest **bezskuteczny** (art. 18a ust. 3).
 
@@ -128,7 +128,7 @@ art. 22a Niepodpisanie protokołu w 14 dni → art. 13 i 13a odpowiednio.
 ## 6. ORGANY I NADZÓR (art. 31–42)
 - Organy: **Rada Nadzorcza** i **Prezes KZN**; obsługa — **Biuro KZN** (art. 31 ust. 1–2). Nadzór: **minister właściwy do spraw rozwoju regionalnego** (żądanie dokumentów i wyjaśnień, termin ≥ 14 dni — art. 31 ust. 3–5).
 - **RN — 8 członków**: 1 min. budownictwa/mieszkalnictwa, 4 min. rozwoju regionalnego, 1 MF, 1 min. rozwoju wsi, 1 MON; powołuje i odwołuje minister rozwoju regionalnego; przewodniczący — spośród jego przedstawicieli (art. 32 ust. 1–7).
-- Zadania RN (art. 33): strategia, program gospodarowania Zasobem (publikowany w BIP — ust. 2), opinia planu i sprawozdań, zgody do progów (zob. tabela), wybór biegłego rewidenta, nabór Prezesa. RN **uchyla decyzje Prezesa** sprzeczne z prawem, statutem lub strategią — nie dot. decyzji o karach pieniężnych (art. 34).
+- Zadania RN (art. 33): strategia, program gospodarowania Zasobem (publikowany w BIP — ust. 2), opinia planu i sprawozdań, zgody do progów (zob. tabela), wybór firmy audytorskiej, nabór Prezesa. RN **uchyla decyzje Prezesa** sprzeczne z prawem, statutem lub strategią — nie dot. decyzji o karach pieniężnych (art. 34).
 - **Prezes KZN**: powołuje minister spośród wyłonionych w otwartym naborze (RN przedstawia ≤ 3 kandydatów — art. 37 ust. 8); stosunek pracy z powołania (art. 36); wymogi (art. 37 ust. 1): magister, obywatelstwo PL, pełnia praw publicznych, niekaralność za umyślne przestępstwo/przestępstwo skarbowe, 6 lat stażu w tym 3 kierownicze; zakaz łączenia z administracją, mandatem posła/senatora/radnego (art. 37 ust. 14); ≤ 2 zastępców (art. 39 ust. 2). Reprezentuje KZN (art. 39 ust. 1); czynności majątkowe — Prezes lub pełnomocnik (art. 40 ust. 1).
 - ⛔ **Czynność prawna dotycząca nieruchomości z Zasobu dokonana niezgodnie z ustawą — nieważna z mocy ustawy** (art. 40 ust. 2). ⇒ przy due diligence sprawdź zgody RN/ministra i tryb przetargowy.
 
@@ -139,8 +139,8 @@ art. 22a Niepodpisanie protokołu w 14 dni → art. 13 i 13a odpowiednio.
 | zbycie nieruchomości z Zasobu | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 5) | > 4 000 000 zł (art. 35 pkt 2); przy przetargu — przed ogłoszeniem (art. 53 ust. 2) |
 | nieodpłatne przekazanie (art. 52) | ≤ 2 000 000 zł (art. 33 ust. 1 pkt 5a) | > 2 000 000 zł (art. 35 pkt 3) |
 | kredyty i pożyczki | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. a) | > 4 000 000 zł (art. 35 pkt 1) |
-| hipoteka na Zasobie | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. c) | > 4 000 000 zł (art. 35 pkt 4) |
-| „lokal za grunt" (art. 51 ust. 1 pkt 3a) | — | > 2 000 000 zł (art. 35 pkt 2a) |
+| hipoteka na Zasobie (próg = wartość nieruchomości) | ≤ 4 000 000 zł (art. 33 ust. 1 pkt 7 lit. c); uwaga: art. 66a ust. 1 wymaga zgody ministra na zabezpieczenia na mieniu Zasobu bez progu kwotowego | > 4 000 000 zł (art. 35 pkt 4) |
+| „lokal za grunt" (art. 51 ust. 1 pkt 3a) | ≤ 2 000 000 zł: RN (art. 33 ust. 1 pkt 5; jeżeli przekazania nie uznać za zbycie — pkt 7 lit. b) | > 2 000 000 zł (art. 35 pkt 2a) |
 | inna czynność niż zbycie | RN (art. 33 ust. 1 pkt 7 lit. b) | — |
 
 Zawsze zgoda ministra (art. 35): nabycie na rzecz SP, siedziba, spółki celowe (w tym PPP), aport, tworzenie SIM, obejmowanie udziałów w SIM/TBS, dopłaty przy jednomyślnej uchwale, zabezpieczenia z art. 66a ust. 1 pkt 2. Treść wniosku o zgodę — art. 51 ust. 5–6.
@@ -174,7 +174,7 @@ Zawsze zgoda ministra (art. 35): nabycie na rzecz SP, siedziba, spółki celowe 
 - Prezes KZN kontroluje warunki umów z art. 53, zgodność inwestycji z umową (w tym aport), informacje roczne (art. 96). Może wnioskować o kontrolę nadzoru budowlanego i w niej uczestniczyć (art. 97).
 - Nabywca/użytkownik wieczysty: zawiadomienie o zakończeniu budowy w **14 dni** + inwentaryzacja powykonawcza (art. 98); informacja roczna do **15.11** (stan na 31.10) — postęp robót, p.u. mieszkań na wynajem, zobowiązania przetargowe (art. 101).
 - **Kontrola obowiązkowa** po zakończeniu budowy, przed wnioskiem o pozwolenie na użytkowanie; brak naruszeń → **zaświadczenie o braku zastrzeżeń**; wynik w BIP (art. 99).
-- Naruszenie po pozwoleniu na użytkowanie → wezwanie do wyjaśnień i usunięcia; **rozwiązanie umowy i kary umowne** (art. 100).
+- Naruszenie po pozwoleniu na użytkowanie → wezwanie do wyjaśnień i usunięcia; Prezes KZN **może** rozwiązać umowę i nałożyć kary umowne, biorąc pod uwagę stopień naruszenia (art. 100).
 - Uprawnienia kontrolerów i obowiązki kontrolowanego (art. 102–104); raport w 2 egz. (art. 105).
 
 ## 10. SANKCJE (brak przepisów karnych)
@@ -182,8 +182,8 @@ Ustawa **nie zawiera** rozdziału karnego. Sankcje:
 
 | Sankcja | Adresat | Przepis |
 |---|---|---|
-| kara **500 zł/dzień zwłoki** (decyzja wojewody; odwołanie do ministra rozwoju regionalnego; płatność 14 dni; egzekucja administracyjna) | starosta — wykaz | art. 18 ust. 5–8 |
-| kara **500 zł/dzień** (decyzja Prezesa KZN; odwołanie do ministra) | właściwy organ / spółka SP — wykaz | art. 19 ust. 5–9 |
+| kara **500 zł/dzień zwłoki** — wojewoda **może** ją wymierzyć po bezskutecznym upływie 21 dni od doręczenia wezwania (decyzja; odwołanie do ministra rozwoju regionalnego; płatność 14 dni; egzekucja administracyjna) | starosta — wykaz | art. 18 ust. 4–8 |
+| kara **500 zł/dzień** — Prezes KZN **może** ją wymierzyć po bezskutecznym upływie 21 dni od doręczenia wezwania z ust. 2 (decyzja; odwołanie do ministra) | właściwy organ / spółka SP — wykaz | art. 19 ust. 5–9 |
 | nieważność czynności w okresie blokady | dysponent | art. 21 ust. 4 |
 | nieważność z mocy ustawy czynności sprzecznej z ustawą | KZN / kontrahent | art. 40 ust. 2 |
 | przepadek wadium | uczestnik przetargu | art. 54 ust. 7 |

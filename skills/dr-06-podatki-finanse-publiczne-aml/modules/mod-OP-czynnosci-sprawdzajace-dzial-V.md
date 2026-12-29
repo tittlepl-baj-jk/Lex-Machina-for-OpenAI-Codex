@@ -1,9 +1,9 @@
 # mod-OP-czynnosci-sprawdzajace-dzial-V.md — Ordynacja podatkowa, Dział V
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i; 2026/1270 [OD 2027-01-01: 2026/1270] — art. 2, 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41, 42, 43, 45, 83, 86, 88).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1556 od 2026-12-10 — art. 43; 2026/1270 od 2026-12-01 — art. 41 ust. 14i; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, 130 ust. 1, 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, 145e, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, 130 ust. 5; 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ⛔ HARDGATE — zweryfikuj aktualny t.j. na ISAP przed użyciem. Akt bazowy:
 Ordynacja podatkowa, Dz.U. 2026 poz. 622 t.j.
@@ -12,7 +12,8 @@ Utworzony 2026-08-22 (F-83, priorytet #3 mapy pokrycia dr-06 — "najczęstsza,
 najmniej sformalizowana forma kontaktu z organem"). Re-weryfikacja F-135:
 2026-08-28, RZĄD 1 — urzędowy tekst jednolity Ordynacji podatkowej,
 Dz.U. 2026 poz. 622 (ELI/API Sejmu). Potwierdzone m.in. art. 274 § 1 pkt 1:
-próg 5000 zł oraz art. 274 § 3: sprzeciw w terminie 14 dni.
+próg 5000 zł (od 1.10.2026: 10 000 zł, Dz.U. 2026 poz. 846 art. 1)
+oraz art. 274 § 3: sprzeciw w terminie 14 dni.
 
 ## Akt prawny
 
@@ -22,7 +23,7 @@ Ordynacja podatkowa, Dz.U. 2026 poz. 622 t.j., Dział V (art. 272–280).
 KONTROLI PODATKOWEJ
 
 ```
-⭐⭐⭐ ART. 272 — CZTERY CELE czynności sprawdzających (katalog zamknięty,
+⭐⭐⭐ ART. 272 — OSIEM CELÓW czynności sprawdzających (katalog zamknięty,
   organy podatkowe I INSTANCJI, z zastrzeżeniem art. 272a):
   1) sprawdzenie TERMINOWOŚCI: składania deklaracji, wpłacania podatków
      (w tym pobieranych przez płatników/inkasentów)
@@ -38,6 +39,12 @@ KONTROLI PODATKOWEJ
      NIEZNAJDUJĄCYCH POKRYCIA w ujawnionych źródłach lub POCHODZĄCYCH
      ze źródeł NIEUJAWNIONYCH (⭐ powiązanie z opodatkowaniem przychodów
      nieujawnionych, temat pokrewny w innym module)
+  5) WERYFIKACJA danych i dokumentów przy REJESTRACJI PODATKOWEJ
+  6) WERYFIKACJA zgłoszeń rejestracyjnych w AKCYZIE (art. 16 i 16b
+     ustawy akcyzowej)
+  7) SPRAWDZENIE warunków RYCZAŁTU OD DOCHODÓW SPÓŁEK (CIT rozdz. 6b)
+  8) SPRAWDZENIE informacji o kwalifikowanych nakładach inwestycyjnych
+     (podatek od wydobycia niektórych kopalin)
 
 ⭐⭐⭐ RÓŻNICA WZGLĘDEM KONTROLI PODATKOWEJ (Dział VI, patrz osobny
   moduł `mod-OP-kontrola-podatkowa-dzial-VI.md`) — KLUCZOWE dla wyboru
@@ -50,11 +57,13 @@ KONTROLI PODATKOWEJ
     zamkniętym katalogiem uprawnień kontrolera
   - ⭐⭐⭐ NAJWAŻNIEJSZA RÓŻNICA PRAKTYCZNA: w trakcie czynności
     sprawdzających podatnik MOŻE złożyć KOREKTĘ deklaracji ze
-    SKUTKIEM PRAWNYM — w trakcie kontroli podatkowej korekta w zakresie
-    objętym kontrolą JEST ZAWIESZONA (nie wywołuje skutków prawnych,
+    SKUTKIEM PRAWNYM — w trakcie kontroli podatkowej LUB POSTĘPOWANIA
+    PODATKOWEGO korekta w zakresie nimi objętym JEST ZAWIESZONA (art. 81b) (nie wywołuje skutków prawnych,
     dopóki kontrola trwa). To czyni czynności sprawdzające
     "łagodniejszym" etapem — podatnik zachowuje możliwość samodzielnej
-    naprawy błędu
+    naprawy błędu. ⛔ WYJĄTEK — pożyczka niezgłoszona do PCC: zapłata zwykłej stawki
+    (dziś 0,5% — art. 7 ust. 1 pkt 4; w sprawie NSA 2%) po pierwszej czynności sprawdzającej nie chroni przed stawką 20%
+    (art. 7 ust. 5 ustawy o PCC; NSA II FSK 985/15)
   - Okres oczekiwania na wynik czynności sprawdzających NIE WLICZA SIĘ
     do czasu trwania równoległej kontroli podatkowej ani nie wymaga jej
     zawieszenia
@@ -69,27 +78,33 @@ KWOTOWY
   ustalonymi wymaganiami:
   pkt 1: JEŻELI zmiana wysokości ZOBOWIĄZANIA, NADPŁATY, ZWROTU podatku
     albo NADWYŻKI do przeniesienia lub WYSOKOŚCI STRATY w wyniku korekty
-    NIE PRZEKRACZA KWOTY 5000 ZŁ — organ SAM KORYGUJE deklarację (⭐⭐⭐
+    NIE PRZEKRACZA KWOTY 10 000 ZŁ (do 30.09.2026: 5000 zł) — organ
+    SAM KORYGUJE deklarację (⭐⭐⭐
     próg kwotowy kluczowy dla oceny, czy organ zadziała samodzielnie,
     czy wezwie podatnika)
-  pkt 2 (⚠️ powyżej progu 5000 zł): organ ZWRACA SIĘ do podatnika o
-    korektę lub złożenie WYJAŚNIEŃ (⚠️ dokładna treść pkt 2 NIE w pełni
-    potwierdzona w tej sesji — punkt startowy do pogłębienia)
+  pkt 2: organ ZWRACA SIĘ do składającego deklarację o jej
+    SKORYGOWANIE ORAZ złożenie niezbędnych WYJAŚNIEŃ, WSKAZUJĄC
+    PRZYCZYNY wątpliwości (wybór między pkt 1 i 2 zależy od charakteru
+    i zakresu uchybień; powyżej progu z pkt 1 — tylko pkt 2)
 
 ⭐⭐⭐ ART. 274 — MECHANIZM SPRZECIWU (⭐⭐⭐ najważniejsze narzędzie
   obronne podatnika przy korekcie z urzędu):
-  §2: organ UWIERZYTELNIA kopię skorygowanej deklaracji i DORĘCZA
-    podatnikowi WRAZ z informacją o zmianie wysokości zobowiązania/
-    nadpłaty/zwrotu/straty (lub informacją, że korekta TAKICH zmian nie
-    powoduje — nawet "zerowa" korekta wymaga poinformowania)
+  §2: organ DORĘCZA podatnikowi INFORMACJĘ o PRZYCZYNIE korekty i o
+    zmianie wysokości zobowiązania/nadpłaty/zwrotu/straty (lub o braku
+    takich zmian — nawet "zerowa" korekta wymaga poinformowania), z
+    pouczeniem o sprzeciwie (do 30.09.2026: uwierzytelniona kopia
+    skorygowanej deklaracji wraz z informacją o zmianie)
   §3: podatnik NIEZGADZAJĄCY SIĘ na korektę MOŻE WNIEŚĆ SPRZECIW do
     organu, który jej dokonał — TERMIN 14 DNI od doręczenia
-    uwierzytelnionej kopii (⭐⭐⭐ termin zawity — analogicznie do innych
-    14-dniowych terminów w Op, np. odwołanie art. 223)
-  §4: WNIESIENIE SPRZECIWU ANULUJE korektę dokonaną przez organ (⭐
+    informacji z §2; do 30.09.2026: od doręczenia uwierzytelnionej
+    kopii (⭐⭐⭐ po jego upływie korekta wywołuje skutki; NIE zakładaj
+    przywrócenia terminu — art. 280 OP nie odsyła do rozdz. 7 działu IV
+    (art. 162); wniosek z art. 162 składaj tylko ostrożnościowo, a wynik
+    podważaj własną korektą deklaracji, art. 81 OP)
+  §3 zd. 2: WNIESIENIE SPRZECIWU ANULUJE korektę dokonaną przez organ (⭐
     skutek radykalny — korekta organu przestaje istnieć, sprawa wraca
     do stanu sprzed korekty)
-  §4 cd.: w razie NIEwniesienia sprzeciwu w terminie — korekta
+  §4: w razie NIEwniesienia sprzeciwu w terminie — korekta
     WYWOŁUJE SKUTKI PRAWNE jak korekta złożona przez SAMEGO podatnika
     (⭐ milczące zatwierdzenie — podobny mechanizm do wielu innych
     "fikcji doręczenia zgody" w prawie podatkowym)
@@ -106,7 +121,12 @@ KWOTOWY
 ## 3. ⭐⭐⭐ WEZWANIE DO WYJAŚNIEŃ LUB ZŁOŻENIA DEKLARACJI (art. 274a)
 
 ```
-⭐⭐⭐ ART. 274a §1 — NIEZŁOŻENIE deklaracji mimo obowiązku: organ MOŻE
+⭐⭐⭐ ART. 274b — ZWROT PODATKU WYMAGAJĄCY DODATKOWEGO SPRAWDZENIA: organ
+  może postanowieniem przedłużyć termin zwrotu do czasu zakończenia
+  czynności sprawdzających; na to postanowienie SŁUŻY ZAŻALENIE
+  (7 dni od doręczenia — art. 236 § 2 pkt 1 OP)
+
+⭐⭐⭐ ART. 274a §1 — NIEZŁOŻENIE deklaracji lub sprawozdania finansowego mimo obowiązku: organ MOŻE
   ZAŻĄDAĆ złożenia WYJAŚNIEŃ w sprawie przyczyn niezłożenia LUB WEZWAĆ
   do jej ZŁOŻENIA
 
@@ -125,7 +145,8 @@ KWOTOWY
 ⭐⭐ ART. 275 §1 — jeżeli z deklaracji WYNIKA, że podatnik SKORZYSTAŁ z
   ULGI PODATKOWEJ (definicja ulgi: art. 3 pkt 6 Op — zwolnienia,
   odliczenia, obniżki, zmniejszenia obniżające podstawę/wysokość
-  podatku, Z WYJĄTKIEM odliczenia VAT naliczonego od należnego) — organ
+  podatku, Z WYJĄTKIEM odliczenia VAT naliczonego od należnego i innych
+  odliczeń stanowiących element konstrukcji VAT) — organ
   MOŻE zwrócić się o OKAZANIE dokumentów LUB złożenie FOTOKOPII
   dokumentów, których posiadania w OKREŚLONYM CZASIE wymaga przepis
   prawa
@@ -142,8 +163,8 @@ KWOTOWY
   zwykłych czynnościach sprawdzających — ale warunkowane zgodą,
   odmienne od bezwzględnego obowiązku udostępnienia dokumentów)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładna treść art. 276 §2-5 (przebieg
-  oględzin, protokół, konsekwencje odmowy zgody).
+⭐ ART. 276 §2-5: termin oględzin uzgadnia się z podatnikiem, z czynności
+  sporządza się protokół; przepis nie przewiduje sankcji za odmowę zgody.
 ```
 
 ## 5. ⭐⭐⭐ KONTROLA KRZYŻOWA (art. 274c) — PUŁAPKA PRAKTYCZNA
@@ -154,10 +175,14 @@ KWOTOWY
   czynnościami sprawdzającymi!), może ZAŻĄDAĆ od KONTRAHENTÓW podatnika
   wykonujących DZIAŁALNOŚĆ GOSPODARCZĄ przedstawienia dokumentów, w
   zakresie OBJĘTYM kontrolą/postępowaniem, w celu sprawdzenia ich
-  PRAWIDŁOWOŚCI i RZETELNOŚCI
+  PRAWIDŁOWOŚCI i RZETELNOŚCI, oraz wyciągu z ksiąg w formacie JPK, na
+  własny koszt kontrahenta (pkt 2, §1b). ⛔ Dotyczy to też podmiotów
+  POŚREDNICH w łańcuchu dostaw tego samego towaru lub usługi, ale tylko
+  co do dokumentów tej dostawy lub usługi (§1c)
 
 ⭐⭐⭐ KLUCZOWA PUŁAPKA PRAKTYCZNA (⭐⭐⭐ potwierdzona wprost orzecznictwem
-  — WSA Warszawa III SA/Wa 1251/18): mimo że art. 274c formalnie
+  — WSA Warszawa 20.11.2018, III SA/Wa 1251/18, prawomocny [pełny tekst:
+  anylawyer.com, 2026-12-24; postępowanie kasacyjne umorzone, I FSK 1261/19]): mimo że art. 274c formalnie
   MIEŚCI SIĘ w Dziale V ("Czynności sprawdzające"), sama kontrola
   krzyżowa NIE JEST DOPUSZCZALNA, jeżeli u podatnika A prowadzone są
   WYŁĄCZNIE czynności sprawdzające (bez równoległej kontroli podatkowej
@@ -206,17 +231,15 @@ KWOTOWY
   jakie przepisy Działu IV stosuje się w toku czynności sprawdzających):
   w sprawach NIEuregulowanych w Dziale V, stosuje się ODPOWIEDNIO:
   art. 143 (upoważnienie pracownika), art. 193a (przekazywanie ksiąg
-  podatkowych elektronicznie) oraz ROZDZIAŁY 1-3a, 5, 6, 9 Działu IV,
-  Z WYŁĄCZENIEM [⚠️ dokładny zakres wyłączenia NIE w pełni potwierdzony
-  w tej sesji — istotne: rozdział o DOWODACH postępowania podatkowego
+  podatkowych elektronicznie) oraz ROZDZIAŁY 1-3a, 5, 6, 9 (Z WYŁĄCZENIEM
+  art. 171a), 10, 14, 16, 22 i 23 Działu IV (istotne: rozdział o DOWODACH postępowania podatkowego
   (Rozdz. 11, art. 180-200) NIE jest wymieniony w katalogu stosowanych
   odpowiednio rozdziałów — sygnał, że formalne postępowanie dowodowe
   Działu IV NIE stosuje się wprost do czynności sprawdzających, zgodnie
   z komentarzami doktrynalnymi cytowanymi w źródłach o "ukrytym
   postępowaniu dowodowym" jako ryzyku nadużycia)
 
-⚠️ POZOSTAJE DO POGŁĘBIENIA: dokładny zakres wyłączenia w art. 280,
-  pełna treść art. 273 (uchylony — sprawdzić od kiedy i czym zastąpiony),
+⚠️ POZOSTAJE DO POGŁĘBIENIA: pełna treść art. 273 (uchylony — sprawdzić od kiedy i czym zastąpiony),
   art. 278a i 279 (oba uchylone — sprawdzić historię).
 ```
 
@@ -239,6 +262,6 @@ KWOTOWY
 
 ## Weryfikacja online
 
-**RZĄD 1:** ELI / API Sejmu — Dz.U. 2026 poz. 622, re-ver 2026-08-28 (art. 274: 5000 zł i 14 dni potwierdzone).  
+**RZĄD 1:** ELI / API Sejmu — Dz.U. 2026 poz. 622, re-ver 2026-08-28 (art. 274: 14 dni; próg 10 000 zł od 1.10.2026 — Dz.U. 2026 poz. 846, wcześniej 5000 zł).  
 **Pomocniczo:** lexlege.pl, przepisy.gofin.pl (historia wersji artykułów).  
-**Orzecznictwo:** orzeczenia.nsa.gov.pl — sygnatury I SA/Po 500/08, II FSK 985/15, I SA/Wr 268/15, III SA/Wa 1251/18 wymagają osobnego fresh gate przed powołaniem.
+**Orzecznictwo:** orzeczenia.nsa.gov.pl — sygnatury I SA/Po 500/08 (25.07.2008), II FSK 985/15 (11.05.2017), I SA/Wr 268/15 (26.05.2015), III SA/Wa 1251/18 (20.11.2018) potwierdzone wtórnie: szymalazaremba.pl, poradnikprzedsiebiorcy.pl, 2026-12-23; CBOSA niedostępna.

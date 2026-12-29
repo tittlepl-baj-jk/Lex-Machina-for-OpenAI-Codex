@@ -1,7 +1,7 @@
 # Kwalifikator karnomaterialny — część 6: przestępczość zorganizowana, nienawiść, deepfake
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
 
 > Część modułu `mod-KK-kwalifikator-karnomaterialny.md` (podział 2026-08-20,
 > naprawa F-78 — plik źródłowy przekroczył 2000 linii). Pełny indeks i
@@ -24,14 +24,14 @@
 START: Czy w sprawie występuje ≥3 osoby współdziałające w popełnianiu
 przestępstw w sposób wykraczający poza zwykłe współsprawstwo?
 │
-├─ Brak struktury/podziału ról, czyn jednorazowy lub okazjonalny
+├─ Brak struktury/podziału ról, doraźne porozumienie sprawców
 │   └─ → WSPÓŁSPRAWSTWO (art. 18 §1 KK), NIE art. 258 — orzecznictwo SN
 │       konsekwentnie odróżnia "szajkę"/znajomość towarzyską od grupy
 │       zorganizowanej (brak automatyzmu: sama znajomość + kontakt
 │       telefoniczny + podział zadań NIE przesądza o art. 258)
 │
-├─ ≥3 osoby, struktura, podział ról, względna trwałość, cel = systematyczne
-│  popełnianie przestępstw (KK nie definiuje ustawowo — kryteria z orzecznictwa)
+├─ ≥3 osoby, struktura, podział ról, względna trwałość, cel = popełnienie
+│  przestępstwa lub przestępstwa skarbowego, choćby jednego (KK nie definiuje ustawowo — kryteria z orzecznictwa)
 │   ├─ UDZIAŁ (członek szeregowy) → ART. 258 §1 KK
 │   │   Kara: od 6 miesięcy do 8 lat PW
 │   │   ⚠️ Sam udział jest karalny — NIE wymaga popełnienia dodatkowego
@@ -144,18 +144,25 @@ dane Europolu], adwokaci-kmp.pl [sierpień 2025], csp.edu.pl
 ```
 Świadek koronny — odrębna ustawa (nie KK) — całkowite zwolnienie z
   odpowiedzialności karnej w zamian za ujawnienie istotnych informacji
-  o grupie/związku; wąski zakres zastosowania, decyzja prokuratora
-  generalnego — sprawdź aktualny tekst ustawy w ELI (RZĄD 1), nie cytuj z pamięci.
-Mały świadek koronny (art. 60 §3-4 KK) — nadzwyczajne złagodzenie kary
+  o grupie/związku; nie dla sprawcy zabójstwa (także usiłowania i współdziałania), nakłaniającego do czynu w celu
+  skierowania postępowania karnego przeciw innej osobie ani kierującego grupą/związkiem (art. 4); postanowienie sądu
+  okręgowego na wniosek prokuratora za zgodą Prokuratora Generalnego lub jego zastępcy (art. 5) — sprawdź aktualny tekst ustawy w ELI (RZĄD 1), nie cytuj z pamięci.
+Mały świadek koronny (art. 60 §3-4 KK) — na wniosek prokuratora nadzwyczajne złagodzenie kary
+  (§ 3 — obligatoryjne, § 4 — fakultatywne)
   (nie pełne zwolnienie) w zamian za ujawnienie informacji organom
   ścigania — dostępny szerzej niż "duży" świadek koronny.
-Rozszerzona konfiskata (art. 45 §2 KK) — domniemanie, że mienie nabyte
-  w okresie działalności w zorganizowanej grupie pochodzi z przestępstwa,
-  chyba że sprawca/zainteresowany wykaże legalne pochodzenie — istotne
-  narzędzie w sprawach o art. 258 połączonych z przestępstwami majątkowymi.
-Przepadek przedsiębiorstwa (art. 44a KK) — możliwy gdy przedsiębiorstwo
-  służyło do popełnienia przestępstwa lub ukrycia korzyści z niego —
-  weryfikuj przesłanki aktualne w ELI (RZĄD 1).
+Niekaralność z art. 259 KK — nie podlega karze za art. 258, kto dobrowolnie odstąpił od udziału
+  w grupie/związku i ujawnił organowi ścigania WSZYSTKIE istotne okoliczności czynu albo zapobiegł
+  popełnieniu zamierzonego przestępstwa; sprawdź przed art. 60 i świadkiem koronnym.
+Rozszerzona konfiskata (art. 45 §2 KK) — domniemanie, że mienie objęte we władanie
+  w okresie 5 LAT przed czynem (do wyroku) pochodzi z przestępstwa, chyba że sprawca lub
+  zainteresowany obali domniemanie. Warunek: korzyść znacznej wartości ALBO przestępstwo,
+  z którego została lub mogła zostać osiągnięta korzyść majątkowa, zagrożone karą o górnej granicy co najmniej 5 lat, ALBO popełnione w grupie/związku.
+Przepadek przedsiębiorstwa (art. 44a KK) — fakultatywny, gdy sprawca osiągnął korzyść
+  ZNACZNEJ WARTOŚCI, a przedsiębiorstwo służyło do przestępstwa lub ukrycia korzyści;
+  także przedsiębiorstwo osoby fizycznej niestanowiące własności sprawcy, gdy jego właściciel tego chciał lub się na to godził (§ 2).
+  Nie orzeka się, gdy byłby niewspółmierny albo gdy szkoda lub ukryta korzyść nie jest znaczna
+  wobec rozmiaru działalności przedsiębiorstwa (§ 4–5).
 ```
 
 ---
@@ -185,23 +192,21 @@ NAJCIĘŻSZY — Art. 119 KK (poza Rozdz. XXXII, ale tematycznie powiązany):
       nawoływanie do nienawiści na tle różnic narodowościowych/
       etnicznych/rasowych/wyznaniowych/bezwyznaniowości
       → do 3 lat pozbawienia wolności
-  §1a: propagowanie ideologii nawołującej do PRZEMOCY w celu wpływania
+  §1a: publiczne propagowanie ideologii nazistowskiej, komunistycznej, faszystowskiej
+      lub nawołującej do użycia PRZEMOCY w celu wpływania
       na życie polityczne/społeczne → ta sama kara
-  §2: produkcja/rozpowszechnianie nośników z ww. treścią/symboliką
-      totalitarną w celu propagowania → do 2 lat (typ podstawowy
-      dystrybucji, łagodniejszy niż propagowanie wprost)
-  §3: KONTRATYP — nie popełnia przestępstwa, kto działa w ramach
-      działalności ARTYSTYCZNEJ, EDUKACYJNEJ, KOLEKCJONERSKIEJ lub
-      NAUKOWEJ (kluczowa linia obrony dla historyków, kolekcjonerów
-      militariów, twórców)
+  §2: produkcja, utrwalanie, posiadanie, rozpowszechnianie nośników z ww. treścią albo symboliką użytą
+      w sposób służący propagowaniu, w celu rozpowszechniania → TA SAMA KARA co § 1 (do 3 lat)
+  §3: KONTRATYP — dotyczy TYLKO czynu z § 2: działalność artystyczna, edukacyjna,
+      kolekcjonerska lub naukowa (nie obejmuje propagowania z § 1)
   §4: obligatoryjny przepadek przedmiotów (nawet nienależących do sprawcy)
 
 NAJLŻEJSZY (ale wciąż przestępstwo, nie wykroczenie) — Art. 257 KK:
   Publiczne ZNIEWAŻENIE grupy/osoby z powodu przynależności narodowej/
   etnicznej/rasowej/wyznaniowej/bezwyznaniowości LUB naruszenie
   nietykalności cielesnej z tych powodów → do 3 lat pozbawienia wolności
-  (⚠️ w praktyce często kara łagodniejsza przez art. 37a, jeśli sprawca
-  niekarany i czyn niepoważny)
+  (⚠️ art. 37a: grzywna albo ograniczenie wolności zamiast PW, gdy kara PW nie byłaby
+  surowsza od roku; nie stosuje się m.in. do recydywy z art. 64 § 1)
 ```
 
 ### ⚠️ KATALOG ZAMKNIĘTY — kluczowe ograniczenie praktyczne
@@ -211,8 +216,8 @@ narodowościowym, etnicznym, rasowym, wyznaniowym/bezwyznaniowości
 (oraz art. 119: dodatkowo politycznym). **NIE obejmują orientacji
 seksualnej, płci, niepełnosprawności ani innych cech** — potwierdzone
 wprost w literaturze (mowanienawisci.info): osoba znieważona z powodu
-orientacji seksualnej może dochodzić ochrony WYŁĄCZNIE z art. 212 KK
-(zniesławienie, tryb PRYWATNOSKARGOWY — zasadnicza różnica proceduralna
+orientacji seksualnej może dochodzić ochrony z art. 216 KK (zniewaga) albo art. 212 KK
+(zniesławienie), oba w trybie PRYWATNOSKARGOWYM (zasadnicza różnica proceduralna
 względem art. 257, ścigane z urzędu).
 
 ### Tryb ścigania i różnica względem zwykłej zniewagi/zniesławienia
@@ -221,7 +226,7 @@ względem art. 257, ścigane z urzędu).
 |---|---|---|
 | Art. 256/257 KK | **Z URZĘDU** | ochrona zbiorowości/grupy chronionej cechy |
 | Art. 216 KK (zniewaga zwykła) | Prywatnoskargowy | brak elementu dyskryminacyjnego |
-| Art. 212 KK (zniesławienie) | Prywatnoskargowy | jedyna droga dla cech spoza zamkniętego katalogu (np. orientacja seksualna) |
+| Art. 212 KK (zniesławienie) | Prywatnoskargowy | obok art. 216 droga dla cech spoza zamkniętego katalogu (np. orientacja seksualna) |
 
 ### Checklist kwalifikacji
 
@@ -230,8 +235,10 @@ START: Czy wypowiedź/zachowanie dotyczy narodowości/etniczności/rasy/
        wyznania (lub bezwyznaniowości)?
 │
 ├─ NIE (dotyczy orientacji seksualnej, płci, niepełnosprawności i in.)
-│  → poza zakresem art. 256/257 → rozważ WYŁĄCZNIE art. 212 KK
+│  → przemoc lub groźba bezprawna z powodu przynależności POLITYCZNEJ → art. 119 KK
+│  → w pozostałych wypadkach: poza zakresem art. 256/257 → rozważ art. 212 KK
 │    (zniesławienie, prywatnoskargowe) lub art. 216 KK (zniewaga)
+│    przy groźbie lub przemocy: art. 190 KK (na wniosek), art. 157, 217 KK
 │
 └─ TAK → KROK 2: Czy doszło do PRZEMOCY lub GROŹBY BEZPRAWNEJ (nie tylko
          słów)?
@@ -272,12 +279,13 @@ START: W jakim CELU wykorzystano deepfake/klonowanie głosu/manipulację
 │  → ART. 286 §1 KK (oszustwo) — wprowadzenie w błąd w celu doprowadzenia
 │    do niekorzystnego rozporządzenia mieniem → 6 miesięcy - 8 lat
 │  → W ZBIEGU z art. 190a §2 KK (kradzież tożsamości), jeśli deepfake
-│    przedstawiał KONKRETNĄ, rozpoznawalną osobę — rekomendowana
+│    przedstawiał KONKRETNĄ, rozpoznawalną osobę i wyrządził JEJ szkodę — rekomendowana
 │    kwalifikacja kumulatywna: art. 286 §1 w zb. z art. 190a §2 KK
 │    (najtrafniejsza wg doktryny — patrz literatura)
 │
-├─ PODSZYWANIE SIĘ POD OSOBĘ W CELU WYRZĄDZENIA SZKODY (majątkowej LUB
-│  osobistej), NIEKONIECZNIE dla korzyści majątkowej sprawcy
+├─ PODSZYWANIE SIĘ POD OSOBĘ Z WYKORZYSTANIEM JEJ WIZERUNKU/DANYCH, KTÓRE
+│  WYRZĄDZA JEJ SZKODĘ (majątkową LUB osobistą) — skutek, nie sam cel;
+│  na wniosek pokrzywdzonego (§ 4)
 │  → ART. 190a §2 KK (kradzież tożsamości) — samodzielna podstawa, gdy
 │    brak elementu doprowadzenia do rozporządzenia mieniem (patrz też
 │    `mod-KK-art190a-stalking.md` dla pełnej treści art. 190a)
@@ -292,14 +300,13 @@ START: W jakim CELU wykorzystano deepfake/klonowanie głosu/manipulację
 │  ZASZKODZENIA REPUTACJI (rozpowszechnianie deepfake'a kompromitującego)
 │  → ART. 212 KK (zniesławienie, prywatnoskargowe) lub ART. 216 KK
 │    (zniewaga) — patrz `mod-KK-art212-216-przeciwko-czci.md`
-│  → Jeśli treść ma charakter SEKSUALNY (np. deepfake pornograficzny
-│    przedstawiający realną osobę bez jej zgody) — sprawdź DODATKOWO
-│    kwalifikację z Rozdziału XXV KK (BLOK J kwalifikatora) — ⚠️ brak w
-│    tej sesji jednoznacznego ustalenia, czy istnieje w KK przepis
-│    dedykowany "pornografii deepfake" — prawdopodobnie kwalifikacja
-│    przez art. 191a (rozpowszechnianie wizerunku nagiej osoby/w trakcie
-│    czynności seksualnej bez zgody) w zb. z art. 190a §2 — ZWERYFIKUJ
-│    PRZED UŻYCIEM, nie potwierdzono wprost w tej sesji
+│  → Jeśli treść ma charakter SEKSUALNY — art. 191a § 1 KK: rozpowszechnianie
+│    wizerunku nagiej osoby lub osoby w trakcie czynności seksualnej bez jej
+│    zgody → 3 miesiące – 5 lat, na wniosek pokrzywdzonego (§ 2); ew. zbieg
+│    z art. 190a § 2. ⚠️ Objęcie tym przepisem obrazu wygenerowanego (deepfake)
+│    jest SPORNE — ustawa nie wspomina o wizerunku sztucznym, sprawdź orzecznictwo
+│  → MAŁOLETNI: treść pornograficzna z wytworzonym albo przetworzonym wizerunkiem
+│    małoletniego uczestniczącego w czynności seksualnej → art. 202 § 4b KK (do 3 lat, z urzędu) — obejmuje deepfake wprost
 │
 └─ CYBERATAK/PHISHING z użyciem generowanych przez AI treści
    → sprawdź `mod-KK-art267-269c-cyberprzestepstwa.md` /
@@ -320,9 +327,12 @@ podszycia się pod konkretną, zidentyfikowaną osobę.
 
 Od **2 sierpnia 2026 r.** obowiązują wymogi przejrzystości wynikające z
 unijnego AI Act — treści wygenerowane/zmanipulowane przez AI (obraz,
-dźwięk, wideo) muszą być OZNACZONE jako takie. **Deepfake NIE STAJE SIĘ
+dźwięk, wideo) muszą być OZNACZONE jako takie (deepfake ujawnia podmiot stosujący system AI — art. 50 ust. 4;
+nie dotyczy osoby fizycznej w czysto osobistej działalności pozazawodowej — art. 2 ust. 10). **Deepfake NIE STAJE SIĘ
 przez to automatycznie nielegalny** — to obowiązek oznaczenia, nie zakaz
-tworzenia. Naruszenie tego obowiązku oznakowania rodzi odpowiedzialność
+tworzenia. Wyjątek od 2.12.2026: zakazane jest wykorzystywanie AI do generowania realistycznych materiałów
+intymnych lub seksualnych z możliwą do zidentyfikowania osobą bez jej zgody (art. 5 ust. 1 lit. ba AI Act)
+oraz materiałów z lit. bb (dyrektywa 2011/93/UE). Naruszenie tego obowiązku oznakowania rodzi odpowiedzialność
 NA GRUNCIE AI Act (reżim odrębny od KK, administracyjny/regulacyjny) —
 nie zastępuje kwalifikacji karnej z mapy powyżej, gdy treść posłużyła do
 popełnienia klasycznego przestępstwa.
@@ -335,7 +345,7 @@ wprost kolidowałoby z konstytucyjnie chronioną wolnością wypowiedzi (art.
 
 ### Ochrona cywilnoprawna (równolegle do karnej)
 
-Art. 23-24 oraz art. 44 KC — naruszenie wizerunku, czci lub prywatności
+Art. 23-24 oraz art. 448 KC — naruszenie wizerunku, czci lub prywatności
 osoby przedstawionej w deepfake'u → podstawa do żądania zaniechania
 naruszeń, usunięcia treści lub zadośćuczynienia — DOSTĘPNA RÓWNOLEGLE
 z odpowiedzialnością karną, nie zamiast niej.
@@ -345,16 +355,16 @@ z odpowiedzialnością karną, nie zamiast niej.
 ```
 □ Czy był element wprowadzenia w błąd w celu korzyści majątkowej?
   → art. 286 §1 (+ 190a §2 jeśli podszycie pod konkretną osobę)
-□ Czy chodziło WYŁĄCZNIE o podszycie się (bez elementu majątkowego)?
+□ Czy było podszycie się, które wyrządziło szkodę osobie przedstawionej (bez elementu oszustwa)?
   → art. 190a §2 samodzielnie
-□ Czy powstał sfałszowany DOKUMENT (nie tylko nagranie/obraz)?
+□ Czy powstał sfałszowany DOKUMENT (art. 115 § 14 — także zapisany nośnik informacji)?
   → dodaj art. 270
 □ Czy celem było zaszkodzenie reputacji (bez elementu majątkowego/
   podszycia się w celu wyłudzenia)?
   → art. 212/216 (uwaga: tryb prywatnoskargowy — koszt i inicjatywa
   po stronie pokrzywdzonego)
-□ Czy treść ma charakter seksualny/intymny? → ZWERYFIKUJ ODRĘBNIE
-  możliwy zbieg z art. 191a — NIE potwierdzono wprost w tej sesji
+□ Czy treść ma charakter seksualny/intymny? → art. 191a (na wniosek);
+  zastosowanie do deepfake'a sporne
 □ Niezależnie od powyższego — rozważ RÓWNOLEGŁE roszczenie cywilne
   z art. 23-24 KC (nie wyklucza ścieżki karnej)
 ```

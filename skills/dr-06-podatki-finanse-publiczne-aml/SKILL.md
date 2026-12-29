@@ -1,6 +1,6 @@
 ---
 name: dr-06-podatki-finanse-publiczne-aml
-version: "3.99.29"
+version: "3.99.63"
 description: "Podatki, finanse publiczne i AML: Ordynacja podatkowa, PIT, CIT, VAT, akcyza, cło, KAS, finanse publiczne i obowiązki przeciwdziałania praniu pieniędzy."
 dependencies:
   requires:
@@ -80,7 +80,7 @@ W sprawach podatkowych sama treść modułu lokalnego jest tylko punktem startu;
   koszty uzyskania ZPCh, definicje podatkowe ustawowe
 
 - `prawo-polskie-v2/krajowe/shared/definicje/DEF-INTERES-WLASNY-WYLACZENIA.md` — ⚠️ NOWE: rzeczywisty
-  beneficjent/UBO (AML art. 2 ust. 2 pkt 1, próg 25%, CRBR, kara do 1 mln zł)
+  beneficjent/UBO (AML art. 2 ust. 2 pkt 1, więcej niż 25% udziałów lub głosów, CRBR, kara do 1 mln zł)
   + alert: 3 RÓŻNE definicje "rzeczywistego właściciela" (AML/CIT-WHT art.4a
   pkt29/KSH art.4§1pkt4) — nie mylić
 
@@ -102,7 +102,7 @@ Przy sprawach z tej dziedziny rozważ doładowanie (`view`) definicji:
   (jednostki budżetowe, IGB, fundusze celowe, klasyfikacja budżetowa) —
   weryfikuj aktualną treść tych rekordów przy sprawach JST
 - BAS-110 Absolwent CIS (ustawa o zatrudnieniu socjalnym, zmiana 2024)
-- BAS-125 ⚠️ CRU JSFP — Centralny Rejestr Umów (wejście 01.07.2026, brak progu kwotowego!)
+- BAS-125 ⚠️ CRU JSFP — Centralny Rejestr Umów (art. 34a–34b UFP; umowy będące zamówieniem, zawarte od 01.07.2026; 30 dni; brak progu kwotowego!)
 - BAS-W08 ⚠️⚠️ Podatek katastralny — NOWY projekt poselski Lewicy w Sejmie
   (20.03.2026): ≥3 lokale, stawka 0,5%→1,5% wartości. Stan: złożony, brak
   pierwszego czytania (06.2026). MF: brak prac rządowych, ale Sejm pracuje.
@@ -180,9 +180,9 @@ uzupełniania VAT):** w rdzeniu dodano Sekcję 7, domykającą CESOP
 (art. 110a-110e — próg 25 płatności transgranicznych/kwartał wobec
 tego samego odbiorcy, obowiązki dostawców usług płatniczych,
 powiązanie z wykrywalnością nieprawidłowości w e-commerce), wyroby
-medyczne (art. 145c-145d — WAŻNE ODKRYCIE: przepis przejściowy
-wygasł 27.05.2025 r., dziś ma charakter w większości historyczny —
-relewantny wyłącznie dla okresów rozliczeniowych sprzed tej daty),
+medyczne (art. 145c-145d — obowiązują bez daty końcowej w brzmieniu
+Dz.U. 2025 poz. 222: stawka obniżona dla wyrobów dawnego typu
+udostępnianych wg art. 120 ust. 4 MDR / art. 110 ust. 4 IVDR),
 centralizację VAT jednostek samorządu terytorialnego (WAŻNE ODKRYCIE
 STRUKTURALNE: to nie luka w samej ustawie o VAT, lecz odrębna ustawa
 z 2016 r. — geneza z wyroku TSUE C-276/14 Gmina Wrocław i uchwały NSA
@@ -246,9 +246,8 @@ audytu pokrycia działami. Domknięto luki priorytetu P2:
   art. 33 (⛔ termin **10 DNI** w modelu standardowym — NIE 25. dzień),
   ⭐ art. 33a w pełnym ujęciu (warunki łączne, ⛔ skutek uboczny:
   obowiązek rozliczeń MIESIĘCZNYCH — konflikt z metodą kasową;
-  mechanizm trzystopniowy: okno korekty **4 miesiące** → utrata prawa
-  + odsetki → ⛔ **fakultatywna** decyzja o pozbawieniu prawa na
-  **36 miesięcy**), art. 33b, art. 34–40; Dział VIII rozdz. 3
+  mechanizm dwustopniowy: okno korekty **4 miesiące** → utrata prawa
+  + odsetki; dawna sankcja 36 miesięcy z ust. 9–12 jest UCHYLONA), art. 33b, art. 34–40; Dział VIII rozdz. 3
   (art. 45–82a) w ujęciu NAWIGACYJNYM z ⛔ **dwoma alertami**:
   (a) art. 51/próg 22 EUR — zwolnienie dla małych przesyłek zniesione
   na poziomie unijnym od 1.07.2021 (pakiet e-commerce), opracowania
@@ -306,21 +305,21 @@ Domknięto luki priorytetu P1:
   z terminem 2 miesięcy + charakter czynności materialno-technicznej
   i konsekwencja dla wyboru środka zaskarżenia; art. 97 VAT-UE
   i efekt kaskadowy na stawkę 0% przy WDT), Dział X rozdz. 4
-  (art. 103–105d: termin 25. dnia, ⛔ **PAKIET PALIWOWY — 5 DNI**
-  z art. 103 ust. 5a, art. 103a/103b, ⭐ kaucja gwarancyjna
-  art. 105b + ostrzeżenie zał. 13 vs zał. 15), Dział IV rozdz. 3
+  (art. 103–105a: termin 25. dnia, ⛔ **PAKIET PALIWOWY — 5 DNI**
+  albo CHWILA PRZEMIESZCZENIA z art. 103 ust. 5a, art. 103a/103b,
+  odpowiedzialność solidarna art. 105a; art. 105b–105d UCHYLONE), Dział IV rozdz. 3
   (art. 21 metoda kasowa — rozróżnienie od rozliczenia kwartalnego,
   art. 86 ust. 10e u nabywcy, wyjątki WNT/import usług), Dział II
   rozdz. 4 (art. 14 remanent likwidacyjny — sprzężenie z art. 91
   ust. 4–6 i ze zwrotem ulgi na kasę, zwolnienie 12-miesięczne,
-  checklist likwidacyjny, ⚠️ MONITORUJ projekt UD314 — zapowiedziana
-  likwidacja VAT-S1M/VAT-S1K)
+  checklist likwidacyjny, od 1.01.2027 bez odrębnej informacji
+  o spisie z natury — Dz.U. 2026 poz. 1270)
 - `mod-VAT-platnicy-egzekucja-kasy-trojstronne.md` (NOWY) —
-  Dział III (art. 18 + art. 106c/106e ust. 1 pkt 20/106g ust. 2:
+  Dział III (art. 18 + art. 106c/106e ust. 1 pkt 20/106gc ust. 3 i 6:
   ⭐⭐⭐ komornik i organ egzekucyjny jako PŁATNIK, podatnikiem
   pozostaje DŁUŻNIK; odliczenie u nabywcy i ryzyko art. 88 ust. 3a
   pkt 2 przy nieruchomości; wątek KSeF), Dział XI rozdz. 3 w warstwie
-  USTAWOWEJ (art. 111 ust. 2 — utrata 30% odliczenia; ust. 4–5 ulga;
+  USTAWOWEJ (art. 111 ust. 2 — dodatkowe zobowiązanie 30%; ust. 4–5 ulga;
   ust. 6 zwrot ulgi w okresie 3 lat; ust. 6ka kara 300 zł; art. 111b),
   Dział XII rozdz. 8 (art. 135–138 procedura uproszczona — warunki
   łączne, ⛔ organizator transportu, CZTERY obowiązkowe elementy
@@ -526,7 +525,7 @@ przez cross-reference, bez duplikacji treści).
               (dodany 2026-08-12, iteracja VII: Dział VII w całości
                [art. 26a, 33, 33a, 33b, 34-40] + Dział VIII rozdz. 3
                [art. 45-82a, nawigacyjnie]. ⛔ Alerty: termin 10 dni,
-               sankcja 36 miesięcy [fakultatywna], zniesienie progu
+               sankcja 36 miesięcy UCHYLONA, zniesienie progu
                22 EUR od 1.07.2021, TSUE ws. art. 52)
   [✓] NOWY  mod-VAT-WIS-tryb-i-ochrona
               (dodany 2026-08-12, iteracja VII: art. 42a-42i — domyka
@@ -539,8 +538,8 @@ przez cross-reference, bez duplikacji treści).
   [✓] NOWY  mod-VAT-rejestracja-zaplata-metoda-kasowa-likwidacja
               (dodany 2026-08-12, iteracja VI audytu pokrycia VAT
                działami: art. 96-98 rejestracja/wykreślenie/przywrócenie,
-               art. 103-105d zapłata + pakiet paliwowy 5 dni + kaucja
-               gwarancyjna, art. 21 metoda kasowa, art. 14 remanent
+               art. 103-105a zapłata + pakiet paliwowy 5 dni [kaucja
+               gwarancyjna z art. 105b-105d UCHYLONA], art. 21 metoda kasowa, art. 14 remanent
                likwidacyjny — WSZYSTKIE dotąd nieobecne)
   [✓] NOWY  mod-VAT-platnicy-egzekucja-kasy-trojstronne
               (dodany 2026-08-12, iteracja VI: art. 18 + 106c komornik
@@ -602,8 +601,9 @@ przez cross-reference, bez duplikacji treści).
                sprzedaży detalicznej [W PEŁNI — potwierdzona ciągłość
                obowiązywania od 2021, PSD-1, właściwość organów, próg
                17 mln zł, stawki 0,8%/1,4%] W PEŁNI opracowane.
-               Podatek od gier i podatek tonażowy NADAL punkt
-               startowy — do kolejnego etapu)
+               Podatek od gier i podatek tonażowy: opracowane
+               2026-08-13 [ETAP 3]; część F: podatek od nadzwyczajnych
+               zysków ze zbycia paliw [Dz.U. 2026 poz. 1287])
   [✓] OK    mod-ustawa-ryczalt-przychody
               (2026-07-19: dodano logikę decyzyjną "ryczałt zamiast
                podatku" [kiedy się opłaca vs skala/liniowy] oraz
@@ -657,10 +657,9 @@ przez cross-reference, bez duplikacji treści).
                się 1.07.2023 r. z Dyrektora IAS Wrocław na Dyrektora
                KIS, poprzednia wersja podawała nieaktualny organ)
   [✓] OK    mod-alkohol-tyton-regulacja-sprzedazy
-              (v1.2, 2026-07-20: dodano sekcję DO MONITOROWANIA — 4
-               równoległe, konkurencyjne projekty zmian ustawy
-               alkoholowej [PSL, Lewica, Polska 2050, rządowy UD 147],
-               ŻADEN jeszcze nie jest prawem. Plus Część C —
+              (v1.2, 2026-07-20: dodano sekcję DO MONITOROWANIA — projekty zmian
+               ustawy alkoholowej, dziś HISTORYCZNA: zmianę uchwalono
+               [Dz.U. 2026 poz. 1703, od 1.06.2027 z wyjątkami]. Plus Część C —
                bimbrownictwo)
               (v1.1, 2026-07-20: dodano Część C — BIMBROWNICTWO [art.
                12a ustawy 2001 — KLUCZOWE: uchwała SN I KZP 23/04,
@@ -675,12 +674,12 @@ przez cross-reference, bez duplikacji treści).
                zrównane z tytoniem]. Przemyt/kontrabanda potwierdzone
                jako już dobrze pokryte, bez zmian. Odpowiedź na
                pytanie użytkownika)
-              (podatek akcyzowy, WIA, KKS celno-akcyzowe — Dz.U. 2025 poz. 126)
+              (podatek akcyzowy, WIA, KKS celno-akcyzowe — Dz.U. 2026 poz. 412 t.j.)
   [✓] NOWY  mod-UCC-clo-taryfa-celna
   [✓] OK    mod-clo-podroznych-limity-towary-zabronione
               (dodany 2026-07-19: strona KONSUMENCKA cła — limit
-               gotówki 10 000 EUR [rozporządzenie UE 2018/1672, złoto/
-               platyna BEZ progu], zwolnienia dla podróżnych [300/430
+               gotówki 10 000 EUR [rozporządzenie UE 2018/1672; złoto z zał. I
+               wlicza się do tego progu], zwolnienia dla podróżnych [300/430
                EUR, normy alkohol/tytoń], CITES [sankcja karna 3
                miesiące-5 lat]. Odpowiedź na pytanie użytkownika)
               (wydzielony 2026-06-14 z mod-ustawa-akcyzowa-i-clo-UCC: Nomenklatura
@@ -761,6 +760,7 @@ view dr-06-podatki-finanse-publiczne-aml/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-06-podatki-finanse-publiczne-aml/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-06-podatki-finanse-publiczne-aml/WZORY-URZEDOWE.md`.
 
 Bazy aktów (rejestry pomocnicze — kierunek, nie weryfikacja; KROK 2C
 `prawo-polskie-v2/krajowe/shared/PRAWO-HARDGATE.md` obowiązuje przy każdym użyciu):

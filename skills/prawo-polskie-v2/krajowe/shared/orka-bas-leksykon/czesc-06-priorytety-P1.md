@@ -20,7 +20,7 @@ DEFINICJA (art. 5 pkt 40 u.ś.o.z.):
   poprawie zdrowia oraz inne działanie medyczne wynikające z procesu leczenia
   lub przepisów odrębnych regulujących zasady ich udzielania."
 
-DEFINICJA z u.dz.l. (art. 2 pkt 10):
+DEFINICJA z u.dz.l. (art. 2 ust. 1 pkt 10):
   "Działania służące zachowaniu, ratowaniu, przywracaniu lub poprawie zdrowia
   oraz inne działania medyczne wynikające z procesu leczenia lub przepisów
   odrębnych regulujących zasady ich wykonywania."
@@ -29,51 +29,65 @@ DEFINICJA z u.dz.l. (art. 2 pkt 10):
   u.dz.l. jest węższa — brak profilaktyki w podstawowej formule
 
 ŚWIADCZENIE TOWARZYSZĄCE (art. 5 pkt 38 u.ś.o.z. — BAS-006):
-  "Zakwaterowanie i adekwatne do stanu zdrowia wyżywienie w szpitalu lub
-  innym zakładzie leczniczym wykonującym działalność stacjonarną i całodobową,
-  usługi transportu oraz transportu sanitarnego, a także zakwaterowanie
-  poza zakładem leczniczym, jeżeli konieczność wynika z warunków świadczenia."
+  "zakwaterowanie i adekwatne do stanu zdrowia wyżywienie w szpitalu lub w innym
+  zakładzie leczniczym podmiotu leczniczego wykonującego działalność leczniczą
+  w rodzaju stacjonarne i całodobowe świadczenia zdrowotne w rozumieniu przepisów
+  o działalności leczniczej, usługi transportu oraz transportu sanitarnego, a także
+  zakwaterowanie poza zakładem leczniczym podmiotu leczniczego, jeżeli konieczność
+  jego zapewnienia wynika z warunków określonych dla danego świadczenia gwarantowanego"
   → NIE jest świadczeniem zdrowotnym — inna kategoria
 
 REGUŁA: Ustalenie czy dana czynność = świadczenie zdrowotne ma znaczenie dla:
   → Odpowiedzialności cywilnej za błąd medyczny
   → Zakresu ubezpieczenia OC podmiotu leczniczego
-  → Opodatkowania VAT (świadczenia zdrowotne = zwolnienie z VAT, art. 43 ust. 1 pkt 18)
-  → Obowiązku zawarcia umowy z NFZ
+  → Opodatkowania VAT (zwolnienie tylko dla usług opieki medycznej służących profilaktyce, zachowaniu, ratowaniu,
+    przywracaniu i poprawie zdrowia — art. 43 ust. 1 pkt 18–19; samo „inne działanie medyczne” nie wystarcza)
+  → Finansowania przez NFZ (podstawą jest umowa ze świadczeniodawcą — art. 132 ust. 1 u.ś.o.z.; nie ma obowiązku jej
+    zawarcia)
 ```
 
 ### BAS-007 — Gospodarstwo rolne (DR-09/10)
 ```
-Weryfikacja: ustawa o podatku rolnym art. 1 (**Dz.U. 2025 poz. 1344 t.j.** ✅ [VER] RZĄD 1 2026-09-10n — weryfikuj)
-  + KC art. 553 + ustawa o kształtowaniu ustroju rolnego art. 2
+Weryfikacja: ustawa o podatku rolnym art. 1 i art. 2 ust. 1 (**Dz.U. 2025 poz. 1344 t.j.** ✅ [VER] RZĄD 1 2026-09-10n — weryfikuj)
+  + KC art. 55³ + ustawa o kształtowaniu ustroju rolnego art. 2
 
-DEFINICJA PODATKOWA (art. 1 ustawy o podatku rolnym):
+DEFINICJA PODATKOWA (art. 2 ust. 1 ustawy o podatku rolnym): obszar gruntów z art. 1
+  o łącznej powierzchni przekraczającej 1 ha lub 1 ha przeliczeniowy, stanowiących własność lub
+  znajdujących się w posiadaniu osoby fizycznej, osoby prawnej albo jednostki organizacyjnej.
+  Grunty z art. 1 (przedmiot opodatkowania):
   "Grunty sklasyfikowane w ewidencji gruntów i budynków jako użytki rolne,
   z wyjątkiem gruntów zajętych na prowadzenie działalności gospodarczej innej
   niż działalność rolnicza."
   → Obejmuje: grunty orne, sady, łąki, pastwiska, grunty rolne zabudowane,
-    grunty pod wodami, nieużytki, grunty pod rowami
+    grunty pod stawami i rowami (nieużytki to odrębna kategoria — art. 1a ust. 3 i art. 7 ust. 1 pkt 10 upol)
 
-DEFINICJA CYWILNA (KC art. 553):
-  "Nieruchomości rolne (grunty rolne), nieruchomości leśne, urządzenia służące
-  do produkcji rolniczej wchodzące w skład gospodarstwa, inwentarz żywy oraz
-  prawa związane z prowadzeniem gospodarstwa rolnego, jeżeli stanowią lub mogą
-  stanowić zorganizowaną całość gospodarczą."
+DEFINICJA CYWILNA (KC art. 55³):
+  "Za gospodarstwo rolne uważa się grunty rolne wraz z gruntami leśnymi, budynkami
+  lub ich częściami, urządzeniami i inwentarzem, jeżeli stanowią lub mogą stanowić
+  zorganizowaną całość gospodarczą, oraz prawami związanymi z prowadzeniem
+  gospodarstwa rolnego."
   → Szersze: obejmuje budynki, urządzenia, inwentarz, prawa
 
 DEFINICJA USTROJU ROLNEGO (art. 2 u.k.u.r.):
-  Nieruchomość rolna = nieruchomość przeznaczona do prowadzenia działalności
-  wytwórczej w rolnictwie w zakresie produkcji roślinnej lub zwierzęcej
-  → Minimalna powierzchnia gospodarstwa rodzinnego: nie więcej niż 300 ha UR
+  Nieruchomość rolna = nieruchomość rolna w rozumieniu KC (art. 46¹: jest lub MOŻE być wykorzystywana do działalności
+  wytwórczej w rolnictwie), z wyłączeniem nieruchomości przeznaczonych w planach zagospodarowania przestrzennego na cele
+  inne niż rolne (pkt 1)
+  Gospodarstwo rolne = gospodarstwo w rozumieniu KC, w którym nieruchomości rolne mają łącznie co najmniej 1 ha (pkt 2)
+  → Maksymalna powierzchnia gospodarstwa rodzinnego: 300 ha UR (art. 5 ust. 1 pkt 2)
 
 ⚠️ REGUŁA ORKA-REG-01: Definicja sektorowa — każda z trzech ustaw definiuje
   "gospodarstwo rolne" inaczej! Zawsze wskaż która ustawa ma zastosowanie.
   Podatek rolny ≠ KC ≠ u.k.u.r.
 
-  DOCHÓD Z GOSPODARSTWA ROLNEGO dla pomocy społecznej (NSA I OSK 1103/11):
-  "Każdy właściciel nieruchomości rolnej uzyskuje dochód miesięczny w wysokości
-  [kwota za 1 ha przel.] niezależnie od tego, czy rzeczywiście ją uprawia."
-  → Kwota: corocznie rozporządzenie RM — weryfikuj aktualne przez web_search
+  DOCHÓD Z GOSPODARSTWA ROLNEGO dla pomocy społecznej :
+  przyjmuje się, że każdy właściciel nieruchomości rolnej uzyskuje dochód miesięczny
+  w wysokości [kwota za 1 ha przel.] niezależnie od sposobu korzystania z niej
+  (NSA 4.01.2011, I OSK 1327/10); bez znaczenia, czy i dlaczego gospodarstwo nie jest
+  uprawiane ani czy przynosi dochód (NSA 17.11.2011, I OSK 1103/11)
+  → Kwota z 1 ha PRZELICZENIOWEGO: weryfikowana co 3 lata, ogłaszana obwieszczeniem ministra właściwego ds. zabezpieczenia
+    społecznego w Monitorze Polskim, obowiązuje od 1 stycznia następnego roku (art. 9 ust. 1, 6–8a ustawy o pomocy
+    społecznej, Dz.U. 2026 poz. 639)
+  → Nie wlicza się dochodu z użytków rolnych poniżej 1 ha przeliczeniowego (art. 8 ust. 4 pkt 6)
 ```
 
 ### BAS-011 — Cel mieszkaniowy (DR-06)
@@ -86,15 +100,21 @@ STATUS: BRAK JEDNEJ DEFINICJI LEGALNEJ — pojęcie ocenne + katalog zamknięty
 
 ZWOLNIENIE (art. 21 ust. 1 pkt 131 PIT):
   Wolny od podatku dochód ze sprzedaży nieruchomości (art. 30e PIT)
-  gdy przychód wydatkowany w 3 LATA od końca roku sprzedaży na
+  — w części odpowiadającej udziałowi wydatków w przychodzie — gdy przychód wydatkowano od dnia sprzedaży do 3 LAT od końca
+  roku sprzedaży (sprzedaż po 5 latach od końca roku nabycia w ogóle nie jest źródłem przychodu — art. 10 ust. 1 pkt 8;
+  przy spadku 5 lat liczy się od nabycia lub wybudowania przez spadkodawcę — ust. 5) na
   "WŁASNE CELE MIESZKANIOWE" z zamkniętego katalogu art. 21 ust. 25
 
 ZAMKNIĘTY KATALOG (art. 21 ust. 25 PIT) — wydatki uprawniające:
-  → Nabycie lokalu/budynku mieszkalnego lub udziału
+  → Nabycie lokalu/budynku mieszkalnego lub udziału (własność trzeba nabyć przed upływem tych 3 lat — ust. 25a; sama
+    zapłata deweloperowi nie wystarcza)
   → Nabycie gruntu pod budowę budynku mieszkalnego
   → Budowa, rozbudowa, nadbudowa, przebudowa, REMONT własnego lokalu/budynku
   → Spłata kredytu + odsetki (zaciągniętego przed sprzedażą, w banku/SKOK)
-  NIE OBEJMUJE: zakup sprzętu AGD/RTV, meble, wyposażenie nieruchomości
+  OBEJMUJE wg interpretacji ogólnej DD2.8202.4.2020: zakup i montaż kuchenki, płyty, piekarnika,
+  zmywarki, pralki, lodówki, okapu, oświetlenia sufitowego i ściennego, szafki z umywalką,
+  mebli w zabudowie kuchennej i mebli trwale związanych z lokalem na indywidualne zlecenie
+  NIE OBEJMUJE: małe AGD (np. ekspres, toster, mikrofalówka), lampy wolnostojące
 
 "WŁASNE" — sporna wykładnia:
   MF + KIS (tradycyjnie): cel musi dotyczyć osobistego zamieszkania podatnika
@@ -102,10 +122,11 @@ ZAMKNIĘTY KATALOG (art. 21 ust. 25 PIT) — wydatki uprawniające:
   → Zakup kolejnego mieszkania na wynajem: SPORNE (rozbieżne interpretacje KIS)
 
   Interpretacja ogólna MF DD2.8202.4.2020 (13.10.2021):
-  Uściśliła m.in. kiedy spłata kredytu jest kosztem kwalifikowanym
+  Dotyczy wydatków na remont i wykończenie (AGD, oświetlenie, meble w zabudowie), nie spłaty kredytu
 
   NSA II FSK 1324/20 (12.05.2023):
-  Ulga mieszkaniowa = prawo majątkowe → podlega dziedziczeniu
+  Ulga mieszkaniowa = prawo majątkowe → podlega dziedziczeniu;
+  spadkobierca wydatkuje środki w terminie na WŁASNE cele mieszkaniowe
 
 REGUŁA: Zawsze sprawdź aktualną linię KIS przez:
   web_search "własne cele mieszkaniowe interpretacja KIS 2025 2026 wynajem"
@@ -114,14 +135,15 @@ REGUŁA: Zawsze sprawdź aktualną linię KIS przez:
 
 ### BAS-109 — Względy techniczne — podatek od nieruchomości
 ```
-Weryfikacja: upol art. 1a ust. 1 pkt 3 (Dz.U. 2024 poz. 1757 ze zm. — reforma 2025!)
+Weryfikacja: upol art. 1a ust. 1 pkt 3 i ust. 2a (t.j. Dz.U. 2025 poz. 707; Dz.U. 2024 poz. 1757 to ustawa zmieniająca — reforma 2025)
   + NSA orzecznictwo + interpretacje ministra finansów
 
 STATUS: BRAK DEFINICJI LEGALNEJ — pojęcie ocenne, rozbieżne orzecznictwo
 
-KONTEKST: Art. 1a ust. 1 pkt 3 upol (stare brzmienie — przed reformą 2025):
-  Grunty, budynki i budowle "zajęte na prowadzenie działalności gospodarczej"
-  podlegają wyższej stawce podatku.
+KONTEKST: Art. 1a ust. 1 pkt 3 upol (brzmienie do 31.12.2015; „względy techniczne” usunęła ustawa z 25.06.2015,
+  Dz.U. 2015 poz. 1045, nie reforma 2025):
+  Grunty, budynki i budowle związane z prowadzeniem działalności gospodarczej (w posiadaniu przedsiębiorcy)
+  podlegają wyższej stawce podatku; samo posiadanie przez przedsiębiorcę nie wystarcza (wyrok TK z 24.02.2021, SK 39/19).
   WYJĄTEK: obiekty, które ze "względów technicznych" nie mogą być zajęte na DG.
 
 "WZGLĘDY TECHNICZNE" — rozbieżne stanowiska:
@@ -136,7 +158,10 @@ KONTEKST: Art. 1a ust. 1 pkt 3 upol (stare brzmienie — przed reformą 2025):
 ⚠️ UWAGA KLUCZOWA — REFORMA UPOL OD 01.01.2025:
   Ustawa Dz.U. 2024 poz. 1757 wprowadza NOWE DEFINICJE budynku i budowli
   BEZPOŚREDNIO w upol — nie przez odesłanie do PrBud (wyrok TK SK 14/21)
-  → "Względy techniczne" NADAL w nowym art. upol — ale zakres może się zmienić!
+  → "Względy techniczne" NIE występują w t.j. upol (Dz.U. 2025 poz. 707); do działalności
+    gospodarczej nie zalicza się obiektów trwale wyłączonych z użytkowania ostateczną decyzją
+    nadzoru budowlanego lub górniczego (art. 1a ust. 2a pkt 3) — powyższe linie NSA
+    dotyczą dawnego brzmienia
   → ZAWSZE weryfikuj przez: ELI (RZĄD 1) → upol aktualne brzmienie 2025/2026
   web_search: "względy techniczne podatek od nieruchomości upol 2025 NSA definicja"
 ```
@@ -155,6 +180,10 @@ OGÓLNA DEFINICJA STRONY (KPA art. 28):
 
 STRONA W POSTĘPOWANIU WZ (sporna wykładnia NSA):
   Wnioskodawca = zawsze strona
+  → [OD 2027-01-01: 2026/781] decyzję WZ wydaje się tylko wnioskodawcy z prawem do dysponowania
+    nieruchomością na cele budowlane; do wniosku oświadczenie pod rygorem odpowiedzialności karnej
+    (art. 63 ust. 1a–1d UPZP); sprawy wszczęte i niezakończone wcześniej — art. 63 dotychczasowy
+    (art. 12 ustawy Dz.U. 2026 poz. 781)
 
   Właściciel nieruchomości sąsiedniej:
   → NSA linia dominująca: właściciel działki SĄSIEDNIEJ = strona TYLKO gdy
@@ -163,16 +192,21 @@ STRONA W POSTĘPOWANIU WZ (sporna wykładnia NSA):
 
   Właściciel działki w OBSZARZE ANALIZOWANYM:
   → NSA II OSK 1163/07: zakres obszaru analizowanego = wyznacznik kręgu stron
+    ⚠️ tezy o kręgu stron nie znaleziono poza modułem 2026-12-23 (CBOSA
+    niedostępna; źródła wiążą wyrok z dostępem do drogi) — sprawdź przed powołaniem
   → Organ musi powiadomić właścicieli w obszarze analizowanym
 
-  NSA II OSK 2857/21 (2023): zmiana orzecznictwa w kierunku SZEROKIEGO kręgu stron;
-  organ ma obowiązek czynnie ustalać strony i informować
+  (II OSK 2857/21 usunięto 2026-12-23: wyrok dotyczy legalizacji samowoli
+  budowlanej, art. 49f PrBud, nie kręgu stron w sprawie WZ)
 
 SKUTEK PROCESOWY BŁĘDU:
-  Pominięcie strony = nieważność decyzji WZ (KPA art. 156 §1 pkt 2 — brak strony
-  w postępowaniu + art. 145 §1 pkt 4 — wznowienie)
+  Pominięcie strony = podstawa WZNOWIENIA postępowania (KPA art. 145 §1 pkt 4 —
+  strona bez własnej winy nie brała udziału), nie nieważności (KOREKTA 2026-12-16:
+  było „nieważność, art. 156 §1 pkt 2”; art. 156 §1 pkt 4 dotyczy decyzji skierowanej
+  do osoby niebędącej stroną; KPA t.j. Dz.U. 2025 poz. 1691)
   Właściciel pominięty = prawo do wznowienia postępowania (termin: 1 miesiąc
-  od dnia dowiedzenia się o decyzji)
+  od dnia dowiedzenia się o decyzji), tylko na żądanie strony (art. 147); po 5 latach od doręczenia lub ogłoszenia
+  decyzji nie można jej uchylić (art. 146 §1)
 
 REGUŁA: W każdej sprawie WZ ustal OBSZAR ANALIZOWANY przez organ —
   wszyscy właściciele działek w tym obszarze = potencjalne strony
@@ -194,15 +228,18 @@ DZIAŁALNOŚĆ GOSPODARCZA (art. 3 PrPrzedsięb):
   3 CECHY ŁĄCZNIE: zorganizowanie + zarobkowość + ciągłość
 
 MAŁE PROGI (art. 5 PrPrzedsięb — działalność nierejestrowana):
-  Osoba fizyczna nieprowadząca DG rejestrowanej, gdy przychód ≤ 75% minimalnego
-  wynagrodzenia w miesiącu → NIE jest przedsiębiorcą w rozumieniu ustawy
-  (ulga na start od 2022 r. — weryfikuj aktualne progi)
+  Osoba fizyczna nieprowadząca DG rejestrowanej, gdy przychód należny nie przekracza
+  w żadnym kwartale 225 % minimalnego wynagrodzenia i w ostatnich 60 miesiącach nie wykonywała
+  działalności gospodarczej → NIE jest przedsiębiorcą w rozumieniu ustawy
 
 REGUŁA ORKA-REG-01: Definicja "przedsiębiorcy" różni się w:
   → Prawo przedsiębiorców: jak wyżej
-  → KC art. 431: "osoba fizyczna lub prawna prowadząca przedsiębiorstwo"
-  → RODO: brak definicji — "administrator" ≠ "przedsiębiorca"
-  → KPC: "przedsiębiorca" szerzej niż PrPrzedsięb (obejmuje też rolników)
+  → KC art. 43¹: osoba fizyczna, osoba prawna i jednostka organizacyjna z art. 33¹ § 1,
+    "prowadząca we własnym imieniu działalność gospodarczą lub zawodową"
+  → RODO art. 4 pkt 18: osoba fizyczna lub prawna prowadząca działalność gospodarczą, niezależnie od formy prawnej, w tym
+    spółki osobowe; "administrator" ≠ "przedsiębiorca"
+  → KPC: brak własnej definicji; sprawy gospodarcze określa art. 458² (stosunki cywilne między przedsiębiorcami w zakresie
+    ich działalności gospodarczej)
   ZAWSZE stosuj definicję z właściwego aktu!
 ```
 

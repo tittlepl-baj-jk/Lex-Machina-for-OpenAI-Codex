@@ -1,11 +1,11 @@
 # Moduł — VAT: rejestracja i wykreślenie (Dział X rozdz. 1), zapłata podatku (Dział X rozdz. 4), metoda kasowa małego podatnika (art. 21), likwidacja działalności i remanent (art. 14)
 
-**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-10-01 — art. 11j, 12, 14b, 17, 17a, 18c, 21, 23v, 52, 59, 60, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg).
-**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 [OD 2026-11-18: 2026/1446] — art. 1, 2, 33, 33a, 33b, 34, 41, 52, 138i).
-**Akt:** Akcyza (ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412.
-**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** OP — t.j. Dz.U. 2026 poz. 622 (zm. po t.j.: 2026/1154 od 2026-09-16 — art. 299; 2026/825 od 2026-09-24 — art. 14i, 14j; 2026/846 od 2026-06-26 — art. 60; 2026/846 od 2026-10-01 — art. 12, 14b, 17, 17a, 18c, 21, 52, 59, 62, 62b, 63, 67a, 67d, 74, 75, 76b, 77, 78, 79, 80, 81, 81b, 86a, 86b, 86c, 86d (uchylony), 86da, 86e, 86f, 86g, 86h, 86i, 86ia (uchylony), 86j, 86k–86m (uchylone), 86n, 86na, 86o, 117ba, 119m, 119zzl, 133, 138a, 138c, 138d, 144, 144b, 145, 148, 151, 153, 154a, 165, 199b (dodany), 210, 213, 228, 274, 293, 294, 295c, 296, 297, 297b, 297d, 297e, 298, 299, 299a, 299aa (dodany), 299b, 299c, 299d, 299e, 299k (dodany), 306h; 2026/875 [OD 2027-01-01: 2026/875] — art. 67a; 2026/1098 [OD 2027-01-01: 2026/1098] — art. 3b, 297, 298, 299, 299c, 306; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 299; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 119zg; przyszłe ujęte w t.j.: 2025/1669 [OD 2027-04-02: 2025/1669] — art. 297e § 1 pkt 8, art. 297e § 1 pkt 9 (dodany)).
+**Akt:** VAT (ustawa o podatku od towarów i usług) — t.j. Dz.U. 2026 poz. 1263 (zm. po t.j.: 2026/1446 od 2026-11-18 — art. 2, 33, 33a, 33b, 41 (art. 34, 52, 138i od 2026-11-04, art. 7 noweli); 2026/1270 od 2026-12-01 — art. 41 ust. 14i (dodany); 2026/1556 od 2026-12-10 — art. 43; 2026/1745 [OD 2026-12-31: 2026/1745] — art. 106nd ust. 2 pkt 8, 106nh ust. 4, 145e ust. 1 (do 2030-06-30); 2026/1509 [OD 2027-01-01: 2026/1509] — art. 2, 7a, 19a, 21, 22a, 28k, 132, 138b, 138e, 145o (dodany); 2026/1270 [OD 2027-01-01: 2026/1270] — art. 12, 13, 14, 15, 15a, 17, 19a, 22, 29a, 33, 33a, 37, 41 ust. 1, art. 43, 45, 83, 88, 89a, 96, 96b, 99, 103, 105a, 106b, 108c, 109, 111, 112c, 113, 113a, 117, 120, 128 ust. 3, art. 130 ust. 1, art. 138k–138za (dodane, rozdział 11 w dziale XII), 145a ust. 10a, 11, art. 145e, tytuł rozdz. 1c w dziale XIII, załącznik nr 3, 15, 16–17 (dodane); 2026/1270 [OD 2027-07-01: 2026/1270] — art. 145a ust. 5; 2026/1270 [OD 2028-01-01: 2026/1270] — art. 111b; 2026/1509 [OD 2028-07-01: 2026/1509] — art. 13a–13l (rozdz. 3a i 3b uchylone), 97, 100, 109; 2026/1270 [OD 2028-07-01: 2026/1270] — art. 2, 128 ust. 3a, art. 130 ust. 5; przyszłe ujęte w t.j.: 2026/507 [OD 2028-11-01: 2026/507] — art. 96 ust. 3e (dodany), art. 96 ust. 3f (dodany), art. 96 ust. 8a część wspólna; 2023/1598 [OD 2027-01-01: 2023/1598] — art. 111 ust. 3a pkt 1).
+**Akt:** Akcyza (UPA, ustawa o podatku akcyzowym) — t.j. Dz.U. 2026 poz. 412 (zm. po t.j.: 2026/414 od 2026-03-29 — art. 164c (dodany; upoważnienie do 2026-06-30); 2026/846 od 2026-10-01 — art. 82 ust. 6a–6b, 107 ust. 5d–5e; 2026/1398 od 2026-11-07, stosowana od 2027-02-08 (art. 2 ust. 1) — art. 2, 99b ust. 4a, 99ca, 99cb, 122, 129, 137, 138 (uchylone), 123, 125, 126, 131, 132, 137a–137b (dodane) [OD 2027-02-08: 2026/1398]; 2026/1398 [OD 2027-01-01: 2026/1398] — art. 99b ust. 4; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 93–97: stawki na alkohol; 2026/1206 [OD 2027-01-11: 2026/1206] — art. 67, 69).
+**Akt:** UKAS (ustawa o Krajowej Administracji Skarbowej) — t.j. Dz.U. 2026 poz. 1492 (zm. po t.j.: 2026/1669 [OD 2026-12-26: 2026/1669] — art. 48, 48b; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 2, 14; 2026/1509 [OD 2029-07-01: 2026/1509] — art. 62, 84; przyszłe ujęte w t.j.: 2026/1098 [OD 2027-01-01: 2026/1098] — art. 35b ust. 6 pkt 5, art. 35b ust. 6 pkt 6–8 (dodane), art. 35ca–35cc (dodane)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14; W-2/W-4–W-6: nowelizacje po t.j. i ich przepisy przejściowe — 2026-12-16).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Akt:** ustawa z 11.03.2004 o podatku od towarów i usług — **t.j. Dz.U. 2026 poz. 1263**
 > (obwieszczenie Marszałka Sejmu z 1.09.2026). ⚠️ t.j. OBEJMUJE Dz.U. 2025 poz.
@@ -37,11 +37,18 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 
 ```
 ⭐ ZGŁOSZENIE REJESTRACYJNE (art. 96 ust. 1): VAT-R, PRZED dniem wykonania
-  pierwszej czynności opodatkowanej. Statusy: „podatnik VAT czynny" /
+  pierwszej czynności opodatkowanej; zwolnieni z art. 113 ust. 1 i 9 albo
+  wykonujący wyłącznie czynności zwolnione z art. 43 ust. 1 MOGĄ, nie muszą
+  składać zgłoszenia (ust. 3). Statusy: „podatnik VAT czynny" /
   „podatnik VAT zwolniony" (art. 96 ust. 4).
 
 ⭐ art. 96 ust. 6 — ZAPRZESTANIE działalności → zgłoszenie VAT-Z.
-  ⚠️ TERMIN 7 DNI od dnia zaprzestania czynności opodatkowanych.
+  ⚠️ Przepis NIE podaje terminu w dniach (7 dni z ust. 12 dotyczy
+  zmiany DANYCH zgłoszenia) — zgłaszaj niezwłocznie. ⏳ Od 1.01.2027
+  (ust. 6a–6b, Dz.U. 2026 poz. 1270) zgłoszenia NIE składa podatnik,
+  który złożył wniosek o wykreślenie z CEIDG i nie prowadzi innej
+  działalności opodatkowanej, ani podmiot wykreślany z KRS na warunkach
+  ust. 6a pkt 2.
   Zgłoszenie VAT-Z jest dla organu PODSTAWĄ wykreślenia z rejestru.
   ⭐ SPRZĘŻENIE: VAT-Z to TYLKO strona rejestrowa — obowiązek remanentowy
   z art. 14 jest ODRĘBNY (patrz sekcja 6d). Złożenie VAT-Z nie zwalnia
@@ -59,6 +66,10 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   pkt 4 — podatnik/pełnomocnik nie stawia się na wezwania
   pkt 5 — informacja o zamiarze wykorzystania działalności banków/SKOK
           do celów mających związek z WYŁUDZENIAMI SKARBOWYMI
+  pkt 6 — sądowy ZAKAZ prowadzenia działalności gospodarczej
+  pkt 7 — [OD 2027-01-01: 2026/1270] brak ustanowienia KOLEJNEGO
+          przedstawiciela podatkowego; przywrócenie na wniosek w 2 miesiące
+          od wykreślenia (ust. 9ja)
   ⚠️ Zweryfikuj PEŁNĄ, aktualną redakcję ust. 9 w ISAP — katalog był
   wielokrotnie nowelizowany.
 
@@ -66,8 +77,13 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   pkt 1 — ZAWIESZENIE działalności na co najmniej 6 KOLEJNYCH MIESIĘCY
           ⭐ WYJĄTEK praktyczny: jeżeli w okresie zawieszenia podatnik
           wykonuje czynności opodatkowane, MUSI zawiadomić naczelnika US
-          i wskazać okres ich wykonywania
-  pkt 2 — NIEZŁOŻENIE deklaracji za kolejne okresy (mimo obowiązku)
+          PRZED dniem zawieszenia albo rozpoczęcia tych czynności
+          i wskazać okres ich wykonywania (ust. 9b; od 1.01.2027 okres
+          „wyrażony datami”)
+  pkt 2 — NIEZŁOŻENIE deklaracji za **3 KOLEJNE MIESIĄCE** albo za
+          KWARTAŁ (mimo obowiązku); ⭐ KONTRA: ust. 9d — po wezwaniu
+          organu udowodnienie działalności i niezwłoczne złożenie
+          brakujących deklaracji
   pkt 3 — złożenie przez 6 KOLEJNYCH MIESIĘCY lub 2 KOLEJNE KWARTAŁY
           deklaracji, w których NIE WYKAZANO sprzedaży/nabyć z kwotami
           podatku do odliczenia
@@ -76,7 +92,11 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
           (to jest ARGUMENT OBRONNY nr 1 — np. faza inwestycyjna,
           sezonowość, projekt długoterminowy)
   pkt 4 — wystawianie FAKTUR/faktur korygujących dokumentujących
-          czynności, które NIE ZOSTAŁY DOKONANE
+          czynności, które NIE ZOSTAŁY DOKONANE (⭐ KONTRA: ust. 9f —
+          pomyłka lub wystawienie bez wiedzy podatnika)
+  pkt 5 — podatnik WIEDZIAŁ lub miał uzasadnione podstawy przypuszczać,
+          że dostawcy lub nabywcy uczestniczą w NIERZETELNYM
+          rozliczaniu podatku
 ```
 
 ### ⭐⭐⭐ PRZYWRÓCENIE ZAREJESTROWANIA — ŚCIEŻKA OBRONY
@@ -95,6 +115,11 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 ⭐ art. 96 ust. 9ha — stosuje się ODPOWIEDNIO, gdy w deklaracjach nie
   wykazano sprzedaży/nabyć, a wynika to ze SPECYFIKI działalności
   (ścieżka dla wykreślenia z ust. 9a pkt 3)
+
+⭐ art. 96 ust. 9i — ścieżka dla wykreślenia z ust. 9a pkt 4 (faktury):
+  przywrócenie, gdy podatnik wykaże działalność oraz pomyłkę lub
+  wystawienie bez jego wiedzy; ust. 9g — po ZAWIESZENIU rejestracja
+  wraca z dniem wznowienia działalności
 
 ⭐ art. 96 ust. 9j — ścieżka dla wykreślenia z ust. 9 pkt 5 (wyłudzenia):
   przywrócenie, gdy podatnik udowodni, że jego działania NIE są związane
@@ -123,17 +148,23 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   wydania, jedno źródło branżowe określało go jako NIEPRAWOMOCNY; stał
   się prawomocny później wskutek braku skutecznego zaskarżenia —
   potwierdzone przez WIELE źródeł z lat 2022+ jako "wyrok prawomocny")
-  oraz I SA/Łd 417/20 z 27.11.2020 (przywrócenie do rejestru na
-  podstawie art. 96 ust. 9j). Linia zgodna też z wcześniejszym
+  oraz I SA/Łd 417/20 z 27.11.2020 (skarga na WYKREŚLENIE z art. 96
+  ust. 9 pkt 5 — oddalona; art. 96 ust. 9j wskazany jako droga powrotu
+  po obaleniu podejrzenia). Linia zgodna też z wcześniejszym
   wyrokiem NSA z 25.06.2012, I FSK 1370/11, oraz szeregiem wyroków WSA
-  z 2019-2020 (Gdańsk I SA/Gd 558/19 i 392/19, Wrocław I SA/Wr 1164/19,
-  Gliwice I SA/Gl 592/19, Olsztyn I SA/Ol 744/19).
+  z 2019 (Gdańsk I SA/Gd 392/19 — czynność materialno-techniczna, ale
+  z obowiązkiem pisemnego zawiadomienia; Gliwice 1.08.2019,
+  I SA/Gl 592/19). I SA/Gd 558/19, I SA/Wr 1164/19, I SA/Ol 744/19:
+  ⚠️ nie znaleziono poza modułem 2026-12-23 (CBOSA niedostępna) —
+  sprawdź przed powołaniem.
 
 ⛔ KONSEKWENCJA PROCESOWA — TO JEST PUŁAPKA:
   skoro to nie decyzja, to ŚRODKIEM nie jest odwołanie w trybie Ordynacji,
   lecz — w zależności od ustalonego charakteru czynności — SKARGA do WSA
   na inną czynność z zakresu administracji publicznej (art. 3 § 2 pkt 4
-  PPSA), poprzedzona wyczerpaniem trybu z art. 52 PPSA.
+  PPSA), wnoszona w terminie **30 DNI** od dnia, w którym skarżący
+  dowiedział się o czynności (art. 53 § 2 PPSA); wezwania do usunięcia
+  naruszenia prawa art. 52 PPSA już NIE przewiduje.
   ⚠️ NIE przyjmuj tej kwalifikacji automatycznie — zweryfikuj AKTUALNĄ
   linię w `orzeczenia.nsa.gov.pl` NA DATĘ SPRAWY i skonsultuj z
   `dr-05-prawo-administracyjne-sadowoadministracyjne/modules/mod-PPSA-terminy-kasacja-prawo-pomocy.md` przed wyborem środka. Błąd w wyborze środka =
@@ -141,9 +172,10 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   ⭐ RÓWNOLEGLE zawsze rozważ wniosek z art. 96 ust. 9h — jest szybszy,
   tańszy i nie wyklucza drogi sądowej.
 
-⭐ Zmiana od SLIM VAT 3: organ ma obowiązek NIEZWŁOCZNEGO zawiadomienia
-  o wykreśleniu — weryfikuj aktualną redakcję ust. 9a i n. w ELI (RZĄD 1),
-  bo praktyka przed nowelizacją była niejednolita.
+⛔ ZAWIADOMIENIE: przy wykreśleniu z ust. 9 organ działa „bez
+  konieczności zawiadamiania” podatnika, a ust. 9a obowiązku
+  zawiadomienia nie zawiera — status w rejestrze trzeba sprawdzać
+  SAMODZIELNIE, bo 2 miesiące z ust. 9h biegną od DNIA WYKREŚLENIA.
 ```
 
 ### ⭐⭐ REJESTRACJA VAT-UE (art. 97) — ODRĘBNA OD REJESTRACJI KRAJOWEJ
@@ -154,7 +186,10 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 ⭐ art. 97 ust. 10 — numer VAT UE (prefiks PL) — TEN numer jest
   używany m.in. w procedurze uproszczonej transakcji trójstronnej
   (art. 136 — patrz `mod-VAT-platnicy-egzekucja-kasy-trojstronne.md`)
-⛔ art. 97 ust. 15 i n. — wykreślenie z rejestru VAT UE; wykreślenie
+⛔ art. 97 ust. 15–15a — wykreślenie z rejestru VAT UE z urzędu: 3
+  kolejne miesiące lub kwartał deklaracji BEZ sprzedaży i nabyć albo 3
+  kolejne miesiące BEZ należnych informacji podsumowujących; ust. 13 —
+  zaprzestanie transakcji UE zgłasza się w 15 DNI; ust. 16 — wykreślenie
   na podstawie art. 96 ust. 6, 7, 7b–7bb i 8–9a jest RÓWNOZNACZNE
   z wykreśleniem jako podatnika VAT UE (przepisy art. 96 ust. 8b
   i 9g–9k stosuje się odpowiednio)
@@ -167,7 +202,7 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 
 ---
 
-## 6b. ⭐⭐⭐ ZAPŁATA PODATKU (Dział X rozdz. 4, art. 103–105d)
+## 6b. ⭐⭐⭐ ZAPŁATA PODATKU (Dział X rozdz. 4, art. 103–105a)
 
 > **Dotąd CAŁKOWICIE nieobecne w systemie** mimo że to podstawowy
 > obowiązek każdego podatnika i punkt startowy naliczania odsetek.
@@ -188,13 +223,18 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   (patrz sekcja 6c).
 
 ⛔⛔ art. 103 ust. 5a — „PAKIET PALIWOWY": WNT PALIW SILNIKOWYCH —
-  ⚠️ TERMIN DRASTYCZNIE SKRÓCONY: **5 DNI** od określonych zdarzeń
-  (m.in. wprowadzenia towarów do składu podatkowego / przemieszczenia).
+  ⚠️ TERMIN DRASTYCZNIE SKRÓCONY: **5 DNI** od wprowadzenia towarów do
+  miejsca odbioru (zarejestrowany odbiorca, pkt 1) albo do składu
+  podatkowego (pkt 2); POZA procedurą zawieszenia akcyzy — już Z CHWILĄ
+  PRZEMIESZCZENIA na terytorium kraju (pkt 3). Gdy termin wypada przed
+  wystawieniem faktury — dzień po jej wystawieniu, najpóźniej 16. dnia
+  następnego miesiąca (ust. 5ac). Wpłata na rachunek urzędu skarbowego
+  właściwego w zakresie wpłat AKCYZY, nie własnego US do VAT.
   ⭐ TO JEST NAJCZĘŚCIEJ PRZEOCZANY TERMIN W CAŁEJ USTAWIE — podatnik
   rozliczający się miesięcznie zakłada 25. dzień i wpada w zaległość
   z odsetkami po kilku dniach.
-  ⭐ Zweryfikuj DOKŁADNE brzmienie ust. 5a–5d w ISAP (definicja paliw
-  silnikowych odsyła do ustawy akcyzowej → `mod-ustawa-akcyzowa-i-clo-UCC`)
+  ⭐ Katalog towarów (kody CN): ust. 5aa; ust. 5b jest uchylony
+  (akcyza → `mod-ustawa-akcyzowa-i-clo-UCC`)
   ⭐ art. 17a — PŁATNIK podatku od WNT paliw silnikowych
   ⭐ art. 103a — wpłata kwoty z art. 103 ust. 5a MOŻE być dokonana
     na RACHUNEK VAT PŁATNIKA komunikatem przelewu z art. 108a ust. 3
@@ -206,31 +246,19 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   podmiotowi dokonującemu dostawy na rzecz operatora platformy
 ```
 
-### ⭐⭐ SOLIDARNA ODPOWIEDZIALNOŚĆ I KAUCJA GWARANCYJNA (art. 105a–105d)
+### ⭐⭐ SOLIDARNA ODPOWIEDZIALNOŚĆ (art. 105a; art. 105b–105d uchylone)
 
 ```
 ⭐ art. 105a — solidarna odpowiedzialność nabywcy za zaległości
   dostawcy (towary z zał. 15) — PEŁNE omówienie i katalog obrony:
   `mod-VAT-ewidencja-deklaracje.md`, ANEKS.
 
-⭐⭐ art. 105b — KAUCJA GWARANCYJNA (dotąd nieobecna w systemie):
-  □ podmiot dokonujący dostawy towarów z **załącznika nr 13** może
-    złożyć kaucję gwarancyjną i zostać wpisany do wykazu prowadzonego
-    przez Szefa KAS — skutek: WYŁĄCZENIE solidarnej odpowiedzialności
-    nabywcy przy zachowaniu pozostałych warunków
-  □ kaucja: BEZTERMINOWO albo z określonym terminem ważności
-    (liczonym w miesiącach)
-  □ ⭐ MECHANIZM RYZYKA: w razie powstania zaległości podatkowej po
-    wniesieniu kaucji — kaucję PRZEZNACZA SIĘ na pokrycie zaległości
-    (odpowiednie stosowanie przepisów Ordynacji o zaliczaniu nadpłat);
-    zaliczenie następuje Z DNIEM POWSTANIA ZALEGŁOŚCI
-  □ ⭐ BLOKADA ZWROTU kaucji m.in. w razie wszczęcia kontroli/
-    postępowania w zakresie rozliczenia objętego kaucją (terminy
-    liczone od zakończenia kontroli) — zweryfikuj aktualne ustępy
-    art. 105b w ISAP przed doradzaniem klientowi terminu odzyskania
-  ⚠️ UWAGA NA ZAŁĄCZNIKI: art. 105a odsyła do **zał. 15**,
-    art. 105b do **zał. 13** — TO SĄ RÓŻNE ZAŁĄCZNIKI. Nie mylić.
-⭐ art. 105c–105d — wykaz podmiotów, wykreślenie z wykazu, przesłanki
+⛔ art. 105b–105d — UCHYLONE: KAUCJI GWARANCYJNEJ i wykazu podmiotów,
+  które ją złożyły, JUŻ NIE MA. Nie doradzaj jej jako sposobu
+  wyłączenia odpowiedzialności nabywcy; przesłanki wyłączenia: art.
+  105a ust. 3. ⏳ Od 1.01.2027 art. 105a obejmie także USŁUGI z nowego
+  zał. 16 (Dz.U. 2026 poz. 1270; stosuje się do usług z obowiązkiem
+  podatkowym powstałym od tej daty).
 ```
 
 ---
@@ -247,9 +275,11 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
      PODATKOWEGO (powiązany z uregulowaniem należności)
   2) ROZLICZENIE KWARTALNE (art. 99 ust. 2–3) — zmienia tylko
      CZĘSTOTLIWOŚĆ deklaracji
-  ⭐ Metoda kasowa POCIĄGA za sobą kwartalne deklaracje; kwartalne
-  deklaracje NIE pociągają za sobą metody kasowej. Można mieć (2)
-  bez (1), nie odwrotnie.
+  ⭐ Metoda kasowa co do zasady POCIĄGA za sobą kwartalne deklaracje
+  (art. 99 ust. 2); kwartalne deklaracje NIE pociągają za sobą metody
+  kasowej. WYJĄTEK — art. 99 ust. 3a: m.in. przez 12 miesięcy od
+  rejestracji oraz przy dostawach towarów z zał. 15 ponad 50 000 zł
+  miesięcznie podatnik na metodzie kasowej składa deklaracje MIESIĘCZNE.
 
 ⭐⭐ WARUNEK WEJŚCIA — status MAŁEGO PODATNIKA (art. 2 pkt 25):
   wartość sprzedaży wraz z kwotą podatku w POPRZEDNIM roku podatkowym
@@ -260,9 +290,13 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
     • na 2026 r.: **8 517 000 zł** (spadek wobec 8 569 000 zł na 2025 r.
       — ⭐ NIETYPOWE: limit SPADŁ, więc podatnik „na granicy" mógł
       STRACIĆ status mimo braku wzrostu sprzedaży)
+    • na 2027 r.: **8 754 000 zł** (2 000 000 EUR × 4,3770 zł, kurs NBP
+      z 1.10.2026)
   ⛔ ZAWSZE zweryfikuj limit na dany rok przed użyciem.
-  ⭐ Rozpoczynający działalność w trakcie roku — limit W PROPORCJI
-    do okresu prowadzenia działalności.
+  ⭐ Rozpoczynający działalność w trakcie roku — limitu NIE liczy się
+    w proporcji: badany jest tylko POPRZEDNI rok, więc w pierwszym roku
+    warunek jest spełniony. Agent, zleceniobiorca, makler (bez komisu):
+    próg 45 000 EUR prowizji lub wynagrodzenia z podatkiem (lit. b).
 
 ⭐ WYBÓR: zawiadomienie naczelnika US przez **VAT-R** — najpóźniej
   do końca miesiąca poprzedzającego okres, od którego metoda ma być
@@ -272,17 +306,21 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   powstaje z dniem OTRZYMANIA CAŁOŚCI LUB CZĘŚCI ZAPŁATY —
   ⚠️ przy sprzedaży na rzecz CZYNNEGO podatnika VAT oraz — na innych
   zasadach terminowych — przy sprzedaży na rzecz pozostałych podmiotów.
-  ⛔ Zweryfikuj ust. 1 pkt 1 i 2 w ISAP: reżim dla nabywcy NIEBĘDĄCEGO
-  czynnym podatnikiem VAT zawiera TERMIN GRANICZNY liczony od dnia
-  wydania towaru/wykonania usługi — to jest odrębna zasada.
+  ⛔ Nabywca NIEBĘDĄCY czynnym podatnikiem VAT (pkt 2): z dniem zapłaty,
+  ale najpóźniej **180. DNIA** od wydania towaru/wykonania usługi.
 
 ⭐⭐⭐ SKUTEK U NABYWCY — TU POWSTAJE NAJWIĘCEJ SZKÓD:
+  art. 86 ust. 10 i 10b pkt 1 — nabywca na zasadach OGÓLNYCH, który kupił
+  od sprzedawcy na metodzie kasowej, odlicza najwcześniej za okres,
+  w którym u SPRZEDAWCY powstał obowiązek podatkowy (co do zasady dzień
+  zapłaty), i nie wcześniej niż po otrzymaniu faktury.
   art. 86 ust. 10e — podatnik stosujący metodę kasową odlicza podatek
   naliczony NIE WCZEŚNIEJ niż w rozliczeniu za okres, w którym
   DOKONAŁ ZAPŁATY. Uregulowanie CZĘŚCI należności → odliczenie CZĘŚCI
   podatku.
   ⭐ Jeżeli nie odliczy w tym okresie — może w jednym z DWÓCH
-  następnych okresów rozliczeniowych (rozliczenie kwartalne).
+  następnych okresów rozliczeniowych (rozliczenie kwartalne; przy
+  miesięcznym — w jednym z TRZECH; art. 86 ust. 11).
 
 ⭐⭐⭐ OBOWIĄZEK OZNACZENIA FAKTURY: wyrazy **„metoda kasowa"**
   (art. 106e ust. 1 pkt 16). ⛔ TO JEST SYGNAŁ DLA KONTRAHENTA —
@@ -293,7 +331,11 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 
 ⛔ WYJĄTKI — obowiązek podatkowy NA ZASADACH OGÓLNYCH mimo metody
   kasowej: WNT, import usług, dostawy, dla których podatnikiem jest
-  nabywca (odwrotne obciążenie). Metoda kasowa ICH NIE OBEJMUJE.
+  nabywca (odwrotne obciążenie), a także **WDT** (art. 20 ust. 1–4),
+  bony (art. 8a ust. 1 i 3) i dostawy przez platformy (art. 7a) —
+  art. 21 ust. 6 pkt 2. Metoda kasowa ICH NIE OBEJMUJE. [OD 2027-01-01:
+  2026/1509] także dostaw i usług rozliczanych w procedurach OSS (dział XII
+  rozdz. 6a i 7) — lit. d–e.
 
 ⭐ REZYGNACJA (art. 21 ust. 3): nie wcześniej niż po upływie
   **12 MIESIĘCY** stosowania metody, po uprzednim pisemnym
@@ -326,8 +368,13 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   przedmiotem dostawy, w przypadku:
   □ ROZWIĄZANIA spółki cywilnej lub handlowej NIEMAJĄCEJ osobowości
     prawnej
-  □ ZAPRZESTANIA przez podatnika będącego OSOBĄ FIZYCZNĄ wykonywania
-    czynności podlegających opodatkowaniu
+  □ ZAPRZESTANIA przez podatnika będącego OSOBĄ FIZYCZNĄ albo
+    PRZEDSIĘBIORSTWEM W SPADKU wykonywania czynności podlegających
+    opodatkowaniu
+  □ NIEWYKONYWANIA przez nich czynności opodatkowanych przez co
+    najmniej **10 MIESIĘCY** (ust. 3; nie dotyczy ZAWIESZENIA)
+  ⛔ NIE dotyczy podatników ZWOLNIONYCH z art. 113 ust. 1 i 9 albo art.
+  113a ust. 1 (ust. 2)
   ⛔ WYŁĄCZENIE PODMIOTOWE — spisem NIE są objęte spółki kapitałowe
   (sp. z o.o., P.S.A., S.A.). Dla nich likwidacja przebiega według
   innego reżimu (KSH + dostawa/wycofanie majątku na zasadach ogólnych).
@@ -343,7 +390,10 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
   ⭐ SPRZĘŻENIE Z KOREKTĄ WIELOLETNIĄ: przy środkach trwałych sprawdź
   RÓWNOLEGLE art. 91 ust. 4–6 (`mod-VAT-sankcje-bony-odliczenia.md`
   sekcja 4i) — likwidacja w okresie korekty 5/10 lat może generować
-  ODRĘBNY obowiązek korekty. NIE ZAKŁADAJ, że remanent go konsumuje.
+  ODRĘBNY obowiązek korekty. Towar opodatkowany w remanencie uważa się
+  do końca okresu korekty za wykorzystywany do czynności OPODATKOWANYCH
+  (ust. 4 i ust. 6 pkt 1): przy pełnym odliczeniu korekta nie zmniejsza
+  podatku naliczonego, przy częściowym — może go zwiększyć (ust. 5 — jednorazowo).
 
 ⭐ MOMENT (art. 14 ust. 5): spis z natury sporządza się NA DZIEŃ
   rozwiązania spółki lub zaprzestania wykonywania czynności
@@ -366,14 +416,15 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 ⭐⭐ INFORMACJA O SPISIE: składana nie później niż w DNIU złożenia
   deklaracji za okres obejmujący dzień zaprzestania czynności.
   ⭐ Formularze VAT-S1M / VAT-S1K przez e-Urząd Skarbowy (podatki.gov.pl).
-  ⚠️ DO MONITOROWANIA: MF zapowiedziało LIKWIDACJĘ obowiązku składania
-  VAT-S1M/VAT-S1K (dane dostępne już w JPK_VAT) — projekt nowelizacji
-  ustawy o VAT i ustawy o NIP (nr **UD314**) był w konsultacjach.
-  ⛔ SPRAWDŹ STATUS TEGO PROJEKTU przed doradzaniem klientowi —
-  na dzień budowy modułu NIE był prawem.
+  ⏳ OD 1.01.2027 (art. 14 ust. 5 zd. 2 w brzmieniu Dz.U. 2026 poz.
+  1270, dawny projekt UD314): ODRĘBNEJ informacji o spisie już się NIE
+  składa — kwotę podatku ze spisu wykazuje się w DEKLARACJI za okres
+  obejmujący dzień zaprzestania. Do 31.12.2026 informację składa się
+  nadal.
 
 ⭐ „SPIS ZEROWY": gdy przed likwidacją sprzedano/wycofano wszystkie
-  składniki — wartość spisu 0 zł, ale OBOWIĄZEK ZAWIADOMIENIA POZOSTAJE.
+  składniki — wartość spisu 0 zł, ale do 31.12.2026 OBOWIĄZEK
+  złożenia INFORMACJI o spisie POZOSTAJE.
 
 ⭐⭐⭐ ZWOLNIENIE POLIKWIDACYJNE — MECHANIZM ANTY-PODWÓJNY:
   dostawa towarów objętych spisem z natury dokonana przez byłych
@@ -401,11 +452,15 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 □ 3. Wyceń wg art. 29a ust. 2 (cena nabycia / koszt wytworzenia
      na moment dostawy)
 □ 4. Sprawdź RÓWNOLEGLE korektę wieloletnią art. 91 ust. 4–6 dla ŚT
-□ 5. Sprawdź obowiązek ZWROTU ULGI NA KASĘ (3 lata)
+□ 5. Sprawdź obowiązek ZWROTU ULGI NA KASĘ (3 lata) i złóż wniosek
+     o wyrejestrowanie kasy; od 1.01.2027 za brak wniosku w terminie
+     kara 300 zł (art. 111 ust. 6kb, Dz.U. 2026 poz. 1270)
 □ 6. Wykaż podatek w OSTATNIM JPK_V7
 □ 7. Złóż INFORMACJĘ o spisie (nie później niż w dniu złożenia
-     deklaracji) — status VAT-S1M/S1K zweryfikuj (projekt UD314)
-□ 8. Złóż VAT-Z — ⚠️ 7 DNI od zaprzestania czynności
+     deklaracji) — tylko do 31.12.2026; od 1.01.2027 wystarcza
+     deklaracja (Dz.U. 2026 poz. 1270)
+□ 8. Złóż VAT-Z niezwłocznie (art. 96 ust. 6; od 1.01.2027 zwolnienie
+     z ust. 6a przy wykreśleniu z CEIDG/KRS)
 □ 9. Zachowaj spis w dokumentacji (terminy przechowywania — art. 112)
 □ 10. Przy sprzedaży majątku po likwidacji — sprawdź zwolnienie
      12-miesięczne (art. 14 ust. 7), by nie opodatkować dwukrotnie
@@ -421,15 +476,18 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 □ Przy wykreśleniu z rejestru — sprawdzono, czy termin 2 MIESIĘCY
   z art. 96 ust. 9h jeszcze biegnie? (to jest pierwsze pytanie w intake)
 □ Przy wykreśleniu — ustalono PODSTAWĘ (ust. 9 pkt 1-4 / 9 pkt 5 /
-  9a pkt 2 / 9a pkt 3)? Od tego zależy, KTÓRA ścieżka przywrócenia
-  (9h / 9ha / 9j) jest właściwa
-□ Przy WNT paliw — sprawdzono termin 5 DNI z art. 103 ust. 5a, a nie 25.?
+  9a pkt 2 / 9a pkt 3 / 9a pkt 4)? Od tego zależy, KTÓRA ścieżka
+  przywrócenia (9h / 9ha / 9i / 9j) jest właściwa
+□ Przy WNT paliw — sprawdzono termin z art. 103 ust. 5a (5 DNI albo
+  chwila przemieszczenia), a nie 25.?
 □ Przy metodzie kasowej — sprawdzono, czy transakcja nie jest WNT/
   importem usług/odwrotnym obciążeniem (wyjątki na zasadach ogólnych)?
 □ Przy likwidacji — spis objął ŚRODKI TRWAŁE i sprawdzono art. 91
   ust. 4-6 ODRĘBNIE?
-□ Przy likwidacji — sprawdzono status projektu UD314 (VAT-S1M/S1K)?
-□ Załączniki: art. 105a → zał. 15; art. 105b → zał. 13 — nie pomylone?
+□ Przy likwidacji — ustalono, czy stosuje się art. 14 ust. 5 sprzed czy
+  od 1.01.2027 (VAT-S1M/S1K zniesione przez Dz.U. 2026 poz. 1270)?
+□ Art. 105a → zał. 15 (od 1.01.2027 także usługi z zał. 16); nie
+  powołano uchylonych art. 105b–105d (kaucja gwarancyjna)?
 ```
 
 ---
@@ -460,7 +518,7 @@ z mapy pokrycia działami: Dział X rozdz. 1 i 4, Dział IV rozdz. 3, Dział II 
 RZĄD 1 — isap.sejm.gov.pl: t.j. Dz.U. 2025 poz. 775 (obecny t.j. Dz.U. 2026 poz. 1263; ⏳ po t.j. Dz.U. 2026 poz. 1270 — od 1.12.2026/1.01.2027 i dalej, ELI 2026-10-09) (potwierdzono brak
   nowszego tekstu jednolitego na 12.08.2026)
 RZĄD 2 — struktura ustawy i brzmienie art. 103 ust. 1, art. 96 ust. 9h,
-  art. 105b: arslege.pl / lexlege.pl (stan 12.08.2026), przepisy.gofin.pl
+  art. 105a: arslege.pl / lexlege.pl (stan 12.08.2026), przepisy.gofin.pl
 RZĄD 2 — praktyka: prawo.pl, gofin.pl, inforlex.pl, pit.pl,
   poradnikprzedsiebiorcy.pl, biznes.gov.pl (art. 14, spis z natury),
   interpretacje KIS

@@ -22,7 +22,7 @@
 
 ⚠️ **Granice tej weryfikacji — czytaj przed użyciem w sprawie:**
 - Odczytany jest **pełny tekst t.j.** (art. 1–44 + obwieszczenie z przepisami nieobjętymi t.j.). Ustawy o cudzoziemcach, KRS, KSH, Prawa przedsiębiorców, do których u.p.z. odsyła — **nie czytane tu**; patrz Routing.
-- ⛔ **Art. 4 ust. 9 (PESEL / identyfikator UE przy wniosku do CEIDG) wchodzi w życie 1.11.2026** (przypis 5 t.j.) — przed tą datą nie stosuj. Przepisy przejściowe DU/2026/507 (art. 22, 29) — sekcja 2.
+- ⛔ **Art. 4 ust. 9 (PESEL / identyfikator UE przy wniosku do CEIDG) obowiązuje od 1.11.2026** (przypis 5 t.j.) — do wniosków złożonych przed tą datą nie stosuj. Przepisy przejściowe DU/2026/507 (art. 22, 29) — sekcja 2.
 - ⛔ **Szwajcaria:** definicja „państwa członkowskiego" (art. 3 pkt 6) obejmuje UE oraz państwa EFTA **będące stronami umowy o EOG**. Szwajcaria w tekście u.p.z. pojawia się wyłącznie w art. 26 ust. 4 (tłumacz przysięgły). Zrównanie obywateli Szwajcarii **nie wynika wprost z u.p.z.** — źródłem może być umowa UE–Szwajcaria o swobodnym przepływie osób przez art. 4 ust. 3 („o ile umowy międzynarodowe nie stanowią inaczej"); **niezweryfikowane** — fresh gate.
 - ⛔ Ustawa **nie zawiera** odrębnego trybu „likwidacji przedstawicielstwa" — przewiduje tylko wykreślenie z rejestru (art. 30–31). Likwidacja (odesłanie do KSH) dotyczy wyłącznie oddziału (art. 20 ust. 5).
 - Orzecznictwo (NSA w sprawach rejestru przedstawicielstw, SN/sądy rejestrowe ws. oddziałów) — nieweryfikowane; `orzeczenia-sadowe-v2`.
@@ -67,7 +67,7 @@ ust. 3  POZOSTAŁE osoby zagraniczne → WYŁĄCZNIE w formie: sp. komandytowej,
         nie stanowią inaczej.  ⇒ brak JDG w CEIDG, brak spółki jawnej/partnerskiej.
 ust. 3a W sp. z o.o./PSA/S.A. prawo z ust. 3 NIE obejmuje: (1) powtarzających się świadczeń
         niepieniężnych z art. 176 lub 356 KSH; (2) świadczenia pracy lub usług za akcje PSA.
-        [od 1.06.2025; nie dotyczy udziałów/akcji objętych przed tą datą — art. 112 DU/2025/621]
+        [od 1.06.2025; nie dotyczy udziałów/akcji objętych lub nabytych przed tą datą — art. 112 DU/2025/621]
 ust. 4  Członek rodziny (art. 159 ust. 3 u. o cudzoziemcach) osoby objętej umową międzynarodową z ust. 3,
         z pobytem czasowym → jak ta osoba.
 ust. 5  Członek rodziny z pobytem czasowym w celu połączenia z rodziną → w zakresie jak cudzoziemcy
@@ -215,7 +215,7 @@ Minister wydaje **decyzję o zakazie wykonywania działalności w ramach oddzia�
 | Prawo przedsiębiorców — zasady ogólne, kontrola | `dr-02/mod-prawo-przedsiebiorcow.md` |
 | Cudzoziemcy — zezwolenia na pobyt (tytuły z art. 4 ust. 2) | `dr-05/mod-ustawa-cudzoziemcy.md` (kopia: `dr-02/mod-ustawa-cudzoziemcy.md`) |
 | Powierzanie pracy cudzoziemcom (DU/2025/621 — źródło art. 4 ust. 3a) | `dr-05/mod-ustawa-cudzoziemcy-zatrudnianie.md` |
-| Decyzje ministra (zakaz, odmowa, wykreślenie) — KPA, odwołanie | `dr-05/mod-KPA-decyzja-i-odwolanie.md` |
+| Decyzje ministra (zakaz, odmowa, wykreślenie) — KPA: zamiast odwołania wniosek o ponowne rozpatrzenie sprawy (art. 127 § 3 KPA) albo od razu skarga do WSA w 30 dni (art. 52 § 3, art. 53 § 1 PPSA) | `dr-05/mod-KPA-decyzja-i-odwolanie.md` |
 | Oddzielna rachunkowość oddziału/przedstawicielstwa | `dr-06/mod-ustawa-rachunkowosci.md` |
 
 ## 10. WERYFIKACJA ONLINE

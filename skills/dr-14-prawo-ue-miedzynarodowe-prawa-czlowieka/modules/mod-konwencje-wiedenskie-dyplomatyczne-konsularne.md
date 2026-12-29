@@ -1,10 +1,10 @@
 # mod-konwencje-wiedenskie-dyplomatyczne-konsularne
 
-**Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483.
+**Akt:** Konst (Konstytucja RP) — akt pierwotny, bez t.j.: Dz.U. 1997 poz. 483 (zm.: 2006/1471 od 2006-11-07 — art. 55; 2009/946 od 2009-10-21 — art. 99).
 **Akt:** UUM (ustawa o umowach międzynarodowych) — t.j. Dz.U. 2020 poz. 127.
-**Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. po t.j.: 2025/1794 od 2026-01-01 — art. 2, 3, 7, 13, 24, 58, 58a, 58b, 64a, 99, 104, 105, 144, 144a; 2026/203 od 2026-03-05 — art. 25, 25a, 60, 77c, 77d, 87, 87a, 113b, 113c, 120b, 120c, 207a, 207b, 223, 223a, 299, 334, 449, 450, 451).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UCudz (ustawa o cudzoziemcach) — t.j. Dz.U. 2025 poz. 1079 (zm. po t.j.: 2025/1794 od 2026-01-01 — art. 2, 24, 58a–58b (dodane), 299, 300, 302, 303, 314a (dodany), 334a, 397, 428 ust. 1 pkt 6a, ust. 2, 429 ust. 1 pkt 4, 430 ust. 8a, 449; 2025/1794 od 2026-04-01 — art. 226, 227, 228 pkt 1 lit. a, 229, 231, 235, 237, 281a–281c (dodane), 428 ust. 1 pkt 2 lit. ia, 429 ust. 1 pkt 3a, 430 ust. 2 pkt 3a, 464; 2025/1794 od 2026-04-27 — art. 3, 7, 13, 64a, 99, 104, 105, 106, 106a, 106b–106l (dodane), 107, 108, 112a, 114, 120a, 131, 139i (uchylony), 139l, 139t, 139u, 144, 148a (uchylony), 148b, 168, 168a, 196, 202, 203, 203a–203i (dodane), 204, 206, 210, 213, 218a (dodany), 219, 219a–219i (dodane), 222, 222a–222g (dodane), 223 (uchylony), 225a–225i (dodane, dział VIA), 228 pkt 2, 244, 246, 248, 279, 282; 2026/203 od 2026-03-05 — art. 25a (dodany), 60, 77d (dodany), 87a (dodany), 113c (dodany), 120c (dodany), 207b (dodany), 223a (dodany), 299, 334, 449, 450, 451; 2026/1646 od 2026-12-23 — art. 3, 329b (dodany)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0.0 | **Dodano:** 2026-08-20 (NAPRAWA — F-60: obie
 konwencje wiedeńskie [1961 dyplomatyczna, 1963 konsularna] miały ZERO
@@ -24,7 +24,7 @@ uprzywilejowanych.)
 
 **Rola w systemie:** akty FUNDAMENTALNE prawa dyplomatycznego i
 konsularnego — powszechnie ratyfikowane (Konwencja 1961 wiąże obecnie
-187 państw i częściowo odzwierciedla prawo zwyczajowe). Immunitety z
+193 państwa i częściowo odzwierciedla prawo zwyczajowe). Immunitety z
 tych konwencji ograniczają jurysdykcję polskich sądów/organów wobec
 określonej kategorii cudzoziemców — kluczowe przy KAŻDEJ sprawie
 (karnej, cywilnej, administracyjnej, drogowej) z udziałem osoby
@@ -128,7 +128,9 @@ DYPLOMATYCZNEGO (art. 29, 31) — ⭐⭐⭐ NAJWAŻNIEJSZA PRAKTYCZNIE CZĘŚĆ
   przywilejów i immunitetów korzysta z nich OD CHWILI WJAZDU na
   terytorium państwa przyjmującego w celu objęcia stanowiska, LUB —
   jeśli już się tam znajduje — od chwili NOTYFIKOWANIA jej nominacji
-  Ministerstwu Spraw Zagranicznych
+  Ministerstwu Spraw Zagranicznych lub innemu uzgodnionemu ministerstwu.
+  Ust. 2: ochrona ustaje z chwilą WYJAZDU albo upływu rozsądnego terminu
+  na wyjazd; immunitet co do AKTÓW dokonanych w toku funkcji TRWA nadal
 ```
 
 ### 5. CZŁONKOWIE RODZINY I PERSONEL POMOCNICZY — ZRÓŻNICOWANIE ZAKRESU
@@ -148,8 +150,8 @@ OCHRONY (art. 37)
     ISTOTNYM ZASTRZEŻENIEM: immunitet od jurysdykcji CYWILNEJ i
     ADMINISTRACYJNEJ NIE STOSUJE SIĘ do czynności dokonanych POZA
     pełnieniem obowiązków SŁUŻBOWYCH — ⭐⭐⭐ ograniczenie do sfery
-    urzędowej, w przeciwieństwie do pełnej ochrony dyplomaty i jego
-    rodziny)
+    urzędowej dotyczy TYLKO spraw cywilnych i administracyjnych;
+    immunitet KARNY i nietykalność pozostają pełne)
 
 ⭐⭐ ART. 38 (osoby będące obywatelami/rezydentami państwa przyjmującego)
   — §1: przedstawiciel dyplomatyczny będący OBYWATELEM państwa
@@ -178,7 +180,8 @@ OCHRONY (art. 37)
   KONSULARNYCH (⭐⭐ dwie INSTYTUCJE prawnie NIEZALEŻNE, mimo powiązania
   faktycznego)
 
-⭐⭐ STRUKTURA konwencji istotna dla tego modułu: Dział I (Rozdz. 3) —
+⭐⭐ STRUKTURA konwencji istotna dla tego modułu (Rozdz. II; Rozdz. III
+  dotyczy urzędników honorowych): Dział I —
   ułatwienia/przywileje/immunitety URZĘDU konsularnego jako takiego
   (nietykalność pomieszczeń, archiwów); Dział II — ułatwienia/
   przywileje/immunitety ZAWODOWYCH urzędników konsularnych i innych
@@ -192,14 +195,21 @@ art. 59-62)
 ⭐⭐⭐ ART. 33 — ARCHIWA i DOKUMENTY konsularne SĄ NIETYKALNE,
   NIEZALEŻNIE od czasu i miejsca, w którym się znajdują (⭐⭐⭐ ochrona
   BEZWZGLĘDNA i BEZTERMINOWA — silniejsza formuła niż typowa
-  nietykalność pomieszczeń)
+  nietykalność pomieszczeń). Pomieszczenia — ART. 31: nietykalna jest
+  część używana WYŁĄCZNIE do pracy urzędu; wejście za zgodą kierownika
+  urzędu, osoby przez niego wyznaczonej lub szefa misji dyplomatycznej,
+  zgodę domniemywa się przy pożarze lub innej klęsce
 
 ⭐ Analogiczne przepisy dla urzędów HONOROWYCH (kierowanych przez
   honorowych urzędników konsularnych, NIE zawodowych) — art. 59
   (ochrona pomieszczeń), art. 60 (zwolnienie od opłat/podatków), art.
-  61 (nietykalność archiwów/dokumentów), art. 62 (zwolnienie od opłat
+  61 (nietykalność archiwów/dokumentów, pod warunkiem oddzielenia ich od
+  prywatnych i zawodowych papierów konsula honorowego), art. 62 (zwolnienie od opłat
   celnych) — ⭐⭐ REŻIM OSOBNY, węższy niż dla urzędów zawodowych,
-  stosowany ODPOWIEDNIO wraz z art. 36-39, 54 ust. 3, 55 ust. 2-3
+  wraz z art. 28-30, 34-39, 54 ust. 3, 55 ust. 2-3 (art. 58 ust. 1).
+  Art. 41 (nietykalność osobista) urzędnika HONOROWEGO NIE obejmuje; ma on
+  m.in. immunitet za czynności urzędowe z art. 43 (art. 58 ust. 2),
+  a rodzina nie ma immunitetów (ust. 3)
 ```
 
 ### 8. PRAWO DO KONTAKTU KONSULARNEGO — ART. 36 (⭐⭐⭐ NAJWAŻNIEJSZY
@@ -216,8 +226,10 @@ PRAKTYCZNIE PRZEPIS KONWENCJI, znany z orzecznictwa MTS ws. Avena)
       konsularny państwa wysyłającego, że w jego okręgu OBYWATEL tego
       państwa został TYMCZASOWO ARESZTOWANY, UWIĘZIONY lub POZBAWIONY
       WOLNOŚCI w jakikolwiek inny sposób (⭐⭐⭐ OBOWIĄZEK WARUNKOWY —
-      zależny od WNIOSKU zainteresowanej osoby, NIE działa z urzędu
-      automatycznie; KAŻDA wiadomość skierowana do urzędu konsularnego
+      zależny od WNIOSKU zainteresowanej osoby (tak też art. 612 KPK),
+      chyba że dwustronna konwencja konsularna nakazuje zawiadomienie
+      z urzędu, np. z Ukrainą: natychmiast, najpóźniej w 3 dni
+      (art. 36 ust. 2, Dz.U. 1994 nr 60 poz. 248); KAŻDA wiadomość skierowana do urzędu konsularnego
       przez osobę w areszcie/więzieniu/pozbawioną wolności MUSI być
       RÓWNIEŻ niezwłocznie przekazana przez władze — te same władze
       MAJĄ OBOWIĄZEK poinformować zainteresowaną osobę O JEJ PRAWACH
@@ -231,16 +243,14 @@ PRAKTYCZNIE PRZEPIS KONWENCJI, znany z orzecznictwa MTS ws. Avena)
       odbywającego WYROK w ich okręgu. ⚠️ Urzędnicy konsularni
       POWINNI POWSTRZYMAĆ SIĘ od działania na rzecz obywatela w
       areszcie/więzieniu, JEŻELI ten wyraźnie się temu SPRZECIWIA
-      [⚠️ dalsza treść zastrzeżenia nie w pełni potwierdzona]
 
 ⭐⭐⭐ ZNACZENIE PRAKTYCZNE dla dr-03 (prawo karne): przy zatrzymaniu
   cudzoziemca w Polsce, organ ścigania POWINIEN pouczyć zatrzymanego o
   prawie żądania powiadomienia konsulatu jego państwa (art. 36 ust. 1
   lit. b) — NARUSZENIE tego obowiązku było przedmiotem głośnego
   orzecznictwa Międzynarodowego Trybunału Sprawiedliwości (sprawa
-  Avena, Meksyk przeciwko USA, 2004 — ⚠️ [NIEWERYFIKOWANE RZĄD 1] w
-  tej sesji, przywołane z ogólnej wiedzy, NIE potwierdzone źródłowo —
-  wymaga weryfikacji przed powołaniem w piśmie) — konsekwencje
+  Avena, Meksyk przeciwko USA, wyrok MTS z 31.03.2004 —
+  https://www.icj-cij.org/case/128) — konsekwencje
   naruszenia w polskim postępowaniu karnym NIE zbadane w tej sesji,
   punkt startowy dla ewentualnego dr-03/mod-KPK.
 ```
@@ -278,8 +288,7 @@ KLUCZOWA RÓŻNICA WZGLĘDEM DYPLOMATY
   drogą dyplomatyczną.
 
 ⭐⭐⭐ ART. 43 ust. 1 — IMMUNITET JURYSDYKCYJNY: urzędnicy konsularni i
-  pracownicy konsularni NIE PODLEGAJĄ jurysdykcji władz [SĄDOWYCH i
-  ADMINISTRACYJNYCH — kontynuacja przepisu nie w pełni potwierdzona]
+  pracownicy konsularni NIE PODLEGAJĄ jurysdykcji władz SĄDOWYCH i ADMINISTRACYJNYCH
   państwa przyjmującego W ODNIESIENIU DO CZYNNOŚCI dokonanych PRZY
   WYKONYWANIU FUNKCJI KONSULARNYCH (⭐⭐⭐ KLUCZOWA różnica strukturalna
   względem art. 31 dyplomaty: immunitet konsula jest immunitetem
@@ -287,7 +296,15 @@ KLUCZOWA RÓŻNICA WZGLĘDEM DYPLOMATY
   SŁUŻBOWYCH, podczas gdy immunitet dyplomaty z art. 31 jest
   PEŁNY/OSOBOWY — "ratione personae", obejmujący całą osobę niezależnie
   od charakteru czynności, z wyjątkami tylko dla enumeratywnie
-  wskazanych kategorii spraw prywatnych)
+  wskazanych kategorii spraw prywatnych). Ust. 2: immunitet NIE działa
+  w powództwach cywilnych (a) z umowy zawartej bez wyraźnego lub
+  dorozumianego działania w imieniu państwa wysyłającego oraz (b) osoby
+  trzeciej o szkodę z wypadku pojazdu, statku lub samolotu.
+  ⚠️ Zakres bywa szerszy: w sprawach karnych na zasadzie wzajemności także
+  poza czynnościami służbowymi (art. 579 § 1 KPK), a umowa dwustronna może
+  dać immunitet karny, cywilny i administracyjny oraz pełną nietykalność
+  (np. Ukraina: art. 16 ust. 1, Dz.U. 1994 nr 60 poz. 248). Konsul będący
+  obywatelem polskim lub stale tu zamieszkały: tylko czynności urzędowe (art. 71)
 
 ⭐ ART. 44 — członkowie urzędu konsularnego mogą być wzywani jako
   świadkowie. Pracownik konsularny i personel służby co do zasady nie mogą
@@ -323,15 +340,16 @@ KLUCZOWA RÓŻNICA WZGLĘDEM DYPLOMATY
 |---|---|
 | Immunitet PAŃSTWA (jako takiego, nie jego przedstawicieli) — acta iure imperii/gestionis | POZA ZAKRESEM tego modułu — inna instytucja prawna, wymaga osobnego opracowania |
 | Mały ruch graniczny | `mod-maly-ruch-graniczny.md` — INNY reżim, brak związku z immunitetami |
-| Konwencja genewska o uchodźcach (1951) | F-61, kandydat na osobny moduł — NIE mylić z konwencjami wiedeńskimi mimo obu dotyczących prawa międzynarodowego publicznego |
-| Immunitet w postępowaniu KARNYM — zbieg z przepisami KPK dot. jurysdykcji | dr-03, `mod-KPK-*` — punkt startowy do POGŁĘBIENIA (nie zbadany w tej sesji) |
+| Konwencja genewska o uchodźcach (1951) | `mod-konwencja-genewska-uchodzcy-1951-protokol-1967.md` — NIE mylić z konwencjami wiedeńskimi mimo obu dotyczących prawa międzynarodowego publicznego |
+| Immunitet w postępowaniu KARNYM — zbieg z przepisami KPK dot. jurysdykcji | art. 578–583 KPK (dyplomaci i personel administracyjno-techniczny: 578; konsulowie: 579; zrzeczenie: 580; przeszukanie za zgodą: 583); dr-03, `mod-KPK-*` |
+| Immunitet w postępowaniu CYWILNYM i egzekucji | art. 1111–1115 KPC: sąd bada z urzędu, odrzuca pozew, naruszenie = nieważność postępowania (art. 1113); egzekucja: art. 1115 |
 
 ## ŁĄCZ Z
 
 | Sytuacja | Skill / Moduł |
 |---|---|
 | Zatrzymanie cudzoziemca — obowiązek pouczenia o prawie do kontaktu konsularnego (art. 36 KWSK) | dr-03, `mod-KPK-srodki-zapobiegawcze-tymczasowe-aresztowanie.md` — punkt startowy do połączenia |
-| Próba egzekucji wobec majątku placówki dyplomatycznej | `pisma-procesowe-v3` — z OSTRZEŻENIEM o bezwzględnej nietykalności z art. 22 ust. 3 |
+| Próba egzekucji wobec majątku placówki dyplomatycznej | `pisma-procesowe-v3` — z OSTRZEŻENIEM o nietykalności z art. 22 ust. 3 i niedopuszczalności egzekucji w pomieszczeniach placówki bez zgody jej szefa (art. 1115 § 3–4 KPC) |
 | Sprawa cywilna przeciwko dyplomacie w związku z jego prywatną działalnością handlową | analiza wyjątku z art. 31 ust. 1 lit. c — `analiza-sadowa-v6` |
 
 ---
@@ -340,12 +358,11 @@ KLUCZOWA RÓŻNICA WZGLĘDEM DYPLOMATY
 - Konsekwencje naruszenia obowiązku pouczenia z art. 36 KWSK w polskim
   postępowaniu karnym (czy istnieje sankcja procesowa, np. wyłączenie
   dowodu) — NIE zbadane, potencjalny most do dr-03.
-- Weryfikacja sprawy Avena (MTS, 2004) — przywołana z pamięci ogólnej,
-  NIE potwierdzona źródłowo w tej sesji, wymaga sprawdzenia przed
-  powołaniem.
-- Rozdział o personelu SŁUŻBY misji/urzędu (niższy szczebel — kucharze,
-  kierowcy) i PRYWATNYCH SŁUŻĄCYCH — zakres ich ochrony (art. 37 §3-4
-  KWSD i odpowiednik konsularny) NIE opracowany.
+- Tezy sprawy Avena (MTS, 31.03.2004; metryka i link w pkt 8) — odczytaj
+  wyrok przed powołaniem.
+- Personel SŁUŻBY misji (kucharze, kierowcy): immunitet TYLKO za czynności
+  służbowe (art. 37 ust. 3 KWSD); PRYWATNI SŁUŻĄCY: tylko w zakresie uznanym
+  przez państwo przyjmujące (ust. 4). Odpowiednik konsularny NIE opracowany.
 - Konwencja o misjach specjalnych (1969) i Konwencja o zapobieganiu
   przestępstwom przeciwko osobom korzystającym z ochrony
   międzynarodowej (Nowy Jork) — wzmiankowane w źródłach jako powiązane

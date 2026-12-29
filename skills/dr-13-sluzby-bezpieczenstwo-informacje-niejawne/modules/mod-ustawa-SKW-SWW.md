@@ -3,12 +3,12 @@
 **Akt:** UABW (ustawa o ABW oraz AW) — t.j. Dz.U. 2026 poz. 937 (zm. po t.j.: 2026/1003 od 2026-10-28 — art. 7; 2026/1281 od 2026-10-31 — art. 27; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 136b, 136e).
 **Akt:** UCBA (ustawa o Centralnym Biurze Antykorupcyjnym) — t.j. Dz.U. 2025 poz. 712 (zm. po t.j.: 2025/718 od 2026-01-01 — art. 100, 101, 101a; 2026/1281 od 2026-10-31 — art. 17; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 102b, 102e).
 **Akt:** USKW (ustawa o SKW oraz SWW) — t.j. Dz.U. 2026 poz. 157 (zm. po t.j.: 2026/1281 od 2026-10-31 — art. 31).
-**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a, 88b, 89, 90, 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 3, 14b, 14c, 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15g, 15h; 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d, 25, 28a, 71a, 72, 94, 106, 145kc, 145ke; 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a).
+**Akt:** UPol (ustawa o Policji) — t.j. Dz.U. 2025 poz. 636 (zm. po t.j.: 2025/1366 od 2025-07-01 — art. 28a, 88, 88a–88b (dodane), 89, 90, 91–92 (uchylone), 94 (uchylony), 94a–94c (dodane), 95, 96, 97–98 (uchylone); 2025/1366 od 2025-10-14 — art. 93; 2025/718 od 2026-01-01 — art. 119, 120; 2026/421 od 2026-04-14 — art. 14c (dodany), 21h, 21k, 21l; 2026/646 od 2026-06-01 — art. 36k; 2026/760 od 2026-06-12 — art. 20, 21h, 21i, 21j, 21k, 21l, 21m, 21n, 21nb, 145j; 2026/821 od 2026-06-23 — art. 34, 34a; 2026/815 od 2026-07-04 — art. 16, 18c; 2026/1004 od 2026-08-27 — art. 15h (dodany); 2026/864 od 2026-10-01 — art. 1, 4, 7, 22b, 22c, 22d (dodane), 25, 28a, 72, 145ka–145kn (dodane); 2026/1281 od 2026-10-31 — art. 19; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 121b, 121e; 2026/187 [OD 2028-05-19: 2026/187] — art. 25, 35a; przyszłe ujęte w t.j.: 2024/1562 [OD 2027-01-01: 2024/1562] — art. 28 ust. 5 (uchylony), 28b (dodany)).
 **Akt:** UOIN (ustawa o ochronie informacji niejawnych) — t.j. Dz.U. 2025 poz. 1209.
-**Akt:** UOO (ustawa o obronie Ojczyzny) — t.j. Dz.U. 2025 poz. 825 (zm. po t.j.: 2025/1014 od 2025-08-12 — art. 2, 10, 21, 22, 27, 27a, 38, 38a, 41, 42, 51, 61, 64, 71, 81, 82, 84, 87, 88, 93; 2025/1080 od 2025-09-07 — art. 11a, 41, 45, 46, 46a, 48, 48a; 2026/426 od 2026-04-14 — art. 1, 2, 3, 4, 5, 7, 8g, 9, 32, 40, 43, 50, 53, 112, 114, 116, 120, 122, 124, 138a; 2026/635 od 2026-05-27 — art. 41, 42; 2026/815 od 2026-07-04 — art. 650; 2026/26 [OD 2027-01-01: 2026/26] — art. 1, 4, 69, 85a, 85b, 525; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 276, 279).
-**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 21h, 74, 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 21h, 74, 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607y, 607ya, 607zb; 2026/901 od 2026-07-21 — art. 87).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UOO (ustawa o obronie Ojczyzny) — t.j. Dz.U. 2026 poz. 1730 (zm. po t.j.: 2026/1733 [OD 2027-01-02: 2026/1733] — art. 48b (dodany); 2026/1733 [OD 2027-06-19: 2026/1733] — art. 70 ust. 4 pkt 14a (dodany), art. 71 ust. 1 pkt 4 (dodany), ust. 2 pkt 1 lit. e, ust. 2 pkt 3 (dodany), ust. 3, ust. 12 (dodany); przyszłe ujęte w t.j.: 2026/26 [OD 2027-01-01: 2026/26] — art. 525; 2026/1123 [OD 2028-01-01: 2026/1123] — art. 276, 279).
+**Akt:** KPK (Kodeks postępowania karnego) — t.j. Dz.U. 2026 poz. 490 (zm. po t.j.: 2026/421 od 2026-04-14 — art. 213, 332, 336; 2026/638 od 2026-05-28 — art. 25; 2026/760 od 2026-06-12 — art. 213, 332; 2026/882 od 2026-07-16 — art. 607k, 607m, 607t, 607ya (dodany), 607zb; 2026/901 od 2026-07-21 — art. 87; 2026/1600 od 2026-12-18 — art. 81a, 119, 132, 148a, 191, 192a, 299a, 332, 333, 589y, 607c; 2026/1657 [OD 2027-03-01: 2026/1657] — art. 16, 244, 263, 300, 338, 339, 343, 353, 489, 505, 517c, 573, 607l; przyszłe ujęte w t.j.: 2026/187 [OD 2028-05-19: 2026/187] — art. 180 § 2; 2020/2320 [OD 2028-10-01: 2020/2320] — art. 100b (dodany); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 55, 100a (dodany), 116, 119, 120, 124, 128, 130, 131, 131a (dodany), 132, 133, 138, 139, 140, 141, 148a, 157, 213, 299a, 300a (dodany), 302a (dodany), 332, 333, 334, 338, 338b, 505, 517d, 517e, 589s, 611tj).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0.0 | **Dodano:** 2026-08-13 (NAPRAWA — wypełnienie luki
 strukturalnej F-59: dwie z sześciu polskich służb specjalnych [SKW,
@@ -50,7 +50,7 @@ analogicznym pokryciem dla WOJSKOWYCH służb specjalnych. Zamyka F-59.
 
 ---
 
-## 2. USTRÓJ I NADZÓR (art. 3, 5, 13, 18)
+## 2. USTRÓJ I NADZÓR (art. 3, 7, 13, 18, 19)
 
 ```
 ⭐⭐⭐ ART. 3 — Szef SKW i Szef SWW są CENTRALNYMI ORGANAMI ADMINISTRACJI
@@ -69,9 +69,9 @@ analogicznym pokryciem dla WOJSKOWYCH służb specjalnych. Zamyka F-59.
   ZASTĘPCÓW Szefów powołuje MON na wniosek właściwego Szefa, po opinii
   Sejmowej Komisji ds. Służb Specjalnych
 
-⭐⭐ ART. 5 — MON określa KIERUNKI DZIAŁANIA SKW/SWW w drodze WYTYCZNYCH
-  (zatwierdzanych przez PRM, jeśli powołano Ministra Koordynatora —
-  w uzgodnieniu z nim). Szefowie SKW/SWW: składają MON roczne PLANY
+⭐⭐ ART. 7 — MON określa KIERUNKI DZIAŁANIA SKW/SWW w drodze WYTYCZNYCH
+  (ZAWSZE zatwierdza je PRM; jeśli powołano Ministra Koordynatora —
+  MON określa je w uzgodnieniu z nim). Szefowie SKW/SWW: składają MON roczne PLANY
   DZIAŁANIA (do 3 miesięcy przed końcem roku) i coroczne SPRAWOZDANIA
   z działalności i wykonania budżetu (do 31 marca, dla PRM i MON)
 
@@ -91,20 +91,22 @@ analogicznym pokryciem dla WOJSKOWYCH służb specjalnych. Zamyka F-59.
 ## 3. WSPÓŁPRACA MIĘDZYNARODOWA I FINANSOWANIE
 
 ```
-⭐⭐ Szefowie SKW/SWW, każdy w zakresie swojej właściwości, MOGĄ
-  podejmować WSPÓŁPRACĘ z właściwymi organami/służbami INNYCH PAŃSTW —
+⭐⭐ ART. 9 — Szefowie SKW/SWW, każdy w zakresie swojej właściwości, MOGĄ
+  podejmować WSPÓŁPRACĘ z właściwymi organami/służbami INNYCH PAŃSTW
+  oraz z organizacjami międzynarodowymi —
   wymaga ZGODY Prezesa Rady Ministrów (PRM przed wyrażeniem zgody
   zasięga opinii MON)
 
 ⭐ Art. 14 — WYŁĄCZENIE stosowania przepisów ustawy o obronie Ojczyzny
-  (Dz.U. 2025 poz. 825 ze zm.) wobec żołnierzy zawodowych na
+  (Dz.U. 2026 poz. 1730 t.j.) wobec żołnierzy zawodowych na
   stanowiskach Szefa SKW/SWW/zastępców — w zakresie ZASAD i TRYBU
   wyznaczania/zwalniania ze stanowisk (⭐ odrębny, szczególny reżim
   kadrowy dla najwyższego kierownictwa tych Służb)
 
-⭐ Art. 15 — powołanie na stanowisko Szefa OSOBY NIEBĘDĄCEJ żołnierzem
-  zawodowym/funkcjonariuszem SKW/SWW = RÓWNOZNACZNE z nawiązaniem
-  stosunku PRACY na podstawie powołania (KP, Dz.U. 2025 poz. 277)
+⭐ Art. 15 — powołanie na stanowisko Szefa lub zastępcy Szefa OSOBY
+  NIEBĘDĄCEJ żołnierzem zawodowym/funkcjonariuszem SKW/SWW =
+  RÓWNOZNACZNE z nawiązaniem stosunku PRACY na podstawie powołania
+  (KP, Dz.U. 2026 poz. 1245 t.j.)
 ```
 
 ---
@@ -115,16 +117,17 @@ naprawy, sygnalizacja tylko orientacyjna)
 ```
 ⚠️ Ustawa zawiera Rozdziały o czynnościach operacyjno-rozpoznawczych
   (m.in. art. 29 — obserwowanie/rejestrowanie obrazu zdarzeń w
-  miejscach publicznych, art. 33 — niejawne nabycie/zbycie/przejęcie
+  miejscach publicznych [ust. 2: zażalenie do prokuratora w 7 DNI od
+  dowiedzenia się o czynnościach], art. 33 — niejawne nabycie/zbycie/przejęcie
   przedmiotów pochodzących z przestępstwa, art. 34 — niejawny nadzór
   nad wytwarzaniem/przemieszczaniem/przechowywaniem/obrotem
   przedmiotami przestępstwa) — analogiczne do uprawnień ABW, ale
   NIEZBADANE szczegółowo w tej sesji. Szefowie SKW/SWW mogą upoważniać
   podległych żołnierzy/funkcjonariuszy do załatwiania spraw w ich
   imieniu, ALE upoważnienie Szefa SKW NIE MOŻE obejmować spraw z art.
-  29 ust. 3, art. 33 ust. 1 i art. 34 ust. 1 (⭐ te najbardziej
-  ingerujące uprawnienia pozostają zastrzeżone dla samego Szefa,
-  bez możliwości delegacji)
+  29 ust. 3, art. 33 ust. 1 i art. 34 ust. 1 oraz art. 31 (kontrola
+  operacyjna) — z wyjątkiem upoważnienia ZASTĘPCY Szefa SKW w zakresie
+  art. 31 ust. 7a (art. 20 ust. 2)
 
 ✅ Kontrola operacyjna SKW — art. 31 ustawy o SKW/SWW; postanowienia wydaje sąd (zażalenie, ust. 10:
   Pierwszy Zastępca PG Prokurator Krajowy i Szef SKW; do zażalenia — odpowiednio KPK); od 31.10.2026

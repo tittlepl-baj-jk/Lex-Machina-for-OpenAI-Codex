@@ -2,10 +2,10 @@
 
 **Akt:** ULicDR (ustawa o licencji doradcy restrukturyzacyjnego) — t.j. Dz.U. 2022 poz. 1007 (po t.j. bez zmian, ELI 2026-11-14).
 **Akt:** PrUp — t.j. Dz.U. 2026 poz. 913 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 452, 456; nie dotyczy art. 157).
-**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony).
+**Akt:** PrRestr — t.j. Dz.U. 2026 poz. 533 (zm. 2026/1206 [OD 2027-01-11: 2026/1206] — art. 4 ust. 2 pkt 4; 2026/176 [OD 2027-02-18: 2026/176] — art. 156 ust. 5 pkt 4 uchylony; 2026/1605 [OD 2028-01-01: 2026/1605] — art. 214 (dokumenty i informacje z art. 37 ustawy o pomocy publicznej; przejściowy art. 23), poza zakresem modułu).
 **Akt:** UKRZ (ustawa o Krajowym Rejestrze Zadłużonych) — t.j. Dz.U. 2025 poz. 1584 (zm. 2025/1792 [OD 2027-06-17: 2025/1792] — art. 9 ust. 5).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Standard jakości:** stosuj `prawo-polskie-v2/krajowe/shared/MODULE-STANDARD-POLISH-LAW.md` oraz `prawo-polskie-v2/krajowe/shared/POLISH-LAW-COMPLETENESS-MATRIX.md`.
 **Status:** moduł NOWY — utworzony 2026-06-14/15 (audyt: pokrycie zawodów
@@ -38,12 +38,9 @@ Ustawa o licencji doradcy restrukturyzacyjnego (z 15.06.2007 — pierwotnie
   Ostatni POTWIERDZONY t.j.: Dz.U. 2022 poz. 1007 (obwieszczenie Marszałka
   Sejmu z 28.04.2022) ✅ VER: isap.sejm.gov.pl 2026-06-15
   → https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20220001007
-  ⚠️ MOŻLIWY NOWSZY T.J. — sprawdź, czy nowelizacja Dz.U. 2025 poz. 1085
-     (poniżej) spowodowała wydanie nowego obwieszczenia o t.j.
 
 Prawo upadłościowe (z 28.02.2003):
   t.j. Dz.U. 2026 poz. 913 ✅ VER: isap.sejm.gov.pl 2026-06-15
-  → obwieszczenie Marszałka Sejmu z 24.03.2025
   → art. 157 i n. — wymogi dla osoby/spółki pełniącej funkcję syndyka
 
 Prawo restrukturyzacyjne (z 15.05.2015):
@@ -87,7 +84,7 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
    2022 poz. 1007 (treść potwierdzona: isap.sejm.gov.pl/.../D20221007.pdf)
 
 2. KTO MOŻE PEŁNIĆ FUNKCJĘ SYNDYKA (art. 157 Prawa upadłościowego, t.j.
-   2025/614 — ✅ VER online 2026-06-15):
+   2026/913):
    → osoba fizyczna z pełną zdolnością do czynności prawnych + licencja
      doradcy restrukturyzacyjnego + konto doradcy restrukturyzacyjnego
      w systemie teleinformatycznym obsługującym postępowanie sądowe
@@ -97,42 +94,45 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
      restrukturyzacyjnego
    → jeśli ustawa wymaga TYTUŁU KWALIFIKOWANEGO DORADCY
      RESTRUKTURYZACYJNEGO — analogiczny wymóg dla spółki
-   → syndyk będący osobą fizyczną = osoba prowadząca pozarolniczą
-     działalność w rozumieniu przepisów o ubezpieczeniach społecznych
-     i świadczeniach opieki zdrowotnej
+   → osoba fizyczna z licencją, która prowadzi pozarolniczą działalność gospodarczą, wykonuje powierzoną
+     funkcję w ramach tej działalności (art. 2 ust. 4 ustawy o licencji; art. 157 PrUp o tym nie stanowi)
+   → wyłączenia: art. 157a PrUp (m.in. wierzyciel, dłużnik, osoba bliska, były nadzorca lub zarządca
+     z wcześniejszej restrukturyzacji); nadzorca i zarządca — art. 24 PrRestr
 
 3. WARUNKI PRZYZNANIA LICENCJI (art. 3 ustawy o licencji — weryfikuj
    aktualne brzmienie, poniżej fragmenty potwierdzone ✅ VER 2026-06-15):
    → obywatelstwo państwa UE/Szwajcaria/EFTA-EOG
    → znajomość języka polskiego w zakresie niezbędnym do wykonywania
      czynności syndyka/nadzorcy/zarządcy
-   → wyższe studia + tytuł magistra lub równoważny (wyjątek przejściowy
-     dla osób z 5-letnią praktyką sprzed wejścia ustawy w życie +
-     dyplom inżyniera sprzed 1990 — przepis historyczny, prawdopodobnie
-     już bez praktycznego znaczenia w 2026, ale sprawdź jeśli sprawa
-     dotyczy "starych" uprawnień)
-   → niekaralność / brak statusu podejrzanego-oskarżonego o przestępstwo
-     z oskarżenia publicznego lub przestępstwo skarbowe
+   → wyższe studia + tytuł magistra lub równorzędny; pełna zdolność do czynności prawnych;
+     nieposzlakowana opinia
+   → w okresie 15 lat przed wnioskiem co najmniej 3 lata zarządzania majątkiem upadłego,
+     przedsiębiorstwem lub jego wyodrębnioną częścią (pkt 6)
+   → niekaralność; brak statusu podejrzanego lub oskarżonego o przestępstwo z oskarżenia
+     publicznego lub skarbowe (pkt 7–8)
+   → pozytywny wynik egzaminu przed Komisją Egzaminacyjną (pkt 10)
    → brak wpisu w rejestrze dłużników niewypłacalnych KRS i braku
      ujawnienia w Krajowym Rejestrze Zadłużonych (art. 2 ust. 1 ustawy
-     o KRZ — **Dz.U. 2025 poz. 1584 t.j.** ✅ [VER] RZĄD 1 2026-09-10o, zero nowelizacji po nim; poprzedni zapis `2021 poz. 1909` — wygaśnięcie aktu)
+     o KRZ — **Dz.U. 2025 poz. 1584 t.j.** ✅ [VER] RZĄD 1 2026-09-10o, po t.j.: 2025/1792 od 2027-06-17; poprzedni zapis `2021 poz. 1909` — wygaśnięcie aktu)
 
 4. NADZÓR: Minister Sprawiedliwości nadzoruje działalność osób
-   posiadających licencję — może cofnąć lub zawieszyć licencję (przesłanki
-   → weryfikuj aktualny rozdział ustawy o licencji w t.j. 2022/1007 lub
-   nowszym).
+   posiadających licencję (art. 20b), bez wkraczania w czynności polecone lub
+   zatwierdzone przez sąd / sędziego-komisarza.
+   Cofnięcie obligatoryjne (art. 18 ust. 1): utrata wymogów z art. 3 ust. 1 pkt 1, 3, 9;
+   dwukrotne odwołanie za nienależyte pełnienie obowiązków (jednokrotne — przy rażącym
+   uchybieniu); wniosek; skazanie za przestępstwo umyślne; uporczywe lub rażące naruszenie prawa
+   stwierdzone w nadzorze. Cofnięcie fakultatywne — ust. 2. Zawieszenie — art. 20.
 
 5. ⚠️ BRAK SAMORZĄDU: w odróżnieniu od adwokata/radcy/notariusza/komornika,
    doradca restrukturyzacyjny NIE MA własnej izby/samorządu zawodowego —
-   nadzór sprawuje organ państwowy (MS), nie korporacja. Postępowanie
-   dyscyplinarne → przed organami MS / sądem, nie przed sądem
-   dyscyplinarnym samorządu.
+   nadzór sprawuje organ państwowy (MS), nie korporacja. Nie ma
+   postępowania dyscyplinarnego: są decyzje MS → do wyboru wniosek o ponowne rozpatrzenie do MS w 14 dni
+   (art. 127 § 3 i art. 129 § 2 KPA) albo od razu skarga do WSA w 30 dni (art. 52 § 3 i art. 53 § 1 PPSA).
 
-6. ⚡ NOWELIZACJA 2025/1085 — KRZ/portal informacyjny: doradcy
-   restrukturyzacyjni mają obowiązek posiadania adresu do doręczeń
-   elektronicznych i jego zgłoszenia celem wpisania na listę osób
-   posiadających licencję — ✅ potwierdzone (komunikat SO Radom 2026-06).
-   Sprawdź dokładny termin i procedurę zgłoszenia w aktualnym t.j.
+6. ADRES DO DORĘCZEŃ ELEKTRONICZNYCH: obowiązek ma doradca restrukturyzacyjny wykonujący zawód
+   (art. 9 ust. 1 pkt 4 ustawy o doręczeniach elektronicznych, Dz.U. 2026 poz. 3 t.j.; nie przy zawieszeniu praw
+   z licencji, ust. 2). Adres jest objęty wpisem na listę (art. 17 ust. 2 pkt 5 ustawy o licencji), a zmianę danych
+   zgłasza się w 30 dni od jej powstania (art. 17 ust. 3). Nie wynika to z nowelizacji 2025/1085.
 ```
 
 ---
@@ -150,8 +150,8 @@ oraz wysokość i sposób wnoszenia opłaty za jego wydanie
   restrukturyzacja) — jeśli oba aspekty, rozdziel
 □ czy doradca działa jako osoba fizyczna czy w ramach spółki handlowej
   (różne wymogi — art. 157 ust. 1 vs ust. 2 Prawa upadłościowego)
-□ czy sprawa dotyczy obowiązku KRZ/adresu do doręczeń elektronicznych
-  (nowelizacja 2025/1085) — jeśli tak, web_search aktualny stan
+□ czy sprawa dotyczy adresu do doręczeń elektronicznych — jeśli tak, art. 9 ustawy
+  o doręczeniach elektronicznych i art. 17 ustawy o licencji (zasada 6)
 □ data decyzji MS / orzeczenia sądu i termin na środek
 ```
 
@@ -167,15 +167,16 @@ obowiązkom, szkoda) lub spór o wynagrodzenie
 Kwalifikacja: postępowanie administracyjne (licencja, nadzór MS) /
   odpowiedzialność cywilna (szkoda wyrządzona przy wykonywaniu czynności —
   KC + przepisy szczególne Prawa upadłościowego/restrukturyzacyjnego) /
-  zarzuty na czynności syndyka w postępowaniu (skarga do sądu
-  upadłościowego/restrukturyzacyjnego) / wynagrodzenie (ustalane przez sąd)
+  zarzuty na czynności syndyka: w upadłości konsumenckiej skarga do sądu upadłościowego w 7 dni,
+  wnoszona do syndyka (art. 491¹²ᵃ PrUp); poza nią nadzór sędziego-komisarza (art. 152, 169a, 170 PrUp)
+  / wynagrodzenie (ustalane przez sąd)
   ↓
 Właściwy organ: MS (licencja) / sąd upadłościowy-restrukturyzacyjny
   (zarzuty na czynności, odwołanie od ukonkretnych decyzji syndyka) /
   sąd cywilny (odpowiedzialność odszkodowawcza) / WSA (kontrola decyzji MS,
   jeśli administracyjna)
   ↓
-Środek: odwołanie od decyzji MS / zarzuty/zażalenie w postępowaniu
+Środek: od decyzji MS odwołanie nie służy — wniosek o ponowne rozpatrzenie albo skarga do WSA / zarzuty/zażalenie w postępowaniu
   upadłościowym-restrukturyzacyjnym / pozew cywilny / skarga WSA
   ↓
 Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUTECZNOSCI.md
@@ -190,13 +191,12 @@ Walidacja: prawo-polskie-v2/krajowe/shared/FORMAL-CHECK.md + shared/WARUNKI-SKUT
 ```
 □ prawidłowy organ (MS / sąd upadłościowy-restrukturyzacyjny / sąd cywilny /
   WSA)
-□ termin na środek — weryfikuj aktualny t.j. (Prawo upadłościowe 2025/614,
-  ustawa o licencji 2022/1007 lub nowszy, Prawo restrukturyzacyjne 2022/2309
-  lub nowszy — wszystkie potencjalnie zmienione przez 2025/1085)
+□ termin na środek — weryfikuj aktualny t.j. (Prawo upadłościowe 2026/913,
+  ustawa o licencji 2022/1007, Prawo restrukturyzacyjne 2026/533)
 □ legitymacja: doradca restrukturyzacyjny / wierzyciel / dłużnik / MS
-□ kontrola ISAP na dzień zdarzenia i na dzień orzekania — TRZY akty
-  (licencja, Pr. upadłościowe, Pr. restrukturyzacyjne) zmieniane jedną
-  nowelizacją 2025/1085, sprawdź każdy odrębnie
+□ kontrola ISAP na dzień zdarzenia i na dzień orzekania — TRZY akty zmienione
+  nowelizacją 2025/1085 od 23.08.2025 (Pr. restrukturyzacyjne, Pr. upadłościowe, ustawa o KRZ) oraz
+  niezmieniona nią ustawa o licencji; sprawdź każdy odrębnie
 ```
 
 ---
@@ -224,7 +224,7 @@ web_search: "cofnięcie licencji doradcy restrukturyzacyjnego Minister Sprawiedl
   od PRZEBIEGU POSTĘPOWANIA upadłościowego/restrukturyzacyjnego
   (mod-PrUpad-upadlosc-restrukturyzacja)?
 □ Czy zastosowano aktualne t.j. WSZYSTKICH TRZECH aktów (licencja, Pr.
-  upadłościowe 2025/614, Pr. restrukturyzacyjne) — sprawdzono wpływ
+  upadłościowe 2026/913, Pr. restrukturyzacyjne 2026/533) — sprawdzono wpływ
   nowelizacji 2025/1085 na każdy z nich?
 □ Czy rozróżniono osobę fizyczną (art. 157 ust. 1) od spółki handlowej
   (art. 157 ust. 2) jako podmiotu pełniącego funkcję syndyka?
@@ -253,7 +253,7 @@ web_search: "cofnięcie licencji doradcy restrukturyzacyjnego Minister Sprawiedl
 
 | Źródło | URL | Zakres |
 |---|---|---|
-| ISAP — tekst jednolity | isap.sejm.gov.pl | Dz.U. 2022 poz. 1007 (licencja), 2025 poz. 614 (Pr. upadłościowe), 2022 poz. 2309 (Pr. restrukturyzacyjne), 2025 poz. 1085 (nowelizacja) |
+| ISAP — tekst jednolity | isap.sejm.gov.pl | Dz.U. 2022 poz. 1007 (licencja), 2026 poz. 913 (Pr. upadłościowe), 2026 poz. 533 (Pr. restrukturyzacyjne), 2025 poz. 1085 (nowelizacja) |
 | Ministerstwo Sprawiedliwości | gov.pl/web/sprawiedliwosc | Nadzór nad licencjami, listy doradców |
 | Krajowy Rejestr Zadłużonych | krz.ms.gov.pl | Rejestr, obwieszczenia |
 | Orzecznictwo NSA/SN | orzeczenia.nsa.gov.pl / sn.pl | Kontrola decyzji MS, odpowiedzialność cywilna |

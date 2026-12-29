@@ -1,11 +1,11 @@
 # mod-wyroby-medyczne — Ustawa o wyrobach medycznych
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103).
-**Akt:** UJOZ (ustawa o jakości w opiece zdrowotnej i bezpieczeństwie pacjenta) — akt pierwotny, bez t.j.: Dz.U. 2023 poz. 1692.
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
+**Akt:** UJOZ (ustawa o jakości w opiece zdrowotnej i bezpieczeństwie pacjenta) — akt pierwotny, bez t.j.: Dz.U. 2023 poz. 1692 (zm.: 2026/1007 od 2026-08-11 — art. 22 ust. 6 (4 miesiące zamiast 12), 24 ust. 3 (dodany); 2026/1713 [OD 2026-12-31: 2026/1713] — art. 7 pkt 2, 11 ust. 7 pkt 2).
 **Akt:** UWM (ustawa o wyrobach medycznych) — t.j. Dz.U. 2024 poz. 1620.
-**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UPB (ustawa o produktach biobójczych) — t.j. Dz.U. 2026 poz. 1502 (obwieszczenie z 6.11.2026, stan prawny na 2026-11-05; obejmuje 2025/1716 — art. 3, 7, 8, 11, 12, 13, 17, 19, 20, 21, 23, 24, 26, 27, 28, 29, 30, i 2025/1709 — art. 6, 6a, 45, 45a; poza t.j.: art. 2–6 ustawy 2025/1716 i art. 15 ustawy 2025/1709; brak zmian po t.j. — ELI 2026-11-19; przyszłe ujęte w t.j.: 2025/1716 [OD 2031-01-01: 2025/1716] — art. 17 ust. 2 pkt 3 (uchylony), 17 ust. 4 (uchylony), 20 ust. 2a (dodany), 43).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 > **Status:** wydzielony 2026-06-12 z mod-PrFarm-prawo-farmaceutyczne.md (CZĘŚĆ IX)
 > jako samodzielny moduł — zgodnie z zasadą "jeden moduł = jeden akt prawny"
@@ -29,18 +29,22 @@ Rozporządzenie UE MDR 2017/745: obowiązuje bezpośrednio w Polsce
 Rozporządzenie UE IVDR 2017/746: wyroby do diagnostyki in vitro
 
 Organy: Prezes URPL (Urząd Rejestracji Produktów Leczniczych, Wyrobów
-        Medycznych i Produktów Biobójczych — rejestr, nadzór), GIF, inspekcja sanitarna
+        Medycznych i Produktów Biobójczych — organ właściwy i nadzór rynku, art. 3 ust. 1 UWM);
+        GIF, GIS i inne organy tylko współpracują i powiadamiają Prezesa Urzędu (art. 4)
 Rejestr wyrobów medycznych: EUDAMED (baza UE) oraz baza krajowa URPL
 
 Klasyfikacja (MDR):
-  → Klasa I (niskie ryzyko): samoocena zgodności
+  → Klasa I (niskie ryzyko): samoocena; wyrób sterylny, z funkcją pomiarową lub narzędzie
+    chirurgiczne wielokrotnego użytku — jednostka notyfikowana w tym zakresie (art. 52 ust. 7 MDR)
   → Klasa IIa, IIb, III (wysokie ryzyko): jednostka notyfikowana (NB)
   → Klasa III + wyroby implantowalne: obowiązkowo jednostka notyfikowana
 
 Ocena kliniczna: obowiązkowa przed wprowadzeniem do obrotu
 Zdarzenia niepożądane i incydenty: obowiązek zgłoszenia do Prezesa URPL
-  → terminy zgłoszenia zróżnicowane wg powagi incydentu — weryfikuj
-    aktualne terminy w MDR art. 87 i wytycznych MDCG przed powołaniem
+  → terminy producenta od powzięcia wiadomości (art. 87 ust. 3–5 MDR): poważny incydent
+    15 DNI; zgon lub nieprzewidziane poważne pogorszenie stanu zdrowia 10 DNI; poważne zagrożenie
+    zdrowia publicznego 2 DNI; można złożyć zgłoszenie wstępne (ust. 6)
+  ✅ [VER] RZĄD 1 2026-12-23, CELEX 02017R0745-20261109
 ```
 
 ### Obowiązki podmiotów gospodarczych (MDR)
@@ -49,9 +53,10 @@ Zdarzenia niepożądane i incydenty: obowiązek zgłoszenia do Prezesa URPL
 WYTWÓRCA:
   → System zarządzania jakością + dokumentacja techniczna
   → Ocena zgodności (samoocena lub z udziałem jednostki notyfikowanej — wg klasy)
-  → Oznakowanie CE — wymagane przed wprowadzeniem do obrotu w UE
+  → Oznakowanie CE — wymagane przed wprowadzeniem do obrotu w UE; WYJĄTEK: wyroby wykonane
+    na zamówienie i badane wyroby (art. 20 ust. 1 MDR)
   → System UDI: przypisanie unikalnego identyfikatora wyrobu + rejestracja w EUDAMED
-  → Nadzór po wprowadzeniu do obrotu (PMS) — dla klasy I; okresowe raporty
+  → Nadzór po wprowadzeniu do obrotu (PMS) — wszystkie klasy; raport PMS dla klasy I; okresowe raporty
     o bezpieczeństwie (PSUR) — dla klas IIa/IIb/III
   → Przechowywanie dokumentacji technicznej, deklaracji zgodności i certyfikatów:
     ✅ POTWIERDZONE 2026-07-30: co najmniej **10 LAT** od wprowadzenia
@@ -59,12 +64,16 @@ WYTWÓRCA:
     (art. 10 ust. 8 MDR), a dla WYROBÓW DO IMPLANTACJI — co najmniej
     **15 LAT** — potwierdzone jednogłośnie w 8+ zgodnych źródłach
     (pacjentwbadaniach.abm.gov.pl [Rząd 1], cemed.info, iso.org.pl)
-  → Producenci spoza UE: obowiązek wyznaczenia osoby odpowiedzialnej za zgodność
-    regulacyjną (PRRC) lub stały dostęp do takiej osoby
+  → KAŻDY producent: osoba odpowiedzialna za zgodność regulacyjną (PRRC) w organizacji;
+    mikro- i mali przedsiębiorcy — stały dostęp do takiej osoby (art. 15 ust. 1–2 MDR)
+  → Producent spoza UE: upoważniony przedstawiciel w UE (art. 11 MDR), także z dostępem do PRRC (art. 15 ust. 6)
 
 IMPORTER / DYSTRYBUTOR:
   → Odrębne, własne obowiązki weryfikacyjne wynikające z MDR (rozdz. II) —
     kontrola oznakowania CE, dokumentacji, identyfikowalności
+  → DYSTRYBUTOR z siedzibą w RP: wpis do krajowego wykazu dystrybutorów Prezesa Urzędu — każdy
+    wyrób sprowadzony po raz pierwszy, 7 DNI od sprowadzenia pierwszego wyrobu na terytorium
+    RP (art. 21 ust. 2–5 UWM)
   → Weryfikuj aktualny zakres obowiązków w MDR przed powołaniem
 
 EUDAMED:
@@ -75,6 +84,8 @@ EUDAMED:
     ogłoszenia jego pełnej funkcjonalności w Dzienniku Urzędowym UE
     (rozp. (UE) 2024/1860, zmiana art. 34 MDR/IVDR) — weryfikuj aktualny status
     modułów: health.ec.europa.eu/medical-devices-eudamed
+  → Od 28.05.2026 obowiązkowe: podmioty, wyroby/UDI, jednostki notyfikowane i certyfikaty,
+    nadzór rynku; obserwacja (vigilance) i badania kliniczne — sprawdź status u źródła
 ```
 
 ---
@@ -86,7 +97,7 @@ EUDAMED:
   substancję czynną — rozgraniczenie kwalifikacji)
 - DR-11 (cyfrowe/RODO) — gdy wyrób medyczny zawiera oprogramowanie z AI
   (→ BAS-W36, AI Act — wyroby medyczne jako systemy wysokiego ryzyka,
-  termin 02.08.2027 dla komponentów podlegających odrębnym normom)
+  termin 02.08.2028 dla zał. I — art. 113 po zmianie rozp. (UE) 2026/1744)
 
 ---
 
@@ -100,9 +111,9 @@ EUDAMED:
 □ Oznakowanie CE i UDI przypisane?
 □ Rola podmiotu: wytwórca / importer / dystrybutor / upoważniony przedstawiciel
   — czy obowiązki właściwe dla tej roli zostały zidentyfikowane?
-□ Producent spoza UE — czy wyznaczono PRRC (osobę odpowiedzialną za zgodność)?
+□ Czy producent ma PRRC? Producent spoza UE — czy wyznaczył upoważnionego przedstawiciela?
 □ Czy zgłoszono zdarzenie niepożądane do Prezesa URPL w aktualnym terminie
-  (weryfikuj MDR art. 87 + wytyczne MDCG — terminy zależą od powagi incydentu)?
+  (art. 87 MDR: 15 / 10 / 2 dni)?
 □ Status modułów EUDAMED zweryfikowany (czy obowiązkowy dla tego zgłoszenia)?
 □ Czy wyrób zawiera komponent AI? → sprawdź BAS-W36 (DR-11/DR-04)
 ```

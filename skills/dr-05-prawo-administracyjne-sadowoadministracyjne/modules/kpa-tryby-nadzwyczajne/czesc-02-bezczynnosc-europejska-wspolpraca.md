@@ -1,7 +1,7 @@
 # KPA — część 2: bezczynność, przewlekłość, europejska współpraca administracyjna
 
 **Akt:** KPA — t.j. Dz.U. 2025 poz. 1691 (stan 2025-11-03).
-**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 1, 2, 175; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia)).
+**Akt:** PPSA — t.j. Dz.U. 2026 poz. 143 (zm. 2025/1882 od 2026-03-01 — art. 175 § 3 pkt 1; 2026/846 od 2026-06-26 — art. 53 § 1, 264 § 2; 2023/1860 [OD 2029-10-01: 2023/1860] — art. 66 (doręczenia); 2020/2320 [OD 2029-10-01: 2020/2320] — art. 12b, 37, 37a, 46, 47, 48, 49a, 54, 65, 65a (dodany), 65b (dodany), 67, 70, 74a (uchylony), 75, 77, 83, 156).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy i progi porównane z t.j.).
 
 > Część modułu `mod-KPA-tryby-nadzwyczajne-i-strategia.md` (podział
@@ -32,6 +32,11 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
     art. 61 §3, sekcja 2c innego pliku RODZINY)
     ⭐ **1 MIESIĄC** — postępowanie ODWOŁAWCZE, liczony OD dnia
     otrzymania ODWOŁANIA przez organ II instancji
+  §3a: postępowanie UPROSZCZONE — niezwłocznie, najpóźniej 1 MIESIĄC
+  ⭐⭐ §5: do terminów NIE wlicza się: terminów ustawowych na dokonanie
+    określonych czynności, doręczania publiczną usługą HYBRYDOWĄ,
+    zawieszenia, MEDIACJI oraz opóźnień z winy STRONY albo przyczyn
+    niezależnych od organu — odlicz je PRZED ponagleniem (art. 37 §3a)
 
 ⭐⭐ ART. 36 — OBOWIĄZEK zawiadomienia O zwłoce:
   §1: KAŻDY przypadek niezałatwienia sprawy W terminie Z art. 35 (LUB
@@ -44,8 +49,10 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
 ⭐⭐⭐ ART. 37 — PONAGLENIE (⚠️ instytucja Z nowelizacji 2017 r. —
   ZASTĄPIŁA dawne "zażalenie DO organu wyższego stopnia"; NIE
   MYLIĆ z zażaleniem NA postanowienie, art. 141-144 KPA):
-  §1: SŁUŻY, gdy: 1) NIE załatwiono sprawy W terminie z art. 35 LUB
-    wskazanym zgodnie Z art. 36 §1 (⭐ BEZCZYNNOŚĆ), 2) postępowanie
+  §1: SŁUŻY, gdy: 1) NIE załatwiono sprawy W terminie z art. 35 (LUB
+    przepisów szczególnych) ANI W terminie wskazanym zgodnie Z art. 36
+    §1 (⭐ BEZCZYNNOŚĆ — upłynąć muszą OBA terminy, jeżeli organ
+    wyznaczył nowy), 2) postępowanie
     PROWADZONE dłużej niż NIEZBĘDNE do załatwienia SPRAWY (⭐
     PRZEWLEKŁOŚĆ — DWIE odrębnie zdefiniowane PODSTAWY, różne OD
     siebie)
@@ -53,7 +60,8 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
   §3: WNOSI się: 1) DO organu wyższego stopnia ZA pośrednictwem
     organu prowadzącego POSTĘPOWANIE, 2) DO organu prowadzącego
     postępowanie — GDY brak organu wyższego STOPNIA
-  ⭐⭐⭐ §3a: ponaglenie wniesione PRZED upływem terminu Z art. 35 —
+  ⭐⭐⭐ §3a: ponaglenie wniesione PRZED upływem terminu Z art. 35 albo
+    przepisów szczególnych —
     organ POZOSTAWIA je BEZ ROZPOZNANIA, przepisów §4-8 NIE stosuje
     się (⭐ zabezpieczenie PRZED przedwczesnym ponagleniem)
   §4: organ MUSI przekazać ponaglenie organowi WYŻSZEGO stopnia BEZ
@@ -87,9 +95,11 @@ starym mechanizmem "zażalenia do organu wyższego stopnia")
   Krok 2: Skarga do WSA (art. 53 §2b PPSA) — SKŁADANA za
     pośrednictwem organu, PO wniesieniu ponaglenia (⭐ NIE trzeba
     czekać NA rozpatrzenie ponaglenia — wystarczy je WNIEŚĆ)
-  → WSA MOŻE: zobowiązać organ DO działania + stwierdzić
-    bezczynność/przewlekłość (Z oceną RAŻĄCEGO naruszenia prawa) +
-    wymierzyć GRZYWNĘ + przyznać SUMĘ pieniężną stronie
+  → WSA, uwzględniając skargę, ZOBOWIĄZUJE organ DO działania i STWIERDZA
+    bezczynność/przewlekłość (Z oceną RAŻĄCEGO naruszenia prawa, art. 149
+    § 1–1a PPSA); MOŻE ponadto, z urzędu albo na wniosek,
+    wymierzyć GRZYWNĘ LUB przyznać skarżącemu SUMĘ pieniężną (do
+    połowy kwoty z art. 154 § 6 PPSA) — art. 149 § 2 PPSA
 
 Potwierdzone bezpośrednio w Rządzie 1 (isap.sejm.gov.pl —
 D20250001691, tekst jednolity Dz.U. 2025 poz. 1691) dla art. 35 i

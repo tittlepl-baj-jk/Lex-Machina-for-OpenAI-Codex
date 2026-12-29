@@ -1,6 +1,6 @@
 ---
 name: dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka
-version: "3.26"
+version: "3.41"
 description: "Prawo UE, międzynarodowe i prawa człowieka: prawo pierwotne i wtórne UE, TSUE, EKPC/ETPC, traktaty, kolizje jurysdykcji i standardy praw człowieka."
 dependencies:
   requires:
@@ -124,7 +124,8 @@ PRAWO PIERWOTNE UE I PROCEDURY TSUE:
                pierwszeństwo prawa UE (Simmenthal/Costa); bezpośredni skutek
                (wertykalny/horyzontalny); odpowiedzialność odszkodowawcza państwa
                (Francovich/Brasserie du Pêcheur — art. 417¹ § 1 KC);
-               rozporządzenia kolizyjne: Bruksela Ia, Rzym I/II, ENZ, ESCP)
+               rozporządzenia kolizyjne i procesowe są w innych modułach:
+               Rzym I/II → mod-PMPP; Bruksela Ia, ENZ, ESCP → mod-KPC-egzekucja-transgraniczna-UE)
 
 PRAWA CZŁOWIEKA — STRASBURG:
   [✓] OK    mod-EKPC-ETPC-prawa-czlowieka
@@ -167,7 +168,8 @@ NATO I UMOWY OBRONNE:
               (Traktat Waszyngtoński Dz.U. 2000 poz. 970;
                SOFA Dz.U. 2000 nr 21 poz. 257;
                art. 5 — klauzula wzajemnej obrony; jurysdykcja nad obcymi żołnierzami;
-               art. 42 TUE — wspólna obrona UE; zgoda Sejmu art. 117 Konstytucji)
+               art. 42 TUE — wspólna obrona UE; stan wojny: Sejm, art. 116; użycie
+               Sił Zbrojnych poza granicami: umowa ratyfikowana lub ustawa, art. 117 Konstytucji)
 
 GRANICE I RUCH OSOBOWY:
   [✓] NOWY  mod-maly-ruch-graniczny
@@ -217,8 +219,8 @@ PRAWO DYPLOMATYCZNE I KONSULARNE:
               (utworzony 2026-08-20 — naprawa F-61: Konwencja genewska
                i Protokół nowojorski miały ZERO wzmianek na poziomie
                traktatowym [dr-05 wspominał tylko ogólnie, bez numerów
-               artykułów]. Definicja uchodźcy — 5 przesłanek
-               kumulatywnych + klauzule ustania [1C] i wyłączające
+               artykułów]. Definicja uchodźcy — 5 przyczyn
+               prześladowania, wystarczy jedna + klauzule ustania [1C] i wyłączające
                [1F, zbrodnie wojenne] [art. 1]; zasada NON-REFOULEMENT
                z 2 wyjątkami zamkniętymi [art. 33 — status zbliżony do
                ius cogens]; niekaranie za nielegalny wjazd przy
@@ -228,8 +230,8 @@ PRAWO DYPLOMATYCZNE I KONSULARNE:
                tylko z 2 przesłanek [art. 32]; mechanizm Protokołu 1967
                [odczyt Konwencji bez cezury czasowej, art. 1/3/4/16/33
                niederogowalne zastrzeżeniami]. ⚠️ [NIEWERYFIKOWANE
-               RZĄD 1] większość treści; numer Dz.U. Protokołu
-               niepotwierdzony)
+               RZĄD 1] większość treści; Protokół: Dz.U. 1991 nr 119
+               poz. 517)
 
 NARZĘDZIE METODYCZNE:
   [✓] OK    mod-rejestr-zrodla-prawa-lifecycle
@@ -254,6 +256,7 @@ view dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/MAPA-AKTOW.md
 ```
 
 Akt bez wiersza w mapie: katalog wszystkich obowiązujących tekstów jednolitych dziedziny w konwencji modułów (t.j., zmiany po t.j., moduły) — `dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/KATALOG-TJ.md`. Brzmienie przepisu zawsze z ELI.
+Wzory urzędowe dziedziny (rozporządzenia ze wzorami, formularze urzędów; przed użyciem sprawdź aktualność — `JUR:wzory-urzedowe`) — `dr-14-prawo-ue-miedzynarodowe-prawa-czlowieka/WZORY-URZEDOWE.md`.
 
 ## Mapa pokrycia treściowego (planowanie rozwoju skilla)
 

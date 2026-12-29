@@ -8,7 +8,8 @@ source_policy: "RZĄD 1 ELI / tekst ujednolicony"
 
 # Zwolnienia grupowe — current-state COV
 
-**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³d, 94³, 94³ᵃ: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
+**Akt:** UZwG (ustawa o szczególnych zasadach rozwiązywania stosunków pracy z przyczyn niedotyczących pracowników) — t.j. Dz.U. 2026 poz. 1195 (po t.j. bez zmian, ELI 2026-12-22).
+**Akt:** KP — t.j. Dz.U. 2026 poz. 1245 (stan 2026-08-27; zm. 2026/1046 od 2026-11-05 — art. 18³ᵃ, 18³ᵈ, 18³ᵉ, 18³ᶠ (dodany), 18³ᵍ (dodany), 94, 94³, 94³ᵃ (dodany), 104¹: mobbing i równe traktowanie, oba brzmienia w t.j. z odnośnikami).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
 **Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -17,10 +18,10 @@ source_policy: "RZĄD 1 ELI / tekst ujednolicony"
 Ustawa z 13 marca 2003 r. o szczególnych zasadach rozwiązywania z pracownikami
 stosunków pracy z przyczyn niedotyczących pracowników.
 
-**T.j.: **Dz.U. 2026 poz. 1195 t.j.** ✅ [VER] RZĄD 1 2026-09-10r (poprzednio 2025 poz. 570 — wygaśnięcie aktu)**, z późniejszymi zmianami. ELI publikuje tekst
-ujednolicony opracowany m.in. na podstawie **Dz.U. 2026 poz. 1195 t.j.** ✅ [VER] RZĄD 1 2026-09-10r (poprzednio 2025 poz. 570 — wygaśnięcie aktu) i 1661.
+**T.j.: Dz.U. 2026 poz. 1195** (poprzednio 2025 poz. 570); uwzględnia zmianę
+z Dz.U. 2025 poz. 1661.
 
-- https://eli.gov.pl/eli/DU/2025/570/ogl
+- https://eli.gov.pl/eli/DU/2026/1195/ogl
 
 ## 2. Mapa całej obowiązującej regulacji
 
@@ -28,7 +29,7 @@ ujednolicony opracowany m.in. na podstawie **Dz.U. 2026 poz. 1195 t.j.** ✅ [VE
 |---|---|---|
 | art. 1 | przesłanki stosowania ustawy i progi zwolnienia grupowego | `mod-ustawa-zwolnienia-grupowe.md` |
 | art. 2 | konsultacja, zakres informacji, PUP, reprezentacja pracowników | jw. |
-| art. 3 | porozumienie / regulamin i zasady postępowania | jw. |
+| art. 3 | porozumienie (20 dni od zawiadomienia) / regulamin i zasady postępowania; wpis informacji o porozumieniu do Krajowej Ewidencji Układów Zbiorowych Pracy (ust. 6, od 13.12.2025) | jw. |
 | art. 4 | zawiadomienie PUP i kopia dla reprezentacji pracowników | jw. |
 | art. 5 | relacja do KP i szczególnej ochrony; wypowiedzenie warunków | jw. + aktualny KP |
 | art. 6 | moment wypowiedzenia i rozwiązania stosunku pracy | jw. |

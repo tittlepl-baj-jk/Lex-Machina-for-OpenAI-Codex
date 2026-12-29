@@ -1,7 +1,7 @@
 # Kwalifikator karnomaterialny — część 2: zdrowie, życie, pobicia
 
-**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. 2026/1466 [OD 2026-11-21: 2026/1466] — art. 42, 84).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: zagrożenia karą i terminy porównane z t.j.).
+**Akt:** KK — t.j. Dz.U. 2026 poz. 1342 (zm. po t.j., w mocy: 2026/1466 od 2026-11-21 — art. 42 § 1b, 1c, 2, art. 84 § 2).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: zagrożenia karą i terminy porównane z t.j.).
 
 > Część modułu `mod-KK-kwalifikator-karnomaterialny.md` (podział 2026-08-20,
 > naprawa F-78 — plik źródłowy przekroczył 2000 linii). Pełny indeks i
@@ -50,13 +50,18 @@ JAK POWAŻNY JEST USZCZERBEK?
 │
 ├─ Naruszenie czynności ciała / rozstrój zdrowia DO 7 DNI
 │   └─ → ART. 157 §2 KK — LEKKI USZCZERBEK
-│        Kara: grzywna / ograniczenie wolności / do 1 roku PW
-│        Tryb: prywatnoskargowy
+│        Kara: grzywna / ograniczenie wolności / do 2 lat PW
+│        Tryb: prywatnoskargowy, chyba że pokrzywdzonym jest osoba najbliższa
+│        zamieszkująca wspólnie ze sprawcą (art. 157 §4 KK)
 │
 ├─ Naruszenie czynności ciała / rozstrój zdrowia POWYŻEJ 7 DNI
 │   └─ → ART. 157 §1 KK — ŚREDNI USZCZERBEK
 │        Kara: 3 miesiące – 5 lat PW
 │        Tryb: z urzędu
+│        Nieumyślnie (§1 lub §2) → art. 157 §3: grzywna / ograniczenie wolności / do roku PW;
+│        osoba najbliższa — ściganie §3 na jej wniosek (§5)
+│        Skutek do 7 dni (§2 lub §3) → z oskarżenia prywatnego, chyba że pokrzywdzonym
+│        jest osoba najbliższa zamieszkująca wspólnie ze sprawcą (§4)
 │
 └─ Ciężki uszczerbek (utrata zmysłu, kalectwo, choroba nieuleczalna, zagrożenie życia)
     └─ → ART. 156 §1 KK — CIĘŻKI USZCZERBEK
@@ -111,7 +116,7 @@ START: Czy sprawca umyślnie (zamiar bezpośredni LUB ewentualny) pozbawił
     ├─ TYPY KWALIFIKOWANE (surowsze):
     │   ├─ ART. 148 §2 KK — szczególne okrucieństwo / w związku z wzięciem
     │   │   zakładnika, zgwałceniem albo rozbojem / motywacja zasługująca
-    │   │   na szczególne potępienie / użycie broni palnej lub materiałów
+    │   │   na szczególne potępienie / użycie materiałów
     │   │   wybuchowych → nie krócej niż 15 lat albo dożywocie (⚠️weryfikuj)
     │   └─ ART. 148 §3 KK — zabicie jednym czynem >1 osoby / sprawca
     │       wcześniej prawomocnie skazany za zabójstwo / zabójstwo
@@ -132,7 +137,7 @@ START: Czy sprawca umyślnie (zamiar bezpośredni LUB ewentualny) pozbawił
     │       zastosować nadzwyczajne złagodzenie lub odstąpić od wymierzenia kary
     │
     └─ PRZYGOTOWANIE do zabójstwa (§1-3) → ART. 148 §5 KK — karalne
-        odrębnie od usiłowania (wprowadzone nowelizacją 2023)
+        odrębnie od usiłowania, od 2 do 15 lat (wprowadzone nowelizacją 2023)
 
 ⚠️ Sprawę o zabójstwo rozpoznaje SĄD OKRĘGOWY, w składzie z ławnikami przy
 zagrożeniu dożywociem (art. 28 §4 KPK) — nie ma w Polsce ławy przysięgłych.
@@ -152,8 +157,9 @@ osoby wzajemnie się atakowały bez podziału na ofiarę/napastnika?
 │  spowodowanie uszczerbku (art. 156/157) lub naruszenie nietykalności
 │  (art. 217)
 │
-├─ Narażenie na niebezpieczeństwo utraty życia LUB skutek z art. 156 §1
-│  (ciężki uszczerbek) lub art. 157 §1 (średni/lekki uszczerbek)
+├─ Narażenie człowieka na bezpośrednie niebezpieczeństwo utraty życia albo
+│  nastąpienia skutku z art. 156 §1 (ciężki uszczerbek) lub art. 157 §1
+│  (średni uszczerbek) — skutek NIE musi nastąpić, wystarcza narażenie
 │   → ART. 158 §1 KK — od 3 miesięcy do 5 lat
 │   ⚠️ Karalny jest sam UDZIAŁ w zdarzeniu — NIE trzeba dowieść, kto
 │   zadał decydujący cios; wystarczy świadomy, czynny udział, jeśli
@@ -163,8 +169,8 @@ osoby wzajemnie się atakowały bez podziału na ofiarę/napastnika?
 │   → ART. 158 §2 KK — od 1 roku do 10 lat
 │
 ├─ Następstwem jest ŚMIERĆ człowieka
-│   → ART. 158 §3 KK — od 2 do 15 lat (jedna z najsurowiej karanych
-│     zbrodni nie będących zabójstwem)
+│   → ART. 158 §3 KK — od 2 do 15 lat (występek, nie zbrodnia — dolna
+│     granica poniżej 3 lat, art. 7 §2 KK)
 │
 └─ UŻYCIE broni palnej, noża lub INNEGO PODOBNIE NIEBEZPIECZNEGO
    PRZEDMIOTU podczas bójki/pobicia (orzecznictwo: również pies rasy

@@ -1,6 +1,6 @@
 ---
 name: pisma-procesowe-v3
-version: "5.60"
+version: "5.83"
 type: executive-pisma
 status: production
 description: "Zaawansowane pisma procesowe: pozwy, odpowiedzi, apelacje, zażalenia i inne pisma wymagające strategii, faktów, dowodów, weryfikacji prawa i finalnej walidacji dokumentu."
@@ -348,7 +348,9 @@ na bardziej stanowczy/neutralny/negocjacyjny", "wygładź styl", "sprawdź i
 popraw" (po raporcie z KROK F przewodnika).
 
 → TAK: przejdź do `modules/MOD-REDAKCJA.md` — NIE wykonuj W1-W2-W3, NIE
-  sprawdzaj Testu B/C.
+  sprawdzaj Testu B/C. ⛔ Wyjątek od pominięcia W3 (F-243): przed plikiem zawsze
+  `shared/MOD-REJESTR-TWIERDZEN.md` RT-1, RT-4, RT-5 (narzędzie) i RT-7 (recenzja zmian),
+  także dla „drobnej poprawki” wcześniej oddanego pisma.
 → NIE: przejdź do Testu B.
 
 Test A ma priorytet — jeśli użytkownik dostarczył gotowe pismo i prosi
@@ -408,8 +410,9 @@ Gdy brak danych: view shared/INTAKE-GAP.md
 > NIE redaguj treści pisma w tej wiadomości.
 > NIE podawaj pełnych numerów Dz.U.
 > NIE podawaj sygnatur orzeczeń.
-> Po ukończeniu W1 — ZATRZYMAJ SIĘ i czekaj na zatwierdzenie przez użytkownika.
-> Przejście do W2 wymaga wyraźnej zgody: "tak" / "dalej" / "redaguj" / "ok".
+> Po ukończeniu W1 wyświetl raport W1 i idź dalej według CP-GATE §3C: STOP tylko na CP DECYZYJNYM
+> (np. CP-1b — wybór strategii). W trybie „pełne checkpointy” / „krok po kroku” czekaj na zgodę
+> użytkownika: "tak" / "dalej" / "kontynuuj" / "redaguj" / "ok".
 
 > Cel W1: ustalić co dowodzimy, czym, i jakie przepisy będą potrzebne (lista robocza).
 
@@ -482,6 +485,7 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
            (subsumpcja — per każda przesłanka osobno)
   → ET-Q3: Czy przepisy z materiału dowodowego są PRAWIDŁOWE?
            (nie przepisuj — weryfikuj samodzielnie)
+  → ET-2K: KOMPLETNOŚĆ ŻĄDAŃ — każda pozycja z JUR:pisma-zadania-uboczne: ZGŁASZAM / POMIJAM / DO DECYZJI + powód
   → Raport ET-4: ZATWIERDZONE / EWENTUALNE / WYELIMINOWANE
 
   WYNIK:
@@ -505,6 +509,19 @@ KROK ET: Eliminacja tez i weryfikacja przepisów
 > PT-3 styl kancelaryjny, objętość według sprawy, papier firmowy z numeracją stron,
 > PT-4 czysty tekst dla sądu, PT-5 kontrola w W3.
 > Razem z `shared/MOD-ATAK-NA-SWIADKA.md` SW-A1b, SW-A10, SW-CYT, SW-ZRODLA, SW-W4.
+
+### W1.2c-RT — REJESTR SPRAWY (⛔ OBOWIĄZKOWE, F-243)
+
+> `view shared/MOD-REJESTR-TWIERDZEN.md` → RT-0: `rejestr.json` (sprawy równoległe klienta,
+> fakty znane tylko z relacji klienta, role osób). Każdą korektę użytkownika dopisz od razu.
+> W W3 i przy każdej kolejnej wersji: RT-1…RT-7 i RT-9 przed ST-FINAL (wiersz RT). Niewykonane = W1-RT ✗.
+
+### W1.2c-AA — AUDYT AKT (⛔ OBOWIĄZKOWE w odpowiedzi na pismo przeciwnika i piśmie w toku sprawy, F-249)
+
+> `view shared/MOD-AUDYT-AKT.md` → E1 lektura partiami (czytelnicy wg `shared/references/AUDYT-AKT-CZYTELNIK.md`,
+> ALARM do użytkownika od razu) → E2 `shared/tools/walidator_odczytu.py sprawdz` do `STATUS: KOMPLETNY`
+> → E3 synteza AA-1…AA-6 jednym przebiegiem → E4 pismo etapami od W1.3. Pytania AA-5 zadaj przed W2.
+> Manifest AA-6 = wejście recenzji W3.7 (R-17). Brak bloku AUDYT-AKT przed W1.3 = W1-AA ✗.
 
 ### W1.2c-PRE — KARTY DOWODOWE I ŁAŃCUCHY (gdy ≥2 dokumenty dostarczone)
 
@@ -737,7 +754,7 @@ view shared/MOD-DLUGIE-PISMO.md                   (pismo ponad ok. 10 stron: ===
                                                                      W3 na długim projekcie: tylko ZMIANA SEKCJI)
 view pisma-procesowe-v3/modules/MOD-DOWODY.md     (gdy są dowody)
 view pisma-procesowe-v3/modules/MOD-OBAL.md       (gdy riposta/odpowiedź)
-view JUR:pisma-oplaty     (gdy pismo wszczynające)
+view JUR:pisma-oplaty     (gdy pismo wszczynające lub zaskarżające: pozew, powództwo, apelacja, zażalenie, skarga)
 view pisma-procesowe-v3/modules/MOD-ADMIN.md      (gdy sprawa adm./KPA/WSA)
 view dr-12-sadownictwo-prokuratura-zawody-prawnicze/modules/mod-wlasciwosc-miejscowa-sadow-powszechnych.md
                                                   (⛔ OBOWIĄZKOWE dla pisma do sądu bez sądu w aktach:
@@ -840,6 +857,13 @@ view shared/STRATEGIA-PROCESOWA.md                (⛔ OBOWIĄZKOWE — zawsze p
 ⛔ ZAKAZ-9 (nowy): NIE przechodzij do W3 bez wyświetlonego RAPORTU D z W2.4.
    Naruszenie = błąd krytyczny pipeline — powróć do W2.4 i wykonaj go retroaktywnie.
 
+### W2.5 — KONTROLA MERYTORYCZNA (⛔ OBOWIĄZKOWE przy wnioskach procesowych i odpowiedzi na pismo przeciwnika, F-250)
+
+> `view shared/MOD-KONTROLA-MERYTORYCZNA.md` → KM-1…KM-7 na gotowym projekcie, KM-6 `shared/tools/lint_pisma.py` (exit 0).
+> Każda proponowana poprawka – własna, z KM albo od recenzenta – przed pokazaniem użytkownikowi: KM-9
+> `shared/tools/kontrola_poprawki.py poprawka` (0 BŁĘDÓW). Zestaw zmian wchodzi do pisma dopiero po KM-8
+> (ślepy test ról MOD-PEER-REVIEW, `kontrola_poprawki.py slepota` PASS). Brak bloku KONTROLA-MERYTORYCZNA przed W3 = W2-KM ✗.
+
 ---
 
 <!-- lex:wczytaj-gdy: KOLEJNA-TURA -->
@@ -854,7 +878,7 @@ view shared/STRATEGIA-PROCESOWA.md                (⛔ OBOWIĄZKOWE — zawsze p
 > ⛔ Każdy ⚠️On (orzeczenie powołane w piśmie — CYTAT LUB GOŁE POWOŁANIE NA
 >   POPARCIE TEZY) musi mieć **status GRAD z shared/WERYFIKACJA-SLAD.md
 >   (GRAD-1..4), nie samą sygnaturę + URL.** Naprawa po NSA I FZ 104/26
->   (zażalenie z fabrykowanymi datami/sygnaturami niedotyczącymi w ogóle
+>   (zażalenie z błędnymi datami i zmyślonymi tezami postanowień niedotyczących w ogóle
 >   powoływanej instytucji procesowej) — sam URL potwierdza tylko ISTNIENIE,
 >   nie potwierdza, że orzeczenie faktycznie popiera tezę pisma.
 >   → view shared/WERYFIKACJA-SLAD.md → wykonaj GRAD-1..4

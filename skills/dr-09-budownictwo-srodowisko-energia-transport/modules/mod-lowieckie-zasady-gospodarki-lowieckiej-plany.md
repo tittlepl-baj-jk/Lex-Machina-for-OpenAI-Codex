@@ -1,12 +1,12 @@
 # mod-lowieckie-zasady-gospodarki-lowieckiej-plany
 
-**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315.
+**Akt:** UOP (ustawa o ochronie przyrody) — t.j. Dz.U. 2026 poz. 1315 (zm. po t.j.: 2026/1556 od 2026-12-10 — art. 12; 2026/1686 [OD 2028-01-01: 2026/1686] — art. 126, tytuł rozdz. 10).
 **Akt:** UL (ustawa o lasach) — t.j. Dz.U. 2026 poz. 663.
-**Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539.
+**Akt:** PrLow (Prawo łowieckie) — t.j. Dz.U. 2025 poz. 539 (zm. po t.j.: 2025/1795 od 2026-03-18 — art. 8, 8a, 8c, 11, 22, 42aa).
 **Akt:** UZZw (ustawa o zdrowiu zwierząt) — akt pierwotny, bez t.j.: Dz.U. 2025 poz. 1795.
 **Akt:** KPA (Kodeks postępowania administracyjnego) — t.j. Dz.U. 2025 poz. 1691.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Zakres:** Prawo łowieckie (ustawa z 13.10.1995 r., t.j. Dz.U. 2025 poz. 539),
 Rozdział 3 — Zasady gospodarki łowieckiej, art. 8, 8a, 8b, 8c, 8d, 8e, 9, 9a,
@@ -96,8 +96,8 @@ uregulowane w art. 8a–8c niżej.
   z rozporządzenia wydanego na podstawie art. 43 ust. 3 (odesłanie do
   Rozdz. 8 — styk z modułem wykonywanie-polowania).
 
-**⚠️ Rozróżnienie praktyczne:** odstrzał redukcyjny (ust. 3-7) dotyczy
-WYŁĄCZNIE obszarów chronionych (parki narodowe, rezerwaty) i celu
+**⚠️ Rozróżnienie praktyczne:** odstrzał redukcyjny z art. 8 ust. 3-7 dotyczy
+WYŁĄCZNIE parków narodowych i rezerwatów (w obwodach: art. 45 ust. 1 i 3) i celu
 regulacji populacji w zgodzie z ochroną przyrody; odstrzał sanitarny
 (ust. 8-10) dotyczy zwalczania chorób zakaźnych i może być nakazany
 GDZIEKOLWIEK. Mylenie tych dwóch reżimów jest częstym błędem w pismach
@@ -127,7 +127,8 @@ zwierzyny.
 obwodu, powierzchnia, dane dzierżawcy), zagospodarowanie i szkody
 łowieckie, przychody ze sprzedaży tusz, dane o zwierzynie wg gatunków
 (w tym ⭐ **przedziały pozyskania: 90–110% dla zwierzyny grubej, 85–115%
-dla drobnej** — ust. 6 pkt 4 lit. i, z regułą zaokrąglania), oraz od
+dla drobnej** — ust. 6 pkt 4 lit. i, z regułą zaokrąglania; NIE dotyczy dzików — dla nich
+plan określa tylko liczbę minimalną, lit. j), oraz od
 nowelizacji IGO (gatunki inwazyjne obce) — liczba zaobserwowanych
 i pozyskanych osobników IGO (ust. 6 pkt 5, styk z art. 42 ust. 8a
 w module Rozdz. 8 — odstrzał IGO bez limitu).
@@ -205,7 +206,8 @@ obwody o zbliżonych warunkach przyrodniczych), na **10 kolejnych
 **Zawartość (ust. 3):** część ogólna (dane rejonu, gatunki, struktura
 płciowa/wiekowa) i część szczegółowa — w tym ⭐ **docelowe zagęszczenia
 zwierzyny na 1000 ha / 100 ha** (łosie, jelenie szlachetne, daniele,
-muflony, dziki, sarny, zające, kuropatwy) — kluczowe dla oceny, czy
+muflony, sarny; dla dzików liczba MAKSYMALNA — ust. 3 pkt 2 lit. e; zające i kuropatwy: tylko stan
+na dzień sporządzenia, lit. b) — kluczowe dla oceny, czy
 roczny plan łowiecki (art. 8a ust. 14 pkt 2) "gwarantuje osiągnięcie
 celów" WŁPH.
 
@@ -213,8 +215,8 @@ celów" WŁPH.
 - sporządza **dyrektor RDLP**, w uzgodnieniu z marszałkami województw
   i PZŁ, po zaopiniowaniu przez izby rolnicze;
 - **zatwierdza Dyrektor Generalny PGL LP**;
-- odmowa — z tych samych 2 przesłanek analogicznie do RPŁ (art. 8a
-  ust. 14 odpowiednio);
+- odmowa — gdy plan nie spełnia wymogów prawa lub zawiera dane, które nie
+  gwarantują osiągnięcia celów łowiectwa z art. 3 (ust. 7);
 - **odwołanie do ministra właściwego do spraw środowiska** (jedyny
   przypadek w Rozdz. 3 odwołania bezpośrednio do ministra).
 
@@ -237,21 +239,30 @@ dyrektor RDLP, Dyrektor Generalny PGL LP, minister). Oznacza to:
 - brak wymogu formy DECYZJI ADMINISTRACYJNEJ w rozumieniu KPA (ustawa
   posługuje się własnym trybem odwoławczym z art. 8a ust. 15-16 i art. 8c
   ust. 8, NIE trybem odwołania z art. 127 i n. KPA);
-- ⚠️ **NIEUSTALONE w tym module:** czy mimo wyłączenia KPA, po wyczerpaniu
-  odwołania wewnętrznego (do dyrektora RDLP / Dyrektora Generalnego PGL LP
-  / ministra) przysługuje skarga do WSA. Orzecznictwo NSA dot. charakteru
-  prawnego zatwierdzenia RPŁ jako aktu z zakresu administracji publicznej
-  w rozumieniu art. 3 § 2 pkt 4 PPSA — **do zweryfikowania w sesji
-  dedykowanej orzecznictwu (F-13 lub odrębna flaga), styk z dr-05 (PPSA)**.
-  Nie zgadywać w piśmie procesowym bez tej weryfikacji.
-- ⚠️ metryka Dz.U. cytowana w treści przepisu przez lexlege/arslege to
-  "Dz. U. z 2017 r. poz. 1257 oraz z 2018 r. poz. 149" — to ARCHIWALNE
-  oznaczenie tekstu jednolitego KPA cytowane wewnątrz przepisu w chwili
-  jego uchwalenia/ostatniej nowelizacji tego konkretnego artykułu, NIE
-  aktualny t.j. KPA. Nie mylić z aktualnym t.j. KPA (Dz.U. 2024 poz. 572,
-  jak w art. 8a ust. 4 tegoż aktu, cytowany gdzie indziej w tej samej
-  ustawie) — ⚠️ NIEWERYFIKOWANE, czy oznaczenie w art. 8d było
-  nowelizowane od czasu ostatniej zmiany brzmienia tego artykułu.
+- ⚠️ **BEZ ORZECZENIA WPROST (stan 2026-12-24):** czy po wyczerpaniu odwołania
+  z art. 8a ust. 15 przysługuje skarga do WSA. Przeszukano orzeczenia o łowiectwie
+  od 1.04.2018 (część zbioru); rozstrzygnięcia nie znaleziono. Ustalono:
+  - art. 8d wyłącza KPA, a o PPSA milczy; dodano go ustawą z 22.03.2018
+    (Dz.U. 2018 poz. 651). Gdy ustawodawca wyłącza także sąd administracyjny,
+    pisze to wprost (np. art. 14 ustawy o KZN, Dz.U. 2026 poz. 1299);
+  - art. 3 § 2 pkt 4 PPSA obejmuje inne niż decyzje akty z zakresu administracji
+    publicznej dotyczące uprawnień lub obowiązków wynikających z przepisów prawa;
+  - WSA w Bydgoszczy 13.10.2015, II SA/Bd 764/15 (PRZED art. 8d): uchylił odmowę
+    zatwierdzenia RPŁ; wskutek zatwierdzenia dzierżawca „zyskuje prawo do
+    prowadzenia gospodarki łowieckiej”;
+  - WSA w Gdańsku 23.01.2020, III SA/Gd 766/19 (NA TLE art. 8d): rolnik nie ma
+    prawa udziału w ustalaniu RPŁ — „Ustawa nie kształtuje prawa czy obowiązku
+    dla podmiotów nie wymienionych w art. 8a ust. 9, ust. 10”; o skardze na samą
+    odmowę zatwierdzenia nie rozstrzygał.
+  Oba wyroki prawomocne [pełny tekst: anylawyer.com, 2026-12-24].
+  - **Koło po odmowie (wykładnia, nie linia orzecznicza):** najpierw odwołanie
+    z art. 8a ust. 15, potem ostrożnościowo skarga w 30 dni (art. 52 i 53 PPSA)
+    z podstawy art. 3 § 2 pkt 4; uprzedź o ryzyku odrzucenia (art. 58 § 1 PPSA).
+  - **Rolnik, organizacja społeczna:** pozycja słaba; ustawa daje odwołanie tylko
+    od odmowy. Argument z wyroku TSUE C-432/21 dotyczy planów urządzenia lasu
+    (analogia, dla planów łowieckich niepotwierdzona).
+- metryka KPA w treści art. 8d (t.j. Dz.U. 2025 poz. 539) to Dz.U. 2024 poz. 572;
+  aktualny t.j. KPA to Dz.U. 2025 poz. 1691 — jego powoływać w piśmie.
 
 ---
 
@@ -289,6 +300,7 @@ WYŁĄCZNIE w sieci i pułapki nieraniące, w tym niechwytające za kończynę.
 
 **Art. 9a — zezwolenie marszałka województwa na odstępstwo od zakazu
 płoszenia:**
+- wydawane po zasięgnięciu opinii Polskiego Związku Łowieckiego (ust. 1);
 - 2 kumulatywne przesłanki: brak rozwiązań alternatywnych ORAZ brak
   szkodliwości dla stanu ochrony populacji;
 - szczegółowy katalog wniosku (5 elementów) i treści zezwolenia
@@ -342,7 +354,8 @@ terenów rolnych/leśnych/rybackich, w warunkach stałego polepszania
    możliwy argument interpretacyjny przy sporach o ogrodzenia
    ochronne/zwierzoprzejścia na drogach niższej kategorii).
 
-**⭐ Ust. 3 — WSPÓŁDZIAŁANIE przy zwalczaniu chorób zwierząt** — dzierżawcy/
+**⭐ Ust. 3 — WSPÓŁDZIAŁANIE przy zwalczaniu chorób zwierząt oraz przy
+zagospodarowaniu obwodów (ochrona i hodowla zwierzyny)** — dzierżawcy/
 zarządcy, wójtowie i nadleśniczowie PGL LP współdziałają ze sobą oraz
 z właścicielami/posiadaczami/zarządcami gruntów.
 
@@ -352,8 +365,8 @@ Inspekcji Weterynaryjnej o pomoc w zakresie ich kompetencji — konkretne
 formy pomocy: zabezpieczenie terenu polowania, wsparcie poszukiwania
 padłych zwierząt (choroby wg **art. 2 pkt 1 ustawy z 21.11.2025 r.
 o zdrowiu zwierząt, Dz.U. 2025 poz. 1795** — patrz UWAGA na wstępie
-modułu), kontrola przestrzegania zasad bioasekuracji przy odstrzale
-sanitarnym z art. 8 ust. 8.
+modułu), kontrola przestrzegania zasad bioasekuracji przez osoby
+uprawnione do wykonywania polowania, w tym przy odstrzale sanitarnym z art. 8 ust. 8.
 
 ---
 
@@ -406,10 +419,10 @@ a dla samców zwierzyny płowej — także wartości trofealnej.
 Dz.U. Nr 30 poz. 170, uchylone na podstawie art. 2 ustawy z 17.06.2004 o
 zmianie ustawy — Prawo łowieckie, Dz.U. Nr 172 poz. 1802) — źródło zbieżne:
 faolex.fao.org (pełny tekst), prawo.pl, strazlowiecka.poznan.uw.gov.pl.
-Przykładowe stawki z 2005 r. (⚠️ mogły ulec zmianie nowelizacją
-niepotwierdzoną w tej sesji — brak dostępu ISAP): 14 000 zł/łoś, 5 800 zł/
-jeleń szlachetny, 2 300 zł/dzik, 2 000 zł/sarna. **Aktualność stawek na
-2026 r. NIE potwierdzona.**
+Przykładowe stawki z 2005 r. (rozporządzenie bez zmian, ELI 2026-12-23): 14 000 zł/łoś, 5 800 zł/
+jeleń szlachetny, 2 300 zł/dzik, 2 000 zł/sarna. Dolicz: przy samcach zwierzyny płowej kwotę
+zależną od masy trofeum (§ 2 ust. 2–3; łoś i jeleń szlachetny 2 000 albo 7 000 zł, sarna 1 000
+albo 5 000 zł), a przy pozyskaniu inaczej niż z broni palnej — 20% całości (§ 2 ust. 4).
 
 ---
 
@@ -457,7 +470,7 @@ zezwolenie:**
    (drugie odesłanie do tego samego trybu kontrolnego z Rozdz. 8, po
    art. 9a ust. 4 — wzorzec powtarzalny w tej ustawie);
 9. **4 przesłanki zakazu** wprowadzenia (ust. 12): brak zgłoszenia, przed
-   upływem terminu 45 dni, niezgodnie ze zgłoszeniem, mimo sprzeciwu.
+   upływem terminu z ust. 5 (na usunięcie braków zgłoszenia), niezgodnie ze zgłoszeniem, mimo sprzeciwu.
 
 **⚠️ Odróżnić od reżimu IGO (gatunki obce inwazyjne):** przepis odsyła do
 definicji "wprowadzenia do środowiska" z art. 2 pkt 23 ustawy z 11.08.2021
@@ -499,23 +512,21 @@ Sprawa dotyczy planu łowieckiego (rocznego)?
 
 ## Punkty ⚠️ NIEWERYFIKOWANE (5)
 
-1. Czy od odmowy zatwierdzenia RPŁ/WŁPH, po wyczerpaniu odwołania
-   wewnętrznego przewidzianego w art. 8a ust. 15 i art. 8c ust. 8,
-   przysługuje skarga do WSA mimo wyłączenia KPA z art. 8d — brak
-   ustalonego orzecznictwa w tym module, styk z dr-05 (PPSA), możliwy
-   temat sesji dedykowanej (F-13 lub nowa flaga).
+1. Czy od odmowy zatwierdzenia RPŁ/WŁPH, po wyczerpaniu odwołania z art. 8a
+   ust. 15 i art. 8c ust. 8, przysługuje skarga do WSA mimo art. 8d — brak
+   orzeczenia wprost; argumenty i orzeczenia pośrednie: sekcja 6 (2026-12-24).
 2. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 13):** oznaczenie Dz.U. KPA w
    art. 8d — **AKTUALNE, było nowelizowane**: źródło aktualnej t.j. ustawy
    (prawo.pl, treść Dz.U. 2025 poz. 539 t.j.) cytuje wewnątrz art. 8d oznaczenie
-   "**Dz. U. z 2024 r. poz. 572**" (aktualny t.j. KPA), NIE archiwalne
+   "**Dz. U. z 2024 r. poz. 572**" (obecnie t.j. KPA: Dz.U. 2025 poz. 1691), NIE archiwalne
    "z 2017 r. poz. 1257 oraz z 2018 r. poz. 149" widoczne w źródle z 2018
    r. (projekt nowelizacji). Oznacza to, że odesłanie w art. 8d jest
    aktywnie utrzymywane w zgodzie z kolejnymi tekstami jednolitymi KPA —
    **nie jest to zapis "zamrożony"/archiwalny**. ⚠️ Nie potwierdzono
    bezpośrednio w ISAP (ograniczenie strukturalne), ale źródło jest
    spójne z resztą aktualnego t.j. 2025.539 odczytanego w tej sesji.
-3. Aktualna metryka rozporządzenia wykonawczego z art. 15 ust. 4
-   (ekwiwalent za zwierzynę bezprawnie pozyskaną) oraz aktualne stawki.
+3. ✅ Rozporządzenie z art. 15 ust. 4 — Dz.U. 2005 nr 116 poz. 981, stawki bez
+   zmian (§ 12).
 4. ✅ **ZWERYFIKOWANE (2026-08-18, F-91 pkt 13):** kwalifikacja "zwierząt
    uznanych za zwierzęta gospodarskie" z art. 16 ust. 1 — źródło: art. 2
    ustawy z 29.06.2007 r. (a obecnie z 10.12.2020 r.) o organizacji
@@ -524,12 +535,11 @@ Sprawa dotyczy planu łowieckiego (rocznego)?
    (Cervus nippon) i daniel (Dama dama)**, utrzymywane w warunkach
    fermowych w celu pozyskania mięsa/skór, **pod warunkiem że pochodzą z
    chowu lub hodowli zamkniętej, o których mowa w przepisach prawa
-   łowieckiego** — to dokładne domknięcie odesłania z art. 16 ust. 1.
+   łowieckiego, albo z chowu lub hodowli fermowej** — to dokładne domknięcie odesłania z art. 16 ust. 1.
    Poza jeleniowatymi wyjątek dotyczy również bażanta (wprost w treści
    art. 16 ust. 1). Źródło zbieżne: prawo-pl.com (art. 2), orka.sejm.gov.pl
-   (dokumentacja procesu legislacyjnego). ⚠️ Dokładna aktualna metryka
-   Dz.U. tej ustawy (wersja 2020 vs. t.j. z uwzględnieniem nowelizacji)
-   NIE potwierdzona bezpośrednio w ISAP.
+   (dokumentacja procesu legislacyjnego). Metryka: ustawa z 10.12.2020 r.,
+   Dz.U. 2021 poz. 36, art. 2 pkt 2.
 5. Orzecznictwo do art. 8a (spory o odmowę zatwierdzenia RPŁ) — brak
    przeglądu w tej sesji, zalecane osobne zapytanie do
    `orzeczenia-sadowe-v2` przy konkretnej sprawie.

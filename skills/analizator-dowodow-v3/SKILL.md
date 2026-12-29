@@ -1,6 +1,6 @@
 ---
 name: analizator-dowodow-v3
-version: "5.16.26"
+version: "5.16.29"
 type: executive-analiza
 status: production
 description: "Ocena dowodów, dokumentów, zeznań i akt: siła dowodowa, hierarchia A-D, pokrycie przesłanek, sprzeczności, terminy procesowe i analiza śledcza."
@@ -39,7 +39,10 @@ pipeline:
     - AD-KROK3-WYKONANIE
     - AD-KROK4-DASHBOARD
 changelog: |
-  Wersja bieżąca: 5.16.26 (2026-10-10b, AUDYT-2026-10-10b): widget-kreator: auto-fill lokalny, bez wysyłania treści rozmowy do api.anthropic.com; MD-NARR: katalog wyjściowy hosta zamiast /mnt/user-data.
+  Wersja bieżąca: 5.16.29 (2026-12-27): Ścieżki silników V10 (pisma-procesowe-v3) i list kontrolnych w KROK 3, kody modułów MD/MP w liście jakości i wzorze raportu
+  5.16.28 (2026-12-22): Jeden próg porcjowania dowodów (16, od 30 zgoda na plan), poprawka językowa nie otwiera kroków pisma, próba, segregator i wsparcie na sali na żądanie, stały porządek kroków przewodnika
+  5.16.27 (2026-12-16): Migracja PL (E4): normy z narzędzi wykonawczych do prawo-polskie-moduly-v1 (klucze JUR), korekty merytoryczne wg t.j. ELI 2026-12-16
+  5.16.26 (2026-10-10b, AUDYT-2026-10-10b): widget-kreator: auto-fill lokalny, bez wysyłania treści rozmowy do api.anthropic.com; MD-NARR: katalog wyjściowy hosta zamiast /mnt/user-data.
   Pełna historia: references/CHANGELOG.md (ZASADA 15).
 ---
 
@@ -367,17 +370,16 @@ Po SD-VER (KROK 0b) — PRZED MD1-ekstrakcją:
     → kontynuuj BLOK C i MD1 normalnie bez podziału.
 
   STATUS OSTRZEŻENIE (6–15 plików lub 100–400 KB):
-    → PD1 (podział na partie) → PD2 (plan dla użytkownika) → STOP.
-    → Czekaj na zatwierdzenie planu przed analizą.
+    → ustal kolejność czytania (PD1.2), odnotuj ją jednym zdaniem → MD1 bez podziału, bez STOP.
 
   STATUS WYMAGANE    (≥16 plików lub >400 KB):
-    → ⛔ HARD GATE — nie rozpoczynaj MD1 bez zatwierdzonego planu partii.
-    → PD1 → PD2 → STOP → po zatwierdzeniu: MD1/MD2/MD3 per partia.
+    → ⛔ HARD GATE — nie rozpoczynaj MD1 bez podziału na partie.
+    → PD1 → PD2 (plan do wiadomości, bez STOP) → MD1/MD2/MD3 per partia.
 
   STATUS KRYTYCZNE   (≥30 plików lub >800 KB):
-    → ⛔ HARD GATE BEZWZGLĘDNY — max 3–4 pliki per partia.
-    → Każda partia kończy się PD4 (checkpoint) → present_files.
-    → Użytkownik wznawia przez wgranie checkpointu (PD5).
+    → ⛔ HARD GATE BEZWZGLĘDNY — max 3–4 pliki per partia, STOP na zatwierdzenie planu (PD2).
+    → Każda partia kończy się PD4 (checkpoint; plik, gdy środowisko nie zapisuje stanu w aktach).
+    → Użytkownik wznawia przez wgranie pliku checkpointu (PD5).
 
   Trigger wznawiania: plik "# CHECKPOINT ANALIZY" wgrany przez użytkownika
     → PD5 (parsuj checkpoint, odtwórz stan) → kontynuuj od właściwej partii.
@@ -683,6 +685,7 @@ Po ustaleniu listy modułów z KROK 2:
 4. Silnik pomocniczy i szablony wyjściowe (powiązane AUDYT-2026-10-04b — wcześniej bez ścieżki wywołania):
    - `view references/engines/contradictory-evidence-engine-v10.md` — gdy MP5 perspektywa = TAK
      (dowody przeciwnika przeczą sobie lub tezom przeciwnika); wynik zasila MP3 i BLOK-ATAK-NA-DOWOD
+   - `view checklists/kontrola-jakosci.md` — razem z MP9; `view checklists/sprawa-pracownicza.md` — gdy sprawa jest pracownicza
    - `view templates/raport-koncowy.md` — wzór struktury raportu końcowego (MD6/MP7)
    - `view templates/matryca-dowodowa.md` — wzór tabeli fakt → teza → dowód (MD4, macierz)
    - `view templates/pytania-do-swiadka.md` — wzór listy pytań, gdy wynik wskazuje świadka
@@ -894,12 +897,12 @@ a nie twórz finalnego pisma bez audytu.
 ## DODATEK V10 — CONTRADICTION INTELLIGENCE
 
 Przy analizie pism przeciwnika obowiązkowo uruchom moduły V10:
-- contradiction-intelligence-engine-v10,
-- self-destructive-admissions-engine-v10,
-- timeline-conflict-engine-v10,
-- cross-pleading-consistency-engine-v10,
-- strategic-theory-collapse-engine-v10,
-- judicial-credibility-simulation-engine-v10.
+- `view pisma-procesowe-v3/references/engines/contradiction-intelligence-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/self-destructive-admissions-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/timeline-conflict-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/cross-pleading-consistency-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/strategic-theory-collapse-engine-v10.md`,
+- `view pisma-procesowe-v3/references/engines/judicial-credibility-simulation-engine-v10.md`.
 
 Hard gate: nie przygotowuj repliki, odpowiedzi, apelacji ani zażalenia bez sprawdzenia, czy przeciwnik nie zawarł w swoich pismach twierdzeń wzajemnie sprzecznych, dorozumianych przyznań albo twierdzeń szkodliwych dla własnej teorii sprawy.
 
@@ -1139,7 +1142,7 @@ KIEDY AKTYWOWAĆ DTA-ID-MODE:
   ⛔ OBOWIĄZKOWY (auto-trigger):
      ≥5 plików dostarczonych przez użytkownika
      LUB ≥5 tez w CLAIM-VALIDATION
-     LUB TRYB ETAPOWY (>30 plików — HARD GATE z MOD-PORCJOWANIA)
+     LUB TRYB ETAPOWY (≥30 plików — HARD GATE z MOD-PORCJOWANIA)
 
   Opcjonalny (na żądanie):
      Użytkownik mówi: "numeruj", "D-NNN", "DTA", "cross-reference"

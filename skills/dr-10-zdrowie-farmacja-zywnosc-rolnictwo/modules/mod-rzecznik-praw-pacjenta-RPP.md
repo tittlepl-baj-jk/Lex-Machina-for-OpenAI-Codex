@@ -1,16 +1,15 @@
 # mod-rzecznik-praw-pacjenta-RPP
 
-**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37av, 37ava, 42, 70, 96, 103).
-**Akt:** UDL (ustawa o działalności leczniczej) — t.j. Dz.U. 2026 poz. 15 (zm. po t.j.: 2026/203 od 2026-03-05 — art. 35a; 2026/26 od 2026-04-13 — art. 4; 2026/986 od 2026-08-07 — art. 5a; 2026/1123 [OD 2027-01-01: 2026/1123] — art. 4, 5).
-**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 7, 10, 14, 26, 30a, 30b, 35; 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
-**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 2, 4, 7, 7a, 19a, 20, 22, 23, 23b, 23c, 23e, 23h, 30, 31d, 40, 42d, 42f, 42i, 42j, 47c; 2025/1739 od 2026-01-01 — art. 97, 116, 132c, 132d; 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a, 189a, 189b; 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a).
+**Akt:** PrFarm (Prawo farmaceutyczne) — t.j. Dz.U. 2026 poz. 612 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 75, 83; 2026/1004 od 2026-08-27 — art. 72; 2026/1079 od 2026-09-10 — art. 37ava (dodany), 96, 103; 2026/1518 od 2026-12-03 — art. 94a, 108, 129b).
+**Akt:** UPP (ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta) — t.j. Dz.U. 2024 poz. 581 (zm. po t.j.: 2026/791 od 2026-07-01 — art. 26, 30a, 30b (dodany); 2026/26 [OD 2027-01-01: 2026/26] — art. 28).
+**Akt:** USOZ (ustawa o świadczeniach opieki zdrowotnej finansowanych ze środków publicznych) — t.j. Dz.U. 2025 poz. 1461 (zm. po t.j.: 2025/1537 od 2026-01-01 — art. 19a, 20, 23c–23e, 23g–23i (dodane), 42d, 42f, 42i, 42j, 47c, 59b, 87a, 106, 154a (dodany), 188, 188e; 2025/1537 od 2026-07-01 — art. 20 ust. 10d, 23, 23f (dodany); 2025/1739 od 2026-01-01 — art. 97, 116, 132d (dodany); 2026/203 od 2026-03-05 — art. 12, 50, 87; 2026/791 od 2026-07-01 — art. 49, 50, 51, 188e, 240; 2026/972 od 2026-08-05 — art. 31lc, 31n, 31o; 2026/986 od 2026-08-07 — art. 42b, 159a; 2026/986 [OD 2027-02-08: 2026/986] — art. 189b (dodany); 2026/1007 od 2026-08-11 — art. 23e, 97, 102; 2026/26 [OD 2027-01-01: 2026/26] — art. 87a; 2026/1556 od 2026-12-10 — art. 66, 73, 75, 81, 86; 2026/1618 od 2026-12-19 — art. 48, 97; 2026/1540 [OD 2027-01-01: 2026/1540] — art. 97, 131d; 2026/1542 [OD 2027-01-01: 2026/1542] — art. 81; 2026/1703 [OD 2027-06-01: 2026/1703] — art. 97; 2026/1713 [OD 2026-12-31: 2026/1713] — art. 3, 11, 12, 15 (ust. 2a uchyl.), 31da (uchyl.), 31ha, 31t, 42b, 42d ust. 3, 4, 4a, 4b (dod.), 17, 18, 42f, 42h (uchyl.), 42i, 44, 47j–47r (dod.: OECR), 50a, 54, 61i, 66, 67, 72, 73, 75, 77, 97, 102, 108, 118, 123, 132, 138, 149, 159, 159a, 188c; 2026/1733 [OD 2027-06-19: 2026/1733] — art. 47c ust. 1 pkt 16–17 (dodane); 2026/1713 [OD 2027-09-17: 2026/1713] — art. 81; 2026/1713 [OD 2027-12-17: 2026/1713] — art. 42d ust. 5 pkt 3, ust. 25 (uchyl.), 42ia (dod.: refundacja wg koordynacji); przejściowe art. 7–10 ustawy 2026/1713).
 **Akt:** UZL (ustawa o zawodach lekarza i lekarza dentysty) — t.j. Dz.U. 2026 poz. 37 (zm. po t.j.: 2026/203 od 2026-03-05 — art. 7; 2026/791 od 2026-07-01 — art. 3, 15b, 15d, 15f, 15g, 15h, 41a).
 **Akt:** UIL (ustawa o izbach lekarskich) — t.j. Dz.U. 2021 poz. 1342 (zm. po t.j.: 2023/1234 od 2023-07-14 — art. 49).
-**Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 15.
-**Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 2, 2b, 3, 4, 4c, 4d, 4e, 4g, 4j, 4k, 4m, 4n, 4p, 8, 11, 13, 13a, 13d, 13e, 20).
-**Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** UZPP (ustawa o zawodach pielęgniarki i położnej) — t.j. Dz.U. 2026 poz. 1628 (obwieszczenie z 19.11.2026, stan prawny na 16.11.2026; obejmuje 2026/26, 2026/203, 2026/986 i 2026/1123; art. 4 ust. 2 pkt 10 i art. 5 ust. 2 pkt 8 w brzmieniu z art. 16 ustawy 2026/1123 [OD 2027-01-01: 2026/1123]; przyszłe ujęte w t.j.: 2024/1897 [OD 2027-01-01: 2024/1897] — art. 67 ust. 5, 8–10, 12 i 13, 68).
+**Akt:** UPIS (ustawa o Państwowej Inspekcji Sanitarnej) — t.j. Dz.U. 2024 poz. 416 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 4, 25, 27, 37aa–37azb (dodane, rozdz. 3a–3d)).
+**Akt:** o działalności leczniczej — t.j. Dz.U. 2026 poz. 156 (zm. po t.j.: 2026/972 od 2026-08-05 — art. 27a; 2026/1607 [OD 2027-01-04: 2026/1607] — art. 26, 27; przyszłe ujęte w t.j.: 2018/1532 [OD 2028-01-01: 2018/1532] — art. 96 (uchylony)).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (nowelizacje po t.j. i zmienione przez nie jednostki — W-2/W-4/W-5/W-6; W-1: terminy, progi i kwoty porównane z t.j. 2026-11-14).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 **Wersja:** 1.0 | **Dodano:** 2026-07-21
 **Rola w systemie:** odpowiedź na pytanie użytkownika czy prawa i
@@ -28,9 +27,8 @@ merytorycznej treści o jego kompetencjach i procedurze.
 
 ```
 □ Rzecznik Praw Pacjenta — centralny organ administracji rządowej
-□ RZECZNIK i JEGO ZASTĘPCY NIE MOGĄ prowadzić działalności NIEDAJĄCEJ
-  SIĘ POGODZIĆ ze sprawowanym urzędem (gwarancja niezależności/
-  bezstronności)
+□ Powołuje, odwołuje i nadzoruje go PREZES RADY MINISTRÓW — to NIE organ niezależny jak RPO
+□ RZECZNIK i JEGO ZASTĘPCY NIE MOGĄ prowadzić działalności NIEDAJĄCEJ SIĘ POGODZIĆ z urzędem
 □ RZECZNIK MOŻE zwrócić się do RZECZNIKA PRAW OBYWATELSKICH lub
   RZECZNIKA PRAW DZIECKA o podjęcie działań z zakresu ICH kompetencji
   — MECHANIZM współpracy między rzecznikami przy zbiegu kompetencji
@@ -55,9 +53,8 @@ merytorycznej treści o jego kompetencjach i procedurze.
      im ŚRODKÓW PRAWNYCH (bez własnego postępowania)
   3) PRZEKAZAĆ sprawę WEDŁUG WŁAŚCIWOŚCI (innemu organowi)
   4) NIE PODJĄĆ sprawy (zawiadamiając o tym wnioskodawcę)
-□ ⭐ ODWOŁANIE od odmowy podjęcia sprawy: WNIOSEK o PONOWNE
-  ROZPATRZENIE — art. 127 §3 KPA STOSUJE SIĘ ODPOWIEDNIO; PRZY
-  UTRZYMANIU w mocy — SKARGA do SĄDU ADMINISTRACYJNEGO
+□ ⭐ Wniosek o PONOWNE ROZPATRZENIE i SKARGA do WSA przysługują od rozstrzygnięcia o NIESTWIERDZENIU
+  naruszenia praw pacjenta (art. 53 ust. 3–3a) — nie od samego niepodjęcia sprawy
 ```
 
 ### Z URZĘDU (bez wniosku)
@@ -140,20 +137,29 @@ ZAJĘTYM stanowisku
 ## 5. CHARAKTER PRAWNY — CO RZECZNIK MOŻE, A CZEGO NIE MOŻE
 
 ```
-□ Rzecznik NIE WYDAJE decyzji ADMINISTRACYJNEJ sensu stricto (poza
-  decyzją w sprawie WNIOSKU o wszczęcie postępowania) — jego
-  "wystąpienie" po stwierdzeniu naruszenia to INSTRUMENT PERSWAZYJNY/
-  OPINIODAWCZY, NIE władczy nakaz
-□ ⭐ Rzecznik NIE MOŻE SAMODZIELNIE ukarać placówki/lekarza — MOŻE
-  jedynie ŻĄDAĆ wszczęcia postępowania DYSCYPLINARNEGO (przed IZBĄ
-  LEKARSKĄ/PIELĘGNIAREK, patrz `mod-ustawa-medyczne-szczegolowy.md`
-  DR-10 dla ODPOWIEDZIALNOŚCI zawodowej) lub zwrócić się do organu
-  NADRZĘDNEGO
+□ SPRAWA INDYWIDUALNA: "wystąpienie" po stwierdzeniu naruszenia NIE jest władczym nakazem; adresat musi
+  jednak odpowiedzieć w 30 dni; Rzecznik może żądać wszczęcia postępowania dyscyplinarnego
+□ ⭐ DECYZJE ADMINISTRACYJNE Rzecznika — ma realne środki władcze:
+  □ praktyki naruszające ZBIOROWE prawa pacjentów: uznanie praktyki i nakaz zaniechania
+    (art. 59, 64); decyzja ostateczna i natychmiast wykonalna (art. 64 ust. 1, 65), skarga do WSA (art. 66)
+  □ KARA do 500 000 zł za niewykonanie działań nakazanych decyzją (art. 68)
+  □ KARA do 50 000 zł za nieprzekazanie dokumentów i informacji żądanych w sprawie praktyk zbiorowych (art. 61)
+    albo świadczenia kompensacyjnego (art. 67z ust. 1 pkt 2) — art. 69; nie obejmuje żądania z art. 52
+  □ ŚWIADCZENIE KOMPENSACYJNE z Funduszu Kompensacyjnego Zdarzeń Medycznych (art. 67q–67zf): tylko szpital
+    i świadczenia finansowane ze środków publicznych; wniosek w ROK od dowiedzenia się, najdalej 3 LATA od
+    zdarzenia, opłata 300 zł (waloryzowana; art. 67t); odwołanie do Komisji Odwoławczej, opłata 200 zł
+    (waloryzowana; art. 67ze ust. 2–3)
+□ W sprawach CYWILNYCH o naruszenie praw pacjenta działa na prawach prokuratora (art. 55)
 □ Postępowanie przed Rzecznikiem jest NIEZALEŻNE i RÓWNOLEGŁE wobec:
   postępowania CYWILNEGO (odszkodowanie/zadośćuczynienie za błąd
   medyczny), postępowania KARNEGO, postępowania DYSCYPLINARNEGO
   zawodowego, oraz kontroli NFZ/GIS/GIF — Rzecznik MOŻE, ale NIE MUSI,
   przekazać sprawę do TYCH organów zamiast/obok własnego postępowania
+⛔ WYJĄTEK — świadczenie kompensacyjne: nie przysługuje, gdy toczy się lub zakończył proces cywilny o odszkodowanie,
+  rentę lub zadośćuczynienie, wypłaciła je osoba odpowiedzialna (także z OC) albo sąd karny orzekł naprawienie
+  szkody, zadośćuczynienie lub nawiązkę (art. 67v); przyjęcie świadczenia = zrzeczenie się tych
+  roszczeń co do szkód ujawnionych do dnia złożenia wniosku (art. 67zc ust. 2); oświadczenie o przyjęciu składa
+  się w 30 DNI od prawomocności decyzji, jego brak = zrzeczenie się świadczenia (art. 67zc ust. 1 i 3)
 ```
 
 ---
@@ -166,13 +172,15 @@ ZAJĘTYM stanowisku
   oznaczenia wnioskodawcy/pacjenta
 □ Czy sprawa dotyczy JEDNEGO pacjenta czy WIĘKSZEJ LICZBY — jeśli
   druga sytuacja, sprawdź czy KWALIFIKUJE się jako praktyka
-  naruszająca ZBIOROWE prawa pacjentów (odrębny reżim)
-□ Czy klient OCZEKUJE, że Rzecznik "UKARZE" placówkę — WYJAŚNIJ, że
-  Rzecznik może jedynie WYSTĄPIĆ/ŻĄDAĆ wszczęcia postępowania
-  dyscyplinarnego, NIE orzeka sam kar
+  naruszająca ZBIOROWE prawa pacjentów (odrębny reżim); sama liczba pacjentów nie wystarcza — suma praw
+  indywidualnych nie jest prawem zbiorowym, trzeba bezprawnych, zorganizowanych działań lub zaniechań (art. 59 ust. 1)
+□ Czy klient OCZEKUJE, że Rzecznik "UKARZE" placówkę — w sprawie indywidualnej tylko wystąpienie i żądanie
+  postępowania dyscyplinarnego; kary pieniężne dotyczą praktyk zbiorowych oraz nieprzekazania dokumentów
+  w sprawie praktyk zbiorowych lub świadczenia kompensacyjnego (art. 68–69)
 □ Czy WARTO równolegle rozważyć INNE ścieżki (pozew cywilny o
   odszkodowanie, zawiadomienie o przestępstwie, skarga do NFZ) —
-  postępowanie przed Rzecznikiem NIE WYKLUCZA tych ścieżek
+  postępowanie wyjaśniające NIE WYKLUCZA tych ścieżek (inaczej świadczenie kompensacyjne — sekcja 5, przed pozwem
+  sprawdź art. 67v; na czas tego postępowania przedawnienie roszczeń nie biegnie — art. 67w ust. 2)
 □ Jeśli KLIENT jest PODMIOTEM udzielającym świadczeń zdrowotnych, który
   OTRZYMAŁ wystąpienie Rzecznika — PRZYPOMNIJ o TERMINIE 30 DNI na
   odpowiedź (podjęte działania/zajęte stanowisko)
@@ -191,7 +199,8 @@ ZAJĘTYM stanowisku
 - **`mod-ustawa-dzialalnosc-lecznicza-pacjent.md`** (DR-10) — kontekst
   podmiotów leczniczych.
 - **DR-05 (Prawo Administracyjne)** — art. 127 §3 KPA stosowany
-  ODPOWIEDNIO do odwołania od decyzji Rzecznika ws. wniosku.
+  ODPOWIEDNIO do wniosku o ponowne rozpatrzenie po niestwierdzeniu naruszenia (art. 53 ust. 3 UPP), potem skarga
+  do WSA; decyzje o praktykach zbiorowych są ostateczne — od razu skarga do WSA (art. 65–66).
 
 ---
 
@@ -204,3 +213,5 @@ ZAJĘTYM stanowisku
   trzy rozstrzygnięcia, termin 30 dni, odwołanie wg KPA).
 - tzlaw.pl — praktyczne aspekty prowadzenia postępowania, katalog
   najistotniejszych praw pacjenta.
+
+**Szkoda w badaniu klinicznym leku:** osobny Fundusz Kompensacyjny Badań Klinicznych, wniosek do Rzecznika w rok od dowiedzenia się i najwyżej 3 lata od zdarzenia (UBK art. 46 ust. 3) → `mod-ustawa-badania-kliniczne.md`.

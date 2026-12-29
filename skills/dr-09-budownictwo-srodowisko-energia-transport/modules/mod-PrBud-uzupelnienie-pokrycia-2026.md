@@ -8,12 +8,12 @@ source_policy: "RZĄD 1 only"
 
 # Prawo budowlane — uzupełnienie pozostałego pokrycia
 
-**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/646 od 2026-05-29 — art. 33; 2026/1347 od 2026-10-17 — art. 9, 9a).
-**Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389.
-**Akt:** USZAI (ustawa o samorządach zawodowych architektów oraz inżynierów budownictwa) — t.j. Dz.U. 2025 poz. 1783.
+**Akt:** PrBud (Prawo budowlane) — t.j. Dz.U. 2026 poz. 524 (zm. po t.j.: 2026/605 od 2026-05-21 — art. 64; 2026/646 od 2026-05-29 — art. 33; 2026/1161 od 2026-09-02 — art. 102a–102c (dodane, rozdz. 10a); 2026/1161 od 2026-10-02 — art. 12, 96, 99; 2026/1709 [OD 2026-12-31: 2026/1709] — art. 29 ust. 1 pkt 41–44 (dodane), 30 ust. 2a pkt 5, 41 ust. 4, 42 ust. 1 pkt 2 lit. b, 43 ust. 1 pkt 2, 62 ust. 2 pkt 2 lit. b; 2026/1347 [OD 2027-10-17: 2026/1347] — art. 9a).
+**Akt:** PrGeod (Prawo geodezyjne i kartograficzne) — t.j. Dz.U. 2026 poz. 1389 (przyszłe ujęte w t.j.: 2025/1792 [OD 2027-06-17: 2025/1792] — art. 7a ust. 1 pkt 6 lit. b tiret trzecie (uchylone), art. 7a ust. 3 (dodany), art. 24 ust. 6 (dodany)).
+**Akt:** USZAI (ustawa o samorządach zawodowych architektów oraz inżynierów budownictwa) — t.j. Dz.U. 2025 poz. 1783 (zm. po t.j.: 2026/1161 od 2026-10-02 — art. 13a (dodany), 19, 42, 43, 55).
 **Akt:** UDost (ustawa o zapewnianiu dostępności osobom ze szczególnymi potrzebami) — t.j. Dz.U. 2024 poz. 1411.
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1: terminy, progi i kwoty porównane z t.j.).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-22 (przegląd reform 2023–2026: treść i nowelizacje; wcześniej 2026-11-14; W-1: terminy, progi i kwoty porównane z t.j.).
+**Stan prawny na dzień:** 2026-12-22 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło
 
@@ -32,7 +32,7 @@ przepisy 2025/1847 z odroczonym terminem (20.09.2026) i 2025/1673
 Istniejące moduły pozwolenia/zgłoszenia, samowoli i utrzymania obiektów
 pozostają pierwszeństwem. Ten plik uzupełnia wcześniej puste rozdziały.
 
-## 2. Samodzielne funkcje techniczne — art. 12–12b
+## 2. Samodzielne funkcje techniczne — art. 12–12a
 
 Przy projektancie/kierowniku/inspektorze ustal:
 - rodzaj samodzielnej funkcji technicznej;
@@ -70,6 +70,12 @@ Ustal:
 
 Elektroniczny dziennik budowy jest elementem cyfrowego procesu budowlanego,
 nie zwykłym prywatnym plikiem inwestora.
+
+⚡ **Art. 47v (brzmienie od 7.01.2026, Dz.U. 2025 poz. 1847 art. 1 pkt 16):**
+dziennik budowy w postaci PAPIEROWEJ wydaje się do **31.12.2031** (poza
+terenami zamkniętymi MON/MSWiA/ABW/AW — bez limitu daty). Nie powołuj
+dawnej daty granicznej 31.12.2029 (t.j. 2025/418). (KOREKTA 2026-12-16:
+brak wskazania zmiany; t.j. 2026/524 art. 47v)
 
 ## 5. Książka obiektu budowlanego — art. 60a–60r
 
@@ -112,13 +118,15 @@ Następnie ustal szczebel i właściwość rzeczową/miejscową. Nie traktuj sta
 wojewody, PINB i WINB jako organów zamiennych. Środek zaskarżenia zależy od
 organu wydającego akt i ustawy.
 
-## 9. Odpowiedzialność zawodowa — art. 95–103
+## 9. Odpowiedzialność zawodowa — art. 95–101
 
 Ustal:
 - czy osoba wykonuje samodzielną funkcję techniczną;
 - czyn kwalifikowany przez ustawę;
 - właściwy organ samorządu zawodowego;
-- przedawnienie i procedurę;
+- przedawnienie (art. 100: 6 miesięcy od powzięcia wiadomości o czynie przez
+  organy nadzoru budowlanego, najpóźniej 3 lata od zakończenia robót,
+  zawiadomienia o zakończeniu budowy lub pozwolenia na użytkowanie) i procedurę;
 - możliwe kary i wpływ na uprawnienia.
 
 Rozdziel odpowiedzialność zawodową od karnej, cywilnej i dyscyplinarnej
@@ -136,8 +144,10 @@ w samorządzie zawodowym.
 - **art. 99 ust. 1a** (nowy) — odpis ostatecznej decyzji (1) o zakazie
   wykonywania samodzielnej funkcji z art. 96 ust. 1 pkt 3, (2)
   stwierdzającej utratę uprawnień z art. 96 ust. 6 — doręcza się
-  NIEZWŁOCZNIE właściwej okręgowej radzie izby (skutek korporacyjny:
-  zawieszenie / skreślenie wg art. 42 ustawy o samorządach).
+  NIEZWŁOCZNIE właściwej okręgowej radzie izby (skutek korporacyjny wg
+  art. 42 ustawy o samorządach: zawieszenie — gdy zakaz obejmuje WSZYSTKIE
+  funkcje, do których ukarany był uprawniony; skreślenie — gdy utracił
+  WSZYSTKIE uprawnienia budowlane).
 - **Intertemporalnie (art. 3 nowelizacji):** postępowania w sprawie
   odpowiedzialności zawodowej wszczęte i niezakończone przed 2.10.2026
   — przepisy dotychczasowe.
@@ -163,6 +173,9 @@ Sprawy wszczęte przed 1.12.2026 (§ 394): WT 2002 w brzmieniu z 20.09.2026,
 chyba że inwestor wnioskuje o nowe WT. Okna czasowe:
 do 19.09.2026 – WT 2002; 20.09–30.11.2026 – tylko art. 102a–102c PrBud;
 od 1.12.2026 – WT 2026 (z § 394).
+Rozbieżność w źródłach: art. 102a PrBud mówi o przepisach „obowiązujących do
+dnia 19 września 2026 r.”, a odnośnik w rozp. 2026/1579 podaje utratę mocy WT 2002
+z dniem 21.09.2026 (§ 394: brzmienie z 20.09.2026) — sprawdź przy dacie granicznej.
 
 Reżim przejściowy (18 miesięcy od 20.09.2026, tj. do 19.03.2028 —
 ⚠️ koniec okresu obliczony, weryfikuj wg reguł obliczania terminów):

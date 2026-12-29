@@ -8,14 +8,14 @@ source_policy: "RZĄD 1 only"
 
 # KSH — uzupełnienie pokrycia pozostałych tytułów
 
-**Akt:** KSH — t.j. Dz.U. 2024 poz. 18 (zm. 2024/96; 2026/176 [OD 2027-02-18: 2026/176]; 2026/187 art. 138 [OD 2028-05-19: 2026/187] — art. 88; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷, 421¹; **2026/1440 [OD 2026-12-03: 2026/1440]** — art. 238 § 1, 243 § 2, 300⁹⁵ § 2: zgoda i pełnomocnictwo w formie dokumentowej, przepis przejściowy art. 3).
-**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-11-14 (W-1).
-**Stan prawny na dzień:** 2026-11-14 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
+**Akt:** KSH — t.j. Dz.U. 2024 poz. 18 (zm. 2024/96; 2026/176 [OD 2027-02-18: 2026/176] — art. 130, 300³², 300³³, 300³⁴, 300³⁵, 300³⁷, 304, 328², 328³, 328⁴, 328⁵, 328⁸, 328⁹, 328¹¹, 328¹³, 334 (uchylony), 337, 351, 352, 356, 361, 402², 406¹, 432, 434, 453, 476, 592, 593, 594; 2026/187 art. 138 [OD 2028-05-19: 2026/187] — art. 88; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷ (dodany), 421¹ (dodany); **2026/1440 od 2026-12-03** — art. 238 § 1, 243 § 2, 300⁹⁵ § 2: zgoda i pełnomocnictwo w formie dokumentowej, przepis przejściowy art. 3).
+**Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z t.j. w ELI 2026-12-16 (nowelizacje po t.j.; W-1: 2026-11-14; W-1).
+**Stan prawny na dzień:** 2026-12-16 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
 ## 1. Źródło i zasada
 
 Akt bazowy: ustawa z 15.09.2000 r. — Kodeks spółek handlowych.
-Tekst jednolity: **Dz.U. 2024 poz. 18**, status obowiązujący (zm. 2024/96 — wyrok TK; 2026/1440 [OD 2026-12-03: 2026/1440] — art. 238 § 1, 243 § 2, 300⁹⁵ § 2; 2026/176 [OD 2027-02-18: 2026/176] — akcje S.A./PSA/S.K.A.; 2026/187 [OD 2028-05-19: 2026/187] — art. 88; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷, 421¹). Zakresy artykułów sprawdzone ze strukturą t.j. w ELI (`/struct`) 2026-11-13.
+Tekst jednolity: **Dz.U. 2024 poz. 18**, status obowiązujący (zm. 2024/96 — wyrok TK; 2026/1440 od 2026-12-03 — art. 238 § 1, 243 § 2, 300⁹⁵ § 2; 2026/176 [OD 2027-02-18: 2026/176] — akcje S.A./PSA/S.K.A.; 2026/187 [OD 2028-05-19: 2026/187] — art. 88; 2026/644 [OD 2030-01-10: 2026/644] — art. 402⁷, 421¹). Zakresy artykułów sprawdzone ze strukturą t.j. w ELI (`/struct`) 2026-11-13.
 
 RZĄD 1:
 - https://eli.gov.pl/eli/DU/2024/18/ogl
@@ -41,7 +41,9 @@ zgód korporacyjnych, spółki w organizacji lub stosunków dominacji.
 
 ### Dział IV — grupa spółek
 Art. 21¹–21¹⁶ tworzą szczególny reżim grupy spółek. Intake:
-1. czy spółka uczestniczy w grupie na podstawie wymaganej uchwały;
+1. czy spółka uczestniczy w grupie na podstawie wymaganej uchwały (3/4 głosów) i czy uczestnictwo
+   ujawniono w rejestrze — przed ujawnieniem nie stosuje się m.in. przepisów o wiążącym poleceniu
+   (art. 21¹ § 2–3 KSH);
 2. czy istnieje interes grupy;
 3. czy wydano wiążące polecenie i w jakiej formie;
 4. czy organ spółki zależnej może/musi odmówić wykonania;

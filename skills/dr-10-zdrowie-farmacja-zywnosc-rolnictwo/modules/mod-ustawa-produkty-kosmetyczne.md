@@ -8,7 +8,7 @@ source_policy: "RZĄD 1 only"
 
 # Produkty kosmetyczne
 
-**Akt:** ustawa o produktach kosmetycznych — Dz.U. 2018 poz. 2227 (akt pierwotny, bez t.j.; w życie 1.01.2019; bez zmian, ELI 2026-12-02; akty wykonawcze m.in. Dz.U. 2019 poz. 350, 417, 435; Dz.U. 2020 poz. 931).
+**Akt:** UPKosm (ustawa o produktach kosmetycznych) — Dz.U. 2018 poz. 2227 (akt pierwotny, bez t.j.; w życie 1.01.2019; bez zmian i bez t.j., ELI 2026-12-16; akty wykonawcze m.in. Dz.U. 2019 poz. 350, 417, 435; Dz.U. 2020 poz. 931).
 **Moduł wskazuje przepis i jego funkcję (kwalifikator), nie zastępuje brzmienia.** Kwalifikatory sprawdzone z tekstem ELI DU/2018/2227 (2026-12-02).
 **Stan prawny na dzień:** 2026-12-02 (weryfikacja kwalifikatorów w ELI; zmiany późniejsze sprawdź w ELI).
 
@@ -16,10 +16,10 @@ Stosuje rozporządzenie (WE) nr 1223/2009 — tam są obowiązki materialne (oso
 
 ## 1. Obowiązki krajowe (rozdział 2)
 
-- Dokumentacja produktu dostępna dla organów (art. 3).
+- Dokumentacja produktu udostępniana organom — po polsku lub angielsku; część B raportu bezpieczeństwa tylko po polsku (art. 3; kara — art. 45).
 - Oznakowanie w języku polskim; produkty nieopakowane lub pakowane w miejscu sprzedaży — informacje na pojemniku lub opakowaniu ekspozycyjnym (art. 4).
 - Obrót tylko do upływu daty minimalnej trwałości (art. 5).
-- Wykaz zakładów wytwarzających — prowadzi państwowy powiatowy inspektor sanitarny; wytwórca składa wniosek o wpis (art. 6–7).
+- Wykaz zakładów wytwarzających — prowadzi państwowy powiatowy inspektor sanitarny; wytwórca składa wniosek o wpis w 30 dni od rozpoczęcia działalności w zakładzie, zmianę danych zgłasza w 30 dni (art. 6 ust. 4 i 7, art. 7; kara — art. 43).
 
 ## 2. Ciężkie działania niepożądane (rozdział 3)
 

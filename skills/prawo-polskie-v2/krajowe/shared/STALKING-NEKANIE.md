@@ -3,9 +3,10 @@
 ## TRZY ZNAMIONA ART. 190a §1 KK — WSZYSTKIE ŁĄCZNIE
 ```
 1. UPORCZYWE NĘKANIE (wielokrotne, powtarzalne, mimo sprzeciwu)
-2. CEL/SKUTEK: poczucie zagrożenia / poniżenia / udręczenia
-              LUB istotne naruszenie prywatności
-3. OBIEKTYWNE UZASADNIENIE (test przeciętnej rozsądnej osoby)
+2. SKUTEK: poczucie zagrożenia / poniżenia / udręczenia
+              LUB istotne naruszenie prywatności (cel sprawcy nie jest znamieniem § 1)
+3. UZASADNIENIE OKOLICZNOŚCIAMI — dotyczy tylko poczucia zagrożenia / poniżenia /
+   udręczenia (test przeciętnej rozsądnej osoby); nie dotyczy naruszenia prywatności
 ```
 
 ## ZNAMIONA SZCZEGÓŁOWE
@@ -13,8 +14,8 @@
 **"UPORCZYWE"** = wielokrotność + długotrwałość + nieustępliwość mimo sprzeciwu.
 → Orzecznictwo dotyczące "uporczywości mimo sprzeciwu": wywołaj `orzeczenia-sadowe-v2`
   z frazą: "uporczywość mimo sprzeciwu art. 190a KK stalking"
-  (punkt startowy do weryfikacji: SA Wrocław II AKa 18/14 — ⚠️ NIEZWERYFIKOWANE —
-  wyszukaj URL przed powołaniem w orzeczenia.ms.gov.pl)
+  (punkt startowy: SA Wrocław II AKa 18/14, SAOS 144449 — uporczywość to m.in.
+  trwanie w uporze mimo próśb i upomnień pokrzywdzonego lub innych osób)
 Brak dolnej granicy liczbowej — ważna intensywność i kontekst relacji.
 
 **FORMY NĘKANIA:**
@@ -24,17 +25,14 @@ Brak dolnej granicy liczbowej — ważna intensywność i kontekst relacji.
 - Podszywanie się (§2): fałszywe konta ze zdjęciami ofiary → szkoda osobista / majątkowa
 
 ## ŚCIGANIE NA WNIOSEK
-Bez formalnego wniosku o ściganie → policja nie wszczyna postępowania.
-⚠️ §3 (ofiara targnie się na życie) — WERYFIKUJ TRYB ŚCIGANIA PRZED PODANIEM:
-  Art. 190a §3 KK jest skutkiem kwalifikującym czynu z §1/§2 → tryb ścigania
-  może podążać za czynem bazowym (na wniosek). Wiele opracowań błędnie wskazuje
-  "z urzędu" ze względu na wagę czynu. Przed udzieleniem informacji wykonaj:
-  web_search: "art. 190a §3 KK tryb ścigania nowelizacja 2023 isap.sejm.gov.pl"
+Bez wniosku o ściganie → policja nie prowadzi postępowania, ale do czasu jego złożenia
+  dokonuje czynności niecierpiących zwłoki, by zabezpieczyć ślady i dowody (art. 17 § 2 KPK).
+⚠️ §3 (ofiara targnie się na życie) — ściganie Z URZĘDU: art. 190a §4 KK
+  zastrzega wniosek pokrzywdzonego tylko dla czynów z §1 i §2.
 
-## NOWELIZACJA 2023
-Od 01.10.2023 — zaostrzenie kar:
-- §1 i §2: 6 miesięcy – 8 lat (poprzednio: do 3 lat)
-- §3: 2–15 lat (poprzednio: 1–10 lat)
+## NOWELIZACJE 2020 I 2023
+- §1 i §2: 6 miesięcy – 8 lat od 31.03.2020 (Dz.U. 2020 poz. 568; wcześniej do 3 lat)
+- §3: 2–15 lat od 01.10.2023 (Dz.U. 2022 poz. 2600; od 31.03.2020 — 2–12 lat, wcześniej 1–10 lat)
 
 ## STRATEGIA POKRZYWDZONEGO — 4 KROKI
 ```
@@ -54,7 +52,12 @@ Krok 3: ZŁÓŻ ZAWIADOMIENIE + WNIOSEK O ŚCIGANIE
   → Wniosek o ściganie WYRAŹNIE sformułowany
 
 Krok 4: ŚRODKI OCHRONY
-  → Natychmiastowe: nakaz opuszczenia lokalu (Policja), zakaz zbliżania (art. 275a KPK)
+  → Natychmiastowe: dozór Policji z zakazem kontaktowania się i zbliżania (art. 275 §2 KPK);
+    nakaz opuszczenia lokalu / zakaz zbliżania z art. 275a KPK — tylko przy przemocy wobec
+    osoby wspólnie zamieszkującej
+  → Sprawca przemocy domowej (także były partner), zagrożenie życia lub zdrowia: Policja sama wydaje nakaz opuszczenia
+    mieszkania i zakaz zbliżania się do niego (art. 15aa ustawy o Policji) oraz zakaz zbliżania się do osoby, kontaktowania
+    się lub wstępu do szkoły/pracy (art. 15aaa) — wspólne zamieszkiwanie nie jest warunkiem zakazów z art. 15aaa
   → Przez sąd (w wyroku): zakaz zbliżania/kontaktowania (art. 41a KK) + elektroniczny dozór
   → Cywilne (równoległe): pozew o ochronę dóbr osobistych + zabezpieczenie (art. 755 KPC)
 ```
@@ -72,17 +75,17 @@ Krok 4: ŚRODKI OCHRONY
 | Czyn | Przepis | Tryb | Kluczowe znamię |
 |---|---|---|---|
 | Stalking | 190a §1 KK | karny, na wniosek | uporczywość |
-| Groźba karalna | 190 KK | karny, na wniosek | groźba (jednokrotna wystarczy) |
+| Groźba karalna | 190 KK | karny, na wniosek; wyjątkowo bez wniosku — obawa odwetu lub interes społeczny (art. 12 § 4 KPK) | groźba (jednokrotna wystarczy) |
 | Zniesławienie | 212 KK | prywatny | pomówienie o fakt |
 | Naruszenie dóbr os. | 23–24 KC | cywilny | bezprawność |
-| Przemoc domowa | 207 KK | z urzędu | relacja rodzinna |
+| Przemoc domowa | 207 KK | z urzędu | znęcanie się nad osobą najbliższą, zależną od sprawcy lub nieporadną |
 
 ## CYBERSTALKING — DOWODY ELEKTRONICZNE
 Najsilniejsze: logi operatora (przez prokuraturę), metadane e-maili, logi serwera platformy.
 Samodzielnie: archiwum wiadomości, screenshoty, raporty platform (Facebook/Instagram).
 
-*KK art. 190a (Dz.U. 2024.17) — nowelizacja 01.10.2023 — weryfikuj w ISAP przed powołaniem*
-*⚠️ NIEZWERYFIKOWANE punkty startowe: SN III KK 417/13 · SN IV KK 413/16 — wyszukaj URL w orzeczenia.ms.gov.pl przed powołaniem*
+*KK art. 190a (Dz.U. 2026 poz. 1342 t.j.) — nowelizacja 01.10.2023 — weryfikuj w ISAP przed powołaniem*
+*SN, post. z 12.12.2013, III KK 417/13 (uporczywość) · SN, wyrok z 29.03.2017, IV KK 413/16 (wzajemny konflikt nie wyłącza bezprawności nękania) — ✅ [VER] SN (repozytorium2.sn.pl) 2026-12-23*
 
 ## FAZA 0 — INTAKE
 ```
@@ -90,7 +93,7 @@ Samodzielnie: archiwum wiadomości, screenshoty, raporty platform (Facebook/Inst
 □ Czy ofiara wyraziła wyraźny sprzeciw? → KLUCZOWE dla znamienia
 □ Czy są dowody elektroniczne (SMS, logi, screenshoty)?
 □ Czy sprawca się podszywa (§2) czy grozi (art. 190 KK)?
-□ Czy ofiara targnie się / targała na życie? → §3 KK; tryb ścigania §3: ZWERYFIKUJ (zob. sekcja ŚCIGANIE NA WNIOSEK — §3 może być na wniosek lub z urzędu zależnie od interpretacji — web_search przed odpowiedzią)
+□ Czy ofiara targnie się / targała na życie? → §3 KK; tryb ścigania §3: Z URZĘDU (art. 190a §4 KK a contrario — wniosek tylko przy §1 i §2)
 □ Czy złożono już wniosek o ściganie? → bez niego Policja nie wszczyna (art. 190a §1 — ściganie NA WNIOSEK)
 ```
 
@@ -101,8 +104,9 @@ IN PLUS: dokumentacja wielomiesięczna, wyraźny sprzeciw, dowody elektroniczne
 IN MINUS: jednorazowe zdarzenia, brak sprzeciwu, tylko subiektywne odczucia
 BENCHMARKING: → wywołaj orzeczenia-sadowe-v2 z frazą:
   "uporczywość stalking art. 190a KK SN"
-  (punkty startowe ⚠️ NIEZWERYFIKOWANE — wyszukaj URL przed powołaniem:
-   SN III KK 417/13 (uporczywość), SN IV KK 413/16 (konflikt vs stalking))
+  (SN, postanowienie z 12.12.2013, III KK 417/13: uporczywość bez wymogu
+   agresji, motyw sprawcy bez znaczenia;
+   SN, wyrok z 29.03.2017, IV KK 413/16: konflikt vs stalking)
 REKOMENDACJA: □ Zawiadomienie karne  □ Pozew cywilny  □ Oba równolegle
 ```
 
